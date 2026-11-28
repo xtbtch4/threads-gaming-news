@@ -20497,9 +20497,10 @@
       "telegram_message_id": "3393",
       "telegram_url": "https://t.me/gamepulse_newss/3393",
       "telegram_published_at": "2026-11-28T20:17:00.470883+00:00",
-      "threads_id": null,
-      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/11/gta-6-style-magazines-jason-lucia-_3c122b.jpg?w=300"
+      "threads_id": "disabled",
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/11/gta-6-style-magazines-jason-lucia-_3c122b.jpg?w=300",
+      "threads_published_at": "2026-11-28T20:17:02.583241+00:00"
     }
   ],
-  "updated_at": "2026-11-28T20:17:00.470983+00:00"
+  "updated_at": "2026-11-28T20:17:02.583329+00:00"
 }
