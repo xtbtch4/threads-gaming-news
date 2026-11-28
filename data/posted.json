@@ -20497,9 +20497,10 @@
       "telegram_message_id": "3385",
       "telegram_url": "https://t.me/gamepulse_newss/3385",
       "telegram_published_at": "2026-11-28T18:17:09.496789+00:00",
-      "threads_id": null,
-      "image_url": "https://assetsio.gnwcdn.com/warframe-tau.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+      "threads_id": "disabled",
+      "image_url": "https://assetsio.gnwcdn.com/warframe-tau.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "threads_published_at": "2026-11-28T18:17:10.941578+00:00"
     }
   ],
-  "updated_at": "2026-11-28T18:17:09.496879+00:00"
+  "updated_at": "2026-11-28T18:17:10.941660+00:00"
 }
