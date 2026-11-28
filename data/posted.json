@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "fb67f0630e6dec1c743e01c5",
-      "title": "Preview Two New Ways to Play with XBOX Cloud Gaming",
-      "url": "https://news.xbox.com/en-us/2026/11/04/cloud-gaming-inputs-preview",
-      "source": "Xbox Wire",
-      "published_at_source": "2026-11-04T19:00:00+00:00",
-      "score": 7,
-      "event_key": "xbox cloud gaming phone controller nano controller preview",
-      "title_ru": "Новые функции для XBOX Cloud Gaming",
-      "threads_teaser_ru": "Для XBOX Cloud Gaming стали доступны две новые функции: использование телефона в качестве контроллера на Smart TV и тестирование технологии cloud connect с новым XBOX Nano Controller.",
-      "telegram_message_id": "2182",
-      "telegram_url": "https://t.me/gamepulse_newss/2182",
-      "telegram_published_at": "2026-11-04T23:47:00.253740+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/05/Bootup_Wire-9c068aa206c9a72d2b1f.png",
-      "threads_published_at": "2026-11-04T23:47:01.812915+00:00"
-    },
-    {
       "fingerprint": "8b46d8ec80328d12ffddc674",
       "title": "World of Warcraft Forever Launch Live Blog: It's Looking Like a Smooth Blizzard Launch",
       "url": "https://ign.com/articles/world-of-warcraft-forever-launch-live-blog",
@@ -20500,7 +20483,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/warframe-tau.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-11-28T18:17:10.941578+00:00"
+    },
+    {
+      "fingerprint": "c672e39e33dbc83292961b92",
+      "title": "No Man's Sky's QSSR upgrade on PS5 is \"night and day\", says Hello Games developer",
+      "url": "https://eurogamer.net/no-mans-sky-qssr-ps5-upscaling-hello-games",
+      "source": "Eurogamer",
+      "published_at_source": "2026-11-28T18:02:30+00:00",
+      "score": 9,
+      "event_key": "No Man's Sky getting QSSR upscaling support on PS5",
+      "title_ru": "No Man's Sky получит обновление графики на PS5 с технологией QSSR",
+      "threads_teaser_ru": "No Man's Sky на PS5 переходит на новую технологию масштабирования от Sony. Разработчики обещают существенный прирост качества картинки благодаря QSSR — аналогу PSSR для стандартной версии консоли. Обновление выйдет в ближайшие недели.",
+      "telegram_message_id": "3386",
+      "telegram_url": "https://t.me/gamepulse_newss/3386",
+      "telegram_published_at": "2026-11-28T18:32:58.906752+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/Screenshot-2026-11-28-at-17.55.34.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-11-28T18:17:10.941660+00:00"
+  "updated_at": "2026-11-28T18:32:58.906841+00:00"
 }
