@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "cd29cb67f015f1a6ecfb1962",
-      "title": "Zelda: Ocarina Of Time’s NPCs Stay Busy All Night, And Sounds Like That Was A Pain",
-      "url": "https://gamespot.com/articles/zelda-ocarina-of-times-npcs-stay-busy-all-night-and-sounds-like-that-was-a-pain",
-      "source": "GameSpot",
-      "published_at_source": "2026-11-05T05:00:00+00:00",
-      "score": 8,
-      "event_key": "The Legend of Zelda Ocarina of Time NPC schedule remake",
-      "title_ru": "В ремейке The Legend of Zelda: Ocarina of Time для Switch 2 у NPC появились полноценные суточные графики",
-      "threads_teaser_ru": "В новом ремейке The Legend of Zelda: Ocarina of Time для Switch 2 NPC получили полноценный 24-часовой распорядок дня. Продюсер игры рассказал, через что пришлось пройти команде, чтобы воплотить эту деталь в жизнь и поддержать инициативы молодых разработчиков.",
-      "telegram_message_id": "2195",
-      "telegram_url": "https://t.me/gamepulse_newss/2195",
-      "telegram_published_at": "2026-11-05T05:17:43.020782+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/11/Switch2_ZeldaOoT_MedaiBroll_SCRN_16.png?w=300",
-      "threads_published_at": "2026-11-05T05:17:44.332684+00:00"
-    },
-    {
       "fingerprint": "580b2af1985a7bf92080cdbc",
       "title": "Zelda: Ocarina Of Time Remake Accidentally Made ReDeads Too Scary At One Point",
       "url": "https://gamespot.com/articles/zelda-ocarina-of-time-remake-accidentally-made-redeads-too-scary-at-one-point",
@@ -20499,7 +20482,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/11/28/sonosarcultrawhite-1795893867655.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-11-28T21:47:11.691260+00:00"
+    },
+    {
+      "fingerprint": "d8b7dafbdfea91f6d60e3b1e",
+      "title": "Save 10% Off the New Xbox Nano Retro-Inspired Gamepad-Style Wireless Controller for Black Friday",
+      "url": "https://ign.com/articles/xbox-nano-controller-deal-black-friday-sale-2026",
+      "source": "IGN",
+      "published_at_source": "2026-11-28T22:00:00+00:00",
+      "score": 9,
+      "event_key": "xbox nano controller black friday discount lenovo",
+      "title_ru": "Скидка на беспроводной геймпад Xbox Nano в рамках распродажи Black Friday",
+      "threads_teaser_ru": "Беспроводной мини-контроллер Xbox Nano получил первую скидку с момента выхода в продажу. Устройство длиной чуть более 5 дюймов можно купить дешевле с купоном от Lenovo.",
+      "telegram_message_id": "3399",
+      "telegram_url": "https://t.me/gamepulse_newss/3399",
+      "telegram_published_at": "2026-11-28T22:02:39.780948+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/11/28/xboxnano-1795902063625.png?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-11-28T21:47:11.691364+00:00"
+  "updated_at": "2026-11-28T22:02:39.781042+00:00"
 }
