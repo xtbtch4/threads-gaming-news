@@ -20498,9 +20498,10 @@
       "telegram_message_id": "3380",
       "telegram_url": "https://t.me/gamepulse_newss/3380",
       "telegram_published_at": "2026-11-28T17:02:18.060880+00:00",
-      "threads_id": null,
-      "image_url": "https://assetsio.gnwcdn.com/gta-6-pipework-meeting-mandy.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+      "threads_id": "disabled",
+      "image_url": "https://assetsio.gnwcdn.com/gta-6-pipework-meeting-mandy.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "threads_published_at": "2026-11-28T17:02:19.427620+00:00"
     }
   ],
-  "updated_at": "2026-11-28T17:02:18.060971+00:00"
+  "updated_at": "2026-11-28T17:02:19.427703+00:00"
 }
