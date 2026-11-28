@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "5773760aa547c5ed6aef235f",
-      "title": "Adam Driver Confirms His Role in Heat 2, Comments on Recent Michael Mann Shooting",
-      "url": "https://ign.com/articles/adam-driver-confirms-his-role-in-heat-2-comments-on-recent-michael-mann-shooting",
-      "source": "IGN",
-      "published_at_source": "2026-11-05T06:21:02+00:00",
-      "score": 9,
-      "event_key": "adam driver confirms role in heat 2",
-      "title_ru": "Adam Driver подтвердил свое участие в Heat 2",
-      "threads_teaser_ru": "Adam Driver официально подтвердил, что сыграет главную роль в грядущем фильме Heat 2. Актер поделился подробностями о кастинге, сюжете и рабочем графике со съемочной площадки.",
-      "telegram_message_id": "2197",
-      "telegram_url": "https://t.me/gamepulse_newss/2197",
-      "telegram_published_at": "2026-11-05T07:02:33.453714+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/05/driverheat-1793859649714.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-05T07:02:34.843410+00:00"
-    },
-    {
       "fingerprint": "1920108c9ffa6938c72d4faf",
       "title": "WoW: Forever’s Launch Is Going Surprisingly Smooth",
       "url": "https://gamespot.com/articles/wow-forevers-launch-is-going-surprisingly-smooth",
@@ -20499,7 +20482,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/11/28/switch2chooseyourgame-1795899982682.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-11-28T22:17:06.260676+00:00"
+    },
+    {
+      "fingerprint": "7f0451260edc879b3d7f029a",
+      "title": "Subnautica 2 will be getting its first big update next week, introducing a leviathan that's too big for comfort, an amphibious mech suit and more",
+      "url": "https://rockpapershotgun.com/subnautica-2-will-be-getting-its-first-big-update-next-week-introducing-a-leviathan-thats-too-big-for-comfort-an-amphibious-mech-suit-and-more",
+      "source": "Rock Paper Shotgun",
+      "published_at_source": "2026-11-28T22:52:00+00:00",
+      "score": 14,
+      "event_key": "subnautica 2 first major update tar trek release",
+      "title_ru": "Первое крупное обновление для Subnautica 2 добавит новый мехсуит и левиафана",
+      "threads_teaser_ru": "Для Subnautica 2 анонсировали первое крупное обновление Tar Trek, которое выйдет уже 1 декабря. Оно добавит мрачную локацию Tar Delta, пугающего Collector Leviathan и амфибийный мехсуит.",
+      "telegram_message_id": "3401",
+      "telegram_url": "https://t.me/gamepulse_newss/3401",
+      "telegram_published_at": "2026-11-28T23:02:41.596200+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/subnautica-2-tar-trek.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-11-28T22:17:06.260760+00:00"
+  "updated_at": "2026-11-28T23:02:41.596300+00:00"
 }
