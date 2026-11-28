@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "3b8926a542895d61bbdf3dfe",
-      "title": "PUBG: Battlegrounds Gets K-Pop Girl Group Collab",
-      "url": "https://ign.com/articles/pubg-battlegrounds-k-pop-girl-group-collab",
-      "source": "IGN",
-      "published_at_source": "2026-11-04T20:11:05+00:00",
-      "score": 7,
-      "event_key": "PUBG Battlegrounds collaboration with K-pop group IVE",
-      "title_ru": "PUBG: Battlegrounds проводит коллаборацию с K-pop группой IVE",
-      "threads_teaser_ru": "PUBG: Battlegrounds запускает коллаборацию с K-pop группой IVE. В игру добавят образы участниц коллектива, тематические локации, эмоции и скины, основанные на песне «Love Dive». Обновление уже доступно на PC, а владельцы консолей получат контент 12 ноября.",
-      "telegram_message_id": "2176",
-      "telegram_url": "https://t.me/gamepulse_newss/2176",
-      "telegram_published_at": "2026-11-04T22:17:27.364725+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/04/pubg-battlegrounds-x-ive-cosmetics-1793811071818.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-04T22:17:29.182173+00:00"
-    },
-    {
       "fingerprint": "e03a75b94731159ea1392424",
       "title": "Texas' New Attorney General Composed the Soundtrack for 67 Episodes of Dragon Ball Z's English Dub",
       "url": "https://ign.com/articles/texas-new-attorney-general-composed-the-soundtrack-for-67-episodes-of-dragon-ball-zs-english-dub",
@@ -20501,7 +20484,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/cal_hampton_03.jpg?w=1600&h=900&fit=crop",
       "threads_published_at": "2026-11-28T16:46:48.216605+00:00"
+    },
+    {
+      "fingerprint": "a04c5cb99f5faad953128613",
+      "title": "An easy-to-miss GTA 6 scene sheds new light on Mandy and Jason",
+      "url": "https://eurogamer.net/gta-6-jason-mandy-history-lucia-meditation-dialogue",
+      "source": "Eurogamer",
+      "published_at_source": "2026-11-28T13:05:00+00:00",
+      "score": 10,
+      "event_key": "gta 6 jason mandy dialogue revelation",
+      "title_ru": "Новая сцена в GTA 6 проливает свет на прошлое Джейсона и Мэнди",
+      "threads_teaser_ru": "В GTA 6 нашли диалог, проливающий свет на отношения Джейсона и Мэнди. Упоминание давней связи прозвучало во время одной из медитаций Люсии.",
+      "telegram_message_id": "3380",
+      "telegram_url": "https://t.me/gamepulse_newss/3380",
+      "telegram_published_at": "2026-11-28T17:02:18.060880+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/gta-6-pipework-meeting-mandy.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-11-28T16:46:48.216699+00:00"
+  "updated_at": "2026-11-28T17:02:18.060971+00:00"
 }
