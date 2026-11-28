@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "c67a075921afd4c805df7ed9",
-      "title": "Scarlett Johansson Says The Batman: Part 2 Role Caused 'Existential Angst'",
-      "url": "https://ign.com/articles/scarlett-johansson-the-batman-2-existential-angst",
-      "source": "IGN",
-      "published_at_source": "2026-11-05T00:24:38+00:00",
-      "score": 7,
-      "event_key": "Scarlett Johansson shares experience filming The Batman Part II",
-      "title_ru": "Scarlett Johansson рассказала о сложностях работы над The Batman: Part II",
-      "threads_teaser_ru": "Scarlett Johansson призналась, что работа над секретной ролью в The Batman: Part II далась ей непросто. Актриса назвала этот опыт источником «экзистенциальной тревоги». Тем временем стали известны подробности о временной смене режиссера на съемочной площадке.",
-      "telegram_message_id": "2188",
-      "telegram_url": "https://t.me/gamepulse_newss/2188",
-      "telegram_published_at": "2026-11-05T01:17:07.006863+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2021/11/19/scarlett-johansson-marvel-project-1637321397090.jpeg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-05T01:17:08.293311+00:00"
-    },
-    {
       "fingerprint": "fc60aa90f566bf1acda6357c",
       "title": "This Underloved RPG From The Fallout New Vegas Developer Is Now Cheaper Than Ever, And I’ve Taken An Avowed Interest",
       "url": "https://gamespot.com/articles/this-underloved-rpg-from-the-fallout-new-vegas-developer-is-now-cheaper-than-ever-and-ive-taken-an-avowed-interest",
@@ -20500,7 +20483,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/fire-emblem-fortune-s-weave-outfits.jpg?w=1600&h=900&fit=crop",
       "threads_published_at": "2026-11-28T19:47:16.168467+00:00"
+    },
+    {
+      "fingerprint": "0c3e90d31ccc8b2decfcf5b8",
+      "title": "2026's Best Silksong Replacement Is Officially A Hit On Steam",
+      "url": "https://polygon.com/well-dweller-silksong-replacement",
+      "source": "Polygon",
+      "published_at_source": "2026-11-28T19:12:42+00:00",
+      "score": 7,
+      "event_key": "well dweller metroidvania 2026 steam positive reviews",
+      "title_ru": "Metroidvania Well Dweller стала хитом в Steam",
+      "threads_teaser_ru": "Metroidvania Well Dweller от создателя Islets и Crypt Custodian стала одним из главных хитов 2026 года в Steam. Игроки управляют птицей Glimmer в мрачном сказочном мире, проходя путь длиной около 11 часов. У проекта уже 98% положительных отзывов.",
+      "telegram_message_id": "3392",
+      "telegram_url": "https://t.me/gamepulse_newss/3392",
+      "telegram_published_at": "2026-11-28T20:03:00.480167+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/10/silksong-1.jpg?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-11-28T19:47:16.168568+00:00"
+  "updated_at": "2026-11-28T20:03:00.480251+00:00"
 }
