@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "1920108c9ffa6938c72d4faf",
-      "title": "WoW: Forever’s Launch Is Going Surprisingly Smooth",
-      "url": "https://gamespot.com/articles/wow-forevers-launch-is-going-surprisingly-smooth",
-      "source": "GameSpot",
-      "published_at_source": "2026-11-05T00:45:40+00:00",
-      "score": 9,
-      "event_key": "world-of-warcraft-forevers-smooth-launch",
-      "title_ru": "Запуск World of Warcraft: Forever прошел на удивление гладко",
-      "threads_teaser_ru": "Релиз World of Warcraft: Forever удивил игроков стабильностью: после небольших очередей в первые 30 минут новый «бессерверный» подход показал себя отлично.",
-      "telegram_message_id": "2198",
-      "telegram_url": "https://t.me/gamepulse_newss/2198",
-      "telegram_published_at": "2026-11-05T07:32:38.459643+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/11/WoW-forever-launch.jpg?w=300",
-      "threads_published_at": "2026-11-05T07:32:39.957687+00:00"
-    },
-    {
       "fingerprint": "7bf9e3852f6716476abf9163",
       "title": "The Legend of Zelda: Ocarina of Time Remake Full English Voice Cast Revealed",
       "url": "https://ign.com/articles/the-legend-of-zelda-ocarina-of-time-remake-full-english-voice-cast-revealed",
@@ -20499,7 +20482,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/subnautica-2-tar-trek.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-11-28T23:02:42.798952+00:00"
+    },
+    {
+      "fingerprint": "f5ca0d7780b9b82e27a336de",
+      "title": "Fortnite Officially Teases Its Biggest Live Event Yet with Surprise Guest",
+      "url": "https://polygon.com/fortnite-out-of-time-event-teaser-captain-x-reveal",
+      "source": "Polygon",
+      "published_at_source": "2026-11-28T22:15:38+00:00",
+      "score": 10,
+      "event_key": "Fortnite Out of Time event Captain X identity reveal",
+      "title_ru": "Epic Games анонсировала завершающее событие Out of Time в Fortnite",
+      "threads_teaser_ru": "В Fortnite приближается масштабное событие Out of Time, которое завершит текущую главу и сменит карту. 5 декабря игроки наконец узнают личность таинственного антагониста Captain X, скрывающегося за маской, и увидят, что находится внутри загадочного Mega Chest.",
+      "telegram_message_id": "3402",
+      "telegram_url": "https://t.me/gamepulse_newss/3402",
+      "telegram_published_at": "2026-11-28T23:47:23.728248+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/fortnite-override-1.jpg?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-11-28T23:02:42.799039+00:00"
+  "updated_at": "2026-11-28T23:47:23.728341+00:00"
 }
