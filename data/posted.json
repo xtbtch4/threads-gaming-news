@@ -1,24 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "7fc25f305220fcb72c8ba055",
-      "title": "Escape From Tarkov Creator Reveals New Hardcore Sci-Fi Shooter",
-      "url": "https://polygon.com/fragmentary-order-escape-from-tarkov-creator-new-sci-fi-shooter",
-      "source": "Polygon",
-      "published_at_source": "2026-11-04T22:32:32+00:00",
-      "score": 10,
-      "event_key": "fragmentary-order-announced-nikita-buyanov-sci-fi-shooter",
-      "title_ru": "Анонсирован хардкорный научно-фантастический шутер Fragmentary Order",
-      "threads_teaser_ru": "Создатель Escape from Tarkov анонсировал хардкорный научно-фантастический шутер Fragmentary Order. Игра переносит привычную формулу в сеттинг Солнечной системы 2251 года, где игроки управляют клонами.",
-      "telegram_message_id": "2178",
-      "telegram_url": "https://t.me/gamepulse_newss/2178",
-      "telegram_published_at": "2026-11-04T22:46:42.470753+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/frago_banner_2560x1440.jpg?w=1600&h=900&fit=crop",
-      "video_url": "https://video.polygonimages.com/2026/11/fragmentary-order-official-gameplay-reveal-1793824288.mp4",
-      "threads_published_at": "2026-11-04T22:46:43.913100+00:00"
-    },
-    {
       "fingerprint": "6156b71234645f08aa359237",
       "title": "GTA 6 Rakes in Over $750 Million in Preorders 2 Weeks Ahead of Release Date",
       "url": "https://ign.com/articles/gta-6-rakes-in-over-750-million-in-pre-orders-two-weeks-ahead-of-release-date",
@@ -20501,7 +20483,24 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/blade-runner-2099-skyline.png?w=1600&h=900&fit=crop",
       "threads_published_at": "2026-11-28T17:17:25.055668+00:00"
+    },
+    {
+      "fingerprint": "9d8c2e1710b6cc4fa7d645ad",
+      "title": "Persona Studio Director Wants Younger Developers To Help Shape Persona 6",
+      "url": "https://polygon.com/persona-6-next-generation-of-devs",
+      "source": "Polygon",
+      "published_at_source": "2026-11-28T17:21:43+00:00",
+      "score": 8,
+      "event_key": "persona-studio-director-younger-developers-persona-6",
+      "title_ru": "Глава P-Studio хочет привлечь молодых разработчиков к созданию Persona 6",
+      "threads_teaser_ru": "Руководитель P-Studio Кадзухиса Вада рассказал, что к работе над Persona 6 хотят привлечь новое поколение разработчиков, чтобы дать им возможность повлиять на будущее серии. Игра заявлена для Nintendo Switch 2, PlayStation 5, Windows PC и Xbox Series X/S.",
+      "telegram_message_id": "3382",
+      "telegram_url": "https://t.me/gamepulse_newss/3382",
+      "telegram_published_at": "2026-11-28T17:32:15.519488+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/screenshot-2026-06-07-at-1-58-16-pm.png?w=1600&h=900&fit=crop",
+      "video_url": "https://video.polygonimages.com/2026/06/persona-6-teaser-trailer-xbox-games-showcase-2026-1780855106.mp4"
     }
   ],
-  "updated_at": "2026-11-28T17:17:25.055767+00:00"
+  "updated_at": "2026-11-28T17:32:15.519585+00:00"
 }
