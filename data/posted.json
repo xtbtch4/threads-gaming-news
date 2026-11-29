@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "34f8226d25afde796398e968",
-      "title": "Make the 5th anniversary of Pikmin Bloom sparkle!",
-      "url": "https://nintendo.com/us/whatsnew/mobile-news-make-the-5th-anniversary-of-pikmin-bloom-sparkle",
-      "source": "Nintendo",
-      "published_at_source": "2026-11-05T17:00:00+00:00",
-      "score": 11,
-      "event_key": "pikmin-bloom-5th-anniversary-in-game-event",
-      "title_ru": "Pikmin Bloom празднует пятилетие",
-      "threads_teaser_ru": "Мобильное приложение Pikmin Bloom празднует пятилетие крупным ноябрьским событием с новыми Decor Pikmin, возвращением прошлых праздничных наград, испытаниями и грибами.",
-      "telegram_message_id": "2232",
-      "telegram_url": "https://t.me/gamepulse_newss/2232",
-      "telegram_published_at": "2026-11-05T19:32:12.016677+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets.nintendo.com/image/upload/v1643742733/ncom/global/social-share.jpg",
-      "threads_published_at": "2026-11-05T19:32:13.288293+00:00"
-    },
-    {
       "fingerprint": "37649ea6f5ad31381fb5693e",
       "title": "BioWare's Final Years Were Filmed and Will Be Revealed in a New Documentary",
       "url": "https://ign.com/articles/biowares-final-years-were-filmed-and-will-be-revealed-in-a-new-documentary",
@@ -20502,7 +20485,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/11/03/celebrating-40-years-of-bethesda-game-studios-7-46-screenshot-1793718533009.png?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-11-29T19:02:16.128829+00:00"
+    },
+    {
+      "fingerprint": "ceb3e3bc1fbc160e6e32ceda",
+      "title": "XTEINK’s Pocket-Sized X3 eBook Reader Drops to Its Lowest Price Ever on Amazon",
+      "url": "https://ign.com/articles/pocket-sized-xteink-x3-ereader-deal-cyber-monday-2026",
+      "source": "IGN",
+      "published_at_source": "2026-11-29T18:25:17+00:00",
+      "score": 9,
+      "event_key": "xteink_x3_ereader_discount_amazon_cyber_monday",
+      "title_ru": "Карманная электронная книга XTEINK X3 получила скидку на Amazon",
+      "threads_teaser_ru": "Компактная электронная книга XTEINK X3 продается на Amazon по рекордно низкой цене. Устройство весит всего 58 граммов, оснащено 3.7-дюймовым экраном и поставляется с картой памяти на 16GB.",
+      "telegram_message_id": "3436",
+      "telegram_url": "https://t.me/gamepulse_newss/3436",
+      "telegram_published_at": "2026-11-29T19:16:41.717625+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/11/29/untitled-design-23-1795966499725.png?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-11-29T19:02:16.128918+00:00"
+  "updated_at": "2026-11-29T19:16:41.717711+00:00"
 }
