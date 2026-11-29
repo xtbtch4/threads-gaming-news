@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "6a782a366b4f22fddddf77e8",
-      "title": "Despite hardware worries and rising costs, Sony says PlayStation 6 development is on track and \"progressing as scheduled\"",
-      "url": "https://eurogamer.net/playstation-6-sony-financials-2026-hardware",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-05T09:42:30+00:00",
-      "score": 11,
-      "event_key": "Sony financial results second quarter 2026 PlayStation 6 status",
-      "title_ru": "Sony подтвердила, что разработка новой консоли идет по графику",
-      "threads_teaser_ru": "Sony отчиталась о финансовых успехах и прокомментировала статус своей следующей консоли. Компания подтвердила, что разработка новой платформы идет по графику, а подготовка к ее производству начнется уже в следующем году.",
-      "telegram_message_id": "2203",
-      "telegram_url": "https://t.me/gamepulse_newss/2203",
-      "telegram_published_at": "2026-11-05T09:47:18.787907+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/ps6-games-calendar.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-05T09:47:20.155105+00:00"
-    },
-    {
       "fingerprint": "c334c922af59e671180a4bc3",
       "title": "Nintendo Rules Out Further Switch 2 Price Rises as Console Sales and Profit Fall",
       "url": "https://ign.com/articles/nintendo-rules-out-further-switch-2-price-rises-as-console-sales-and-profit-fall",
@@ -20500,7 +20483,24 @@
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/02/peter-claffey_5.jpg?w=1600&h=900&fit=crop",
       "video_url": "https://video.polygonimages.com/2026/08/ira-parker_seasons-1786567800.mp4",
       "threads_published_at": "2026-11-29T00:46:56.578212+00:00"
+    },
+    {
+      "fingerprint": "082e103f41a0eeef22442ea8",
+      "title": "51 years later, the Most Unhinged Lucy 'Peanuts' Quote Is a Forgotten Masterpiece",
+      "url": "https://polygon.com/lucy-loses-peanuts",
+      "source": "Polygon",
+      "published_at_source": "2026-11-29T00:00:17+00:00",
+      "score": 8,
+      "event_key": "schroeder gives lacy a trophy in peanuts comic 1975",
+      "title_ru": "Редкий момент из комикса Peanuts 1975 года",
+      "threads_teaser_ru": "В классическом комиксе Peanuts от 1975 года Schroeder неожиданно жестко ответил на провокацию Lucy Van Pelt, вручив ей шуточный трофей за самый глупый вопрос года.",
+      "telegram_message_id": "3407",
+      "telegram_url": "https://t.me/gamepulse_newss/3407",
+      "telegram_published_at": "2026-11-29T01:02:13.634837+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/lucy-peanuts.jpeg?w=1200&h=675&fit=crop",
+      "video_url": "https://video.polygonimages.com/2026/08/how-are-comics-made-and-who-makes-them-1787662417.mp4"
     }
   ],
-  "updated_at": "2026-11-29T00:46:56.578310+00:00"
+  "updated_at": "2026-11-29T01:02:13.634950+00:00"
 }
