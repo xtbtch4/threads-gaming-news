@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "8b11af25ef20fc745b226d62",
-      "title": "Our Big Interview With Ocarina of Time Producers Eiji Aonuma and Hidemaro Fujibayashi",
-      "url": "https://ign.com/articles/our-big-interview-with-ocarina-of-time-producers-eiji-aonuma-and-hidemaro-fujibayashi",
-      "source": "IGN",
-      "published_at_source": "2026-11-05T08:00:00+00:00",
-      "score": 6,
-      "event_key": "ocarina-of-time-producers-interview-ign-40th-anniversary",
-      "title_ru": "Интервью с продюсерами The Legend of Zelda: Ocarina of Time",
-      "threads_teaser_ru": "Продюсеры The Legend of Zelda Эйдзи Аонума и Хидемаро Фудзибаяси рассказали о создании ремейка Ocarina of Time, работе с молодыми разработчиками и 40-летии серии.",
-      "telegram_message_id": "2200",
-      "telegram_url": "https://t.me/gamepulse_newss/2200",
-      "telegram_published_at": "2026-11-05T08:47:32.393040+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/02/the-legend-of-zelda-ocarina-of-time-remake-developer-1793638906639.png?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-05T08:47:33.923085+00:00"
-    },
-    {
       "fingerprint": "66717855ed5aa753e77f44d8",
       "title": "Rings of Power, Blade Runner 2099, and 8 More of Our Most Anticipated TV Shows and Movies Streaming in November",
       "url": "https://za.ign.com/12-12-12/244720/rings-of-power-blade-runner-2099-and-8-more-of-our-most-anticipated-tv-shows-and-movies-streaming-in",
@@ -20499,7 +20482,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/the-werecleaner-rec.jpg?w=1600&h=900&fit=crop",
       "threads_published_at": "2026-11-29T00:02:43.172080+00:00"
+    },
+    {
+      "fingerprint": "afcf967cee37dff4c8c90f60",
+      "title": "The New Solos AirGo™ V2 Glasses Are 20% Off for Black Friday",
+      "url": "https://ign.com/articles/solos-airgo-v2-smart-glasses",
+      "source": "IGN",
+      "published_at_source": "2026-11-28T21:20:00+00:00",
+      "score": 9,
+      "event_key": "Solos AirGo V2 smart glasses Black Friday sale",
+      "title_ru": "Смарт-очки Solos AirGo™ V2 участвуют в распродаже к «Черной пятнице»",
+      "threads_teaser_ru": "Компания Solos запустила распродажу смарт-очков AirGo™ V2: до конца ноября устройство можно приобрести со скидкой 20%. Модель оснащена 16-мегапиксельной камерой с записью 2K-видео, поддержкой нейросетевых функций перевода и модульной системой для защиты приватности.",
+      "telegram_message_id": "3404",
+      "telegram_url": "https://t.me/gamepulse_newss/3404",
+      "telegram_published_at": "2026-11-29T00:16:50.928300+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/10/29/solos-smartglasses-red-copy-1793311786804.png?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-11-29T00:02:43.172170+00:00"
+  "updated_at": "2026-11-29T00:16:50.928390+00:00"
 }
