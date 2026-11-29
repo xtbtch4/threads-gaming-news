@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "958d4d119ca370f83fffb6ed",
-      "title": "Sony Announces Official Marvel's Wolverine Sales Figure for the First Time, Raises PlayStation Sales Forecast With GTA 6 Imminent",
-      "url": "https://ign.com/articles/sony-announces-official-marvels-wolverine-sales-figure-for-the-first-time-raises-playstation-sales-forecast-with-gta-6-imminent",
-      "source": "IGN",
-      "published_at_source": "2026-11-05T11:17:06+00:00",
-      "score": 10,
-      "event_key": "Sony financial results forecast update Marvel's Wolverine sales GTA 6",
-      "title_ru": "Sony повысила прогноз продаж PlayStation на фоне ожидания GTA 6 и отчиталась о продажах Marvel's Wolverine",
-      "threads_teaser_ru": "Sony впервые раскрыла продажи Marvel's Wolverine и повысила финансовые ожидания на фоне подготовки к выходу GTA 6. Также компания отчиталась о рекордном числе активных пользователей PlayStation, несмотря на ожидаемое снижение продаж самой консоли.",
-      "telegram_message_id": "2210",
-      "telegram_url": "https://t.me/gamepulse_newss/2210",
-      "telegram_published_at": "2026-11-05T13:32:26.197322+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/09/10/marvels-wolverine-review-blogroll-1789029798227.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-05T13:32:27.545708+00:00"
-    },
-    {
       "fingerprint": "98a0d4dc1883579316d2b7ce",
       "title": "Mass Effect petition has enough signatures for the Canadian Government to potentially save BioWare",
       "url": "https://eurogamer.net/bioware-canada-house-of-commons-petition-save-mass-effect",
@@ -20501,7 +20484,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/shutter-island-1.jpg?w=1600&h=900&fit=crop",
       "threads_published_at": "2026-11-29T05:02:22.247913+00:00"
+    },
+    {
+      "fingerprint": "99f65c64daa817798d001736",
+      "title": "Save 40% Off the Shokz OpenRun Pro 2 Sport Headphones Gift Edition in Amazon Exclusive Rose Gold",
+      "url": "https://ign.com/articles/shokz-openrun-pro-2-sport-headphone-deal-black-friday-sale-2026",
+      "source": "IGN",
+      "published_at_source": "2026-11-29T00:50:00+00:00",
+      "score": 5,
+      "event_key": "Shokz OpenRun Pro 2 Black Friday discount Amazon",
+      "title_ru": "Скидка 40% на Shokz OpenRun Pro 2 в рамках Black Friday",
+      "threads_teaser_ru": "В рамках распродажи Black Friday на Amazon наушники Shokz OpenRun Pro 2 подешевели на 40%. Узнайте, что изменилось в новой модели и почему технология костной проводимости считается лучшим решением для бега на улице.",
+      "telegram_message_id": "3414",
+      "telegram_url": "https://t.me/gamepulse_newss/3414",
+      "telegram_published_at": "2026-11-29T05:17:14.267030+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/11/27/shokzopenrunpro2giftset-1795800727356.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-11-29T05:02:22.248004+00:00"
+  "updated_at": "2026-11-29T05:17:14.267101+00:00"
 }
