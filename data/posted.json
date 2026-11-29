@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "6e298a8960384ba7f1d8c4f6",
-      "title": "Hyper Light Drifter Creator Says Studio’s Fate Is Still Uncertain",
-      "url": "https://polygon.com/hyper-light-drifter-studio-heart-machine-still-at-risk-after-layoffs",
-      "source": "Polygon",
-      "published_at_source": "2026-11-05T15:31:38+00:00",
-      "score": 8,
-      "event_key": "Heart Machine studio faces layoffs and funding uncertainty",
-      "title_ru": "Студия Heart Machine находится в неопределенном положении после сокращений",
-      "threads_teaser_ru": "Студия Heart Machine, автор Hyper Light Drifter, пытается выжить после массовых увольнений и отказа издателя от финансирования. Основатель компании Alx Preston признался, что будущее студии остается туманным, а поиск новых средств на разработку стал «жестоким» испытанием.",
-      "telegram_message_id": "2218",
-      "telegram_url": "https://t.me/gamepulse_newss/2218",
-      "telegram_published_at": "2026-11-05T15:33:08.145516+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/11/possessor-s-key-art.png?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-05T15:33:09.635001+00:00"
-    },
-    {
       "fingerprint": "d3d82346e6b2eb7ce2a78530",
       "title": "Goddess of Victory: Nikke's PC launcher suffers potential malware infection, with its publishers suggesting folks who've booted since late September do a security check",
       "url": "https://rockpapershotgun.com/goddess-of-victory-nikkes-pc-launcher-suffers-potential-malware-infection-with-its-publishers-suggesting-folks-whove-booted-since-late-september-do-a-security-check",
@@ -20501,7 +20484,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/switch2_xc3-ns2e_scrn_shimmer_02.png?w=1600&h=900&fit=crop",
       "threads_published_at": "2026-11-29T13:02:34.685668+00:00"
+    },
+    {
+      "fingerprint": "ac1471ef4de92a07342d41b2",
+      "title": "Zelda: Ocarina Of Time Vets Love The Remake, But What About A First Timer?",
+      "url": "https://gamespot.com/articles/zelda-ocarina-of-time-vets-love-the-remake-but-what-about-a-first-timer",
+      "source": "GameSpot",
+      "published_at_source": "2026-11-29T05:00:00+00:00",
+      "score": 8,
+      "event_key": "zelda ocarina of time impact on series",
+      "title_ru": "The Legend of Zelda: Ocarina of Time и ее влияние на серию",
+      "threads_teaser_ru": "Издание GameSpot изучило, как классическая The Legend of Zelda: Ocarina of Time воспринимается сегодня и как ее ДНК ощущается в современных выпусках серии вроде Breath of The Wild.",
+      "telegram_message_id": "3422",
+      "telegram_url": "https://t.me/gamepulse_newss/3422",
+      "telegram_published_at": "2026-11-29T13:16:45.704725+00:00",
+      "threads_id": null,
+      "image_url": ""
     }
   ],
-  "updated_at": "2026-11-29T13:02:34.685759+00:00"
+  "updated_at": "2026-11-29T13:16:45.704811+00:00"
 }
