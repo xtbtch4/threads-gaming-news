@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "191c0fc89f2bcc065bba65f2",
-      "title": "Add 25 restored and classic games to your library",
-      "url": "https://ea.com/news/ea-classics-launch",
-      "source": "Electronic Arts",
-      "published_at_source": "2026-11-05T16:30:00+00:00",
-      "score": 13,
-      "event_key": "ea_launches_25_classic_games_on_steam_gog_ea_app",
-      "title_ru": "EA выпустила 25 классических игр в Steam, GOG и EA App",
-      "threads_teaser_ru": "Electronic Arts выпустила 25 классических игр из серий Road Rash, Wing Commander и Ultima в Steam, GOG и EA App. Семь проектов получили улучшенные версии и поддержку современного железа.",
-      "telegram_message_id": "2229",
-      "telegram_url": "https://t.me/gamepulse_newss/2229",
-      "telegram_published_at": "2026-11-05T18:47:16.043886+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://drop-assets.ea.com/images/5252lzaUWZ9qwTtv9at99Q/e73fee7fd7fe1d987cbca9a96958e4e8/Wave2_Collage_1920x1080.png?im=AspectCrop=(16,9),xPosition=0.5,yPosition=0.5",
-      "threads_published_at": "2026-11-05T18:47:17.607558+00:00"
-    },
-    {
       "fingerprint": "949e2120b3109fc0531eeb80",
       "title": "Major Pokémon Center TCG Orders Delayed At The Last Minute",
       "url": "https://polygon.com/pokemon-center-track-check-order-delta-reign-etb-delay-release-date",
@@ -20501,7 +20484,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/11/26/samsungp9512-1795683301266.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-11-29T17:02:20.802049+00:00"
+    },
+    {
+      "fingerprint": "7d4734c823fed1cf70ceab00",
+      "title": "10 Years Ago, Final Fantasy Proved All the Haters Wrong in One Unexpected Way",
+      "url": "https://polygon.com/final-fantasy-15-10th-anniversary",
+      "source": "Polygon",
+      "published_at_source": "2026-11-29T17:00:19+00:00",
+      "score": 8,
+      "event_key": "final fantasy 15 characters and multimedia project anniversary",
+      "title_ru": "Как состав главных героев Final Fantasy 15 стал главным достоинством игры",
+      "threads_teaser_ru": "Перед релизом Final Fantasy 15 состав главных героев критиковали и называли бойз-бендом. Однако решение ограничить отряд четырьмя друзьями оказалось лучшей находкой игры.",
+      "telegram_message_id": "3433",
+      "telegram_url": "https://t.me/gamepulse_newss/3433",
+      "telegram_published_at": "2026-11-29T17:17:10.018029+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/3479352/final-fantasy-15-demo-screenshot-13_1280.0.jpg?w=1200&h=675&fit=crop"
     }
   ],
-  "updated_at": "2026-11-29T17:02:20.802139+00:00"
+  "updated_at": "2026-11-29T17:17:10.018115+00:00"
 }
