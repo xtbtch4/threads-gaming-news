@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "d8281fe4fbbef05cdbf511b6",
-      "title": "Bethesda Is Already Selling The Elder Scrolls 6: Sentinel Merch",
-      "url": "https://ign.com/articles/bethesda-is-already-selling-the-elder-scrolls-6-sentinel-merch",
-      "source": "IGN",
-      "published_at_source": "2026-11-05T20:00:09+00:00",
-      "score": 11,
-      "event_key": "bethesda sells sentinel merch for the elder scrolls 6",
-      "title_ru": "Bethesda запустила в продажу мерч по The Elder Scrolls 6: Sentinel",
-      "threads_teaser_ru": "Bethesda начала продавать официальный мерч в честь недавно анонсированной игры The Elder Scrolls 6: Sentinel. В магазине уже доступны черные футболки и худи с логотипом.",
-      "telegram_message_id": "2237",
-      "telegram_url": "https://t.me/gamepulse_newss/2237",
-      "telegram_published_at": "2026-11-05T21:02:16.924226+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/05/sentinel-shirt-1793908989285.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-05T21:02:18.288304+00:00"
-    },
-    {
       "fingerprint": "d7dc988c72a9b2a5d066bc1f",
       "title": "G2 Esports Parts Ways With Head Coach Luka 'Perkz' Perković After His 'Tweet Bomb' Sparks Backlash",
       "url": "https://ign.com/articles/g2-esports-parts-ways-with-head-coach-luka-perkz-perkovi-after-his-tweet-bomb-sparks-backlash",
@@ -20503,7 +20486,24 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/11/29/backbonepro-1795984136249.jpeg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-11-29T21:03:01.520036+00:00"
+    },
+    {
+      "fingerprint": "7a65221962cc78c52b0f0512",
+      "title": "One of the Greatest Historical Epics Ever Made Is Leaving Netflix",
+      "url": "https://polygon.com/gladiator-ridley-scott-leaving-netflix",
+      "source": "Polygon",
+      "published_at_source": "2026-11-29T21:00:17+00:00",
+      "score": 8,
+      "event_key": "gladiator leaving netflix december twenty first",
+      "title_ru": "Фильм Gladiator покидает библиотеку Netflix",
+      "threads_teaser_ru": "Исторический блокбастер Gladiator режиссера Ridley Scott исчезнет из библиотеки Netflix уже 21 декабря. Фильм 2000 года с Russell Crowe в главной роли завоевал «Оскар» и возродил интерес к жанру пеплумов.",
+      "telegram_message_id": "3441",
+      "telegram_url": "https://t.me/gamepulse_newss/3441",
+      "telegram_published_at": "2026-11-29T22:47:14.140751+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/mcdglad_ec008.jpg?w=1600&h=900&fit=crop",
+      "video_url": "https://video.polygonimages.com/2024/03/20210617_gladiator-official-trailer-paramount-movies-1709746268.mp4"
     }
   ],
-  "updated_at": "2026-11-29T21:03:01.520133+00:00"
+  "updated_at": "2026-11-29T22:47:14.140840+00:00"
 }
