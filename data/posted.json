@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "40e76fd90d1c561c708b1c02",
-      "title": "GTA 6 Boss Talks The Game’s Budget And Calls Out A “High-Profile” Game For Releasing In A Rough State",
-      "url": "https://gamespot.com/articles/gta-6-boss-talks-the-games-budget-and-calls-out-a-high-profile-game-for-releasing-in-a-rough-state",
-      "source": "GameSpot",
-      "published_at_source": "2026-11-05T14:13:02+00:00",
-      "score": 12,
-      "event_key": "strauss-zelnik-gta-6-budget-and-release-comments",
-      "title_ru": "Глава Take-Two высказался о бюджете Grand Theft Auto 6 и проблемах крупных релизов",
-      "threads_teaser_ru": "Глава Take-Two Штраус Зелник обсудил огромный бюджет Grand Theft Auto 6 и раскритиковал практику выпуска сырых игр ради дедлайнов. Релиз состоится 19 ноября на PlayStation 5 и Xbox Series X|S.",
-      "telegram_message_id": "2216",
-      "telegram_url": "https://t.me/gamepulse_newss/2216",
-      "telegram_published_at": "2026-11-05T15:02:56.196316+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/11/Lucia_Caminos_02.jpg?w=300",
-      "threads_published_at": "2026-11-05T15:02:57.824106+00:00"
-    },
-    {
       "fingerprint": "756ed65383c3456bde32e9c1",
       "title": "Where to find the Tokyo House in Forza Horizon 6",
       "url": "https://polygon.com/forza-horizon-6-fh6-tokyo-house-location",
@@ -20501,7 +20484,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/vamps-hollywood-and-vein-phil-winslade.jpg?w=1600&h=900&fit=crop",
       "threads_published_at": "2026-11-29T11:02:29.885420+00:00"
+    },
+    {
+      "fingerprint": "c77ee3b7935980b4171cf101",
+      "title": "YouTuber sued by MindsEye developer Build a Rocket Boy says he'll likely lose his home even if he wins",
+      "url": "https://eurogamer.net/cyberboi-build-a-rocket-boy-mindseye-lawsuit-home",
+      "source": "Eurogamer",
+      "published_at_source": "2026-11-29T11:43:10+00:00",
+      "score": 9,
+      "event_key": "build_a_rocket_boy_sues_youtuber_cyberboi_mindseye",
+      "title_ru": "YouTuber CyberBoi может потерять дом из-за судебного иска от создателей MindsEye",
+      "threads_teaser_ru": "YouTuber CyberBoi, судящийся с разработчиками MindsEye из компании Build a Rocket Boy, заявил, что может остаться без жилья даже в случае победы. Студия обвиняет его в саботаже игры.",
+      "telegram_message_id": "3420",
+      "telegram_url": "https://t.me/gamepulse_newss/3420",
+      "telegram_published_at": "2026-11-29T11:46:53.342276+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/MindsEye-cover-art-showing-two-male-characters-with-their-backs-to-each-other-holding-guns-as-drones-fly-around-them.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-11-29T11:02:29.885517+00:00"
+  "updated_at": "2026-11-29T11:46:53.342370+00:00"
 }
