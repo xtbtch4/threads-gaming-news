@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "37649ea6f5ad31381fb5693e",
-      "title": "BioWare's Final Years Were Filmed and Will Be Revealed in a New Documentary",
-      "url": "https://ign.com/articles/biowares-final-years-were-filmed-and-will-be-revealed-in-a-new-documentary",
-      "source": "IGN",
-      "published_at_source": "2026-11-05T19:48:39+00:00",
-      "score": 13,
-      "event_key": "bioware_final_years_documentary_massive_effect_2027",
-      "title_ru": "Последние годы BioWare покажут в документальном фильме",
-      "threads_teaser_ru": "Последние годы жизни BioWare вошли в новый документальный фильм Massive Effect: The BioWare Story, релиз которого намечен на 2027 год. Проект предложит редкий взгляд на работу студии изнутри.",
-      "telegram_message_id": "2233",
-      "telegram_url": "https://t.me/gamepulse_newss/2233",
-      "telegram_published_at": "2026-11-05T20:02:57.425802+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/10/25/mass-effect-shepard-1792972518127.png?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-05T20:02:59.214028+00:00"
-    },
-    {
       "fingerprint": "f4cc5ecd2103a050ea254c61",
       "title": "Buy Games On Prime? Your Membership Now Gets You Free Uber Eats Delivery, Too",
       "url": "https://gamespot.com/articles/buy-games-on-prime-your-membership-now-gets-you-free-uber-eats-delivery-too",
@@ -20502,7 +20485,24 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/11/29/untitled-design-23-1795966499725.png?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-11-29T19:16:43.038633+00:00"
+    },
+    {
+      "fingerprint": "02dffb73c22bee827c34715b",
+      "title": "Immortal Universe Is Made for Vampire: The Masquerade Players who Live for Drama",
+      "url": "https://polygon.com/interview-with-the-vampire-ttrpg-interview",
+      "source": "Polygon",
+      "published_at_source": "2026-11-29T19:00:18+00:00",
+      "score": 6,
+      "event_key": "immortal universe tabletop rpg announcement renegade game studios",
+      "title_ru": "Анонсирована настольная ролевая игра Immortal Universe",
+      "threads_teaser_ru": "Renegade Game Studios готовит к релизу осенью 2027 года настольную ролевую игру Immortal Universe по мотивам произведений Anne Rice и сериалов от AMC. Проект сосредоточен на драматичных отношениях внутри вампирских кланов.",
+      "telegram_message_id": "3437",
+      "telegram_url": "https://t.me/gamepulse_newss/3437",
+      "telegram_published_at": "2026-11-29T19:32:08.239457+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/23970752/interview.png?w=1600&h=900&fit=crop",
+      "video_url": "https://video.polygonimages.com/2026/11/interview-with-the-vampire-ttrpg-trailer-1795634030.mp4"
     }
   ],
-  "updated_at": "2026-11-29T19:16:43.038719+00:00"
+  "updated_at": "2026-11-29T19:32:08.239554+00:00"
 }
