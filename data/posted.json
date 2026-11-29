@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "8423735cdbae671f85498eac",
-      "title": "\"BioWare's closure represents an immense loss to and possibly a targeted attack on Canada's cultural legacy\" argues petition calling on Canadian government to step in",
-      "url": "https://rockpapershotgun.com/biowares-closure-represents-an-immense-loss-to-and-possibly-a-targeted-attack-on-canadas-cultural-legacy-argues-petition-calling-on-canadian-government-to-step-in",
-      "source": "Rock Paper Shotgun",
-      "published_at_source": "2026-11-05T10:51:50+00:00",
-      "score": 10,
-      "event_key": "petition calls for canadian government to save BioWare",
-      "title_ru": "Петиция о спасении BioWare преодолела порог для рассмотрения в парламенте Канады",
-      "threads_teaser_ru": "Жители Канады собрали более 1600 подписей под петицией с требованием к правительству спасти закрытую студию BioWare. Документ будет направлен в Палату общин для официального ответа властей.",
-      "telegram_message_id": "2205",
-      "telegram_url": "https://t.me/gamepulse_newss/2205",
-      "telegram_published_at": "2026-11-05T11:02:39.120106+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/mass-effect-legendary-edition-broshep.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-05T11:02:40.505677+00:00"
-    },
-    {
       "fingerprint": "86715903a6b1a8c4b630c887",
       "title": "Pokémon Pokopia Celebrates Fall with Apple-Themed Event",
       "url": "https://polygon.com/pokemon-pokopia-apples-for-applin-event-announced",
@@ -20501,7 +20484,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/driving-rogue-1.jpg?w=1600&h=900&fit=crop",
       "threads_published_at": "2026-11-29T01:16:44.130589+00:00"
+    },
+    {
+      "fingerprint": "aa134221fbe94b802e99b2cd",
+      "title": "The XGIMI Horizon Pro 30 4K Laser Projector Is $600 Off During Black Friday",
+      "url": "https://ign.com/articles/xgimi-horizon-pro-30-4k-laser-projector-deal-black-friday-sale-2026",
+      "source": "IGN",
+      "published_at_source": "2026-11-28T22:15:00+00:00",
+      "score": 6,
+      "event_key": "XGIMI Horizon 30 Pro 4K projector Black Friday discount",
+      "title_ru": "На 4K-проектор XGIMI Horizon 30 Pro действует скидка $600 в рамках «Черной пятницы»",
+      "threads_teaser_ru": "В рамках «Черной пятницы» цена на 4K-проектор XGIMI Horizon 30 Pro снижена на $600. Устройство получило поддержку Google TV, улучшенную цветопередачу и более гибкие настройки размещения, а подробности об особенностях новой модели и текущем предложении уже в материале.",
+      "telegram_message_id": "3409",
+      "telegram_url": "https://t.me/gamepulse_newss/3409",
+      "telegram_published_at": "2026-11-29T01:32:50.822214+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/11/28/xgimihorizon-1795903292077.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-11-29T01:16:44.130684+00:00"
+  "updated_at": "2026-11-29T01:32:50.822304+00:00"
 }
