@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "19025ec5d4bc777bef422bc8",
-      "title": "Valve explains why it's running behind on Steam game approvals, asks developers to perform basic release checks to prevent re-reviews",
-      "url": "https://eurogamer.net/steam-games-approvals-delayed-valve-response",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-05T09:22:40+00:00",
-      "score": 9,
-      "event_key": "valve-delays-steam-game-approvals-due-to-backlog",
-      "title_ru": "Valve объяснила задержки одобрения игр в Steam",
-      "threads_teaser_ru": "Valve объяснила задержки с одобрением игр в Steam рекордным количеством заявок и необходимостью повторных проверок из-за невыполненных базовых требований.",
-      "telegram_message_id": "2202",
-      "telegram_url": "https://t.me/gamepulse_newss/2202",
-      "telegram_published_at": "2026-11-05T09:32:16.607957+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/steam-as-a-memorial.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-05T09:32:18.246426+00:00"
-    },
-    {
       "fingerprint": "6a782a366b4f22fddddf77e8",
       "title": "Despite hardware worries and rising costs, Sony says PlayStation 6 development is on track and \"progressing as scheduled\"",
       "url": "https://eurogamer.net/playstation-6-sony-financials-2026-hardware",
@@ -20499,7 +20482,24 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/11/27/ps5dualsenseedgegta-1795807155102.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-11-29T00:32:38.672874+00:00"
+    },
+    {
+      "fingerprint": "4ccf32ed3b2c3c48769a2637",
+      "title": "Game of Thrones Sets Official Return to HBO for 2027",
+      "url": "https://polygon.com/game-of-thrones-knight-of-seven-kingdoms-season-2-date-hbo",
+      "source": "Polygon",
+      "published_at_source": "2026-11-29T00:21:17+00:00",
+      "score": 8,
+      "event_key": "knight of the seven kingdoms season 2 2027 hbo",
+      "title_ru": "Второй сезон A Knight of the Seven Kingdoms выйдет в 2027 году",
+      "threads_teaser_ru": "HBO официально подтвердил дату выхода второго сезона приквела A Knight of the Seven Kingdoms. Продолжение истории выйдет уже в первой половине 2027 года.",
+      "telegram_message_id": "3406",
+      "telegram_url": "https://t.me/gamepulse_newss/3406",
+      "telegram_published_at": "2026-11-29T00:46:54.898973+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/02/peter-claffey_5.jpg?w=1600&h=900&fit=crop",
+      "video_url": "https://video.polygonimages.com/2026/08/ira-parker_seasons-1786567800.mp4"
     }
   ],
-  "updated_at": "2026-11-29T00:32:38.672968+00:00"
+  "updated_at": "2026-11-29T00:46:54.899066+00:00"
 }
