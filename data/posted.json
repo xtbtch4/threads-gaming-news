@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "165f4d81be878d7e2dc8299e",
-      "title": "Award-Winning Duo Behind Niko and the Sword of Light Launch New Interactive Fantasy Comic",
-      "url": "https://ign.com/articles/award-winning-duo-behind-niko-and-the-sword-of-light-launch-new-interactive-fantasy-comic",
-      "source": "IGN",
-      "published_at_source": "2026-11-05T19:22:42+00:00",
-      "score": 11,
-      "event_key": "creators of Niko and the Sword of Light launch Magrid's Magic Shoppe",
-      "title_ru": "Создатели Niko and the Sword of Light запустили интерактивный комикс Magrid’s Magic Shoppe",
-      "threads_teaser_ru": "Авторы Niko and the Sword of Light запустили Kickstarter-кампанию для интерактивного фэнтезийного комикса Magrid’s Magic Shoppe, в котором читатели могут исследовать детали рисунков.",
-      "telegram_message_id": "2235",
-      "telegram_url": "https://t.me/gamepulse_newss/2235",
-      "telegram_published_at": "2026-11-05T20:32:47.361323+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/05/magrids-magic-shoppe-thumb-1793906480901.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-05T20:32:48.718093+00:00"
-    },
-    {
       "fingerprint": "55b75ffc24523b12b26665cc",
       "title": "EA Killed Mass Effect But Is Still Trying To Make Money On It",
       "url": "https://gamespot.com/articles/ea-killed-mass-effect-but-is-still-trying-to-make-money-on-it",
@@ -20503,7 +20486,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2021/07/05/rdr21280-1540446855527-1625498596567.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-11-29T20:02:42.292326+00:00"
+    },
+    {
+      "fingerprint": "64e0f3efbbd483f11cda0564",
+      "title": "Get 9 Destiny 2 Expansions and DLC Packs for Just $17 in Humble’s Latest Black Friday Bundle",
+      "url": "https://ign.com/articles/destiny-2-humble-bundle-black-friday-deal",
+      "source": "IGN",
+      "published_at_source": "2026-11-29T19:39:00+00:00",
+      "score": 8,
+      "event_key": "destiny-2-humble-bundle-black-friday-sale",
+      "title_ru": "Набор из девяти дополнений для Destiny 2 продают за $17 на распродаже Humble",
+      "threads_teaser_ru": "Humble запустила распродажу бандла Destiny 2: девять дополнений и DLC отдают всего за $17 вместо $145. Предложение включает Steam-ключи с необходимостью активации до середины 2027 года.",
+      "telegram_message_id": "3439",
+      "telegram_url": "https://t.me/gamepulse_newss/3439",
+      "telegram_published_at": "2026-11-29T20:16:52.901923+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/11/29/destiny-2-black-friday-holiday-encore-bundle-1795977060829.jpeg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-11-29T20:02:42.292409+00:00"
+  "updated_at": "2026-11-29T20:16:52.902017+00:00"
 }
