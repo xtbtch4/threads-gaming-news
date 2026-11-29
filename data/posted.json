@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "c334c922af59e671180a4bc3",
-      "title": "Nintendo Rules Out Further Switch 2 Price Rises as Console Sales and Profit Fall",
-      "url": "https://ign.com/articles/nintendo-rules-out-further-switch-2-price-rises-as-console-sales-and-profit-fall",
-      "source": "IGN",
-      "published_at_source": "2026-11-05T02:21:00+00:00",
-      "score": 5,
-      "event_key": "Nintendo financial report and Switch 2 sales decline",
-      "title_ru": "Nintendo не планирует повышать цены на Switch 2 на фоне падения продаж",
-      "threads_teaser_ru": "Nintendo сообщила о снижении прибыли и продаж Switch 2, но президент компании исключил возможность дальнейшего повышения цен на консоль. Несмотря на финансовый спад, акции Nintendo выросли на 8% после выхода ремейка Ocarina of Time.",
-      "telegram_message_id": "2204",
-      "telegram_url": "https://t.me/gamepulse_newss/2204",
-      "telegram_published_at": "2026-11-05T10:47:26.045499+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/05/thelegendofzeldaocarinaoftime-48-1793873529240.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-05T10:47:27.537728+00:00"
-    },
-    {
       "fingerprint": "8423735cdbae671f85498eac",
       "title": "\"BioWare's closure represents an immense loss to and possibly a targeted attack on Canada's cultural legacy\" argues petition calling on Canadian government to step in",
       "url": "https://rockpapershotgun.com/biowares-closure-represents-an-immense-loss-to-and-possibly-a-targeted-attack-on-canadas-cultural-legacy-argues-petition-calling-on-canadian-government-to-step-in",
@@ -20501,7 +20484,23 @@
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/lucy-peanuts.jpeg?w=1200&h=675&fit=crop",
       "video_url": "https://video.polygonimages.com/2026/08/how-are-comics-made-and-who-makes-them-1787662417.mp4",
       "threads_published_at": "2026-11-29T01:02:15.425938+00:00"
+    },
+    {
+      "fingerprint": "ae42dc8075db10d53d821a01",
+      "title": "Balatro Meets Burnout in Steam's Latest 'Overwhelmingly Positive' Sleeper Hit",
+      "url": "https://polygon.com/driving-rogue-steam-racing-game",
+      "source": "Polygon",
+      "published_at_source": "2026-11-29T01:00:17+00:00",
+      "score": 7,
+      "event_key": "driving rogue steam roguelike racing hit",
+      "title_ru": "Driving Rogue — новый хит в Steam в жанре гоночного рогалика",
+      "threads_teaser_ru": "Гоночный рогалик Driving Rogue от Gravity Works и Cosmic Shift Studios стал хитом в Steam. Игра сочетает аркадные заезды, опасные маневры и карточные механики для улучшения машины.",
+      "telegram_message_id": "3408",
+      "telegram_url": "https://t.me/gamepulse_newss/3408",
+      "telegram_published_at": "2026-11-29T01:16:42.816630+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/driving-rogue-1.jpg?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-11-29T01:02:15.426048+00:00"
+  "updated_at": "2026-11-29T01:16:42.816712+00:00"
 }
