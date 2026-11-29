@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "ca24b65e3ee477e18efd60e9",
-      "title": "You can now play Pillars of Eternity and Pillars of Eternity 2: Deadfire with a controller on PC from start to finish, thanks to a new update open for testing",
-      "url": "https://rockpapershotgun.com/you-can-now-play-pillars-of-eternity-and-pillars-of-eternity-2-deadfire-with-a-controller-on-pc-from-start-to-finish-thanks-to-a-new-update-open-for-testing",
-      "source": "Rock Paper Shotgun",
-      "published_at_source": "2026-11-05T12:27:20+00:00",
-      "score": 10,
-      "event_key": "Pillars of Eternity and Deadfire get PC controller support",
-      "title_ru": "Pillars of Eternity и Pillars of Eternity 2: Deadfire получили поддержку геймпадов на PC",
-      "threads_teaser_ru": "Владельцы Pillars of Eternity и Pillars of Eternity 2: Deadfire на PC получили возможность играть с геймпадом от начала до конца. Obsidian также переработали пошаговый режим во второй части, сделав его динамичнее и отзывчивее.",
-      "telegram_message_id": "2209",
-      "telegram_url": "https://t.me/gamepulse_newss/2209",
-      "telegram_published_at": "2026-11-05T12:32:18.309349+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/coming_soon_2.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-05T12:32:19.675580+00:00"
-    },
-    {
       "fingerprint": "958d4d119ca370f83fffb6ed",
       "title": "Sony Announces Official Marvel's Wolverine Sales Figure for the First Time, Raises PlayStation Sales Forecast With GTA 6 Imminent",
       "url": "https://ign.com/articles/sony-announces-official-marvels-wolverine-sales-figure-for-the-first-time-raises-playstation-sales-forecast-with-gta-6-imminent",
@@ -20501,7 +20484,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/11/29/inflatable-xmas-blogroll-walmart-deals-1795921713718.png?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-11-29T04:16:39.761854+00:00"
+    },
+    {
+      "fingerprint": "7527a2daafb53af5f951000b",
+      "title": "8 Perfect Thriller Books That Hook You in the First 10 Pages",
+      "url": "https://polygon.com/perfect-thriller-books-that-hook-you-in-the-first-10-pages",
+      "source": "Polygon",
+      "published_at_source": "2026-11-29T05:00:18+00:00",
+      "score": 6,
+      "event_key": "polygon_best_thriller_books_first_ten_pages",
+      "title_ru": "Подборка захватывающих триллеров",
+      "threads_teaser_ru": "Издание Polygon собрало восемь увлекательных книг-триллеров, которые захватывают внимание с первых страниц. В подборку вошли произведения от психологических драм до научной фантастики.",
+      "telegram_message_id": "3413",
+      "telegram_url": "https://t.me/gamepulse_newss/3413",
+      "telegram_published_at": "2026-11-29T05:02:21.044594+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/shutter-island-1.jpg?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-11-29T04:16:39.761936+00:00"
+  "updated_at": "2026-11-29T05:02:21.044682+00:00"
 }
