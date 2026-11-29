@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "563d01b306eab7654276cccf",
-      "title": "Project Hail Mary's 'untold chapter' launches on Nov. 12",
-      "url": "https://polygon.com/official-new-project-hail-mary-story-is-on-the-way",
-      "source": "Polygon",
-      "published_at_source": "2026-11-05T17:08:09+00:00",
-      "score": 10,
-      "event_key": "announcement of Project Hail Mary Journey Among the Stars",
-      "title_ru": "Анонсировано дополнение Project Hail Mary: Journey Among the Stars",
-      "threads_teaser_ru": "Энди Вейр возвращается во вселенную Project Hail Mary с новым проектом. 12 ноября выйдет mixed-reality приключение Journey Among the Stars, которое расскажет об «неизвестной главе» путешествия Ryland Grace и Rocky. Игра появится на PICO, Android XR и Meta Quest 3/3S.",
-      "telegram_message_id": "2225",
-      "telegram_url": "https://t.me/gamepulse_newss/2225",
-      "telegram_published_at": "2026-11-05T17:17:41.312399+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/project-hail-mary-ryan-gosling.jpg?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-05T17:17:42.857680+00:00"
-    },
-    {
       "fingerprint": "1c9f94c8767fa5b1c8cae8fa",
       "title": "Japanese News Show Features Drinkable Street Fighter Trading Cards",
       "url": "https://ign.com/articles/drinkable-street-fighter-trading-cards",
@@ -20501,7 +20484,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/black-flag-resynced-screen-crop-sowrd-1.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-11-29T16:02:19.543321+00:00"
+    },
+    {
+      "fingerprint": "c124f989c710990909ec8e8a",
+      "title": "Meet the Game Awards Prediction Site That's More Accurate Than Kalshi and Polymarket",
+      "url": "https://polygon.com/goty-game-awards-predictions-stageselect-kalshi-polymarket",
+      "source": "Polygon",
+      "published_at_source": "2026-11-29T16:00:18+00:00",
+      "score": 6,
+      "event_key": "stageselect_outperforms_prediction_markets_tga_nominations",
+      "title_ru": "Сайт прогнозов StageSelect обошел Kalshi и Polymarket в предсказании номинантов The Game Awards",
+      "threads_teaser_ru": "Небольшое игровое сообщество на сайте StageSelect оказалось точнее крупных финансовых платформ в предсказании номинантов The Game Awards. Энтузиасты верно угадавшие весь список претендентов в главной категории.",
+      "telegram_message_id": "3429",
+      "telegram_url": "https://t.me/gamepulse_newss/3429",
+      "telegram_published_at": "2026-11-29T16:16:39.991950+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/zelda-ocarina-4.jpg?w=1200&h=675&fit=crop"
     }
   ],
-  "updated_at": "2026-11-29T16:02:19.543418+00:00"
+  "updated_at": "2026-11-29T16:16:39.992032+00:00"
 }
