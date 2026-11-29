@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "dd0a0e30ca40696cb3730cb9",
-      "title": "Free Play Days – PAYDAY 3, Anno 117, BALL x PIT, Deceive Inc, Age of Wonders 4, and More",
-      "url": "https://news.xbox.com/en-us/2026/11/05/free-play-days-11-04-2026",
-      "source": "Xbox Wire",
-      "published_at_source": "2026-11-05T16:00:00+00:00",
-      "score": 16,
-      "event_key": "Xbox Free Play Days event November 2026",
-      "title_ru": "Новые выходные Free Play Days на Xbox: PAYDAY 3, Anno 117 и другие игры",
-      "threads_teaser_ru": "На Xbox стартовали бесплатные выходные Free Play Days. Подписчики могут оценить PAYDAY 3, Deceive Inc., Age of Wonders 4 и другие игры, а Anno 117: Pax Romana и Crime Boss: Rockay City доступны для всех пользователей без исключения до 8 ноября.",
-      "telegram_message_id": "2220",
-      "telegram_url": "https://t.me/gamepulse_newss/2220",
-      "telegram_published_at": "2026-11-05T16:03:18.034870+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/11/FY26-Social-FPD_11-05-2026_1920x1080-bb10143010bd0934cd86.jpg",
-      "threads_published_at": "2026-11-05T16:03:31.288222+00:00"
-    },
-    {
       "fingerprint": "5e84f881af9e97f81952d69d",
       "title": "Rockstar Games Releases 39 New GTA 6 Screenshots to Celebrate Two Weeks from Launch",
       "url": "https://ign.com/articles/rockstar-games-releases-39-new-gta-6-screenshots-to-celebrate-two-weeks-from-launch",
@@ -20501,7 +20484,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/mv5bmtazowuymgqtngu1ms00ywrhlwjlmzgtymi3odmzmzc1nwiwxkeyxkfqcgc-_v1_.jpg?w=1200&h=675&fit=crop",
       "threads_published_at": "2026-11-29T14:02:26.331993+00:00"
+    },
+    {
+      "fingerprint": "d850a24f1d9f6407bcb0e756",
+      "title": "I’ve Never Liked GTA Games. GTA 6 Changed My Mind",
+      "url": "https://polygon.com/patch-notes-gta-6-convert",
+      "source": "Polygon",
+      "published_at_source": "2026-11-29T15:00:17+00:00",
+      "score": 14,
+      "event_key": "polygon_editor_changes_mind_on_gta_6",
+      "title_ru": "Как Grand Theft Auto 6 изменила отношение автора Polygon к серии",
+      "threads_teaser_ru": "Многолетний критик серии Grand Theft Auto рассказал, как Grand Theft Auto 6 заставила его полностью изменить мнение о франшизе благодаря новому тону, персонажам и вниманию к деталям.",
+      "telegram_message_id": "3424",
+      "telegram_url": "https://t.me/gamepulse_newss/3424",
+      "telegram_published_at": "2026-11-29T15:02:54.756925+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/ultimate_edition_stock_305_04.jpg?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-11-29T14:02:26.332076+00:00"
+  "updated_at": "2026-11-29T15:02:54.757024+00:00"
 }
