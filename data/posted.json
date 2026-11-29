@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "c6ddc2f98bd121950b0d6633",
-      "title": "Bundle Up With Two Beloved Classics, Now on EA Play",
-      "url": "https://news.xbox.com/en-us/2026/11/05/ea-play-november",
-      "source": "Xbox Wire",
-      "published_at_source": "2026-11-05T18:00:00+00:00",
-      "score": 14,
-      "event_key": "Plants vs. Zombies: Replanted and MySims: Cozy Bundle added to EA Play",
-      "title_ru": "Plants vs. Zombies: Replanted и MySims: Cozy Bundle добавлены в EA Play",
-      "threads_teaser_ru": "Библиотека EA Play на Xbox пополнилась двумя классическими проектами. Подписчикам теперь доступны Plants vs. Zombies: Replanted и сборник MySims: Cozy Bundle. Рассказываем, что нового добавили в обновленную версию сражений с зомби и какие возможности открываются в MySims.",
-      "telegram_message_id": "2227",
-      "telegram_url": "https://t.me/gamepulse_newss/2227",
-      "telegram_published_at": "2026-11-05T18:17:28.156714+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/10/EAP_MySimsBundle_PlayListDrop_Social_1920x1080-e793e531979efc252673.jpg",
-      "threads_published_at": "2026-11-05T18:17:29.625873+00:00"
-    },
-    {
       "fingerprint": "9520d9e448b36f9be67f6b48",
       "title": "Pokémon Cards Get Official Induction Into National Toy Hall of Fame",
       "url": "https://ign.com/articles/pokemon-cards-get-official-induction-into-national-toy-hall-of-fame",
@@ -20501,7 +20484,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/Old_School_RuneScape_Sailing_6.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-11-29T16:32:49.005358+00:00"
+    },
+    {
+      "fingerprint": "ca5b2ea9c9f5b5da699f12f8",
+      "title": "Supermassive hasn't given up on horror, as job listing reveals unannounced \"psychological horror adventure\"",
+      "url": "https://eurogamer.net/supermassive-games-unannounced-psychological-horror-job-listing",
+      "source": "Eurogamer",
+      "published_at_source": "2026-11-29T16:44:40+00:00",
+      "score": 15,
+      "event_key": "supermassive-games-unannounced-psychological-horror-job-listing",
+      "title_ru": "Supermassive Games работает над не анонсированным психологическим хоррором",
+      "threads_teaser_ru": "Новая вакансия Supermassive Games раскрыла разработку не анонсированного психологического хоррора. Проект создается с крупным издателем и опирается на атмосферу тревоги и уязвимости.",
+      "telegram_message_id": "3431",
+      "telegram_url": "https://t.me/gamepulse_newss/3431",
+      "telegram_published_at": "2026-11-29T16:47:06.050006+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/directive-8020-header.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-11-29T16:32:49.005465+00:00"
+  "updated_at": "2026-11-29T16:47:06.050095+00:00"
 }
