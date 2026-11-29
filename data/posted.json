@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "949e2120b3109fc0531eeb80",
-      "title": "Major Pokémon Center TCG Orders Delayed At The Last Minute",
-      "url": "https://polygon.com/pokemon-center-track-check-order-delta-reign-etb-delay-release-date",
-      "source": "Polygon",
-      "published_at_source": "2026-11-05T18:52:27+00:00",
-      "score": 12,
-      "event_key": "pokemon center delta reign orders delay payment issue",
-      "title_ru": "Задержки поставок наборов Delta Reign в официальном магазине Pokémon Center",
-      "threads_teaser_ru": "Магазин Pokémon Center столкнулся с задержками заказов на товары из набора Delta Reign. Средства за предзаказы не списаны, а поставки перенесены на середину ноября для части покупателей. Проблема, судя по всему, кроется во внутренних сбоях при обработке платежей.",
-      "telegram_message_id": "2230",
-      "telegram_url": "https://t.me/gamepulse_newss/2230",
-      "telegram_published_at": "2026-11-05T19:02:58.480537+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/02/sad-pikachu.jpg?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-05T19:03:00.750388+00:00"
-    },
-    {
       "fingerprint": "62bc8bd75dbf5151d37411a0",
       "title": "Rapper Kodak Black Will Be an NPC in GTA 6, Creating Speculation Over Other Artists Appearing In-Game",
       "url": "https://ign.com/articles/rapper-kodak-black-will-be-in-npc-in-gta-6-creating-speculation-over-other-artists-appearing-in-game",
@@ -20501,7 +20484,24 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/3479352/final-fantasy-15-demo-screenshot-13_1280.0.jpg?w=1200&h=675&fit=crop",
       "threads_published_at": "2026-11-29T17:17:11.370137+00:00"
+    },
+    {
+      "fingerprint": "1157c246172dd8b87e789d31",
+      "title": "Disney's Hexed Couldn't Eliminate Hunger Games At The Thanksgiving Box Office",
+      "url": "https://polygon.com/hexed-opening-weekend-box-office",
+      "source": "Polygon",
+      "published_at_source": "2026-11-29T17:18:26+00:00",
+      "score": 6,
+      "event_key": "hexed thanksgiving box office performance behind hunger games",
+      "title_ru": "Hexed уступил The Hunger Games в праздничный прокат",
+      "threads_teaser_ru": "Анимационный фильм Hexed от Disney стартовал в прокате хуже, чем The Hunger Games: Sunrise on the Reaping и Focker In-Law, собрав 32 миллиона долларов за праздничный период.",
+      "telegram_message_id": "3434",
+      "telegram_url": "https://t.me/gamepulse_newss/3434",
+      "telegram_published_at": "2026-11-29T17:32:05.771092+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/07/disney-s-hexed_teaser_2.jpg?w=1200&h=675&fit=crop",
+      "video_url": "https://video.polygonimages.com/2026/06/hexed-teaser-trailer-1781700969.mp4"
     }
   ],
-  "updated_at": "2026-11-29T17:17:11.370225+00:00"
+  "updated_at": "2026-11-29T17:32:05.771194+00:00"
 }
