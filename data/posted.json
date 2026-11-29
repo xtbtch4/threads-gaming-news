@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "ea0b87bb235f4bc89b171ea7",
-      "title": "Everything Is Dissapointing After Pokémon's Spectacular 30th Anniversary TCG Set",
-      "url": "https://polygon.com/pokemon-tcg-delta-reign-review",
-      "source": "Polygon",
-      "published_at_source": "2026-11-05T13:00:18+00:00",
-      "score": 8,
-      "event_key": "pokemon tcg delta reign set release",
-      "title_ru": "Pokémon TCG: вышел набор Delta Reign",
-      "threads_teaser_ru": "Вышел новый набор Pokémon TCG под названием Delta Reign, сфокусированный на покемоне Rayquaza. Несмотря на динамичные арты, коллекционеры отмечают более низкую частоту выпадения редких карт по сравнению с предшествующим выпуском 30th Anniversary.",
-      "telegram_message_id": "2215",
-      "telegram_url": "https://t.me/gamepulse_newss/2215",
-      "telegram_published_at": "2026-11-05T14:47:25.046794+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/image-29-thumbnail.jpg?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-05T14:47:26.356690+00:00"
-    },
-    {
       "fingerprint": "40e76fd90d1c561c708b1c02",
       "title": "GTA 6 Boss Talks The Game’s Budget And Calls Out A “High-Profile” Game For Releasing In A Rough State",
       "url": "https://gamespot.com/articles/gta-6-boss-talks-the-games-budget-and-calls-out-a-high-profile-game-for-releasing-in-a-rough-state",
@@ -20501,7 +20484,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/calvin-and-hobbes-yukon-ho.jpg?w=1600&h=900&fit=crop",
       "threads_published_at": "2026-11-29T09:02:22.389293+00:00"
+    },
+    {
+      "fingerprint": "8e8b714041efbc36bcbe506c",
+      "title": "Brennan Lee Mulligan's Mom Wrote Some Truly Depraved Vampire Comics in the 1990s",
+      "url": "https://polygon.com/elaine-lee-dc-vertigo-vamps",
+      "source": "Polygon",
+      "published_at_source": "2026-11-29T11:00:18+00:00",
+      "score": 6,
+      "event_key": "elaine-lee-vamps-comic-retrospective-polygon",
+      "title_ru": "Комикс Vamps от Elaine Lee",
+      "threads_teaser_ru": "Издание Polygon напомнило о культовой серии комиксов Vamps 1990-х годов от Elaine Lee. История рассказывает о пяти женщинах-вампирах, которые после расправы над создателем устраивают кровавые бесчинства.",
+      "telegram_message_id": "3419",
+      "telegram_url": "https://t.me/gamepulse_newss/3419",
+      "telegram_published_at": "2026-11-29T11:02:28.476443+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/vamps-hollywood-and-vein-phil-winslade.jpg?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-11-29T09:02:22.389383+00:00"
+  "updated_at": "2026-11-29T11:02:28.476552+00:00"
 }
