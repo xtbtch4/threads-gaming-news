@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "d3d82346e6b2eb7ce2a78530",
-      "title": "Goddess of Victory: Nikke's PC launcher suffers potential malware infection, with its publishers suggesting folks who've booted since late September do a security check",
-      "url": "https://rockpapershotgun.com/goddess-of-victory-nikkes-pc-launcher-suffers-potential-malware-infection-with-its-publishers-suggesting-folks-whove-booted-since-late-september-do-a-security-check",
-      "source": "Rock Paper Shotgun",
-      "published_at_source": "2026-11-05T15:43:10+00:00",
-      "score": 10,
-      "event_key": "Goddess of Victory Nikke PC launcher malware incident",
-      "title_ru": "ПК-лаунчер Goddess of Victory: Nikke был заражен сторонним вредоносным ПО",
-      "threads_teaser_ru": "ПК-версия Goddess of Victory: Nikke столкнулась с серьезной проблемой безопасности: лаунчер игры был заражен вредоносным ПО. Издатель Level Infinite советует всем, кто запускал игру с 27 сентября, немедленно проверить свои ПК и сменить пароли от учетных записей.",
-      "telegram_message_id": "2219",
-      "telegram_url": "https://t.me/gamepulse_newss/2219",
-      "telegram_published_at": "2026-11-05T15:47:32.421044+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/goddess-of-victory-nikke-pc-launcher-hacked-01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-05T15:47:33.975680+00:00"
-    },
-    {
       "fingerprint": "dd0a0e30ca40696cb3730cb9",
       "title": "Free Play Days – PAYDAY 3, Anno 117, BALL x PIT, Deceive Inc, Age of Wonders 4, and More",
       "url": "https://news.xbox.com/en-us/2026/11/05/free-play-days-11-04-2026",
@@ -20501,7 +20484,23 @@
       "threads_id": "disabled",
       "image_url": "",
       "threads_published_at": "2026-11-29T13:16:47.109834+00:00"
+    },
+    {
+      "fingerprint": "e95f0e44b75d67e74adf2017",
+      "title": "27 Years Later, 'Buffy the Vampire Slayer's Most Heated Moment Is Still Debated By Fans",
+      "url": "https://polygon.com/buffy-the-vampire-slayer-buffy-and-faith",
+      "source": "Polygon",
+      "published_at_source": "2026-11-29T14:00:17+00:00",
+      "score": 8,
+      "event_key": "buffy-and-faith-relationship-buffy-the-vampire-slayer-debated",
+      "title_ru": "Динамика отношений Buffy и Faith в Buffy the Vampire Slayer остается предметом обсуждений спустя 27 лет",
+      "threads_teaser_ru": "Отношения между Buffy и Faith в сериале Buffy the Vampire Slayer продолжают волновать фанатов спустя 27 лет после выхода третьего сезона. Почему их сложная динамика до сих пор вызывает столько споров?",
+      "telegram_message_id": "3423",
+      "telegram_url": "https://t.me/gamepulse_newss/3423",
+      "telegram_published_at": "2026-11-29T14:02:24.510142+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/mv5bmtazowuymgqtngu1ms00ywrhlwjlmzgtymi3odmzmzc1nwiwxkeyxkfqcgc-_v1_.jpg?w=1200&h=675&fit=crop"
     }
   ],
-  "updated_at": "2026-11-29T13:16:47.109921+00:00"
+  "updated_at": "2026-11-29T14:02:24.510219+00:00"
 }
