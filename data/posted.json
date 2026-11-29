@@ -20498,9 +20498,10 @@
       "telegram_message_id": "3420",
       "telegram_url": "https://t.me/gamepulse_newss/3420",
       "telegram_published_at": "2026-11-29T11:46:53.342276+00:00",
-      "threads_id": null,
-      "image_url": "https://assetsio.gnwcdn.com/MindsEye-cover-art-showing-two-male-characters-with-their-backs-to-each-other-holding-guns-as-drones-fly-around-them.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+      "threads_id": "disabled",
+      "image_url": "https://assetsio.gnwcdn.com/MindsEye-cover-art-showing-two-male-characters-with-their-backs-to-each-other-holding-guns-as-drones-fly-around-them.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "threads_published_at": "2026-11-29T11:46:54.683465+00:00"
     }
   ],
-  "updated_at": "2026-11-29T11:46:53.342370+00:00"
+  "updated_at": "2026-11-29T11:46:54.683548+00:00"
 }
