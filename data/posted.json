@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "5e84f881af9e97f81952d69d",
-      "title": "Rockstar Games Releases 39 New GTA 6 Screenshots to Celebrate Two Weeks from Launch",
-      "url": "https://ign.com/articles/rockstar-games-releases-39-new-gta-6-screenshots-to-celebrate-two-weeks-from-launch",
-      "source": "IGN",
-      "published_at_source": "2026-11-05T15:34:31+00:00",
-      "score": 15,
-      "event_key": "Rockstar Games releases 39 new GTA 6 screenshots",
-      "title_ru": "Rockstar Games опубликовала 39 скриншотов GTA 6 за две недели до релиза",
-      "threads_teaser_ru": "До релиза GTA 6 остается всего две недели, и Rockstar Games решили скрасить ожидание новой порцией скриншотов. В сеть выложили 39 кадров из игры, демонстрирующих Vice City и главных героев. Также стали известны детали предзагрузки: проект займет внушительные 212 ГБ на накопителе.",
-      "telegram_message_id": "2221",
-      "telegram_url": "https://t.me/gamepulse_newss/2221",
-      "telegram_published_at": "2026-11-05T16:18:40.118772+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/05/jason-and-lucia-14-1793891731334.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-05T16:18:41.737380+00:00"
-    },
-    {
       "fingerprint": "c6fd3beab06869a9d267cabf",
       "title": "GOG Announces Road Rash Touch Up and a Publishing Arm for 'New Games With a Classic Soul'",
       "url": "https://ign.com/articles/gog-announces-road-rash-touch-up-new-publishing-arm",
@@ -20501,7 +20484,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/ultimate_edition_stock_305_04.jpg?w=1600&h=900&fit=crop",
       "threads_published_at": "2026-11-29T15:02:56.328111+00:00"
+    },
+    {
+      "fingerprint": "e44880914d920413b7dbfae1",
+      "title": "GTA 6 Caused An Underrated Carly Rae Jepsen Song To Blow Up On The Charts",
+      "url": "https://polygon.com/gta-6-carly-rae-jepsen-song-popularity",
+      "source": "Polygon",
+      "published_at_source": "2026-11-29T14:53:25+00:00",
+      "score": 10,
+      "event_key": "carly_rae_jepsen_song_gta_6_charts",
+      "title_ru": "Песня Carly Rae Jepsen попала в чарты благодаря GTA 6",
+      "threads_teaser_ru": "Появление трека «Run Away With Me» в GTA 6 помогло песне Carly Rae Jepsen подняться до 28-го места в британских чартах спустя годы после релиза.",
+      "telegram_message_id": "3425",
+      "telegram_url": "https://t.me/gamepulse_newss/3425",
+      "telegram_published_at": "2026-11-29T15:16:51.613006+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/lucia_caminos_09.jpg?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-11-29T15:02:56.328204+00:00"
+  "updated_at": "2026-11-29T15:16:51.613102+00:00"
 }
