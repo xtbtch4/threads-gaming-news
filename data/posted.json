@@ -20498,9 +20498,10 @@
       "telegram_message_id": "3433",
       "telegram_url": "https://t.me/gamepulse_newss/3433",
       "telegram_published_at": "2026-11-29T17:17:10.018029+00:00",
-      "threads_id": null,
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/3479352/final-fantasy-15-demo-screenshot-13_1280.0.jpg?w=1200&h=675&fit=crop"
+      "threads_id": "disabled",
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/3479352/final-fantasy-15-demo-screenshot-13_1280.0.jpg?w=1200&h=675&fit=crop",
+      "threads_published_at": "2026-11-29T17:17:11.370137+00:00"
     }
   ],
-  "updated_at": "2026-11-29T17:17:10.018115+00:00"
+  "updated_at": "2026-11-29T17:17:11.370225+00:00"
 }
