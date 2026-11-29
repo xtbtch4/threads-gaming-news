@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "f4cc5ecd2103a050ea254c61",
-      "title": "Buy Games On Prime? Your Membership Now Gets You Free Uber Eats Delivery, Too",
-      "url": "https://gamespot.com/articles/buy-games-on-prime-your-membership-now-gets-you-free-uber-eats-delivery-too",
-      "source": "GameSpot",
-      "published_at_source": "2026-11-05T20:03:32+00:00",
-      "score": 15,
-      "event_key": "amazon prime adds free uber eats delivery partnership us",
-      "title_ru": "Amazon Prime теперь включает бесплатную доставку Uber Eats",
-      "threads_teaser_ru": "Подписчики Amazon Prime в США теперь могут пользоваться бесплатной доставкой из ресторанов через Uber Eats для заказов от 25 долларов. Оформление происходит прямо на сайте или в приложении Amazon.",
-      "telegram_message_id": "2234",
-      "telegram_url": "https://t.me/gamepulse_newss/2234",
-      "telegram_published_at": "2026-11-05T20:17:20.947847+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/11/Jason_and_Lucia_14.jpg?w=300",
-      "threads_published_at": "2026-11-05T20:17:22.446936+00:00"
-    },
-    {
       "fingerprint": "165f4d81be878d7e2dc8299e",
       "title": "Award-Winning Duo Behind Niko and the Sword of Light Launch New Interactive Fantasy Comic",
       "url": "https://ign.com/articles/award-winning-duo-behind-niko-and-the-sword-of-light-launch-new-interactive-fantasy-comic",
@@ -20503,7 +20486,23 @@
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/23970752/interview.png?w=1600&h=900&fit=crop",
       "video_url": "https://video.polygonimages.com/2026/11/interview-with-the-vampire-ttrpg-trailer-1795634030.mp4",
       "threads_published_at": "2026-11-29T19:32:09.473273+00:00"
+    },
+    {
+      "fingerprint": "2b95d0d5b0de4b75b224e106",
+      "title": "Red Dead Redemption 2 Reaches New Steam Player Peak as Rockstar Fans Await GTA 6 PC Port",
+      "url": "https://ign.com/articles/red-dead-redemption-2-reaches-new-steam-player-peak-as-rockstar-fans-await-gta-6-pc-port",
+      "source": "IGN",
+      "published_at_source": "2026-11-29T19:39:23+00:00",
+      "score": 15,
+      "event_key": "red dead redemption 2 steam player peak gta 6",
+      "title_ru": "Red Dead Redemption 2 установила новый рекорд онлайна в Steam",
+      "threads_teaser_ru": "На фоне ожидания ПК-версии GTA 6 игра Red Dead Redemption 2 обновила рекорд онлайна в Steam, собрав более 105 000 одновременных пользователей.",
+      "telegram_message_id": "3438",
+      "telegram_url": "https://t.me/gamepulse_newss/3438",
+      "telegram_published_at": "2026-11-29T20:02:40.626194+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2021/07/05/rdr21280-1540446855527-1625498596567.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-11-29T19:32:09.473388+00:00"
+  "updated_at": "2026-11-29T20:02:40.626294+00:00"
 }
