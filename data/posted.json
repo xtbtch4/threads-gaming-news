@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "63ed694fd375d9e61c997e4c",
-      "title": "A Faster, Simpler XBOX Experience Is Coming to PC, Web and Cloud",
-      "url": "https://news.xbox.com/en-us/2026/11/05/a-faster-simpler-xbox-experience-is-coming-to-pc-web-and-cloud",
-      "source": "Xbox Wire",
-      "published_at_source": "2026-11-05T17:00:04+00:00",
-      "score": 16,
-      "event_key": "updated xbox experience coming to pc web and cloud",
-      "title_ru": "Microsoft готовит быстрое и простое обновление XBOX для PC, веб-версий и облака",
-      "threads_teaser_ru": "Участники программы XBOX Insiders получили доступ к обновленному приложению XBOX для PC, которое запускается на 60% быстрее. Также Microsoft обновляет веб-версию и облачные приложения для телевизоров и VR.",
-      "telegram_message_id": "2224",
-      "telegram_url": "https://t.me/gamepulse_newss/2224",
-      "telegram_published_at": "2026-11-05T17:02:39.872648+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/10/XBOXWire_Bastion_Image1_Header_110526-bb33470068546f1dc696-1024x576.png",
-      "threads_published_at": "2026-11-05T17:02:41.791827+00:00"
-    },
-    {
       "fingerprint": "563d01b306eab7654276cccf",
       "title": "Project Hail Mary's 'untold chapter' launches on Nov. 12",
       "url": "https://polygon.com/official-new-project-hail-mary-story-is-on-the-way",
@@ -20501,7 +20484,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/Screenshot-2026-11-29-at-15.22.30.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-11-29T15:46:49.002593+00:00"
+    },
+    {
+      "fingerprint": "02e90b533d7b73a433d5a0dc",
+      "title": "Ubisoft has buried $500,000 of treasure in the Caribbean for a real-life Assassin's Creed Black Flag Resynced hunt",
+      "url": "https://eurogamer.net/assassins-creed-black-flag-resynced-treasure-hunt-500000",
+      "source": "Eurogamer",
+      "published_at_source": "2026-11-29T15:51:50+00:00",
+      "score": 11,
+      "event_key": "ubisoft caribbean treasure hunt assassins creed black flag resynced",
+      "title_ru": "Ubisoft спрятала в Карибском море реальное сокровище на 500 000 долларов",
+      "threads_teaser_ru": "Ubisoft спрятала в Карибском море реальный сундук с сокровищами на 500 000 долларов в рамках масштабной охоты, приуроченной к Assassin's Creed Black Flag Resynced. Игрокам предлагают решать сложные головоломки.",
+      "telegram_message_id": "3428",
+      "telegram_url": "https://t.me/gamepulse_newss/3428",
+      "telegram_published_at": "2026-11-29T16:02:18.119777+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/black-flag-resynced-screen-crop-sowrd-1.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-11-29T15:46:49.002681+00:00"
+  "updated_at": "2026-11-29T16:02:18.119878+00:00"
 }
