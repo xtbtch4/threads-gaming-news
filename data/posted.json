@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "9749a60cc51141f7217c9598",
-      "title": "The brutal reality of making video games in 2026 | Point It Out!",
-      "url": "https://polygon.com/video/the-brutal-reality-of-making-video-games-in-2026-point-it-out",
-      "source": "Polygon",
-      "published_at_source": "2026-11-05T22:34:23+00:00",
-      "score": 8,
-      "event_key": "Point It Out indie roundtable WoW Forever Arkane Lyon",
-      "title_ru": "Polygon: обсуждение индустрии инди-игр и новости Arkane Lyon",
-      "threads_teaser_ru": "В новом выпуске Point It Out обсудили будущее инди-индустрии и секреты успеха таких хитов, как Shovel Knight и Hyper Light Drifter. Также появились новости о грядущем релизе WoW Forever и возможной продаже студии Arkane Lyon.",
-      "telegram_message_id": "2249",
-      "telegram_url": "https://t.me/gamepulse_newss/2249",
-      "telegram_published_at": "2026-11-06T01:17:29.037786+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/pio-thumb-ep-11_2.png?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-06T01:17:30.405422+00:00"
-    },
-    {
       "fingerprint": "36c045c51444834af2fadda0",
       "title": "Stellar Blade On Switch 2 Has One Fatal Flaw",
       "url": "https://gamespot.com/videos/stellar-blade-on-switch-2-has-one-fatal-flaw",
@@ -20507,7 +20490,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/11/30/gtavi-48-1796038589795.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-11-30T12:16:48.300787+00:00"
+    },
+    {
+      "fingerprint": "097c3b6c7f278d40d64a3239",
+      "title": "GTA 6 Lets You Completely Mess Up One of the Most Hype Parts of the Game",
+      "url": "https://ign.com/articles/gta-6-lets-you-completely-mess-up-one-of-the-most-hype-parts-of-the-game",
+      "source": "IGN",
+      "published_at_source": "2026-11-30T11:32:03+00:00",
+      "score": 9,
+      "event_key": "GTA 6 Breakfast Run mission failure unique cutscene",
+      "title_ru": "В GTA 6 можно провалить одну из ключевых миссий и увидеть уникальную сцену",
+      "threads_teaser_ru": "В GTA 6 нашли необычный исход миссии Breakfast Run. Если намеренно провалить ограбления, игра не закончится, а вместо победного ролика вы увидите уникальную кат-сцену, где Jason и Lucia выглядят подавленными своим фиаско.",
+      "telegram_message_id": "3453",
+      "telegram_url": "https://t.me/gamepulse_newss/3453",
+      "telegram_published_at": "2026-11-30T12:32:14.940941+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/11/27/gta-6-jason-and-lucia-1795799950723.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-11-30T12:16:48.300873+00:00"
+  "updated_at": "2026-11-30T12:32:14.941042+00:00"
 }
