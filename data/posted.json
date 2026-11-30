@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "dd5940f87d92aedb3d2c05db",
-      "title": "Remakes and new games \"both have a place in the stable\" says Nintendo boss, buoyed by the success of Star Fox and Ocarina of Time",
-      "url": "https://eurogamer.net/remakes-and-new-games-both-have-a-place-in-the-stable-says-nintendo-boss-buoyed-by-the-success-of-star-fox-and-ocarina-of-time",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-06T09:40:50+00:00",
-      "score": 15,
-      "event_key": "nintendo boss says remakes and new games are equally important",
-      "title_ru": "Nintendo считает ремейки и новые игры одинаково важными",
-      "threads_teaser_ru": "Представитель Nintendo Nate Bihldorff заявил, что новые игры и ремейки классики имеют равную важность для компании. На успех издателя в 2026 году повлияли релизы вроде Star Fox и Ocarina of Time.",
-      "telegram_message_id": "2266",
-      "telegram_url": "https://t.me/gamepulse_newss/2266",
-      "telegram_published_at": "2026-11-06T09:46:59.017983+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/Ocarina-Star-Fox.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-06T09:47:00.305918+00:00"
-    },
-    {
       "fingerprint": "d82f56683378c347582bee52",
       "title": "\"Is there any accountability left in this world?\" Warren Spector pops off at EA executives and their massive payouts as BioWare shuts down",
       "url": "https://eurogamer.net/bioware-closure-warren-spector-comments-accountability",
@@ -20509,7 +20492,23 @@
       "threads_id": "disabled",
       "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/11/GoW-Season02-Keyart-4K-11.10.2026-b5fd74950e1bb18e5446.jpg",
       "threads_published_at": "2026-11-30T17:32:31.125297+00:00"
+    },
+    {
+      "fingerprint": "a415d7ec69b3d88cfff83e42",
+      "title": "GTA 6’s New Patch May Have Killed An Xbox 60fps Trick",
+      "url": "https://gamespot.com/articles/gta-6-new-patch-may-have-killed-an-xbox-60fps-trick",
+      "source": "GameSpot",
+      "published_at_source": "2026-11-30T06:16:00+00:00",
+      "score": 12,
+      "event_key": "gta 6 new patch may kill xbox 60fps trick",
+      "title_ru": "Новый патч для GTA 6 может отключать трюк с 60fps на Xbox",
+      "threads_teaser_ru": "Игроки на Xbox ранее нашли способ запускать GTA 6 в 60fps вместо стандартных 30fps с помощью особой процедуры. Похоже, свежий патч исправил эту возможность.",
+      "telegram_message_id": "3470",
+      "telegram_url": "https://t.me/gamepulse_newss/3470",
+      "telegram_published_at": "2026-11-30T17:46:59.480094+00:00",
+      "threads_id": null,
+      "image_url": ""
     }
   ],
-  "updated_at": "2026-11-30T17:32:31.125385+00:00"
+  "updated_at": "2026-11-30T17:46:59.480176+00:00"
 }
