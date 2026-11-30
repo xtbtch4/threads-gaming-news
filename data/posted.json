@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "d82f56683378c347582bee52",
-      "title": "\"Is there any accountability left in this world?\" Warren Spector pops off at EA executives and their massive payouts as BioWare shuts down",
-      "url": "https://eurogamer.net/bioware-closure-warren-spector-comments-accountability",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-06T10:15:20+00:00",
-      "score": 11,
-      "event_key": "warren spector criticizes ea executives bioware closure",
-      "title_ru": "Уоррен Спектор раскритиковал руководство EA на фоне закрытия BioWare",
-      "threads_teaser_ru": "Уоррен Спектор резко высказался о закрытии BioWare со стороны EA и раскритиковал огромные выплаты топ-менеджерам на фоне массовых увольнений разработчиков.",
-      "telegram_message_id": "2267",
-      "telegram_url": "https://t.me/gamepulse_newss/2267",
-      "telegram_published_at": "2026-11-06T10:17:01.301627+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/Thane-SHODAN.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-06T10:17:02.648876+00:00"
-    },
-    {
       "fingerprint": "feb24badd559fbf1558ecb42",
       "title": "After gobbling up EA, Saudi Arabia and private equity firm Silver Lake reportedly looking to buy Unity",
       "url": "https://eurogamer.net/unity-game-engine-saudi-arabia-silver-lake",
@@ -20509,7 +20492,23 @@
       "threads_id": "disabled",
       "image_url": "",
       "threads_published_at": "2026-11-30T17:47:01.498882+00:00"
+    },
+    {
+      "fingerprint": "2bf858aa123c11ce3e5e6b3b",
+      "title": "EA turn BioWare's website into a corporate tombstone, leading fans to independently archive 18 years worth of Mass Effect and Dragon Age blogs and news",
+      "url": "https://rockpapershotgun.com/ea-turn-biowares-website-into-a-corporate-tombstone-leading-fans-to-independently-archive-18-years-worth-of-mass-effect-and-dragon-age-blogs-and-news",
+      "source": "Rock Paper Shotgun",
+      "published_at_source": "2026-11-30T18:00:00+00:00",
+      "score": 14,
+      "event_key": "fans archive bioware website history mass effect dragon age",
+      "title_ru": "Фонаты сохранили 18 лет истории BioWare в независимом архиве",
+      "threads_teaser_ru": "После закрытия BioWare ее сайт превратился в заглушку на портале EA. Чтобы сохранить историю создателей Mass Effect и Dragon Age, фанаты запустили независимый архив.",
+      "telegram_message_id": "3471",
+      "telegram_url": "https://t.me/gamepulse_newss/3471",
+      "telegram_published_at": "2026-11-30T18:02:16.802370+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/bioware-staff-canadian-gov-support-01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-11-30T17:47:01.498968+00:00"
+  "updated_at": "2026-11-30T18:02:16.802463+00:00"
 }
