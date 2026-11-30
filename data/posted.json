@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "fa24e269b9fb3c6b70d8ae45",
-      "title": "The 512GB SanDisk MicroSD Express Card for Nintendo Switch 2 Drops to as Low as $81 for Black Friday",
-      "url": "https://ign.com/articles/sandisk-microsd-express-card-deal-november-2026",
-      "source": "IGN",
-      "published_at_source": "2026-11-05T22:45:00+00:00",
-      "score": 9,
-      "event_key": "SanDisk 512GB MicroSD Express card Black Friday deal Nintendo Switch 2",
-      "title_ru": "Карта памяти SanDisk 512GB MicroSD Express для Nintendo Switch 2 подешевела в рамках предложений Black Friday",
-      "threads_teaser_ru": "Карта памяти SanDisk 512GB MicroSD Express для Nintendo Switch 2 доступна со скидкой в рамках ранней распродажи Black Friday на AliExpress. Актуально для тех, кто планирует расширить базовые 256 ГБ встроенной памяти консоли, учитывая размер современных игр.",
-      "telegram_message_id": "2245",
-      "telegram_url": "https://t.me/gamepulse_newss/2245",
-      "telegram_published_at": "2026-11-06T00:17:05.958130+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/02/sandiskswitch2card-1793650526574.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-06T00:17:07.298451+00:00"
-    },
-    {
       "fingerprint": "b3d065363239da69c5287c03",
       "title": "The Legend of Khiimori's Mongolian Expanse update brings in frosty mountains and scorching deserts that'll require a lot more than a fur coat and a sturdy horse",
       "url": "https://rockpapershotgun.com/the-legend-of-khiimoris-mongolian-expanse-update-brings-in-frosty-mountains-and-scorching-deserts-thatll-require-a-lot-more-than-a-fur-coat-and-a-sturdy-horse",
@@ -20507,7 +20490,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/rdr2476298253_epic_games_wishlist_rdr2_2560x1440_v01_2560x1440_2a9ebe1f7ee202102555be202d5632ec.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-11-30T09:32:17.375705+00:00"
+    },
+    {
+      "fingerprint": "64bf949d1252b39c7678243d",
+      "title": "First Look at Sam Heughan as One of the Last Woodmen of Mirkwood in The Lord of the Rings: The Hunt for Gollum",
+      "url": "https://ign.com/articles/first-look-at-sam-heughan-as-one-of-the-last-woodmen-of-mirkwood-in-the-lord-of-the-rings-the-hunt-for-gollum",
+      "source": "IGN",
+      "published_at_source": "2026-11-30T09:23:24+00:00",
+      "score": 13,
+      "event_key": "sam-heughan-berric-the-lord-of-the-rings-the-hunt-for-gollum",
+      "title_ru": "Warner Bros. показала Сэма Хьюэна в роли лесовика в фильме The Lord of the Rings: The Hunt for Gollum",
+      "threads_teaser_ru": "Компания Warner Bros. впервые показала Сэма Хьюэна в роли лесовика Беррика из Лихолесья в грядущем фильме The Lord of the Rings: The Hunt for Gollum. Премьера картины назначена на декабрь 2027 года.",
+      "telegram_message_id": "3449",
+      "telegram_url": "https://t.me/gamepulse_newss/3449",
+      "telegram_published_at": "2026-11-30T10:02:18.732432+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/11/30/sam-1796030544351.png?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-11-30T09:32:17.375784+00:00"
+  "updated_at": "2026-11-30T10:02:18.732531+00:00"
 }
