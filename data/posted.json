@@ -20506,9 +20506,10 @@
       "telegram_message_id": "3465",
       "telegram_url": "https://t.me/gamepulse_newss/3465",
       "telegram_published_at": "2026-11-30T16:32:33.226313+00:00",
-      "threads_id": null,
-      "image_url": "https://www.gamespot.com/wp-content/uploads/original/1748/17481584/4629324-arc-raiders-trio.jpg?w=300"
+      "threads_id": "disabled",
+      "image_url": "https://www.gamespot.com/wp-content/uploads/original/1748/17481584/4629324-arc-raiders-trio.jpg?w=300",
+      "threads_published_at": "2026-11-30T16:32:35.000758+00:00"
     }
   ],
-  "updated_at": "2026-11-30T16:32:33.226404+00:00"
+  "updated_at": "2026-11-30T16:32:35.000846+00:00"
 }
