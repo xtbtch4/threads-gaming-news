@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "8b27bc6041567261031b2027",
-      "title": "Skyrim Game Director Has a Very Specific Wishlist For The Elder Scrolls VI: Sentinel",
-      "url": "https://ign.com/articles/skyrim-game-director-has-a-very-specific-wishlist-for-the-elder-scrolls-vi-sentinel",
-      "source": "IGN",
-      "published_at_source": "2026-11-06T16:12:51+00:00",
-      "score": 13,
-      "event_key": "former skyrim director shares wishlist for the elder scrolls vi",
-      "title_ru": "Бывший директор Skyrim поделился пожеланиями к The Elder Scrolls VI: Sentinel",
-      "threads_teaser_ru": "Бывший директор по дизайну Bethesda Брюс Несмит назвал две вещи, которые он хотел бы увидеть в The Elder Scrolls VI: Sentinel: улучшенную боевую систему на лошадях и полноценные лестницы для перемещения между уровнями.",
-      "telegram_message_id": "2288",
-      "telegram_url": "https://t.me/gamepulse_newss/2288",
-      "telegram_published_at": "2026-11-06T17:17:13.666806+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/04/theelderscrolls6-sentinel-xboxexclusive-blogroll-1793836140379.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-06T17:17:15.407323+00:00"
-    },
-    {
       "fingerprint": "51da6808f15daf3324a2751a",
       "title": "A Blade for the Innocent: Into the War-Torn Hutuo Region of Where Winds Meet on XBOX",
       "url": "https://news.xbox.com/en-us/2026/11/06/where-winds-meet-anniversary-update-hutuo",
@@ -20508,7 +20491,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/starcraft-2030-blizzard-dan-hay.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-11-30T23:17:15.620975+00:00"
+    },
+    {
+      "fingerprint": "03dbaa5371eed3000311d595",
+      "title": "Find a Place for 17,437 Items in Bunker Tidy Up",
+      "url": "https://news.xbox.com/en-us/2026/11/30/find-a-place-for-17437-items",
+      "source": "Xbox Wire",
+      "published_at_source": "2026-11-30T23:30:00+00:00",
+      "score": 12,
+      "event_key": "bunker-tidy-up-release-on-xbox",
+      "title_ru": "Релиз игры Bunker Tidy Up на платформах XBOX",
+      "threads_teaser_ru": "Игра Bunker Tidy Up уже вышла на XBOX. В ней вам предстоит навести порядок в убежище и найти правильное место для 17 437 различных предметов без спешки и таймеров.",
+      "telegram_message_id": "3492",
+      "telegram_url": "https://t.me/gamepulse_newss/3492",
+      "telegram_published_at": "2026-11-30T23:32:08.071373+00:00",
+      "threads_id": null,
+      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/11/Bunker_Titled-0314858197c95583a34e.jpg"
     }
   ],
-  "updated_at": "2026-11-30T23:17:15.621080+00:00"
+  "updated_at": "2026-11-30T23:32:08.071425+00:00"
 }
