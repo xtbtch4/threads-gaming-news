@@ -20504,9 +20504,10 @@
       "telegram_message_id": "3448",
       "telegram_url": "https://t.me/gamepulse_newss/3448",
       "telegram_published_at": "2026-11-30T09:32:15.486173+00:00",
-      "threads_id": null,
-      "image_url": "https://assetsio.gnwcdn.com/rdr2476298253_epic_games_wishlist_rdr2_2560x1440_v01_2560x1440_2a9ebe1f7ee202102555be202d5632ec.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+      "threads_id": "disabled",
+      "image_url": "https://assetsio.gnwcdn.com/rdr2476298253_epic_games_wishlist_rdr2_2560x1440_v01_2560x1440_2a9ebe1f7ee202102555be202d5632ec.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "threads_published_at": "2026-11-30T09:32:17.375705+00:00"
     }
   ],
-  "updated_at": "2026-11-30T09:32:15.486279+00:00"
+  "updated_at": "2026-11-30T09:32:17.375784+00:00"
 }
