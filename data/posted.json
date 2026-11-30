@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "59703221dfef4ce62efa70de",
-      "title": "James Cameron’s Avatar Franchise Gets a Massive New December Release",
-      "url": "https://polygon.com/avatar-fire-and-ash-collectors-edition-4k-blu-ray-december-release",
-      "source": "Polygon",
-      "published_at_source": "2026-11-05T21:20:13+00:00",
-      "score": 7,
-      "event_key": "avatar fire and ash 4k blu-ray collectors edition announcement",
-      "title_ru": "Avatar: Fire and Ash получит расширенное издание на 4K Blu-ray",
-      "threads_teaser_ru": "В декабре Avatar: Fire and Ash получит Collector's Edition на 4K Blu-ray. В издание войдет более шести часов дополнительных материалов, включая документальный фильм о производстве, удаленные сцены и детальные разборы технологий захвата движений, использованных при создании фильма.",
-      "telegram_message_id": "2254",
-      "telegram_url": "https://t.me/gamepulse_newss/2254",
-      "telegram_published_at": "2026-11-06T02:47:46.018635+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/12/3350_0160_v0544-l-1063.jpg?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-06T02:47:47.506043+00:00"
-    },
-    {
       "fingerprint": "9c9a43603fa5df711119c748",
       "title": "Ablahshikar is a maximalist, sickos only salvage-survival CRPG about ripping organs out of warships and pawning off strange goods that's now out in early access",
       "url": "https://rockpapershotgun.com/ablahshikar-is-a-maximalist-sickos-only-salvage-survival-crpg-about-ripping-organs-out-of-warships-and-pawning-off-strange-goods-thats-now-out-in-early-access",
@@ -20507,7 +20490,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/11/30/mount-kalaga-national-park-02-1796042352453.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-11-30T14:16:49.137821+00:00"
+    },
+    {
+      "fingerprint": "d7af9769e3f16001b395b79c",
+      "title": "Milki Delivery captures the quiet magic of a good bicycle and a close community",
+      "url": "https://eurogamer.net/milki-delivery-now-playing",
+      "source": "Eurogamer",
+      "published_at_source": "2026-11-30T14:05:30+00:00",
+      "score": 9,
+      "event_key": "Milki Delivery gameplay and narrative overview",
+      "title_ru": "Обзор Milki Delivery: уютный симулятор курьера",
+      "threads_teaser_ru": "Milki Delivery — это медитативная игра о девочке, её корове и доставке молока в маленькой деревне. Помогая местным жителям снова начать общаться, героиня постепенно воссоединяет разобщённое сообщество.",
+      "telegram_message_id": "3458",
+      "telegram_url": "https://t.me/gamepulse_newss/3458",
+      "telegram_published_at": "2026-11-30T14:32:56.600851+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/milki-delivery-header2.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-11-30T14:16:49.137908+00:00"
+  "updated_at": "2026-11-30T14:32:56.600938+00:00"
 }
