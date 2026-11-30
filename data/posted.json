@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "34a62584bfadd26af0ae7e00",
-      "title": "Following BioWare's shock closure, a new documentary capturing its final moments is coming next year",
-      "url": "https://eurogamer.net/bioware-closure-documentary-release",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-06T12:24:20+00:00",
-      "score": 13,
-      "event_key": "documentary about bioware history and closure releasing next year",
-      "title_ru": "Анонсирован документальный фильм о закрытии BioWare",
-      "threads_teaser_ru": "В следующем году выйдет документальный фильм Mass Effect: The BioWare Story, рассказывающий об истории студии и ее закрытии. Проект включает редкие интервью с основателями, разработчиками и актерами.",
-      "telegram_message_id": "2276",
-      "telegram_url": "https://t.me/gamepulse_newss/2276",
-      "telegram_published_at": "2026-11-06T13:32:19.011392+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/mass-effect-legendary-edition_AmSQYAn.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-06T13:32:20.366388+00:00"
-    },
-    {
       "fingerprint": "68a310928aa78f2f1f16a963",
       "title": "Nier: Automata Dev Working on Fix for Patch That Accidentally Bloated the Game Size to 366GB on PC",
       "url": "https://ign.com/articles/nier-automata-dev-working-on-fix-patch-that-bloated-game-size-366gb",
@@ -20509,7 +20492,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/11/26/gta-6-robbery-1795698467947.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-11-30T20:03:05.645345+00:00"
+    },
+    {
+      "fingerprint": "1e0d04bb4962f61c6c969d3a",
+      "title": "GTA 6 Will Be Getting ‘Sideways Expansion’ DLC Sooner Than You Think",
+      "url": "https://polygon.com/gta-6-dlc-sideways-expansion-rockstar-games",
+      "source": "Polygon",
+      "published_at_source": "2026-11-30T20:14:23+00:00",
+      "score": 14,
+      "event_key": "rockstar_plans_sideways_expansion_dlc_for_gta_6",
+      "title_ru": "Rockstar Games планирует дополнения «sideways expansion» для GTA 6",
+      "threads_teaser_ru": "Стало известно, что после релиза Grand Theft Auto 6 студия Rockstar Games не собирается переходить к новой игре. Вместо этого разработчики планируют выпустить сюжетные дополнения и развивать сетевой режим.",
+      "telegram_message_id": "3480",
+      "telegram_url": "https://t.me/gamepulse_newss/3480",
+      "telegram_published_at": "2026-11-30T20:17:32.786356+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-jason-with-helmet.jpg?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-11-30T20:03:05.645429+00:00"
+  "updated_at": "2026-11-30T20:17:32.786461+00:00"
 }
