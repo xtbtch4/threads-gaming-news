@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "9c9a43603fa5df711119c748",
-      "title": "Ablahshikar is a maximalist, sickos only salvage-survival CRPG about ripping organs out of warships and pawning off strange goods that's now out in early access",
-      "url": "https://rockpapershotgun.com/ablahshikar-is-a-maximalist-sickos-only-salvage-survival-crpg-about-ripping-organs-out-of-warships-and-pawning-off-strange-goods-thats-now-out-in-early-access",
-      "source": "Rock Paper Shotgun",
-      "published_at_source": "2026-11-05T19:00:00+00:00",
-      "score": 7,
-      "event_key": "ablahshikar release in early access",
-      "title_ru": "В ранний доступ вышла Ablahshikar — «сальваж-сурвайвал» CRPG",
-      "threads_teaser_ru": "В раннем доступе Steam появилась Ablahshikar — сюрреалистичная «сальваж-сурвайвал» CRPG о пересборке военных кораблей из «органов» вражеских судов. Игру характеризуют как крайне необычный проект, сочетающий элементы аркадного управления, dungeon crawling и специфическую стилистику.",
-      "telegram_message_id": "2255",
-      "telegram_url": "https://t.me/gamepulse_newss/2255",
-      "telegram_published_at": "2026-11-06T03:32:41.674139+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/ablahshikar.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-06T03:32:43.099894+00:00"
-    },
-    {
       "fingerprint": "a4bfa73945c17da31a277221",
       "title": "After a 16-year long dev period, Faraway, a shooting star arcade game about siphoning the energy of other stars, is out now",
       "url": "https://rockpapershotgun.com/after-a-16-year-long-dev-period-faraway-a-shooting-star-arcade-game-about-siphoning-the-energy-of-other-stars-is-out-now",
@@ -20507,7 +20490,24 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/milki-delivery-header2.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-11-30T14:32:58.357398+00:00"
+    },
+    {
+      "fingerprint": "f90c76429674effa985e2ac3",
+      "title": "37 Years Ago, Bill Watterson Sent Stupendous Man On a Battle Against the Evils of Homework",
+      "url": "https://polygon.com/calvin-hobbes-best-stupendous-man",
+      "source": "Polygon",
+      "published_at_source": "2026-11-30T13:00:18+00:00",
+      "score": 8,
+      "event_key": "Calvin and Hobbes Stupendous Man homework comic arc",
+      "title_ru": "История Stupendous Man в Calvin and Hobbes: как Келвин боролся со школьной программой",
+      "threads_teaser_ru": "В октябре 1989 года Келвин из комикса Calvin and Hobbes попытался уничтожить свою школу при помощи гигантской линзы от телескопа, чтобы не делать домашку. Рассказываем, как его альтер-эго Stupendous Man боролось с «тиранией» образования.",
+      "telegram_message_id": "3459",
+      "telegram_url": "https://t.me/gamepulse_newss/3459",
+      "telegram_published_at": "2026-11-30T14:47:13.574458+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/calvin-and-hobbes-scientific-progress-goes-boink-interior-art.jpg?w=1600&h=900&fit=crop",
+      "video_url": "https://video.polygonimages.com/2026/08/how-are-comics-made-and-who-makes-them-1787662417.mp4"
     }
   ],
-  "updated_at": "2026-11-30T14:32:58.357486+00:00"
+  "updated_at": "2026-11-30T14:47:13.574550+00:00"
 }
