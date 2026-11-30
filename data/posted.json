@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "782870e86f5cf77ae38021fa",
-      "title": "Head Of GTA 6 Owner Reveals His Advice To Be Healthy, Fit, And Live A Long Time",
-      "url": "https://gamespot.com/articles/head-of-gta-6-owner-reveals-his-advice-to-be-healthy-fit-and-live-a-long-time",
-      "source": "GameSpot",
-      "published_at_source": "2026-11-06T15:09:40+00:00",
-      "score": 12,
-      "event_key": "take-two-ceo-strauss-zelnik-health-and-fitness-advice",
-      "title_ru": "Глава родительской компании GTA 6 поделился советами по поддержанию здоровья",
-      "threads_teaser_ru": "Штраус Зельник, возглавляющий материнскую компанию Rockstar Games, поделился секретами поддержания здоровья и физической формы, назвав главные привычки для долголетия.",
-      "telegram_message_id": "2284",
-      "telegram_url": "https://t.me/gamepulse_newss/2284",
-      "telegram_published_at": "2026-11-06T16:02:53.114835+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/11/weights-Large.jpeg?w=300",
-      "threads_published_at": "2026-11-06T16:02:54.682986+00:00"
-    },
-    {
       "fingerprint": "141d37cb221405f51bf47602",
       "title": "Ratchet & Clank Game Shutting Down Before Ever Fully Launching",
       "url": "https://gamespot.com/articles/ratchet-clank-game-shutting-down-before-ever-fully-launching",
@@ -20508,7 +20491,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/11/30/star-wars-starfighter-teaser-trailer-in-theaters-may-28-2027-0-10-screenshot-1796072415625.png?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-11-30T22:03:01.114805+00:00"
+    },
+    {
+      "fingerprint": "516980c6ab0760515bf7ec51",
+      "title": "February’s Steam Next Fest Canceled After Recent Dumpster Fire",
+      "url": "https://gamespot.com/articles/februarys-steam-next-fest-canceled-after-recent-dumpster-fire",
+      "source": "GameSpot",
+      "published_at_source": "2026-11-30T13:33:00+00:00",
+      "score": 14,
+      "event_key": "february steam next fest canceled by valve",
+      "title_ru": "Valve отменила февральский Steam Next Fest",
+      "threads_teaser_ru": "Valve отменила февральский Steam Next Fest после того, как прошлое мероприятие столкнулось с серьезными проблемами из-за наводнения магазина низкокачественным контентом.",
+      "telegram_message_id": "3488",
+      "telegram_url": "https://t.me/gamepulse_newss/3488",
+      "telegram_published_at": "2026-11-30T22:17:18.692243+00:00",
+      "threads_id": null,
+      "image_url": ""
     }
   ],
-  "updated_at": "2026-11-30T22:03:01.114910+00:00"
+  "updated_at": "2026-11-30T22:17:18.692333+00:00"
 }
