@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "9d5ad74bc72cdcf8b182c039",
-      "title": "Spectrum Is Offering Free Internet Upgrades So People Can Download GTA 6 Faster",
-      "url": "https://ign.com/articles/spectrum-is-offering-free-internet-upgrades-so-people-can-download-gta-6-faster",
-      "source": "IGN",
-      "published_at_source": "2026-11-05T23:00:08+00:00",
-      "score": 11,
-      "event_key": "spectrum_free_internet_upgrade_gta_6_download",
-      "title_ru": "Spectrum предлагает бесплатное повышение скорости интернета для быстрой загрузки GTA 6",
-      "threads_teaser_ru": "Провайдер Spectrum предоставит абонентам бесплатное ускорение интернета с 9 по 30 ноября, чтобы игроки смогли быстрее скачать GTA 6. Размер игры составит 212 ГБ, а предзагрузка начнется 10 ноября.",
-      "telegram_message_id": "2244",
-      "telegram_url": "https://t.me/gamepulse_newss/2244",
-      "telegram_published_at": "2026-11-06T00:02:52.587809+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/05/lucia-caminos-14-1793891731331.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-06T00:02:54.177632+00:00"
-    },
-    {
       "fingerprint": "fa24e269b9fb3c6b70d8ae45",
       "title": "The 512GB SanDisk MicroSD Express Card for Nintendo Switch 2 Drops to as Low as $81 for Black Friday",
       "url": "https://ign.com/articles/sandisk-microsd-express-card-deal-november-2026",
@@ -20507,7 +20490,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2024/04/15/fallout-new-vegas-season-2-thumb-1713210577643.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-11-30T07:02:46.627913+00:00"
+    },
+    {
+      "fingerprint": "8d2975729e1108d8844d145a",
+      "title": "PC players missing out on GTA 6 flock to Red Dead Redemption 2 on Steam, pushing it to its highest concurrent player-count ever",
+      "url": "https://eurogamer.net/red-dead-redemption-2-steam-peak-concurrent-record-grand-theft-auto-6",
+      "source": "Eurogamer",
+      "published_at_source": "2026-11-30T09:25:50+00:00",
+      "score": 15,
+      "event_key": "red-dead-redemption-2-steam-concurrent-record-2026",
+      "title_ru": "Red Dead Redemption 2 установила новый рекорд онлайна в Steam",
+      "threads_teaser_ru": "На фоне релиза Grand Theft Auto 6, у которой до сих пор нет ПК-версии, игра Red Dead Redemption 2 обновила исторический рекорд одновременного онлайна в Steam. Значительную роль в росте популярности сыграла и скидка.",
+      "telegram_message_id": "3448",
+      "telegram_url": "https://t.me/gamepulse_newss/3448",
+      "telegram_published_at": "2026-11-30T09:32:15.486173+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/rdr2476298253_epic_games_wishlist_rdr2_2560x1440_v01_2560x1440_2a9ebe1f7ee202102555be202d5632ec.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-11-30T07:02:46.628003+00:00"
+  "updated_at": "2026-11-30T09:32:15.486279+00:00"
 }
