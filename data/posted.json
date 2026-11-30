@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "300852cdf74188d69b7a7fe3",
-      "title": "Nintendo Hints the Switch 2 Will Keep Getting Classic Remakes",
-      "url": "https://polygon.com/nintendo-nate-bihldorff-ocarina-of-time-interview",
-      "source": "Polygon",
-      "published_at_source": "2026-11-05T22:00:18+00:00",
-      "score": 7,
-      "event_key": "Nintendo strategy regarding remakes and new games for Switch 2",
-      "title_ru": "Nintendo рассматривает ремейки как равноценные новым играм для Switch 2",
-      "threads_teaser_ru": "Nintendo подчеркнула, что ремейки и абсолютно новые игры для Switch 2 имеют для компании «равную важность». В Nintendo объяснили, почему продолжают активно перевыпускать классику, и как новые технологии меняют подход к разработке известных хитов.",
-      "telegram_message_id": "2253",
-      "telegram_url": "https://t.me/gamepulse_newss/2253",
-      "telegram_published_at": "2026-11-06T02:33:03.702328+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/the-legend-of-zelda-ocarina-of-time-deku-tree.png?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-06T02:33:05.309500+00:00"
-    },
-    {
       "fingerprint": "59703221dfef4ce62efa70de",
       "title": "James Cameron’s Avatar Franchise Gets a Massive New December Release",
       "url": "https://polygon.com/avatar-fire-and-ash-collectors-edition-4k-blu-ray-december-release",
@@ -20507,7 +20490,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/10/30/ss-4b2b412307b72a21f68148c32fab7a278875d139-1920x1080-1793370780028.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-11-30T14:02:43.267689+00:00"
+    },
+    {
+      "fingerprint": "8ed341a9e02168aba3f55f06",
+      "title": "Yes, Different Weather Effects Make It Harder To Pilot Aircraft in GTA 6",
+      "url": "https://ign.com/articles/gta-6-flying-aircrafts-weather-effects",
+      "source": "IGN",
+      "published_at_source": "2026-11-30T13:12:01+00:00",
+      "score": 11,
+      "event_key": "GTA 6 weather effects impact on aircraft piloting",
+      "title_ru": "В GTA 6 погодные условия влияют на управление воздушным транспортом",
+      "threads_teaser_ru": "Полет на вертолете в GTA 6 стал сложнее: теперь управление воздушным судном зависит от погоды и состояния техники. Разработчики переписали систему физики, чтобы учитывать воздействие турбулентности, облаков и даже повреждений отдельных деталей корпуса.",
+      "telegram_message_id": "3457",
+      "telegram_url": "https://t.me/gamepulse_newss/3457",
+      "telegram_published_at": "2026-11-30T14:16:47.728108+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/11/30/mount-kalaga-national-park-02-1796042352453.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-11-30T14:02:43.267772+00:00"
+  "updated_at": "2026-11-30T14:16:47.728191+00:00"
 }
