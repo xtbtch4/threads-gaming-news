@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "568b0e3619ddb0006b7063c7",
-      "title": "Airframe Ultra's PS1 cyberpunk city is an amazing tribute to G-Police and WipEout, and I wish you people would slow down to appreciate it",
-      "url": "https://rockpapershotgun.com/airframe-ultras-ps1-cyberpunk-city-is-an-amazing-tribute-to-g-police-and-wipeout-and-i-wish-you-people-would-slow-down-to-appreciate-it",
-      "source": "Rock Paper Shotgun",
-      "published_at_source": "2026-11-06T14:00:00+00:00",
-      "score": 10,
-      "event_key": "Airframe Ultra game overview and gameplay impressions",
-      "title_ru": "Визуальный стиль и геймплей Airframe Ultra",
-      "threads_teaser_ru": "Airframe Ultra — новый battle-racer от авторов Rain World, который переносит в атмосферу киберпанка эпохи первой PlayStation. Игра совмещает гонки на ховербайках по детально проработанному городу с элементами пеших рукопашных боев, напоминая классические G-Police и Oni.",
-      "telegram_message_id": "2278",
-      "telegram_url": "https://t.me/gamepulse_newss/2278",
-      "telegram_published_at": "2026-11-06T14:02:56.320954+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/airframe-ultra_7aY1mnH.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-06T14:02:57.724576+00:00"
-    },
-    {
       "fingerprint": "4cc39f51dd94131e137671d1",
       "title": "Steam gets a boatload of restored Wing Commanders and Ultima ports after EA producer stumbles across cupboard of old tapes",
       "url": "https://rockpapershotgun.com/steam-gets-a-boatload-of-restored-wing-commanders-and-ultima-ports-after-ea-producer-stumbles-across-cupboard-of-old-tapes",
@@ -20509,7 +20492,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/phantombladezero_review_pose_11.jpg?w=1600&h=900&fit=crop",
       "threads_published_at": "2026-11-30T20:32:22.814012+00:00"
+    },
+    {
+      "fingerprint": "0e73882d942f8d2bb81033ed",
+      "title": "Spec Ops: The Line Dev Files For Bankruptcy After 27 Years",
+      "url": "https://gamespot.com/articles/spec-ops-the-line-dev-files-for-bankruptcy-after-27-years",
+      "source": "GameSpot",
+      "published_at_source": "2026-11-30T20:12:03+00:00",
+      "score": 9,
+      "event_key": "yager development files for bankruptcy after 27 years",
+      "title_ru": "Студия Yager Development подала заявление о банкротстве после 27 лет работы",
+      "threads_teaser_ru": "Известный немецкий разработчик Yager Development подал заявление о банкротстве. Студия, создавшая Spec Ops: The Line и The Cycle: Frontier, столкнулась с финансовыми трудностями, которые затронули около 80 сотрудников.",
+      "telegram_message_id": "3482",
+      "telegram_url": "https://t.me/gamepulse_newss/3482",
+      "telegram_published_at": "2026-11-30T20:46:40.070970+00:00",
+      "threads_id": null,
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/11/sotl-image.jpg?w=300"
     }
   ],
-  "updated_at": "2026-11-30T20:32:22.814097+00:00"
+  "updated_at": "2026-11-30T20:46:40.071065+00:00"
 }
