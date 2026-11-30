@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "96b82e106efcf879fc1d66b2",
-      "title": "Zelda: Ocarina of Time Producer Doesn’t Want Nintendo’s Next Generation To Rely on BotW’s Ideas",
-      "url": "https://polygon.com/hidemaro-fujibayashi-zelda-ocarina-of-time-botw-interview",
-      "source": "Polygon",
-      "published_at_source": "2026-11-06T11:00:18+00:00",
-      "score": 10,
-      "event_key": "hidemaro-fujibayashi-polygon-zelda-series-evolution-interview",
-      "title_ru": "Продюсер The Legend of Zelda о постоянных изменениях серии",
-      "threads_teaser_ru": "Продюсер серии The Legend of Zelda Хидемаро Фудзибаяси объяснил, почему франшиза постоянно меняется и пробует новые идеи вместо следования единой формуле.",
-      "telegram_message_id": "2270",
-      "telegram_url": "https://t.me/gamepulse_newss/2270",
-      "telegram_published_at": "2026-11-06T11:02:46.835655+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/the-legend-of-zelda-ocarina-of-time-sheik-with-harp.png?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-06T11:02:48.176419+00:00"
-    },
-    {
       "fingerprint": "54b4e0fce52d2e44897f1454",
       "title": "Pilot Draws Incredible GTA 6 Mural With His Flight Path",
       "url": "https://ign.com/articles/pilot-draws-incredible-gta-6-mural-with-flight-path",
@@ -20509,7 +20492,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/fallout-new-vegas_ykpUnUC.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-11-30T18:32:05.599819+00:00"
+    },
+    {
+      "fingerprint": "e2ecbe92777cfc4c82f1d9df",
+      "title": "Mass Effect Fans Officially Launch Effort to Save BioWare’s Legacy",
+      "url": "https://polygon.com/mass-effect-bioware-blog-website-shutdown-fan-archive",
+      "source": "Polygon",
+      "published_at_source": "2026-11-30T17:57:37+00:00",
+      "score": 10,
+      "event_key": "fans-restore-bioware-blog-archive-after-ea-shutdown",
+      "title_ru": "Фонари сохранили историю BioWare после закрытия студии корпорацией EA",
+      "threads_teaser_ru": "Фанаты восстановили удаленный корпорацией EA официальный блог BioWare, создав архив с материалами о разработке Mass Effect и Dragon Age. Петиция с требованием спасти франшизу уже собрала более 300 тысяч подписей.",
+      "telegram_message_id": "3474",
+      "telegram_url": "https://t.me/gamepulse_newss/3474",
+      "telegram_published_at": "2026-11-30T18:47:12.240581+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/me-universe-liara-16-9.jpg?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-11-30T18:32:05.599911+00:00"
+  "updated_at": "2026-11-30T18:47:12.240661+00:00"
 }
