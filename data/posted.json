@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "c40c94e30f31b493d47690c4",
-      "title": "Zelda: Ocarina Of Time Remake Involved Xenoblade Chronicles Creator Monolith Soft",
-      "url": "https://gamespot.com/articles/zelda-ocarina-of-time-remake-involved-xenoblade-chronicles-creator-monolith-soft",
-      "source": "GameSpot",
-      "published_at_source": "2026-11-06T14:02:51+00:00",
-      "score": 12,
-      "event_key": "monolith soft assisted zelda ocarina of time remake",
-      "title_ru": "Monolith Soft помогала в разработке ремейка The Legend of Zelda: Ocarina of Time",
-      "threads_teaser_ru": "Стало известно, что создатели Xenoblade Chronicles из студии Monolith Soft приняли участие в создании ремейка The Legend of Zelda: Ocarina of Time для Switch 2, помогая с графикой и программированием.",
-      "telegram_message_id": "2286",
-      "telegram_url": "https://t.me/gamepulse_newss/2286",
-      "telegram_published_at": "2026-11-06T16:32:22.239263+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/11/Ocarina-of-Time.jpg?w=300",
-      "threads_published_at": "2026-11-06T16:32:23.616577+00:00"
-    },
-    {
       "fingerprint": "37921420dc29a382ff05ac60",
       "title": "Zelda 40th Anniversary Switch 2 Stock Remains Depleted, Retailers Pivot to In-Store Drops",
       "url": "https://ign.com/articles/zelda-40th-anniversary-nintendo-switch-2-stock-restocks-where-to-buy",
@@ -20508,7 +20491,23 @@
       "threads_id": "disabled",
       "image_url": "https://www.gamespot.com/wp-content/uploads/2026/11/Jason_Duval_07.jpg?w=300",
       "threads_published_at": "2026-11-30T22:47:03.401672+00:00"
+    },
+    {
+      "fingerprint": "89c334a7295958cedcec7881",
+      "title": "Rockstar Plans to Use GTA 6's Foundation to Make Games Much Faster, Compares Future to GTA's Fast PS2 Dev Cycle",
+      "url": "https://ign.com/articles/rockstar-plans-to-use-gta-6s-foundation-to-make-games-much-faster-compares-future-to-gtas-fast-ps2-dev-cycle",
+      "source": "IGN",
+      "published_at_source": "2026-11-30T22:46:57+00:00",
+      "score": 13,
+      "event_key": "rockstar_games_faster_development_gta_6_foundation",
+      "title_ru": "Rockstar планирует выпускать игры быстрее благодаря технологиям GTA 6",
+      "threads_teaser_ru": "Rockstar Games рассчитывает выпускать будущие игры значительно быстрее благодаря технической базе GTA 6, сравнивая свой подход с эпохой PlayStation 2.",
+      "telegram_message_id": "3490",
+      "telegram_url": "https://t.me/gamepulse_newss/3490",
+      "telegram_published_at": "2026-11-30T23:02:39.415191+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/11/30/gta-6-jason-fire-1796076907877.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-11-30T22:47:03.401755+00:00"
+  "updated_at": "2026-11-30T23:02:39.415290+00:00"
 }
