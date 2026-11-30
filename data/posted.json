@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "4cc39f51dd94131e137671d1",
-      "title": "Steam gets a boatload of restored Wing Commanders and Ultima ports after EA producer stumbles across cupboard of old tapes",
-      "url": "https://rockpapershotgun.com/steam-gets-a-boatload-of-restored-wing-commanders-and-ultima-ports-after-ea-producer-stumbles-across-cupboard-of-old-tapes",
-      "source": "Rock Paper Shotgun",
-      "published_at_source": "2026-11-06T12:38:00+00:00",
-      "score": 10,
-      "event_key": "ea releases 25 classic games after archive discovery",
-      "title_ru": "EA выпустила 25 классических игр в Steam и GOG после находки старых архивов",
-      "threads_teaser_ru": "EA внезапно пополнила библиотеки Steam и GOG 25 классическими играми, включая серии Ultima и Wing Commander. Всё началось с того, что продюсер компании случайно наткнулся на забытый склад со старыми записями и пленками.",
-      "telegram_message_id": "2279",
-      "telegram_url": "https://t.me/gamepulse_newss/2279",
-      "telegram_published_at": "2026-11-06T14:17:36.517623+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/ea-classic-games-released-steam-01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-06T14:17:38.024355+00:00"
-    },
-    {
       "fingerprint": "9b85a380fa865dae34f182ac",
       "title": "Live-Action Stranger Things Prequel Gets First Teaser Trailer, 2028 Netflix Release Window",
       "url": "https://ign.com/articles/live-action-stranger-things-prequel-gets-first-teaser-trailer-2028-netflix-release-window",
@@ -20509,7 +20492,23 @@
       "threads_id": "disabled",
       "image_url": "https://www.gamespot.com/wp-content/uploads/2026/11/sotl-image.jpg?w=300",
       "threads_published_at": "2026-11-30T20:46:41.586675+00:00"
+    },
+    {
+      "fingerprint": "30f4b4aaaab4ed6bd99f2562",
+      "title": "Hideo Kojima Considered Including Diapers With a Special Edition of His Horror Game OD",
+      "url": "https://ign.com/articles/hideo-kojima-diapers-horror-game-od",
+      "source": "IGN",
+      "published_at_source": "2026-11-30T20:00:01+00:00",
+      "score": 13,
+      "event_key": "hideo kojima considered diapers for od special edition",
+      "title_ru": "Хideo Kojima думал положить подгузники в коллекционное издание OD",
+      "threads_teaser_ru": "Hideo Kojima признался, что размышлял над добавлением подгузников в специальное издание своего хоррора OD для слишком испуганных игроков.",
+      "telegram_message_id": "3483",
+      "telegram_url": "https://t.me/gamepulse_newss/3483",
+      "telegram_published_at": "2026-11-30T21:02:47.562940+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/10/05/hideo-kojima-cameo-1791239209795.png?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-11-30T20:46:41.586776+00:00"
+  "updated_at": "2026-11-30T21:02:47.563046+00:00"
 }
