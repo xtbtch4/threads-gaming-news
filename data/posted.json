@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "feb24badd559fbf1558ecb42",
-      "title": "After gobbling up EA, Saudi Arabia and private equity firm Silver Lake reportedly looking to buy Unity",
-      "url": "https://eurogamer.net/unity-game-engine-saudi-arabia-silver-lake",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-06T10:00:50+00:00",
-      "score": 9,
-      "event_key": "Saudi Arabia and Silver Lake in talks to acquire Unity",
-      "title_ru": "Саудовская Аравия и Silver Lake ведут переговоры о покупке Unity",
-      "threads_teaser_ru": "Саудовская Аравия и Silver Lake, ранее купившие EA, нацелились на Unity. Сообщается, что стороны ведут переговоры о покупке компании за 25 млрд долларов, однако эта цифра может измениться из-за финансовых показателей разработчика движка и ситуации на рынке.",
-      "telegram_message_id": "2268",
-      "telegram_url": "https://t.me/gamepulse_newss/2268",
-      "telegram_published_at": "2026-11-06T10:32:34.328797+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/Fall-Guys-Season-2-Battle-Pass-rewards%2C-including-all-skins%2C-costumes-and-patterns.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-06T10:32:36.000153+00:00"
-    },
-    {
       "fingerprint": "204805b39d78a093786e4763",
       "title": "After taking over EA, Saudi Arabia and their private equity cronies have reportedly held talks about buying Unity",
       "url": "https://rockpapershotgun.com/after-taking-over-ea-saudi-arabia-and-their-private-equity-cronies-have-reportedly-held-talks-about-buying-unity",
@@ -20509,7 +20492,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/bioware-staff-canadian-gov-support-01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-11-30T18:02:18.180033+00:00"
+    },
+    {
+      "fingerprint": "d1bf14504cd79d8eba789fcc",
+      "title": "Citizen Sleeper creator exploring comics and maybe an animated show, and offers update on tabletop role-playing game",
+      "url": "https://eurogamer.net/citizen-sleeper-animated-show-comic-ttrpg",
+      "source": "Eurogamer",
+      "published_at_source": "2026-11-30T17:02:10+00:00",
+      "score": 11,
+      "event_key": "citizen sleeper creator exploring comics and animated show",
+      "title_ru": "Создатель Citizen Sleeper изучает возможность создания комиксов и анимационного шоу",
+      "threads_teaser_ru": "Автор Citizen Sleeper Гарет Дамиан Мартин сообщил, что франшиза может получить комиксы и анимационное шоу. Главным проектом вне видеоигр сейчас остается настольная ролевая игра Citizen Sleeper: Helion Rising.",
+      "telegram_message_id": "3472",
+      "telegram_url": "https://t.me/gamepulse_newss/3472",
+      "telegram_published_at": "2026-11-30T18:16:53.003522+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/citizen-sleeper-starward-vector.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-11-30T18:02:18.180116+00:00"
+  "updated_at": "2026-11-30T18:16:53.003612+00:00"
 }
