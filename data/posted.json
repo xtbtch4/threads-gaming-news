@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "205eaf1d8ab3e8c1845791b9",
-      "title": "Save 50% Off the Wolfbox Cordless Car Jump Starter and 24,000mAh Power Bank Ahead of Black Friday",
-      "url": "https://ign.com/articles/wolfbox-cordless-car-jump-starter-deal-november-2026",
-      "source": "IGN",
-      "published_at_source": "2026-11-06T01:40:00+00:00",
-      "score": 9,
-      "event_key": "amazon discount wolfbox cordless car jump starter black friday",
-      "title_ru": "Скидка 50% на Wolfbox Cordless Car Jump Starter в преддверии Black Friday",
-      "threads_teaser_ru": "На Amazon запустили скидку 50% на Wolfbox 4000A Cordless Jump Starter. Это не только автомобильное пусковое устройство, но и мощный повербанк на 24 000 мАч. Благодаря порту 65 Вт он подходит для подзарядки портативных игровых ПК вроде Asus ROG Xbox Ally X.",
-      "telegram_message_id": "2252",
-      "telegram_url": "https://t.me/gamepulse_newss/2252",
-      "telegram_published_at": "2026-11-06T02:03:38.771847+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/05/wolfbox4000ajumpstarter-1793919971073.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-06T02:03:40.067585+00:00"
-    },
-    {
       "fingerprint": "300852cdf74188d69b7a7fe3",
       "title": "Nintendo Hints the Switch 2 Will Keep Getting Classic Remakes",
       "url": "https://polygon.com/nintendo-nate-bihldorff-ocarina-of-time-interview",
@@ -20507,7 +20490,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/11/30/gtavi-21-1796040880071.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-11-30T13:17:19.485262+00:00"
+    },
+    {
+      "fingerprint": "fe3b13d1359b6cc49ac19a22",
+      "title": "After Studio Closure and the Death of Mass Effect 5, EA Nukes Official BioWare Website Only for Fans to Save It",
+      "url": "https://ign.com/articles/bioware-blog-shut-down-fans-save",
+      "source": "IGN",
+      "published_at_source": "2026-11-30T13:01:19+00:00",
+      "score": 13,
+      "event_key": "EA shuts down BioWare website fans preserve blog content",
+      "title_ru": "Фанаты сохранили архив официального блога BioWare после закрытия сайта компанией EA",
+      "threads_teaser_ru": "EA удалила официальный сайт BioWare вместе со всеми архивными записями, но фанаты успели спасти историю студии. Сообщество #SaveMassEffect создало собственный архив, где теперь доступны публикации начиная с 2008 года.",
+      "telegram_message_id": "3456",
+      "telegram_url": "https://t.me/gamepulse_newss/3456",
+      "telegram_published_at": "2026-11-30T14:02:41.848523+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/10/30/ss-4b2b412307b72a21f68148c32fab7a278875d139-1920x1080-1793370780028.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-11-30T13:17:19.485358+00:00"
+  "updated_at": "2026-11-30T14:02:41.848640+00:00"
 }
