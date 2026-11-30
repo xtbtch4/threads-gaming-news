@@ -1,24 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "72d1bbf3c7425aa799ade2dd",
-      "title": "'Godzilla Minus Zero’s Final Trailer Reveals Legendary Monster Villain",
-      "url": "https://polygon.com/godzilla-minus-zero-final-trailer-king-ghidorah",
-      "source": "Polygon",
-      "published_at_source": "2026-11-06T15:27:38+00:00",
-      "score": 12,
-      "event_key": "godzilla minus zero final trailer king ghidorah release",
-      "title_ru": "Финальный трейлер фильма Godzilla Minus Zero представил King Ghidorah",
-      "threads_teaser_ru": "Фильм Godzilla Minus Zero вышел в прокат в США и получил финальный трейлер, который показал нового противника — King Ghidorah. Лента уже установила рекорды в Японии и собирает высокие оценки критиков.",
-      "telegram_message_id": "2282",
-      "telegram_url": "https://t.me/gamepulse_newss/2282",
-      "telegram_published_at": "2026-11-06T15:32:29.507660+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/mcdgomi_ec012.jpg?w=1600&h=900&fit=crop",
-      "video_url": "https://video.polygonimages.com/2026/11/godzilla-minus-zero-official-trailer-3-1793976644.mp4",
-      "threads_published_at": "2026-11-06T15:32:31.009834+00:00"
-    },
-    {
       "fingerprint": "7e50f92c3c6e04a3e21a6d76",
       "title": "6 Upcoming Steam Games That Look Too Good to Ignore",
       "url": "https://polygon.com/upcoming-steam-games-wishlister-nov-6",
@@ -20509,7 +20491,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/11/30/screen-shot-2026-03-28-at-9-33-29-1-1796070038072.png?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-11-30T21:32:11.032641+00:00"
+    },
+    {
+      "fingerprint": "0afcf22c1a71036d5fbd658a",
+      "title": "Heavy Rain Dev Hit With Layoffs During Troubled Production On Star Wars Game",
+      "url": "https://gamespot.com/articles/heavy-rain-dev-hit-with-layoffs-during-troubled-production-on-star-wars-game",
+      "source": "GameSpot",
+      "published_at_source": "2026-11-30T21:07:24+00:00",
+      "score": 15,
+      "event_key": "quantic-dream-layoffs-star-wars-eclipse-production",
+      "title_ru": "Quantic Dream провела увольнения на фоне проблем с разработкой Star Wars Eclipse",
+      "threads_teaser_ru": "Студия Quantic Dream провела увольнения сотрудников, работавших над Star Wars Eclipse. Производство игры сопровождается трудностями и затягивается с момента анонса в 2021 году.",
+      "telegram_message_id": "3486",
+      "telegram_url": "https://t.me/gamepulse_newss/3486",
+      "telegram_published_at": "2026-11-30T21:46:43.981802+00:00",
+      "threads_id": null,
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/11/star_wars_eclipse_still_9.jpg?w=300"
     }
   ],
-  "updated_at": "2026-11-30T21:32:11.032726+00:00"
+  "updated_at": "2026-11-30T21:46:43.981899+00:00"
 }
