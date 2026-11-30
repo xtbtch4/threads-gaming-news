@@ -20502,10 +20502,11 @@
       "telegram_message_id": "3444",
       "telegram_url": "https://t.me/gamepulse_newss/3444",
       "telegram_published_at": "2026-11-30T02:32:58.376852+00:00",
-      "threads_id": null,
+      "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/23224411/RCHR_S1_UT_104_210603_MAHSHA_00102R.jpg?w=1600&h=900&fit=crop",
-      "video_url": "https://video.polygonimages.com/2026/07/reacher-season-4-official-trailer-1785161446.mp4"
+      "video_url": "https://video.polygonimages.com/2026/07/reacher-season-4-official-trailer-1785161446.mp4",
+      "threads_published_at": "2026-11-30T02:33:00.162071+00:00"
     }
   ],
-  "updated_at": "2026-11-30T02:32:58.376943+00:00"
+  "updated_at": "2026-11-30T02:33:00.162183+00:00"
 }
