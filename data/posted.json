@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "6c25074e7c59339fd8a67295",
-      "title": "Nintendo Exec Bill Trinen Explains Why the Ocarina of Time Remake Is the Perfect First The Legend of Zelda Game",
-      "url": "https://ign.com/articles/nintendo-exec-bill-trinen-explains-why-the-ocarina-of-time-remake-is-the-perfect-first-the-legend-of-zelda-game",
-      "source": "IGN",
-      "published_at_source": "2026-11-06T11:14:23+00:00",
-      "score": 11,
-      "event_key": "bill trinen discusses ocarina of time remake on nintendo switch 2",
-      "title_ru": "Вице-президент Nintendo of America назвал Ocarina of Time Remake идеальной отправной точкой в серии",
-      "threads_teaser_ru": "Вице-президент Nintendo of America Билл Тринен объяснил, почему недавний релиз The Legend of Zelda: Ocarina of Time Remake на Nintendo Switch 2 отлично подходит для знакомства со знаменитой серией.",
-      "telegram_message_id": "2273",
-      "telegram_url": "https://t.me/gamepulse_newss/2273",
-      "telegram_published_at": "2026-11-06T12:02:26.907533+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/06/tloz6-sffirstsale-1793962791135.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-06T12:02:28.155334+00:00"
-    },
-    {
       "fingerprint": "5efe28bb2be164a836f25189",
       "title": "Former Rockstar Games tech director thinks GTA 6 could be coming to PC sooner than you'd expect to curb AI clones",
       "url": "https://eurogamer.net/grand-theft-auto-6-pc-sooner-than-you-expect-curb-ai-clone",
@@ -20509,7 +20492,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/gta-6-jason-and-lucia-2.jpg?w=1600&h=900&fit=crop",
       "threads_published_at": "2026-11-30T19:17:00.408904+00:00"
+    },
+    {
+      "fingerprint": "ba8ab7ff5a227397c587e27c",
+      "title": "Remember When Harry Potter Played the Boss of Rockstar Games and Rockstar Absolutely Hated It?",
+      "url": "https://ign.com/articles/remember-when-harry-potter-played-the-boss-of-rockstar-games-and-rockstar-absolutely-hated-it",
+      "source": "IGN",
+      "published_at_source": "2026-11-30T18:00:00+00:00",
+      "score": 9,
+      "event_key": "rockstar_games_bbc_the_gamechangers_movie_controversy",
+      "title_ru": "Как Daniel Radcliffe сыграл главу Rockstar Games в скандальном фильме The Gamechangers",
+      "threads_teaser_ru": "В 2015 году BBC выпустила фильм The Gamechangers о Rockstar Games с Daniel Radcliffe в главной роли. Студия выступила против картины, подала в суд и раскритиковала ее в соцсетях.",
+      "telegram_message_id": "3477",
+      "telegram_url": "https://t.me/gamepulse_newss/3477",
+      "telegram_published_at": "2026-11-30T19:32:07.782524+00:00",
+      "threads_id": null,
+      "image_url": "https://assets1.ignimgs.com/2015/09/16/the-gamechangers-1280jpg-9b2936.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-11-30T19:17:00.409006+00:00"
+  "updated_at": "2026-11-30T19:32:07.782608+00:00"
 }
