@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "4b58ca9afc046ce629e35619",
-      "title": "After Buying EA, Silver Lake and PIF Are Reportedly Now Seeking to Acquire Gaming Software Provider Unity",
-      "url": "https://ign.com/articles/after-buying-ea-silver-lake-and-pif-are-reportedly-now-seeking-to-acquire-gaming-software-provider-unity",
-      "source": "IGN",
-      "published_at_source": "2026-11-06T05:41:38+00:00",
-      "score": 9,
-      "event_key": "Silver Lake PIF potential acquisition of Unity",
-      "title_ru": "Silver Lake и PIF ведут переговоры о приобретении Unity",
-      "threads_teaser_ru": "Инвестиционные компании Silver Lake и PIF, недавно купившие Electronic Arts, теперь проявляют интерес к покупке Unity. Переговоры находятся на ранней стадии, но информация о них уже отразилась на биржевых показателях разработчика игрового движка.",
-      "telegram_message_id": "2264",
-      "telegram_url": "https://t.me/gamepulse_newss/2264",
-      "telegram_published_at": "2026-11-06T06:17:04.733706+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/06/unityblogroll-1793943131268.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-06T06:17:06.116725+00:00"
-    },
-    {
       "fingerprint": "d98d14c3771a9d5a38e1d1d8",
       "title": "PlayStation sees record high player numbers and increased revenue for Q2 2026, and a lot of that success is down to Marvel's Wolverine",
       "url": "https://eurogamer.net/sony-playstation-fy-2026-wolverine-sales",
@@ -20509,7 +20492,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/11/30/gtavi-35-1796050911454.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-11-30T17:02:26.330403+00:00"
+    },
+    {
+      "fingerprint": "143941173ba97d36549dd109",
+      "title": "How Hela: of Mice & Magic Turns Its Open World into a Playground",
+      "url": "https://news.xbox.com/en-us/2026/11/30/hela-of-mice-and-magic-open-world-playground",
+      "source": "Xbox Wire",
+      "published_at_source": "2026-11-30T17:00:00+00:00",
+      "score": 12,
+      "event_key": "hela of mice and magic release xbox game pass",
+      "title_ru": "Релиз Hela: of Mice & Magic на XBOX Series X|S",
+      "threads_teaser_ru": "Hela: of Mice & Magic выходит 1 декабря на XBOX Series X|S и в XBOX Game Pass. Играйте за крошечных мышей, исследуйте открытый мир, используйте магические инструменты и играйте в кооперативе до четырех человек.",
+      "telegram_message_id": "3468",
+      "telegram_url": "https://t.me/gamepulse_newss/3468",
+      "telegram_published_at": "2026-11-30T17:17:24.460518+00:00",
+      "threads_id": null,
+      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/11/Hela_OMM_TitledHeroArt_1920x1080-7f12182717db44751a00.jpg"
     }
   ],
-  "updated_at": "2026-11-30T17:02:26.330494+00:00"
+  "updated_at": "2026-11-30T17:17:24.460601+00:00"
 }
