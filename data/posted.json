@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "d98d14c3771a9d5a38e1d1d8",
-      "title": "PlayStation sees record high player numbers and increased revenue for Q2 2026, and a lot of that success is down to Marvel's Wolverine",
-      "url": "https://eurogamer.net/sony-playstation-fy-2026-wolverine-sales",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-05T02:24:00+00:00",
-      "score": 5,
-      "event_key": "Sony financial results Q2 2026 PS5 sales data",
-      "title_ru": "Sony отчиталась о финансовых результатах за второй квартал 2026 года",
-      "threads_teaser_ru": "Sony отчиталась о рекордном числе активных пользователей PlayStation — 127 млн человек. Финансовые показатели компании растут на фоне успеха Marvel's Wolverine, несмотря на снижение продаж самих консолей PS5 и планы по прекращению выпуска физических дисков.",
-      "telegram_message_id": "2265",
-      "telegram_url": "https://t.me/gamepulse_newss/2265",
-      "telegram_published_at": "2026-11-06T07:17:10.512260+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/wolverine-header_ayYS3yR.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-06T07:17:12.182453+00:00"
-    },
-    {
       "fingerprint": "dd5940f87d92aedb3d2c05db",
       "title": "Remakes and new games \"both have a place in the stable\" says Nintendo boss, buoyed by the success of Star Fox and Ocarina of Time",
       "url": "https://eurogamer.net/remakes-and-new-games-both-have-a-place-in-the-stable-says-nintendo-boss-buoyed-by-the-success-of-star-fox-and-ocarina-of-time",
@@ -20509,7 +20492,23 @@
       "threads_id": "disabled",
       "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/11/Hela_OMM_TitledHeroArt_1920x1080-7f12182717db44751a00.jpg",
       "threads_published_at": "2026-11-30T17:17:26.048612+00:00"
+    },
+    {
+      "fingerprint": "ca8bd482775ac1edfc79f460",
+      "title": "Season 2: Legacy Brings 20 Years of Gears to Gears of War: E-Day",
+      "url": "https://news.xbox.com/en-us/2026/11/30/season-2-legacy-gears-of-war-e-day-xbox",
+      "source": "Xbox Wire",
+      "published_at_source": "2026-11-30T17:30:00+00:00",
+      "score": 14,
+      "event_key": "gears_of_war_e_day_season_2_legacy_launch",
+      "title_ru": "Season 2: Legacy в Gears of War: E-Day отметит 20-летие серии",
+      "threads_teaser_ru": "Завтра в Gears of War: E-Day стартует сезон Season 2: Legacy в честь 20-летия серии. Игроков ждут возвращение Delta Squad, классических карт Raven Down и War Machine, режима Wingman, а также новый класс Bulwark для Horde Siege.",
+      "telegram_message_id": "3469",
+      "telegram_url": "https://t.me/gamepulse_newss/3469",
+      "telegram_published_at": "2026-11-30T17:32:29.329720+00:00",
+      "threads_id": null,
+      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/11/GoW-Season02-Keyart-4K-11.10.2026-b5fd74950e1bb18e5446.jpg"
     }
   ],
-  "updated_at": "2026-11-30T17:17:26.048698+00:00"
+  "updated_at": "2026-11-30T17:32:29.329804+00:00"
 }
