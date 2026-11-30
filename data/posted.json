@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "02c2c6a431d0f22832cf74be",
-      "title": "Amazon's Black Friday Audible Deal Is Now Live: Pay $0.99 Per Month Plus Get $20 Credit",
-      "url": "https://ign.com/articles/amazon-early-black-friday-audible-deal-2026",
-      "source": "IGN",
-      "published_at_source": "2026-11-05T23:40:00+00:00",
-      "score": 5,
-      "event_key": "amazon audible black friday promotion november december 2026",
-      "title_ru": "Amazon запустила акцию Audible к «Черной пятнице»",
-      "threads_teaser_ru": "Amazon запустила акцию к «Черной пятнице»: доступ к подписке Audible Standard можно получить за 0,99 доллара в месяц на три месяца, дополнительно получив 20 долларов на счет. Акция продлится до 28 декабря и доступна как новым, так и вернувшимся пользователям.",
-      "telegram_message_id": "2263",
-      "telegram_url": "https://t.me/gamepulse_newss/2263",
-      "telegram_published_at": "2026-11-06T05:46:57.813972+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/03/amazonaudible-1793740919087.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-06T05:47:04.662526+00:00"
-    },
-    {
       "fingerprint": "4b58ca9afc046ce629e35619",
       "title": "After Buying EA, Silver Lake and PIF Are Reportedly Now Seeking to Acquire Gaming Software Provider Unity",
       "url": "https://ign.com/articles/after-buying-ea-silver-lake-and-pif-are-reportedly-now-seeking-to-acquire-gaming-software-provider-unity",
@@ -20509,7 +20492,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/GTA6_5nov-(21).jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-11-30T16:47:19.299332+00:00"
+    },
+    {
+      "fingerprint": "c37ae2274f2afa812ade7d3c",
+      "title": "After Stealing the Show in GTA 6, Fans Revisit Lucia Actor's Original Performance in GTA Online's Casino",
+      "url": "https://ign.com/articles/players-revisit-lucia-actor-gta-online-casino",
+      "source": "IGN",
+      "published_at_source": "2026-11-30T16:03:29+00:00",
+      "score": 13,
+      "event_key": "fans revisit lucia actor gta online casino",
+      "title_ru": "Фанаты GTA 6 обнаружили актрису Манни Л. Перес в роли крупье в GTA Online",
+      "threads_teaser_ru": "Игроки в GTA Online обнаружили актрису Манни Л. Перес, исполнившую роль Люции в GTA 6, в неожиданном амплуа. Оказывается, ранее она озвучила крупье в казино GTA 5.",
+      "telegram_message_id": "3467",
+      "telegram_url": "https://t.me/gamepulse_newss/3467",
+      "telegram_published_at": "2026-11-30T17:02:24.350803+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/11/30/gtavi-35-1796050911454.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-11-30T16:47:19.299433+00:00"
+  "updated_at": "2026-11-30T17:02:24.350876+00:00"
 }
