@@ -20506,9 +20506,10 @@
       "telegram_message_id": "3482",
       "telegram_url": "https://t.me/gamepulse_newss/3482",
       "telegram_published_at": "2026-11-30T20:46:40.070970+00:00",
-      "threads_id": null,
-      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/11/sotl-image.jpg?w=300"
+      "threads_id": "disabled",
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/11/sotl-image.jpg?w=300",
+      "threads_published_at": "2026-11-30T20:46:41.586675+00:00"
     }
   ],
-  "updated_at": "2026-11-30T20:46:40.071065+00:00"
+  "updated_at": "2026-11-30T20:46:41.586776+00:00"
 }
