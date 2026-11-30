@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "81111400cbcdf05e79330b48",
-      "title": "Dr. Doom Is Taking Over Dave and Buster’s in Lead-up to Avengers: Doomsday",
-      "url": "https://ign.com/articles/dr-doom-is-taking-over-dave-and-busters-ahead-of-avengers-doomsday",
-      "source": "IGN",
-      "published_at_source": "2026-11-05T21:44:02+00:00",
-      "score": 9,
-      "event_key": "Dave and Buster's rebranding to Doom and Buster's for Avengers: Doomsday",
-      "title_ru": "Сеть Dave & Buster’s превратится в Doom & Buster’s в рамках коллаборации с Avengers: Doomsday",
-      "threads_teaser_ru": "Сеть развлекательных центров Dave & Buster’s временно меняет название на Doom & Buster’s в рамках промо-кампании фильма Avengers: Doomsday. Посетителей ждут игровые зоны Marvel, новая аркадная версия Cosmic Invasion и тематическое меню.",
-      "telegram_message_id": "2240",
-      "telegram_url": "https://t.me/gamepulse_newss/2240",
-      "telegram_published_at": "2026-11-05T22:03:25.018149+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/05/dbarcade-1793914123047.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-05T22:03:26.570929+00:00"
-    },
-    {
       "fingerprint": "9ee4a15ea117989ed2e271aa",
       "title": "It's Official: Marvel Has Finally Undone the Controversial Spider-Man - One More Day Storyline",
       "url": "https://ign.com/articles/marvel-controversial-spider-man-one-more-day-undone-mephisto",
@@ -20505,7 +20488,24 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/11/29/arm-tingles-1795989662620.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-11-29T23:16:53.442360+00:00"
+    },
+    {
+      "fingerprint": "64e95057ad0a74d062866967",
+      "title": "Reacher Star Officially Reveals Why His Favorite Lee Child Book Hasn't Been Adapted",
+      "url": "https://polygon.com/reacher-alan-ritchson-lee-child-die-trying-book",
+      "source": "Polygon",
+      "published_at_source": "2026-11-30T00:54:17+00:00",
+      "score": 10,
+      "event_key": "Alan Ritchson reveals why Reacher book Die Trying adaptation cancelled",
+      "title_ru": "Алан Ричсон объяснил, почему экранизацию книги Die Trying отменили",
+      "threads_teaser_ru": "Алан Ричсон раскрыл причину, по которой Amazon отказалась от адаптации его любимой книги серии Reacher — Die Trying. Актер намекнул, что планы на сезон о борьбе с белыми супрематистами изменились сразу после выборов 2024 года.",
+      "telegram_message_id": "3444",
+      "telegram_url": "https://t.me/gamepulse_newss/3444",
+      "telegram_published_at": "2026-11-30T02:32:58.376852+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/23224411/RCHR_S1_UT_104_210603_MAHSHA_00102R.jpg?w=1600&h=900&fit=crop",
+      "video_url": "https://video.polygonimages.com/2026/07/reacher-season-4-official-trailer-1785161446.mp4"
     }
   ],
-  "updated_at": "2026-11-29T23:16:53.442460+00:00"
+  "updated_at": "2026-11-30T02:32:58.376943+00:00"
 }
