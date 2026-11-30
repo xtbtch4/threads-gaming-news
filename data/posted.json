@@ -20506,9 +20506,10 @@
       "telegram_message_id": "3468",
       "telegram_url": "https://t.me/gamepulse_newss/3468",
       "telegram_published_at": "2026-11-30T17:17:24.460518+00:00",
-      "threads_id": null,
-      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/11/Hela_OMM_TitledHeroArt_1920x1080-7f12182717db44751a00.jpg"
+      "threads_id": "disabled",
+      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/11/Hela_OMM_TitledHeroArt_1920x1080-7f12182717db44751a00.jpg",
+      "threads_published_at": "2026-11-30T17:17:26.048612+00:00"
     }
   ],
-  "updated_at": "2026-11-30T17:17:24.460601+00:00"
+  "updated_at": "2026-11-30T17:17:26.048698+00:00"
 }
