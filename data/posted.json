@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "54b4e0fce52d2e44897f1454",
-      "title": "Pilot Draws Incredible GTA 6 Mural With His Flight Path",
-      "url": "https://ign.com/articles/pilot-draws-incredible-gta-6-mural-with-flight-path",
-      "source": "IGN",
-      "published_at_source": "2026-11-06T10:21:18+00:00",
-      "score": 9,
-      "event_key": "pilot draws gta 6 mural with flight path",
-      "title_ru": "Пилот нарисовал арт по GTA 6 с помощью траектории полета",
-      "threads_teaser_ru": "Пилот Бенджамин Макдэниел создал в небе огромный арт в честь GTA 6. Он восемь часов летал на самолете, используя траекторию полета как «карандаш». В итоге в небе появились логотип игры, аллигатор, пальмы и другие детали. Весь маршрут можно увидеть на FlightRadar24.",
-      "telegram_message_id": "2271",
-      "telegram_url": "https://t.me/gamepulse_newss/2271",
-      "telegram_published_at": "2026-11-06T11:17:33.428700+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/06/gta6-sky-art-1793959942190.png?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-06T11:17:34.900870+00:00"
-    },
-    {
       "fingerprint": "3f3fe6eeac16646ab80a1cff",
       "title": "It's Official: The PlayStation Blackout Protest Did Nothing",
       "url": "https://polygon.com/sony-playstation-5-digital-blackout-failure-financial-records-confirm",
@@ -20509,7 +20492,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/me-universe-liara-16-9.jpg?w=1600&h=900&fit=crop",
       "threads_published_at": "2026-11-30T18:47:13.692807+00:00"
+    },
+    {
+      "fingerprint": "515a5c420f0692070c8f049e",
+      "title": "Bethesda Reveals Retro New Logo and Animation for 40th Anniversary",
+      "url": "https://ign.com/articles/bethesda-reveals-retro-new-logo-and-animation-for-40th-anniversary",
+      "source": "IGN",
+      "published_at_source": "2026-11-30T18:46:06+00:00",
+      "score": 15,
+      "event_key": "bethesda-reveals-retro-logo-40th-anniversary",
+      "title_ru": "Bethesda показала ретро-логотип и новую анимацию в честь 40летия",
+      "threads_teaser_ru": "Bethesda отметила 40-летие компании демонстрацией нового ретро-логотипа и анимации в стиле Blade Runner. Студия подтвердила, что этот вариант в будущем появится в новых играх.",
+      "telegram_message_id": "3475",
+      "telegram_url": "https://t.me/gamepulse_newss/3475",
+      "telegram_published_at": "2026-11-30T19:02:39.398221+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2024/04/29/fo3-1280-1714420134314.png?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-11-30T18:47:13.692891+00:00"
+  "updated_at": "2026-11-30T19:02:39.398341+00:00"
 }
