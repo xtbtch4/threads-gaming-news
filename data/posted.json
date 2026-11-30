@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "ba8c5af2efb126b4929e3219",
-      "title": "Survive a Godzilla attack in the Apex Legends | Godzilla Event",
-      "url": "https://ea.com/games/apex-legends/apex-legends/news/godzilla-event",
-      "source": "Respawn / Apex Legends",
-      "published_at_source": "2026-11-05T15:30:00+00:00",
-      "score": 8,
-      "event_key": "Apex Legends Godzilla event announcement",
-      "title_ru": "В Apex Legends стартует тематическое событие, посвященное Godzilla",
-      "threads_teaser_ru": "В Apex Legends начнется событие в честь Godzilla: Storm Point изменится под влиянием монстра, появятся уникальное оружие, боевой пропуск с тематическими скинами и Twitch Drops. Ивент продлится с 10 ноября по 1 декабря.",
-      "telegram_message_id": "2251",
-      "telegram_url": "https://t.me/gamepulse_newss/2251",
-      "telegram_published_at": "2026-11-06T01:47:19.566025+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://drop-assets.ea.com/images/7mU99o3QpfjKpuEfVYMPBm/3186332abfe9d3eab2c70c8cc1ac5aae/ApexS31_Hopscotch_3840x2160.jpg?im=AspectCrop=(16,9),xPosition=0.6229166666666667,yPosition=0.47453703703703703",
-      "threads_published_at": "2026-11-06T01:47:20.815738+00:00"
-    },
-    {
       "fingerprint": "205eaf1d8ab3e8c1845791b9",
       "title": "Save 50% Off the Wolfbox Cordless Car Jump Starter and 24,000mAh Power Bank Ahead of Black Friday",
       "url": "https://ign.com/articles/wolfbox-cordless-car-jump-starter-deal-november-2026",
@@ -20507,7 +20490,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/11/26/gtavi-38-1795726955205.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-11-30T13:02:51.712932+00:00"
+    },
+    {
+      "fingerprint": "f5283db4977a60f8b0fd0d63",
+      "title": "Rockstar Just Killed the GTA 6 First-Person Glitch, Sparking Community Debate",
+      "url": "https://ign.com/articles/rockstar-gta-6-first-person-glitch-patch-update",
+      "source": "IGN",
+      "published_at_source": "2026-11-30T12:18:11+00:00",
+      "score": 11,
+      "event_key": "Rockstar patches out GTA 6 first person glitch",
+      "title_ru": "Rockstar исправила глитч с видом от первого лица в GTA 6",
+      "threads_teaser_ru": "Rockstar Games выпустила патч 01.003.000 для GTA 6, который официально устранил популярный глитч, позволявший играть с видом от первого лица. Фанаты разделились во мнениях: одни недовольны удалением функции, другие считают, что разработчики правильно поступили, исправив баг.",
+      "telegram_message_id": "3455",
+      "telegram_url": "https://t.me/gamepulse_newss/3455",
+      "telegram_published_at": "2026-11-30T13:17:18.050518+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/11/30/gtavi-21-1796040880071.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-11-30T13:02:51.713010+00:00"
+  "updated_at": "2026-11-30T13:17:18.050644+00:00"
 }
