@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "1835df371700d234d1eca4b0",
-      "title": "Rockstar Will Be Keen to Release GTA 6 on PC Sooner Rather Than Later Because of AI Clones, Former Dev Says",
-      "url": "https://ign.com/articles/former-rockstar-dev-claims-gta-6-online-will-launch-soon",
-      "source": "IGN",
-      "published_at_source": "2026-11-06T12:57:07+00:00",
-      "score": 13,
-      "event_key": "former rockstar dev discusses gta 6 pc release and ai clones",
-      "title_ru": "Бывший разработчик Rockstar считает, что GTA 6 может выйти на PC быстрее из-за ИИ",
-      "threads_teaser_ru": "Бывший разработчик Rockstar Оббе Вермей полагает, что компания может выпустить GTA 6 на PC быстрее обычного из-за угрозы со стороны созданных с помощью ИИ клонов игр.",
-      "telegram_message_id": "2275",
-      "telegram_url": "https://t.me/gamepulse_newss/2275",
-      "telegram_published_at": "2026-11-06T13:02:32.128849+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/06/vintage-vice-city-pack-exclusive-looks-05-1793969517630.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-06T13:02:33.371320+00:00"
-    },
-    {
       "fingerprint": "34a62584bfadd26af0ae7e00",
       "title": "Following BioWare's shock closure, a new documentary capturing its final moments is coming next year",
       "url": "https://eurogamer.net/bioware-closure-documentary-release",
@@ -20509,7 +20492,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/Gears-of-War-E-Day-(3).jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-11-30T19:46:50.342416+00:00"
+    },
+    {
+      "fingerprint": "e36e2f48df7f952cd3f28553",
+      "title": "Thief Behind Real-Life Robberies Uses Name of GTA 6 Protagonist Jason Duval as an Alias During Thanksgiving Day Crime Spree",
+      "url": "https://ign.com/articles/thief-behind-real-life-robberies-uses-name-of-gta-6-protagonist-jason-duval-during-thanksgiving-day-crime-spree",
+      "source": "IGN",
+      "published_at_source": "2026-11-30T19:44:58+00:00",
+      "score": 11,
+      "event_key": "thief_uses_gta_6_protagonist_name_as_alias_during_crimes",
+      "title_ru": "В США грабитель представился главным героем GTA 6",
+      "threads_teaser_ru": "В Вашингтоне задержали грабителя, который во время серии преступлений в День благодарения использовал имя Jason Duval из GTA 6 в качестве псевдонима.",
+      "telegram_message_id": "3479",
+      "telegram_url": "https://t.me/gamepulse_newss/3479",
+      "telegram_published_at": "2026-11-30T20:03:04.036757+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/11/26/gta-6-robbery-1795698467947.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-11-30T19:46:50.342494+00:00"
+  "updated_at": "2026-11-30T20:03:04.036840+00:00"
 }
