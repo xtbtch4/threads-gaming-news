@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "3d830d06bdb385d02cdb043d",
-      "title": "Stellar Blade On Switch 2 Looks Like A Great Port, Until You Start Fighting",
-      "url": "https://gamespot.com/articles/stellar-blade-on-switch-2-looks-like-a-great-port-until-you-start-fighting",
-      "source": "GameSpot",
-      "published_at_source": "2026-11-06T13:46:33+00:00",
-      "score": 15,
-      "event_key": "stellar blade switch 2 performance frame generation issues",
-      "title_ru": "Проблемы производительности Stellar Blade на Switch 2",
-      "threads_teaser_ru": "Порт Stellar Blade на Switch 2 впечатляет графикой, но сталкивается с серьезной проблемой в сражениях из-за генерации кадров и задержки ввода.",
-      "telegram_message_id": "2281",
-      "telegram_url": "https://t.me/gamepulse_newss/2281",
-      "telegram_published_at": "2026-11-06T15:17:14.405639+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://www.gamespot.com/wp-content/uploads/original/1601/16018044/4496255-stellar-blade-1.jpg?w=300",
-      "threads_published_at": "2026-11-06T15:17:15.828557+00:00"
-    },
-    {
       "fingerprint": "72d1bbf3c7425aa799ade2dd",
       "title": "'Godzilla Minus Zero’s Final Trailer Reveals Legendary Monster Villain",
       "url": "https://polygon.com/godzilla-minus-zero-final-trailer-king-ghidorah",
@@ -20509,7 +20492,23 @@
       "threads_id": "disabled",
       "image_url": "https://www.gamespot.com/wp-content/uploads/2026/11/Bethesda-Softworks.jpg?w=300",
       "threads_published_at": "2026-11-30T21:16:49.464305+00:00"
+    },
+    {
+      "fingerprint": "6fe147b660233a4c0102d9df",
+      "title": "Forget KPop Demon Hunters, Idols Explores the Real Horrors of K-pop Stardom",
+      "url": "https://ign.com/articles/forget-kpop-demon-hunters-idols-explores-the-real-horrors-of-k-pop-stardom",
+      "source": "IGN",
+      "published_at_source": "2026-11-30T21:00:00+00:00",
+      "score": 9,
+      "event_key": "matt-halsall-hojo-shin-idols-short-film-k-pop",
+      "title_ru": "Режиссер Мэтт Халсалл и актриса Ходжо Шин о короткометражном психологическом триллере Idols",
+      "threads_teaser_ru": "Новый короткометражный фильм Idols от режиссера Мэтта Халсалла и актрисы Ходжо Шин переосмысляет темную сторону K-pop без сверхъестественных элементов, опираясь на психологию и триллеры в духе Perfect Blue.",
+      "telegram_message_id": "3485",
+      "telegram_url": "https://t.me/gamepulse_newss/3485",
+      "telegram_published_at": "2026-11-30T21:32:09.722103+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/11/30/screen-shot-2026-03-28-at-9-33-29-1-1796070038072.png?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-11-30T21:16:49.464392+00:00"
+  "updated_at": "2026-11-30T21:32:09.722200+00:00"
 }
