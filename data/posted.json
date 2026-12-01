@@ -20506,9 +20506,10 @@
       "telegram_message_id": "3503",
       "telegram_url": "https://t.me/gamepulse_newss/3503",
       "telegram_published_at": "2026-12-01T02:32:06.027347+00:00",
-      "threads_id": null,
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/25/hololive-x-critical-role-blogroll-1795633381022.jpg?width=1280&format=jpg&auto=webp&quality=80"
+      "threads_id": "disabled",
+      "image_url": "https://assets-prd.ignimgs.com/2026/11/25/hololive-x-critical-role-blogroll-1795633381022.jpg?width=1280&format=jpg&auto=webp&quality=80",
+      "threads_published_at": "2026-12-01T02:32:07.914875+00:00"
     }
   ],
-  "updated_at": "2026-12-01T02:32:06.027435+00:00"
+  "updated_at": "2026-12-01T02:32:07.914957+00:00"
 }
