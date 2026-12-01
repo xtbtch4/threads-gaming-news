@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "682bd2539d4234557f6186f3",
-      "title": "Robert Pattinson Reportedly Screen-Tested for 007 in James Bond 26",
-      "url": "https://ign.com/articles/robert-pattinson-bond-26-007-screen-test-nicholas-hoult",
-      "source": "IGN",
-      "published_at_source": "2026-11-07T03:07:58+00:00",
-      "score": 7,
-      "event_key": "Robert Pattinson screen tested for James Bond 26 role",
-      "title_ru": "Robert Pattinson мог пройти пробы на роль Джеймса Бонда в James Bond 26",
-      "threads_teaser_ru": "Стало известно, что Robert Pattinson мог пройти пробы на роль Джеймса Бонда в грядущем фильме James Bond 26. В списке кандидатов также числятся Nicholas Hoult, Callum Turner, Jack Lowden, Josh O’Connor и, по слухам, Harry Styles с Theo James.",
-      "telegram_message_id": "2323",
-      "telegram_url": "https://t.me/gamepulse_newss/2323",
-      "telegram_published_at": "2026-11-07T04:02:58.810570+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/10/30/the-batman-bruce-wayne-1793381868012.png?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-07T04:03:00.159840+00:00"
-    },
-    {
       "fingerprint": "591923066c78da2703a413a4",
       "title": "25 Things You STILL Didn’t Know In Ocarina Of Time Remake",
       "url": "https://gamespot.com/videos/25-things-you-still-didnt-know-in-ocarina-of-time-remake",
@@ -20510,7 +20493,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/hela-of-mice-and-magic-wheelbarrow.jpg?w=1600&h=900&fit=crop",
       "threads_published_at": "2026-12-01T12:17:19.098762+00:00"
+    },
+    {
+      "fingerprint": "39788631cf4d6577c592360d",
+      "title": "Upgrade to OLED TV Gaming With Almost £450 Knocked Off LG’s C5 — A Black Friday/Cyber Monday Deal That's Still Available Today",
+      "url": "https://ign.com/articles/lg-c85-oled-tv-black-friday-deal",
+      "source": "IGN",
+      "published_at_source": "2026-12-01T09:42:23+00:00",
+      "score": 8,
+      "event_key": "LG C5 48-inch OLED TV Black Friday discount Currys",
+      "title_ru": "LG C5 OLED TV подешевел на 450 фунтов стерлингов в рамках Black Friday",
+      "threads_teaser_ru": "Телевизор LG C5 48\" продается по сниженной цене в Currys в рамках распродажи Black Friday. Модель отдают почти за полцены, предлагая поддержку 4K 120Hz для консолей и 144Hz для PC, а также фирменную пятилетнюю гарантию.",
+      "telegram_message_id": "3527",
+      "telegram_url": "https://t.me/gamepulse_newss/3527",
+      "telegram_published_at": "2026-12-01T12:32:31.992634+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/11/28/lg-c85-oled-tv-black-friday-deal-cover-1-1795877403758.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-01T12:17:19.098850+00:00"
+  "updated_at": "2026-12-01T12:32:31.992749+00:00"
 }
