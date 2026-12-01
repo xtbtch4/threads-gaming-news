@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "0982870d4923152340d3bb42",
-      "title": "EA HQ Graced With 'Save Mass Effect' Truck as N7 Day Looms",
-      "url": "https://ign.com/articles/ea-hq-graced-with-save-mass-effect-truck-as-n7-day-looms",
-      "source": "IGN",
-      "published_at_source": "2026-11-06T23:00:37+00:00",
-      "score": 9,
-      "event_key": "fans drive billboard truck to EA headquarters for Mass Effect",
-      "title_ru": "Фанаты Mass Effect пригнали рекламный грузовик к штаб-квартире EA",
-      "threads_teaser_ru": "Фанаты Mass Effect продолжают борьбу за любимую франшизу: накануне N7 Day к офису EA приехал грузовик с призывом обратить внимание на закрытие BioWare. Акция стала частью масштабного движения, включающего петиции и другие мероприятия.",
-      "telegram_message_id": "2311",
-      "telegram_url": "https://t.me/gamepulse_newss/2311",
-      "telegram_published_at": "2026-11-07T00:02:56.650563+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/06/save-mass-effect-truck-ea-1794002458985.png?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-07T00:02:58.125553+00:00"
-    },
-    {
       "fingerprint": "1047740c35e786a628dccdf5",
       "title": "Steam Is Having an Early Black Friday Sale on Digital Board Games Right Now",
       "url": "https://ign.com/articles/steam-digital-tabletop-fest-early-black-friday-deals-2026",
@@ -20508,7 +20491,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/13050321/pikachu_review_lead.jpg?w=1600&h=900&fit=crop",
       "threads_published_at": "2026-12-01T07:02:34.076924+00:00"
+    },
+    {
+      "fingerprint": "31f24efe8a3f50c7fa0ca419",
+      "title": "Pokemon Dev’s New Action-RPG Is Cheaper Than Ever, And Now’s The Time To Try It",
+      "url": "https://gamespot.com/articles/pokemon-devs-new-action-rpg-is-cheaper-than-ever-and-nows-the-time-to-try-it",
+      "source": "GameSpot",
+      "published_at_source": "2026-11-30T14:59:52+00:00",
+      "score": 5,
+      "event_key": "beast of reincarnation discounted on fanatical",
+      "title_ru": "Action-RPG Beast of Reincarnation от разработчиков Pokémon получила скидку в магазине Fanatical",
+      "threads_teaser_ru": "Экшен-RPG Beast of Reincarnation от создателей Pokémon продается со скидкой в Fanatical. Steam-ключ можно купить за 43,19 доллара, но предложение ограничено по времени.",
+      "telegram_message_id": "3515",
+      "telegram_url": "https://t.me/gamepulse_newss/3515",
+      "telegram_published_at": "2026-12-01T07:16:34.997097+00:00",
+      "threads_id": null,
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/11/fanatical-beast-of-reincarnation-discount.jpg?w=300"
     }
   ],
-  "updated_at": "2026-12-01T07:02:34.077010+00:00"
+  "updated_at": "2026-12-01T07:16:34.997187+00:00"
 }
