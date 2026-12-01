@@ -20505,10 +20505,11 @@
       "telegram_message_id": "3517",
       "telegram_url": "https://t.me/gamepulse_newss/3517",
       "telegram_published_at": "2026-12-01T09:17:00.819429+00:00",
-      "threads_id": null,
+      "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/23123862/charlie_brown_christmas_dance.jpg?w=1600&h=900&fit=crop",
-      "video_url": "https://video.polygonimages.com/trailers/movies/1030.mp4"
+      "video_url": "https://video.polygonimages.com/trailers/movies/1030.mp4",
+      "threads_published_at": "2026-12-01T09:17:02.249107+00:00"
     }
   ],
-  "updated_at": "2026-12-01T09:17:00.819555+00:00"
+  "updated_at": "2026-12-01T09:17:02.249219+00:00"
 }
