@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "e88d9e4c321acd907b09246b",
-      "title": "Canadian Politician Petitions Government to Help BioWare Buy Its Way From Under EA",
-      "url": "https://ign.com/articles/canadian-politician-petitions-government-to-help-bioware-buy-its-way-from-under-ea",
-      "source": "IGN",
-      "published_at_source": "2026-11-06T19:26:06+00:00",
-      "score": 8,
-      "event_key": "Canadian politician petition save BioWare from EA closure",
-      "title_ru": "Канадский политик инициировал петицию, чтобы помочь BioWare выкупить студию у EA",
-      "threads_teaser_ru": "Канадский парламентарий Дон Дэвис поддержал официальную петицию, которая может спасти BioWare. Документ требует от правительства страны финансовой помощи разработчикам для выкупа студии у Electronic Arts. Петиция уже преодолела порог подписей, необходимый для рассмотрения в Палате общин.",
-      "telegram_message_id": "2314",
-      "telegram_url": "https://t.me/gamepulse_newss/2314",
-      "telegram_published_at": "2026-11-07T00:47:09.251504+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/10/30/ss-4b2b412307b72a21f68148c32fab7a278875d139-1920x1080-1793370780028.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-07T00:47:10.550765+00:00"
-    },
-    {
       "fingerprint": "7bab23967267844d7c2b0f92",
       "title": "Donuts Beat AI: Nvidia Has Lost $1 Trillion+ In The Past Month, While Krispy Kreme Surges",
       "url": "https://gamespot.com/articles/donuts-beat-ai-nvidia-has-lost-1-trillion-in-the-past-month-while-krispy-kreme-surges",
@@ -20509,7 +20492,23 @@
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/23123862/charlie_brown_christmas_dance.jpg?w=1600&h=900&fit=crop",
       "video_url": "https://video.polygonimages.com/trailers/movies/1030.mp4",
       "threads_published_at": "2026-12-01T09:17:02.249107+00:00"
+    },
+    {
+      "fingerprint": "f4e888716de42e021c464ab5",
+      "title": "The Pokémon TCG: Delta Reign Booster Bundle Has Slid Below $50, Even After Black Friday",
+      "url": "https://ign.com/articles/pokemon-tcg-delta-reign-booster-bundle-black-friday-deal",
+      "source": "IGN",
+      "published_at_source": "2026-12-01T09:34:06+00:00",
+      "score": 9,
+      "event_key": "pokemon tcg delta reign booster bundle price drop",
+      "title_ru": "Pokémon TCG: Delta Reign Booster Bundle подешевел до 50 долларов",
+      "threads_teaser_ru": "Цена набора Pokémon TCG: Delta Reign Booster Bundle опустилась ниже 50 долларов. После старта дополнения Mega Evolution стоимость комплекта упала по сравнению с октябрьскими предзаказами. Разбираемся, где выгоднее всего приобрести шесть бустеров прямо сейчас.",
+      "telegram_message_id": "3518",
+      "telegram_url": "https://t.me/gamepulse_newss/3518",
+      "telegram_published_at": "2026-12-01T10:03:18.255034+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/11/28/pokemon-tcg-delta-reign-booster-bundle-black-friday-deal-cover-1795890278445.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-01T09:17:02.249219+00:00"
+  "updated_at": "2026-12-01T10:03:18.255117+00:00"
 }
