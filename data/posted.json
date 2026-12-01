@@ -1,24 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "f1468e14a0b6b1c9b391bc36",
-      "title": "38 Years Later, Calvin and Hobbes' Lost Character Remains Bill Watterson's Biggest Failure",
-      "url": "https://polygon.com/uncle-max-calvin-hobbes",
-      "source": "Polygon",
-      "published_at_source": "2026-11-07T09:00:17+00:00",
-      "score": 8,
-      "event_key": "Bill Watterson discarded Uncle Max from Calvin and Hobbes",
-      "title_ru": "История забытого персонажа комикса Calvin and Hobbes",
-      "threads_teaser_ru": "В комиксе Calvin and Hobbes был персонаж, о котором почти никто не помнит. Дядя Макс появился в сюжете 1988 года, но Bill Watterson быстро отказался от него. Рассказываем, почему автор посчитал этот эксперимент неудачным и вычеркнул героя навсегда.",
-      "telegram_message_id": "2335",
-      "telegram_url": "https://t.me/gamepulse_newss/2335",
-      "telegram_published_at": "2026-11-07T09:02:47.496734+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/calvin-and-hobbes-yukon-ho.jpg?w=1600&h=900&fit=crop",
-      "video_url": "https://video.polygonimages.com/2026/08/how-are-comics-made-and-who-makes-them-1787662417.mp4",
-      "threads_published_at": "2026-11-07T09:02:48.783968+00:00"
-    },
-    {
       "fingerprint": "b13934b207574dad1237613c",
       "title": "Sydney Sweeney's New Netflix Sci-Fi Epic Is Mandatory Viewing For Transformers Fans",
       "url": "https://polygon.com/sydney-sweeney-gundam-netflix-transformers-sci-fi-epic",
@@ -20510,7 +20492,23 @@
       "threads_id": "disabled",
       "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/XGP_ComingSoon011226_16x9_FBXTH_N_CW90_GBL_MGP_N_N_1_EN-US-441f6a9e568cdcc928ff.jpg",
       "threads_published_at": "2026-12-01T18:17:06.565495+00:00"
+    },
+    {
+      "fingerprint": "b57c4975c0e1138525cbea0e",
+      "title": "GTA 6 Streaming on Steam Deck: Better Than It Has Any Right to Be",
+      "url": "https://ign.com/articles/gta-6-steam-deck-streaming-impressions",
+      "source": "IGN",
+      "published_at_source": "2026-12-01T18:00:00+00:00",
+      "score": 15,
+      "event_key": "GTA 6 streaming performance on Steam Deck",
+      "title_ru": "Впечатления от стриминга GTA 6 на Steam Deck",
+      "threads_teaser_ru": "Автор IGN протестировал стриминг GTA 6 на Steam Deck через Xbox Series S. Опыт оказался на удивление плавным и стабильным, хотя и не лишенным технических нюансов, неизбежных при трансляции на портативное устройство.",
+      "telegram_message_id": "3539",
+      "telegram_url": "https://t.me/gamepulse_newss/3539",
+      "telegram_published_at": "2026-12-01T18:32:37.772193+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/11/30/gta6-steamdeck-blogroll2-1796077467685.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-01T18:17:06.565599+00:00"
+  "updated_at": "2026-12-01T18:32:37.772275+00:00"
 }
