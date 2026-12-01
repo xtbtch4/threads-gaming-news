@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "2d8fd2859a8c46225f331647",
-      "title": "Pokémon Go Wild Area Gigantamax Machamp Power Up! research tasks",
-      "url": "https://eurogamer.net/pokemon-go-wild-area-gigantamax-machamp-power-up-research-tasks",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-06T05:47:00+00:00",
-      "score": 6,
-      "event_key": "pokemon go wild area gigantamax machamp power up research",
-      "title_ru": "В Pokémon Go запустили временное исследование с Gigantamax Machamp",
-      "threads_teaser_ru": "В Pokémon Go стартовало исследование «Go Wild Area Gigantamax Machamp Power Up!», позволяющее бесплатно получить Gigantamax Machamp. Игрокам нужно успеть выполнить задания до 15 ноября, причем для получения покемона достаточно закрыть лишь одну задачу.",
-      "telegram_message_id": "2326",
-      "telegram_url": "https://t.me/gamepulse_newss/2326",
-      "telegram_published_at": "2026-11-07T05:03:16.213037+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/Pokemon-Go-Free-Gigantamax-Machamp-Header.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-07T05:03:17.545765+00:00"
-    },
-    {
       "fingerprint": "ca4a570ab3ab20ae52f4a3c4",
       "title": "Get a 1,000W Peak 48V Electric Bike With 28mph Top Speed and 80-Mile Range Under $250 for Black Friday",
       "url": "https://ign.com/articles/urlife-e20-1000w-48v-adult-electric-bike-deal-november-2026",
@@ -20510,7 +20493,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/professor-layton-and-the-princess-kaguya-of-tsukiyomi.jpg?w=1600&h=900&fit=crop",
       "threads_published_at": "2026-12-01T13:16:53.118369+00:00"
+    },
+    {
+      "fingerprint": "95befa75f0627fb671c6b89b",
+      "title": "Less Than 24 Hours After Rockstar Patched Out GTA 6's First-Person Glitch, Players Have Discovered a New One",
+      "url": "https://ign.com/articles/gta-6-new-first-person-glitch-post-patch",
+      "source": "IGN",
+      "published_at_source": "2026-12-01T12:22:02+00:00",
+      "score": 11,
+      "event_key": "GTA 6 new first person glitch discovered after patch",
+      "title_ru": "В GTA 6 обнаружили новый способ включить вид от первого лица после патча",
+      "threads_teaser_ru": "Rockstar оперативно исправила старый баг, позволявший играть в GTA 6 от первого лица, но фанаты тут же нашли новый способ. В сети уже появилась инструкция, как активировать этот режим, пока разработчики снова его не закрыли.",
+      "telegram_message_id": "3530",
+      "telegram_url": "https://t.me/gamepulse_newss/3530",
+      "telegram_published_at": "2026-12-01T13:32:38.155362+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/01/vintage-vice-city-pack-exclusive-looks-05-1796127531523.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-01T13:16:53.118449+00:00"
+  "updated_at": "2026-12-01T13:32:38.155466+00:00"
 }
