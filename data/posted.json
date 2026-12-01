@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "09092f7c2004e9f15ec9c7c3",
-      "title": "Cyberpunk Trading Card Game Celebrates Official Release - CD PROJEKT RED Press Center",
-      "url": "https://press.cdprojektred.com/en/news/1915/cyberpunk-trading-card-game-celebrates-official-release",
-      "source": "CD Projekt RED",
-      "published_at_source": "2026-11-06T00:00:00+00:00",
-      "score": 9,
-      "event_key": "Cyberpunk TCG official international release",
-      "title_ru": "Состоялся международный релиз Cyberpunk TCG",
-      "threads_teaser_ru": "Карточная игра Cyberpunk TCG официально вышла в международный релиз. После рекордной кампании на Kickstarter, собравшей 28 миллионов долларов, игра стала доступна в магазинах. Помимо продаж, разработчики из WeirdCo анонсировали еженедельные ивенты и турниры.",
-      "telegram_message_id": "2310",
-      "telegram_url": "https://t.me/gamepulse_newss/2310",
-      "telegram_published_at": "2026-11-06T23:47:31.451491+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://cdn-s-press.cdprojektred.com/og-image/og_image.jpg",
-      "threads_published_at": "2026-11-06T23:47:32.938181+00:00"
-    },
-    {
       "fingerprint": "0982870d4923152340d3bb42",
       "title": "EA HQ Graced With 'Save Mass Effect' Truck as N7 Day Looms",
       "url": "https://ign.com/articles/ea-hq-graced-with-save-mass-effect-truck-as-n7-day-looms",
@@ -20508,7 +20491,23 @@
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/battlestar-galactica-dee.jpg?w=1600&h=900&fit=crop",
       "video_url": "https://video.polygonimages.com/2026/11/battlestar-galactica-snapyt-app-1796068912.mp4",
       "threads_published_at": "2026-12-01T06:46:47.885601+00:00"
+    },
+    {
+      "fingerprint": "004e6a351a7f479052135885",
+      "title": "Pokémon Go Officially Returns 4 Pokémon Missing Since 2019",
+      "url": "https://polygon.com/pokemon-go-armored-mewtwo-clone-special-raid-day-december-2026",
+      "source": "Polygon",
+      "published_at_source": "2026-11-30T23:27:02+00:00",
+      "score": 5,
+      "event_key": "Armored Mewtwo and Clone Pokémon return to Pokémon Go",
+      "title_ru": "Возвращение Armored Mewtwo и Clone Pokémon в Pokémon Go",
+      "threads_teaser_ru": "В Pokémon Go впервые с 2019 года возвращаются Armored Mewtwo и редкие Clone Pokémon. Специальный рейдовый день пройдет 19 декабря 2026 года.",
+      "telegram_message_id": "3514",
+      "telegram_url": "https://t.me/gamepulse_newss/3514",
+      "telegram_published_at": "2026-12-01T07:02:32.541058+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/13050321/pikachu_review_lead.jpg?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-12-01T06:46:47.885703+00:00"
+  "updated_at": "2026-12-01T07:02:32.541127+00:00"
 }
