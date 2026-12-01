@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "d3227d5937e585db5f522848",
-      "title": "Cat-Astrophy: How a Build Can Change Every Expedition",
-      "url": "https://news.xbox.com/en-us/2026/11/06/cat-astrophy",
-      "source": "Xbox Wire",
-      "published_at_source": "2026-11-06T18:30:00+00:00",
-      "score": 12,
-      "event_key": "Cat-Astrophy module system and progression mechanics explanation",
-      "title_ru": "Авторы Cat-Astrophy рассказали о системе модулей и гибкости билдов",
-      "threads_teaser_ru": "В Cat-Astrophy нет «правильных» билдов. Авторы объяснили, как система модулей и выбор маршрутов делают каждое прохождение уникальным, позволяя игрокам экспериментировать с атаками, защитой и мобильностью прямо в процессе экспедиции.",
-      "telegram_message_id": "2294",
-      "telegram_url": "https://t.me/gamepulse_newss/2294",
-      "telegram_published_at": "2026-11-06T18:46:53.410680+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/11/Key-art-e1f647a79d9eaeeb0c7e.jpg",
-      "threads_published_at": "2026-11-06T18:46:55.061094+00:00"
-    },
-    {
       "fingerprint": "56b2e4cd0e63c1e346a89da1",
       "title": "Mass Effect Is Getting A New Art Collection At A Difficult Time For Its Fans",
       "url": "https://gamespot.com/articles/mass-effect-is-getting-a-new-art-collection-at-a-difficult-time-for-its-fans",
@@ -20508,7 +20491,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/11/30/holly-longdale-1796080721813.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-01T01:02:31.485516+00:00"
+    },
+    {
+      "fingerprint": "6f102d7d0361197eb3930a3a",
+      "title": "Rockstar Games Confirms GTA 6 Was Designed With Future Updates in Mind",
+      "url": "https://ign.com/articles/rockstar-games-confirms-gta-6-was-designed-with-future-updates-in-mind",
+      "source": "IGN",
+      "published_at_source": "2026-12-01T00:37:15+00:00",
+      "score": 13,
+      "event_key": "rockstar games designed gta 6 map for future updates",
+      "title_ru": "Rockstar Games подтвердила создание карты GTA 6 с учетом будущих обновлений",
+      "threads_teaser_ru": "Представители Rockstar Games рассказали, что карта GTA 6 изначально создавалась с расчетом на долгосрочную перспективу и будущие расширения. В игре предусмотрены специальные зоны для возможных новых сюжетных или игровых элементов.",
+      "telegram_message_id": "3498",
+      "telegram_url": "https://t.me/gamepulse_newss/3498",
+      "telegram_published_at": "2026-12-01T01:17:01.090381+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/01/gta-6-jason-m4-1796084582769.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-01T01:02:31.485627+00:00"
+  "updated_at": "2026-12-01T01:17:01.090468+00:00"
 }
