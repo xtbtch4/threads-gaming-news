@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "03d5686551e6ea2d2d59bedb",
-      "title": "Sony Announces New PS Plus 'Perks' for YouTube and Other Services, but Fans Say They're 'Not Real Perks'",
-      "url": "https://ign.com/articles/sony-announces-new-ps-plus-perks-fans-hate-them",
-      "source": "IGN",
-      "published_at_source": "2026-11-06T16:54:30+00:00",
-      "score": 12,
-      "event_key": "sony announces new ps plus perks and fan backlash",
-      "title_ru": "Sony анонсировала новые бонусы для PS Plus, но фанаты разочарованы",
-      "threads_teaser_ru": "Sony представила новые бонусы для подписчиков PS Plus, включая пробный период YouTube Premium и скидки на различные сервисы. Однако фанаты раскритиковали нововведение.",
-      "telegram_message_id": "2290",
-      "telegram_url": "https://t.me/gamepulse_newss/2290",
-      "telegram_published_at": "2026-11-06T17:46:42.204525+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2025/02/26/ps5console-1740609475402.jpeg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-06T17:46:43.539647+00:00"
-    },
-    {
       "fingerprint": "e7d988f665894d8fb82aedf2",
       "title": "Dane Cook and Robert Bowling Announce Vicious Vocab, a Genre-Bending Word Game With a Big Twist",
       "url": "https://ign.com/articles/dane-cook-and-robert-bowling-announce-vicious-vocab-a-genre-bending-word-game-with-a-big-twist",
@@ -20508,7 +20491,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/11/30/gta-6-fan-survey-shows-players-would-give-up-pets-1796074878354.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-11-30T23:47:08.015000+00:00"
+    },
+    {
+      "fingerprint": "ec6949ef5f354800eee426b6",
+      "title": "Hideo Kojima's upcoming horror game OD is so scary, the Metal Gear Solid creator thought about giving players diapers",
+      "url": "https://eurogamer.net/hideo-kojima-od-scary-thought-about-diapers",
+      "source": "Eurogamer",
+      "published_at_source": "2026-11-30T22:07:50+00:00",
+      "score": 11,
+      "event_key": "hideo_kojima_od_horror_game_diapers_discussion",
+      "title_ru": "Хидео Кодзима думал добавить подгузники к коллекционному изданию OD",
+      "threads_teaser_ru": "Хидео Кодзима пошутил, что подумывал положить подгузники в специальное издание своего хоррора OD из-за его пугающей атмосферы. Однако автор также пообещал специальную систему для тех, кто боится подобных игр.",
+      "telegram_message_id": "3494",
+      "telegram_url": "https://t.me/gamepulse_newss/3494",
+      "telegram_published_at": "2026-12-01T00:02:37.557558+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/An-image-from-Hideo-Kojima's-upcoming-game-OD-showing-a-female-with-her-mouth-open-in-a-scream-as-two-large-hand-looking-shapes-clasp-her-face.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-11-30T23:47:08.015097+00:00"
+  "updated_at": "2026-12-01T00:02:37.557645+00:00"
 }
