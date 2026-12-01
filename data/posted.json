@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "912396a6e93a72262dd97fe4",
-      "title": "Every GTA Game, Ranked by Metacritic Score",
-      "url": "https://polygon.com/gta-games-ranked-metacritic-scores",
-      "source": "Polygon",
-      "published_at_source": "2026-11-07T00:30:17+00:00",
-      "score": 12,
-      "event_key": "Polygon ranks Grand Theft Auto games by Metacritic score",
-      "title_ru": "Polygon составил рейтинг игр серии Grand Theft Auto по оценкам Metacritic",
-      "threads_teaser_ru": "Издание Polygon оценило наследие серии Grand Theft Auto перед релизом GTA 6. В материале представлен рейтинг 10 лучших игр франшизы согласно Metacritic, а также разобраны причины критических успехов и неудач отдельных частей, от классики до спин-оффов.",
-      "telegram_message_id": "2313",
-      "telegram_url": "https://t.me/gamepulse_newss/2313",
-      "telegram_published_at": "2026-11-07T00:33:10.184816+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/grand-theft-auto-5-gta-key-art.jpg?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-07T00:33:11.580664+00:00"
-    },
-    {
       "fingerprint": "e88d9e4c321acd907b09246b",
       "title": "Canadian Politician Petitions Government to Help BioWare Buy Its Way From Under EA",
       "url": "https://ign.com/articles/canadian-politician-petitions-government-to-help-bioware-buy-its-way-from-under-ea",
@@ -20508,7 +20491,24 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/01/trinity-thumb-1796086325032.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-01T09:02:32.788363+00:00"
+    },
+    {
+      "fingerprint": "9c61877a1f46f18dbddc15ad",
+      "title": "61 Years Later, the Best ‘A Charlie Brown Christmas’ Quote Isn’t Spoken By Charlie Brown",
+      "url": "https://polygon.com/the-best-quote-from-a-charlie-brown-christmas",
+      "source": "Polygon",
+      "published_at_source": "2026-12-01T09:00:17+00:00",
+      "score": 5,
+      "event_key": "analyzing best quote in A Charlie Brown Christmas",
+      "title_ru": "Лучшая цитата в спецвыпуске A Charlie Brown Christmas",
+      "threads_teaser_ru": "В спецвыпуске A Charlie Brown Christmas 1965 года есть множество культовых моментов, но лучшая цитата принадлежит не главному герою, а его другу Линусу. Разбираемся, какая именно фраза меняет настроение всей истории.",
+      "telegram_message_id": "3517",
+      "telegram_url": "https://t.me/gamepulse_newss/3517",
+      "telegram_published_at": "2026-12-01T09:17:00.819429+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/23123862/charlie_brown_christmas_dance.jpg?w=1600&h=900&fit=crop",
+      "video_url": "https://video.polygonimages.com/trailers/movies/1030.mp4"
     }
   ],
-  "updated_at": "2026-12-01T09:02:32.788449+00:00"
+  "updated_at": "2026-12-01T09:17:00.819555+00:00"
 }
