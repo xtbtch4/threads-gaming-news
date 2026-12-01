@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "a19aee2713d0d8e28c22a7fc",
-      "title": "Nier Automata’s File Size Now Reflects How Good It Is",
-      "url": "https://gamespot.com/articles/nier-automatas-file-size-now-reflects-how-good-it-is",
-      "source": "GameSpot",
-      "published_at_source": "2026-11-06T06:42:00+00:00",
-      "score": 6,
-      "event_key": "Square Enix Nier Automata PC file size error",
-      "title_ru": "Размер файла Nier: Automata на PC был ошибочно изменен",
-      "threads_teaser_ru": "Пользователи PC столкнулись с ошибкой в файлах Nier: Automata от Square Enix. Разработчики непреднамеренно усложнили установку игры, которую многие называют одной из лучших в истории. Что именно произошло с дистрибутивом — в нашем материале.",
-      "telegram_message_id": "2331",
-      "telegram_url": "https://t.me/gamepulse_newss/2331",
-      "telegram_published_at": "2026-11-07T06:46:53.652673+00:00",
-      "threads_id": "disabled",
-      "image_url": "",
-      "threads_published_at": "2026-11-07T06:46:54.883136+00:00"
-    },
-    {
       "fingerprint": "f76a1c6bc15dad67e288fda1",
       "title": "Black Desert Online",
       "url": "https://store.steampowered.com/news",
@@ -20510,7 +20493,24 @@
       "threads_id": "disabled",
       "image_url": "https://blog.playstation.com/tachyon/2048/12/ab08d92d25b4fce20aaa5767d8137101576a1f92.jpg",
       "threads_published_at": "2026-12-01T15:46:43.996587+00:00"
+    },
+    {
+      "fingerprint": "453db520fc36524c75dd262f",
+      "title": "Clayface Digital, Blu-ray and 4K Release Dates Announced",
+      "url": "https://ign.com/articles/clayface-4k-steelbook-where-to-buy",
+      "source": "IGN",
+      "published_at_source": "2026-12-01T15:00:56+00:00",
+      "score": 15,
+      "event_key": "clayface-digital-and-physical-release-dates-announced",
+      "title_ru": "Объявлены даты цифрового и физического релизов Clayface",
+      "threads_teaser_ru": "Warner Bros. Home Entertainment объявила даты релиза фильма Clayface от DC Studios. Цифровой выход состоится 8 декабря 2026 года, а на 4K UHD, Blu-ray и DVD фильм появится 12 января 2027 года.",
+      "telegram_message_id": "3535",
+      "telegram_url": "https://t.me/gamepulse_newss/3535",
+      "telegram_published_at": "2026-12-01T16:04:10.660932+00:00",
+      "threads_id": "disabled",
+      "image_url": "https://assets-prd.ignimgs.com/2026/10/23/clayface-4k-steelbook-preorder-1792764286951.jpg?width=1280&format=jpg&auto=webp&quality=80",
+      "threads_published_at": "2026-12-01T16:04:55.847933+00:00"
     }
   ],
-  "updated_at": "2026-12-01T15:46:43.996669+00:00"
+  "updated_at": "2026-12-01T16:04:55.848022+00:00"
 }
