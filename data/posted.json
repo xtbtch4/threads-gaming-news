@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "7a2ba0daa23a41241a4c296c",
-      "title": "CoD: Warzone’s New Intro Mode Lets Players Buy A Nuke, Which Isn’t Very Beginner-Friendly",
-      "url": "https://gamespot.com/articles/cod-warzones-new-intro-mode-lets-players-buy-a-nuke-which-isnt-very-beginner-friendly",
-      "source": "GameSpot",
-      "published_at_source": "2026-11-06T20:34:57+00:00",
-      "score": 13,
-      "event_key": "Call of Duty: Warzone Rally Point mode Tactical Nuke controversy",
-      "title_ru": "В режиме обучения Call of Duty: Warzone обнаружили возможность купить ядерную бомбу",
-      "threads_teaser_ru": "В тренировочном режиме Rally Point в Call of Duty: Warzone можно купить ядерную бомбу за миллион долларов. Опытные игроки пользуются этим, чтобы завершать матчи, предназначенные для новичков.",
-      "telegram_message_id": "2301",
-      "telegram_url": "https://t.me/gamepulse_newss/2301",
-      "telegram_published_at": "2026-11-06T21:17:32.789653+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/11/MW4_WZ_S1_Zodiac_00_BRANDED-b-1.jpg?w=300",
-      "threads_published_at": "2026-11-06T21:17:34.233136+00:00"
-    },
-    {
       "fingerprint": "c64267220e3dfcfc57fc0472",
       "title": "Critical Role Officially Returns to Its Roots for New Campaign with Hololive",
       "url": "https://polygon.com/critical-role-new-campaign-shattered-legends-hololive",
@@ -20509,7 +20492,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/warcraft-talebound.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-01T03:47:12.952387+00:00"
+    },
+    {
+      "fingerprint": "4d8d035362f4d5aa7e1ae255",
+      "title": "James Gunn and Peter Safran's Last Day as the Bosses of DC Studios Is Today, So How Well Did They Do in the Job?",
+      "url": "https://ign.com/articles/james-gunn-and-peter-safrans-last-day-as-the-bosses-of-dc-studios-is-today-so-how-well-did-they-do-in-the-job",
+      "source": "IGN",
+      "published_at_source": "2026-12-01T00:12:45+00:00",
+      "score": 6,
+      "event_key": "James Gunn and Peter Safran leave DC Studios",
+      "title_ru": "James Gunn и Peter Safran покидают пост руководителей DC Studios",
+      "threads_teaser_ru": "Джеймс Ганн и Питер Сафран завершили четырехлетнее руководство DC Studios. На смену им приходит бывший менеджер Marvel Джереми Лэтчем. Подводим итоги эпохи «Gods and Monsters»: что успели выпустить, а какие громкие анонсы так и остались планами.",
+      "telegram_message_id": "3505",
+      "telegram_url": "https://t.me/gamepulse_newss/3505",
+      "telegram_published_at": "2026-12-01T04:47:06.846226+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/11/09/james-gunn-peter-safran-1794244910487.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-01T03:47:12.952480+00:00"
+  "updated_at": "2026-12-01T04:47:06.846320+00:00"
 }
