@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "baa199e0b9451f8b672b8d76",
-      "title": "Looking at Xbox, You Can See Everything",
-      "url": "https://gamespot.com/articles/looking-at-xbox-you-can-see-everything",
-      "source": "GameSpot",
-      "published_at_source": "2026-11-06T19:01:20+00:00",
-      "score": 12,
-      "event_key": "Xbox CEO Asha Sharma comments on hardware supply constraints",
-      "title_ru": "Xbox вновь сообщает о нехватке консолей, несмотря на их наличие в магазинах",
-      "threads_teaser_ru": "Глава Xbox Аша Шарма снова заявляет о дефиците консолей из-за высокого спроса. Но в магазинах по всему миру устройства свободно лежат на полках, а ритейлеры отказываются от закупок. Кажется, компания пытается выдать желаемое за действительное.",
-      "telegram_message_id": "2297",
-      "telegram_url": "https://t.me/gamepulse_newss/2297",
-      "telegram_published_at": "2026-11-06T19:32:56.776665+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/11/850303920_18636613474012497_6099106429882516854_n.jpg?w=300",
-      "threads_published_at": "2026-11-06T19:32:58.364706+00:00"
-    },
-    {
       "fingerprint": "88557068bf4e8575f46cda4b",
       "title": "Bringing Bloodborne back is tricky because \"there's a lot of involved rights associated,\" according to former PlayStation boss",
       "url": "https://eurogamer.net/bloodborne-involved-rights-former-playstation-boss",
@@ -20508,7 +20491,24 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/11/18/gta-6s-ultimate-edition-locks-off-exclusive-mission-and-shop-mk6v-1794994870424.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-01T01:47:10.349030+00:00"
+    },
+    {
+      "fingerprint": "3f3516362c72a23fb60af48f",
+      "title": "5 Xbox Games Launching in December That Deserve a Spot on Your Wishlist",
+      "url": "https://polygon.com/new-xbox-games-december-2026",
+      "source": "Polygon",
+      "published_at_source": "2026-12-01T01:00:17+00:00",
+      "score": 10,
+      "event_key": "five xbox games launching in december 2026",
+      "title_ru": "Пять игр для Xbox, выходящих в декабре 2026 года",
+      "threads_teaser_ru": "Декабрь 2026 года принесет владельцам Xbox подборку из пяти заметных игр, включая платформеры, ролевые проекты, кооперативные симуляторы и музыкальные релизы.",
+      "telegram_message_id": "3501",
+      "telegram_url": "https://t.me/gamepulse_newss/3501",
+      "telegram_published_at": "2026-12-01T02:02:27.046978+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/stage-tour-key-art.jpg?w=1600&h=900&fit=crop",
+      "video_url": "https://video.polygonimages.com/2026/06/guns-of-eschaton-soulslike-fps-western-announcement-trailer-4divinity-1080p-1782840310.mp4"
     }
   ],
-  "updated_at": "2026-12-01T01:47:10.349124+00:00"
+  "updated_at": "2026-12-01T02:02:27.047096+00:00"
 }
