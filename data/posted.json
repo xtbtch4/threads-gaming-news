@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "1047740c35e786a628dccdf5",
-      "title": "Steam Is Having an Early Black Friday Sale on Digital Board Games Right Now",
-      "url": "https://ign.com/articles/steam-digital-tabletop-fest-early-black-friday-deals-2026",
-      "source": "IGN",
-      "published_at_source": "2026-11-06T21:51:30+00:00",
-      "score": 8,
-      "event_key": "Steam Digital Tabletop Fest early Black Friday sale",
-      "title_ru": "В Steam проходит фестиваль цифровых настольных игр с ранними скидками в честь Black Friday",
-      "threads_teaser_ru": "В Steam начался фестиваль Digital Tabletop Fest: распродажа цифровых настолок продлится до 15 ноября. Скидки распространяются на более чем 120 проектов, включая Flamecraft и Dune Imperium. Также доступны превью будущих релизов, таких как Twilight Imperium.",
-      "telegram_message_id": "2312",
-      "telegram_url": "https://t.me/gamepulse_newss/2312",
-      "telegram_published_at": "2026-11-07T00:17:28.572121+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/06/9810fb43130d5e8a59e0151f313880f7eee4bde9-1794001740038.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-07T00:17:29.806045+00:00"
-    },
-    {
       "fingerprint": "912396a6e93a72262dd97fe4",
       "title": "Every GTA Game, Ranked by Metacritic Score",
       "url": "https://polygon.com/gta-games-ranked-metacritic-scores",
@@ -20508,7 +20491,23 @@
       "threads_id": "disabled",
       "image_url": "https://www.gamespot.com/wp-content/uploads/2026/11/fanatical-beast-of-reincarnation-discount.jpg?w=300",
       "threads_published_at": "2026-12-01T07:16:36.442122+00:00"
+    },
+    {
+      "fingerprint": "f46f363e760db08a6cbb4948",
+      "title": "Netflix's Trinity Review",
+      "url": "https://ign.com/articles/trinity-netflix-review",
+      "source": "IGN",
+      "published_at_source": "2026-12-01T08:01:00+00:00",
+      "score": 6,
+      "event_key": "ign-reviews-netflix-trinity-series",
+      "title_ru": "Рецензия на сериал Trinity от Netflix",
+      "threads_teaser_ru": "Новый сериал Trinity от создателя Bodyguard Джеда Меркурио и актера Ричарда Мэддена разочаровывает отсутствием напряжения, предсказуемым сюжетом и блеклой атмосферой несмотря на звездный актерский состав.",
+      "telegram_message_id": "3516",
+      "telegram_url": "https://t.me/gamepulse_newss/3516",
+      "telegram_published_at": "2026-12-01T09:02:31.219869+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/01/trinity-thumb-1796086325032.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-01T07:16:36.442211+00:00"
+  "updated_at": "2026-12-01T09:02:31.219950+00:00"
 }
