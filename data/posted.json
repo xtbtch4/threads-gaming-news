@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "86393fd1b50111fe87101074",
-      "title": "‘I Meant It When I Said What I Said’ — Nicolas Cage is Actually Relieved That Spider-Noir Got Canceled",
-      "url": "https://ign.com/articles/i-meant-it-when-i-said-what-i-said-nicolas-cage-is-actually-relieved-that-spider-noir-got-canceled",
-      "source": "IGN",
-      "published_at_source": "2026-11-06T22:04:23+00:00",
-      "score": 13,
-      "event_key": "nicolas cage relieved spider noir canceled",
-      "title_ru": "Nicolas Cage рад отмене Spider-Noir",
-      "threads_teaser_ru": "Nicolas Cage признался, что рад отмене анимационного сериала Spider-Noir на Prime Video. Актер считает один сезон идеальным и не хочет повторять роль Ben Reilly, а также открыто выступает против использования искусственного интеллекта.",
-      "telegram_message_id": "2307",
-      "telegram_url": "https://t.me/gamepulse_newss/2307",
-      "telegram_published_at": "2026-11-06T23:02:37.691105+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/05/27/spiderthumb-1779910369541.png?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-06T23:02:39.059750+00:00"
-    },
-    {
       "fingerprint": "f1d05fb26cca180e5d1aa233",
       "title": "Avery the Poké Kid's Father Pleads With The Pokémon Company to Make a Trading Card in Honor of His Late Son",
       "url": "https://ign.com/articles/avery-the-pok-kids-father-pleads-with-the-pokmon-company-to-make-a-trading-card-in-honor-of-his-late-son",
@@ -20507,7 +20490,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/01/end-of-oak-street-1796103110662.avif?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-01T06:02:32.222206+00:00"
+    },
+    {
+      "fingerprint": "b5d6d4e9218552cecb09dd98",
+      "title": "This week in PC games: Dawn of War 4, Nightdive's Thief remaster, Rayman Legends Retold and a potentially murderous birthday party",
+      "url": "https://rockpapershotgun.com/this-week-in-pc-games-dawn-of-war-4-nightdives-thief-remaster-rayman-legends-retold-and-a-potentially-murderous-birthday-party",
+      "source": "Rock Paper Shotgun",
+      "published_at_source": "2026-11-30T12:43:00+00:00",
+      "score": 6,
+      "event_key": "pc games weekly roundup december releases and updates",
+      "title_ru": "Игровая неделя на ПК: релизы, обновления и приближение праздников",
+      "threads_teaser_ru": "С началом декабря игровая индустрия готовится к предрождественской гонке релизов. Редакция поделилась планами на неделю, включая материалы по свежим играм и первое крупное обновление для Subnautica 2.",
+      "telegram_message_id": "3511",
+      "telegram_url": "https://t.me/gamepulse_newss/3511",
+      "telegram_published_at": "2026-12-01T06:16:45.419851+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/Dawn-of-War-4-AdMech-cinematic.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-01T06:02:32.222292+00:00"
+  "updated_at": "2026-12-01T06:16:45.419903+00:00"
 }
