@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "ee4acf019d768c45eff42ccb",
-      "title": "Dead by Daylight Jumps to Positive Ratings After Steam Hides 'Off-Topic' Reviews Following BurntPeanut Backlash",
-      "url": "https://ign.com/articles/dead-by-daylight-jumps-to-positive-ratings-after-steam-hides-off-topic-reviews-following-burntpeanut-backlash",
-      "source": "IGN",
-      "published_at_source": "2026-11-06T17:39:42+00:00",
-      "score": 9,
-      "event_key": "dead-by-daylight-steam-reviews-positive-burntpeanut",
-      "title_ru": "Dead by Daylight вернула положительные отзывы в Steam после скрытия волны критики",
-      "threads_teaser_ru": "Рейтинг Dead by Daylight в Steam вернулся к «В основном положительным» отзывам после того, как Valve скрыла волну критики, связанную со скандалом вокруг стримера TheBurntPeanut.",
-      "telegram_message_id": "2305",
-      "telegram_url": "https://t.me/gamepulse_newss/2305",
-      "telegram_published_at": "2026-11-06T22:32:21.471640+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/06/dead-by-daylight-terrifier-1793985074146.png?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-06T22:32:22.784955+00:00"
-    },
-    {
       "fingerprint": "0cd563942fb83011995de0d1",
       "title": "Hozy brings calm, tactile home restoration to PS5 on November 9",
       "url": "https://blog.playstation.com/2026/11/06/hozy-brings-calm-tactile-home-restoration-to-ps5-on-november-9",
@@ -20508,7 +20491,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/arc-raiders-headline.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-01T05:32:27.545439+00:00"
+    },
+    {
+      "fingerprint": "ed8e3f86a23992ca7bcbbf4a",
+      "title": "How to escape the Saw trap Easter egg in GTA 6",
+      "url": "https://polygon.com/gta-6-saw-trap-easter-egg-how-to-escape",
+      "source": "Polygon",
+      "published_at_source": "2026-11-30T22:52:53+00:00",
+      "score": 6,
+      "event_key": "gta 6 saw trap easter egg guide",
+      "title_ru": "Как пройти секрет в стиле Saw в GTA 6",
+      "threads_teaser_ru": "В GTA 6 нашли секрет в стиле фильма Saw, где Джейсон или Люсия вынуждены выживать на острове под прицелом вооруженного охотника. Узнайте, как пройти опасное испытание и получить ценные награды.",
+      "telegram_message_id": "3509",
+      "telegram_url": "https://t.me/gamepulse_newss/3509",
+      "telegram_published_at": "2026-12-01T05:46:37.887054+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/gta-6-saw-trap.jpg?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-12-01T05:32:27.545533+00:00"
+  "updated_at": "2026-12-01T05:46:37.887139+00:00"
 }
