@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "b13934b207574dad1237613c",
-      "title": "Sydney Sweeney's New Netflix Sci-Fi Epic Is Mandatory Viewing For Transformers Fans",
-      "url": "https://polygon.com/sydney-sweeney-gundam-netflix-transformers-sci-fi-epic",
-      "source": "Polygon",
-      "published_at_source": "2026-11-07T11:30:17+00:00",
-      "score": 6,
-      "event_key": "Netflix producing live action Mobile Suit Gundam series",
-      "title_ru": "Netflix снимет экранизацию Mobile Suit Gundam с Sydney Sweeney",
-      "threads_teaser_ru": "Netflix работает над экранизацией Mobile Suit Gundam. Главную роль исполнит Sydney Sweeney, а режиссером и сценаристом назначен Jim Mickle, известный по Sweet Tooth. В касте также заявлены Noah Centineo, Jason Isaacs и Michael Mando.",
-      "telegram_message_id": "2336",
-      "telegram_url": "https://t.me/gamepulse_newss/2336",
-      "telegram_published_at": "2026-11-07T11:32:21.223064+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/04/sydney_sweeney.jpg?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-07T11:32:22.725439+00:00"
-    },
-    {
       "fingerprint": "25d72e6111ead139f4c735d1",
       "title": "Magic: The Gathering Star Trek Perfectly Captures the Sci-Fi Show’s Most Brutal Running Joke",
       "url": "https://polygon.com/star-trek-redshirts-tokens-explainer",
@@ -20509,7 +20492,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/11/30/gta6-steamdeck-blogroll2-1796077467685.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-01T18:32:39.408135+00:00"
+    },
+    {
+      "fingerprint": "25b082936c5e9388abeac765",
+      "title": "Inside The Eternal Castle’s Strange and Surreal Post-AI World",
+      "url": "https://news.xbox.com/en-us/2026/12/01/inside-the-eternal-castles-strange-and-surreal-post-ai-world",
+      "source": "Xbox Wire",
+      "published_at_source": "2026-12-01T22:30:00+00:00",
+      "score": 14,
+      "event_key": "the eternal castle released on xbox",
+      "title_ru": "The Eternal Castle вышла на XBOX",
+      "threads_teaser_ru": "Сюрреалистическое приключение The Eternal Castle сегодня добралось до XBOX. Игра предлагает погрузиться в мрачный мир после катастрофы, исследовать загадочные локации и опробовать локальный кооператив с поддержкой DLC Lost Tales.",
+      "telegram_message_id": "3540",
+      "telegram_url": "https://t.me/gamepulse_newss/3540",
+      "telegram_published_at": "2026-12-01T22:32:05.250516+00:00",
+      "threads_id": null,
+      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Hero-e810484fb6ddc65a8cda.jpg"
     }
   ],
-  "updated_at": "2026-12-01T18:32:39.408227+00:00"
+  "updated_at": "2026-12-01T22:32:05.250602+00:00"
 }
