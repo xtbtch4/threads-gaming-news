@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "4702e0ecb8d74fcf159610a0",
-      "title": "GTA 6 Looks Pretty Realistic, Until It Comes To Gym Etiquette",
-      "url": "https://gamespot.com/articles/gta-6-looks-pretty-realistic-until-it-comes-to-gym-etiquette",
-      "source": "GameSpot",
-      "published_at_source": "2026-11-05T08:47:00+00:00",
-      "score": 8,
-      "event_key": "npc gym behavior noticed in GTA 6 gameplay",
-      "title_ru": "В GTA 6 нашли необычные особенности поведения NPC в спортзале",
-      "threads_teaser_ru": "Геймеры продолжают изучать детали GTA 6 и обратили внимание на поведение NPC в спортзалах. Несмотря на общую реалистичность игры от Rockstar Games, манера использования тренажеров местными персонажами вызвала у пользователей сети вопросы и удивление.",
-      "telegram_message_id": "2329",
-      "telegram_url": "https://t.me/gamepulse_newss/2329",
-      "telegram_published_at": "2026-11-07T06:17:19.846663+00:00",
-      "threads_id": "disabled",
-      "image_url": "",
-      "threads_published_at": "2026-11-07T06:17:21.360740+00:00"
-    },
-    {
       "fingerprint": "38b6fd94e0415996e6b902b0",
       "title": "Nintendo's biggest chip manufacturer officially exits business",
       "url": "https://polygon.com/physical-media-nintendo-chip-manufacturer-exits-business",
@@ -20510,7 +20493,24 @@
       "threads_id": "disabled",
       "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/Kirby-World-Beyond.jpg?w=300",
       "threads_published_at": "2026-12-01T14:17:03.579308+00:00"
+    },
+    {
+      "fingerprint": "04c0215fc53e22f2e6001c0b",
+      "title": "Action RPG Second Stone announced for PS5",
+      "url": "https://blog.playstation.com/2026/12/01/action-rpg-second-stone-announced-for-ps5",
+      "source": "PlayStation Blog",
+      "published_at_source": "2026-12-01T15:15:59+00:00",
+      "score": 16,
+      "event_key": "second_stone_announced_for_ps5",
+      "title_ru": "Анонсирован экшен-RPG Second Stone для PS5",
+      "threads_teaser_ru": "Анонсирован яркий экшен-RPG Second Stone для PS5 от студии Skyward Entertainment. Игра вдохновлена классикой эпохи PS1 и предложит уникальную механикe исследования двух зеркальных миров с головоломками и выживанием.",
+      "telegram_message_id": "3533",
+      "telegram_url": "https://t.me/gamepulse_newss/3533",
+      "telegram_published_at": "2026-12-01T15:16:56.910998+00:00",
+      "threads_id": null,
+      "image_url": "https://blog.playstation.com/tachyon/2048/12/288c731ce3d37cc07691d167aa3ce2cea094ab3e.jpg",
+      "video_url": "https://stream.mux.com/Jb2UvjAHw2uFQ9401gJ5uks13vIg6SCeZ018MKL2uh39o/capped-1080p.mp4?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJzdWIiOiJKYjJVdmpBSHcydUZROTQwMWdKNXVrczEzdklnNlNDZVowMThNS0wydWgzOW8iLCJhdWQiOiJ2IiwiZXhwIjoxNzk2MTgxNDEyLCJraWQiOiI0TDV5T2NqclYxTlVxVnpjVXZKQm4xd1RtNGVUR0c5TWgwMjAxWWs1anU5TkEifQ.eIyfmAM1kOq9MEfczmLJk68JAV0NGt37K-NRWHsFv2Y4Zlzt_ytbRumTJEPZFr9_5D8Liy9fr8NOCBE5m90kXQzKVGutxTFtN706Y8fzWtMID2JvygY19Eh21idR0feHNwkHa017fXI7R1oD5hvrXcx3pkF3nJEQcU-fZdRitkk5LtyTUQR4jcOaJKsC_pJ1CYlOzvf8vboPZVBSsHFYIRrC7wsP9Cjfmuy1b4bPT-jEGhn-rsU-8LrtJqtuKz0W7hoQPr_XaQTCl1ZuW6XtrUaJOpgZMVJ2zV4WFPBFiXvp7GxB8Zx_0QRdsC2_iZZsy5FHVh92iCEUXTThVoY2kQ"
     }
   ],
-  "updated_at": "2026-12-01T14:17:03.579399+00:00"
+  "updated_at": "2026-12-01T15:16:56.911107+00:00"
 }
