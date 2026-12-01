@@ -20506,9 +20506,10 @@
       "telegram_message_id": "3520",
       "telegram_url": "https://t.me/gamepulse_newss/3520",
       "telegram_published_at": "2026-12-01T10:32:37.348606+00:00",
-      "threads_id": null,
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/24016181/Cyberpunk_Edgerunners_Season1_Episode3_00_11_24_03.jpg?w=1600&h=900&fit=crop"
+      "threads_id": "disabled",
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/24016181/Cyberpunk_Edgerunners_Season1_Episode3_00_11_24_03.jpg?w=1600&h=900&fit=crop",
+      "threads_published_at": "2026-12-01T10:32:39.324283+00:00"
     }
   ],
-  "updated_at": "2026-12-01T10:32:37.348701+00:00"
+  "updated_at": "2026-12-01T10:32:39.324393+00:00"
 }
