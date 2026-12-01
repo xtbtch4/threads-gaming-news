@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "2fe0b46d14ee2fc6bbf352ad",
-      "title": "Marvel Rivals: The Story So Far",
-      "url": "https://gamespot.com/videos/marvel-rivals-the-story-so-far",
-      "source": "GameSpot",
-      "published_at_source": "2026-11-06T17:00:00+00:00",
-      "score": 8,
-      "event_key": "Ultron invades Emma Frost Hellfire Gala Marvel Rivals season two",
-      "title_ru": "Сюжет Marvel Rivals: события второго сезона",
-      "threads_teaser_ru": "Второй сезон Marvel Rivals привнес в игру немало драматичных моментов. Рассказываем о ключевом событии сезона, когда Ultron неожиданно вторгся на Hellfire Gala, устроенную Emma Frost, и как это повлияло на дальнейший сюжет.",
-      "telegram_message_id": "2316",
-      "telegram_url": "https://t.me/gamepulse_newss/2316",
-      "telegram_published_at": "2026-11-07T01:17:20.635086+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/11/11_107a8d.jpg?w=300",
-      "threads_published_at": "2026-11-07T01:17:22.307141+00:00"
-    },
-    {
       "fingerprint": "2b23f930327e0db666f9d6f4",
       "title": "Avengers: Doomsday Car Commercial Features New Look at Nightcrawler, Sparks Theories About Unannounced Heroes",
       "url": "https://ign.com/articles/avengers-doomsday-car-commercial-features-new-look-at-nightcrawler-sparks-theories-about-unannounced-heroes",
@@ -20509,7 +20492,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/skyblivion-developer-claims-oblivion-remake-mod-being-rushed-out-of-the-door-01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-01T10:17:16.131987+00:00"
+    },
+    {
+      "fingerprint": "c79780bd431841939a639421",
+      "title": "Netflix Finally Launches Official Anime Hub to Compete With Crunchyroll",
+      "url": "https://polygon.com/netflix-home-of-anime-official-hub",
+      "source": "Polygon",
+      "published_at_source": "2026-12-01T10:26:27+00:00",
+      "score": 10,
+      "event_key": "netflix launches home of anime dedicated hub",
+      "title_ru": "Netflix запустил отдельный раздел «Home of Anime»",
+      "threads_teaser_ru": "Netflix упрощает поиск контента для фанатов японской анимации: на платформе появился отдельный хаб «Home of Anime». В разделе доступны тематические подборки, рекомендации и сезонные новинки. Решение принято на фоне роста популярности жанра на сервисе.",
+      "telegram_message_id": "3520",
+      "telegram_url": "https://t.me/gamepulse_newss/3520",
+      "telegram_published_at": "2026-12-01T10:32:37.348606+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/24016181/Cyberpunk_Edgerunners_Season1_Episode3_00_11_24_03.jpg?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-12-01T10:17:16.132088+00:00"
+  "updated_at": "2026-12-01T10:32:37.348701+00:00"
 }
