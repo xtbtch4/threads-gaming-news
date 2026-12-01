@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "41e3c6993e362697e7ba9869",
-      "title": "Ed Boon Wants to Know What Fans Want the Next Mortal Kombat Game to Be Called",
-      "url": "https://ign.com/articles/ed-boon-wants-to-know-what-fans-want-the-next-mortal-kombat-game-to-be-called",
-      "source": "IGN",
-      "published_at_source": "2026-11-06T21:21:53+00:00",
-      "score": 9,
-      "event_key": "ed-boon-poll-next-mortal-kombat-title",
-      "title_ru": "Ed Boon запустил опрос о названии следующей части Mortal Kombat",
-      "threads_teaser_ru": "Соавтор Mortal Kombat Эд Бун опубликовал опрос о возможном названии для следующей части серии, предложив фанатам выбрать один из вариантов. Разработчик также поинтересовался мнением игроков о файтингах по Marvel.",
-      "telegram_message_id": "2303",
-      "telegram_url": "https://t.me/gamepulse_newss/2303",
-      "telegram_published_at": "2026-11-06T22:02:44.630146+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2023/09/13/mortalkombat1-review-blogroll-1694635604946.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-06T22:02:45.953843+00:00"
-    },
-    {
       "fingerprint": "0e1bbf85fd01b8a619f665f2",
       "title": "The GTPlayer Ace Pro Gaming Chair Has Built-In Speakers for Less Than $130 for Black Friday",
       "url": "https://ign.com/articles/gtplayer-ace-pro-gaming-chair-deal-november-2026",
@@ -20508,7 +20491,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/01/sandiskoptimusgx-1796083552759.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-01T05:02:46.561115+00:00"
+    },
+    {
+      "fingerprint": "f84df0f2ff1d46550e5486e8",
+      "title": "Save $650 on This Powerful iBUYPOWER RTX 5070 Ti Gaming PC for Cyber Monday",
+      "url": "https://ign.com/articles/ibuypower-rtx-5070-ti-gaming-pc-cyber-monday-deal",
+      "source": "IGN",
+      "published_at_source": "2026-11-30T23:45:00+00:00",
+      "score": 6,
+      "event_key": "ibuypower cyber monday discount rtx 5070 ti pc",
+      "title_ru": "Скидка на игровой ПК iBUYPOWER с RTX 5070 Ti в честь Cyber Monday",
+      "threads_teaser_ru": "На Cyber Monday можно сэкономить 650 долларов на покупке мощного игрового ПК iBUYPOWER Y50. Система с RTX 5070 Ti и процессором Ryzen 7 9800X3D сейчас доступна по промокоду, но есть один важный нюанс при получении посылки.",
+      "telegram_message_id": "3507",
+      "telegram_url": "https://t.me/gamepulse_newss/3507",
+      "telegram_published_at": "2026-12-01T05:17:15.767608+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/11/30/ibuypower-rtx-5070-ti-gaming-pc-cyber-monday-deal-1796079716247.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-01T05:02:46.561213+00:00"
+  "updated_at": "2026-12-01T05:17:15.767695+00:00"
 }
