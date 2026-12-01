@@ -20505,9 +20505,10 @@
       "telegram_message_id": "3500",
       "telegram_url": "https://t.me/gamepulse_newss/3500",
       "telegram_published_at": "2026-12-01T01:47:08.557082+00:00",
-      "threads_id": null,
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/18/gta-6s-ultimate-edition-locks-off-exclusive-mission-and-shop-mk6v-1794994870424.jpg?width=1280&format=jpg&auto=webp&quality=80"
+      "threads_id": "disabled",
+      "image_url": "https://assets-prd.ignimgs.com/2026/11/18/gta-6s-ultimate-edition-locks-off-exclusive-mission-and-shop-mk6v-1794994870424.jpg?width=1280&format=jpg&auto=webp&quality=80",
+      "threads_published_at": "2026-12-01T01:47:10.349030+00:00"
     }
   ],
-  "updated_at": "2026-12-01T01:47:08.557191+00:00"
+  "updated_at": "2026-12-01T01:47:10.349124+00:00"
 }
