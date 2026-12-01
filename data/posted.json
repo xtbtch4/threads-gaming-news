@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "e7d988f665894d8fb82aedf2",
-      "title": "Dane Cook and Robert Bowling Announce Vicious Vocab, a Genre-Bending Word Game With a Big Twist",
-      "url": "https://ign.com/articles/dane-cook-and-robert-bowling-announce-vicious-vocab-a-genre-bending-word-game-with-a-big-twist",
-      "source": "IGN",
-      "published_at_source": "2026-11-06T18:00:00+00:00",
-      "score": 15,
-      "event_key": "dane-cook-robert-bowling-announce-vicious-vocab",
-      "title_ru": "Анонсирована Vicious Vocab — необычная игра со словами от комика Дэйна Кука и Роберта Боулинга",
-      "threads_teaser_ru": "Бывший разработчик Call of Duty и известный комик представили Vicious Vocab — неожиданный гибрид игр со словами и экшена, способный кардинально менять жанр прямо во время прохождения.",
-      "telegram_message_id": "2291",
-      "telegram_url": "https://t.me/gamepulse_newss/2291",
-      "telegram_published_at": "2026-11-06T18:02:42.969311+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/06/vicious-vocab-1793984273312.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-06T18:02:44.592170+00:00"
-    },
-    {
       "fingerprint": "d56678a53369295429382d89",
       "title": "ENDIX, the Fully Free, Digital Gaming Expo, Is Now Live With More Than 50 Games, World Premieres, Exclusive Trailers, and More",
       "url": "https://ign.com/articles/endix-the-fully-free-digital-gaming-expo-is-now-live-with-more-than-50-games-world-premieres-exclusive-trailers-and-more",
@@ -20508,7 +20491,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/An-image-from-Hideo-Kojima's-upcoming-game-OD-showing-a-female-with-her-mouth-open-in-a-scream-as-two-large-hand-looking-shapes-clasp-her-face.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-01T00:02:38.880645+00:00"
+    },
+    {
+      "fingerprint": "c694bca76518e8abf899e33a",
+      "title": "Remedy Says A Quantum Break Sequel Is Up To Microsoft, And We Totally Deserve It",
+      "url": "https://gamespot.com/articles/remedy-says-a-quantum-break-sequel-is-up-to-microsoft-and-we-totally-deserve-it",
+      "source": "GameSpot",
+      "published_at_source": "2026-11-30T21:52:07+00:00",
+      "score": 8,
+      "event_key": "Remedy says Quantum Break sequel depends on Microsoft",
+      "title_ru": "Remedy: решение о сиквеле Quantum Break зависит от Microsoft",
+      "threads_teaser_ru": "Фанаты ждут продолжение Quantum Break, но Remedy Entertainment разводит руками. Студия подтвердила: все права на франшизу принадлежат Microsoft, и именно от корпорации зависит, увидим ли мы когда-нибудь вторую часть.",
+      "telegram_message_id": "3495",
+      "telegram_url": "https://t.me/gamepulse_newss/3495",
+      "telegram_published_at": "2026-12-01T00:17:48.138891+00:00",
+      "threads_id": null,
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/11/qb-image.jpg?w=300"
     }
   ],
-  "updated_at": "2026-12-01T00:02:38.880734+00:00"
+  "updated_at": "2026-12-01T00:17:48.138980+00:00"
 }
