@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "8101e05adfe61f0f0abb1a55",
-      "title": "GTA 6 Is Going All Out On Details You Might Never Even Notice",
-      "url": "https://gamespot.com/articles/gta-6-is-going-all-out-on-details-you-might-never-even-notice",
-      "source": "GameSpot",
-      "published_at_source": "2026-11-06T08:25:00+00:00",
-      "score": 13,
-      "event_key": "Rockstar focuses on tiny details in GTA 6",
-      "title_ru": "Rockstar уделяет огромное внимание деталям в GTA 6",
-      "threads_teaser_ru": "Издание GameSpot отметило уровень проработки мельчайших деталей в Grand Theft Auto 6 от Rockstar Games, на которые многие игроки могут даже не обратить внимания.",
-      "telegram_message_id": "2328",
-      "telegram_url": "https://t.me/gamepulse_newss/2328",
-      "telegram_published_at": "2026-11-07T05:32:00.953278+00:00",
-      "threads_id": "disabled",
-      "image_url": "",
-      "threads_published_at": "2026-11-07T05:32:02.264741+00:00"
-    },
-    {
       "fingerprint": "4702e0ecb8d74fcf159610a0",
       "title": "GTA 6 Looks Pretty Realistic, Until It Comes To Gym Etiquette",
       "url": "https://gamespot.com/articles/gta-6-looks-pretty-realistic-until-it-comes-to-gym-etiquette",
@@ -20510,7 +20493,23 @@
       "threads_id": "disabled",
       "image_url": "https://blog.playstation.com/tachyon/2048/12/bd9fb65d5a0cd3e9c5b084908741944a417aee1a.jpg",
       "threads_published_at": "2026-12-01T14:02:58.928625+00:00"
+    },
+    {
+      "fingerprint": "b71ecb85dce474f7bbcf5ea8",
+      "title": "Kirby And The World Beyond Gets March 2027 Release Date",
+      "url": "https://gamespot.com/articles/kirby-and-the-world-beyond-gets-march-2027-release-date",
+      "source": "GameSpot",
+      "published_at_source": "2026-12-01T14:01:07+00:00",
+      "score": 15,
+      "event_key": "Kirby and the World Beyond March 2027 release Switch 2",
+      "title_ru": "Kirby and the World Beyond выйдет в марте 2027 года",
+      "threads_teaser_ru": "Nintendo назвала дату релиза Kirby and the World Beyond для Switch 2. Игра выйдет весной 2027 года, а вместе с ней в продажу поступит тематический набор контроллеров Joy-Con.",
+      "telegram_message_id": "3532",
+      "telegram_url": "https://t.me/gamepulse_newss/3532",
+      "telegram_published_at": "2026-12-01T14:17:02.039660+00:00",
+      "threads_id": null,
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/Kirby-World-Beyond.jpg?w=300"
     }
   ],
-  "updated_at": "2026-12-01T14:02:58.928714+00:00"
+  "updated_at": "2026-12-01T14:17:02.039743+00:00"
 }
