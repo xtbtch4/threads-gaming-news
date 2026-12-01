@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "ea9fbd62ef48dce2c2b5c331",
-      "title": "You Can Finally Drive A Dreamcast, Thanks To Sonic",
-      "url": "https://gamespot.com/articles/you-can-finally-drive-a-dreamcast-thanks-to-sonic",
-      "source": "GameSpot",
-      "published_at_source": "2026-11-06T18:42:41+00:00",
-      "score": 15,
-      "event_key": "sonic racing crossworlds sega consoles pack and duel mode",
-      "title_ru": "В Sonic Racing: CrossWorlds можно будет сесть за руль консолей Sega",
-      "threads_teaser_ru": "Во втором году поддержки Sonic Racing: CrossWorlds игроки смогут прокатиться на машинах, стилизованных под классические консоли Sega Genesis, Sega Saturn и Dreamcast.",
-      "telegram_message_id": "2296",
-      "telegram_url": "https://t.me/gamepulse_newss/2296",
-      "telegram_published_at": "2026-11-06T19:17:05.410592+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/11/CrossWorlds-6.jpg?w=300",
-      "threads_published_at": "2026-11-06T19:17:07.010853+00:00"
-    },
-    {
       "fingerprint": "baa199e0b9451f8b672b8d76",
       "title": "Looking at Xbox, You Can See Everything",
       "url": "https://gamespot.com/articles/looking-at-xbox-you-can-see-everything",
@@ -20508,7 +20491,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/01/the-legend-of-zelda-ocarina-of-time-sheik-1796084002312.png?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-01T01:32:16.481054+00:00"
+    },
+    {
+      "fingerprint": "b0c4c404d502d70433493435",
+      "title": "GTA 6's Fashion Is So Good That Players Made a Dress Up Game Using Lucia's Clothing",
+      "url": "https://ign.com/articles/gta-6s-fashion-is-so-good-that-players-made-a-dress-up-game-using-lucias-clothing",
+      "source": "IGN",
+      "published_at_source": "2026-12-01T00:31:28+00:00",
+      "score": 11,
+      "event_key": "gta-6-fans-create-fashion-websites-and-dress-up-game",
+      "title_ru": "Мода в GTA 6 вдохновила фанатов на создание сайтов с гардеробом и игры-одевалки",
+      "threads_teaser_ru": "Фанаты GTA 6 создали сайт-одевалку с гардеробом Лусии и отдельную платформу для обмена образами персонажей. Мода в игре стала важнейшей частью игрового процесса.",
+      "telegram_message_id": "3500",
+      "telegram_url": "https://t.me/gamepulse_newss/3500",
+      "telegram_published_at": "2026-12-01T01:47:08.557082+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/11/18/gta-6s-ultimate-edition-locks-off-exclusive-mission-and-shop-mk6v-1794994870424.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-01T01:32:16.481139+00:00"
+  "updated_at": "2026-12-01T01:47:08.557191+00:00"
 }
