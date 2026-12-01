@@ -20504,9 +20504,10 @@
       "telegram_message_id": "3511",
       "telegram_url": "https://t.me/gamepulse_newss/3511",
       "telegram_published_at": "2026-12-01T06:16:45.419851+00:00",
-      "threads_id": null,
-      "image_url": "https://assetsio.gnwcdn.com/Dawn-of-War-4-AdMech-cinematic.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+      "threads_id": "disabled",
+      "image_url": "https://assetsio.gnwcdn.com/Dawn-of-War-4-AdMech-cinematic.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "threads_published_at": "2026-12-01T06:16:46.783048+00:00"
     }
   ],
-  "updated_at": "2026-12-01T06:16:45.419903+00:00"
+  "updated_at": "2026-12-01T06:16:46.783139+00:00"
 }
