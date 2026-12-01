@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "56b2e4cd0e63c1e346a89da1",
-      "title": "Mass Effect Is Getting A New Art Collection At A Difficult Time For Its Fans",
-      "url": "https://gamespot.com/articles/mass-effect-is-getting-a-new-art-collection-at-a-difficult-time-for-its-fans",
-      "source": "GameSpot",
-      "published_at_source": "2026-11-06T18:00:00+00:00",
-      "score": 12,
-      "event_key": "Moor-Art announces limited edition Mass Effect art collection",
-      "title_ru": "Анонсирована новая коллекция артов по Mass Effect",
-      "threads_teaser_ru": "В преддверии N7 Day студия Moor-Art выпускает лимитированную коллекцию принтов и футболок по вселенной Mass Effect. Несмотря на закрытие BioWare, новые арты от Мэтта Эссома и Дэна Мамфорда поступят в продажу уже 6 ноября.",
-      "telegram_message_id": "2295",
-      "telegram_url": "https://t.me/gamepulse_newss/2295",
-      "telegram_published_at": "2026-11-06T19:03:07.710883+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/11/Mass-Effect-Art.jpg?w=300",
-      "threads_published_at": "2026-11-06T19:03:09.184033+00:00"
-    },
-    {
       "fingerprint": "ea9fbd62ef48dce2c2b5c331",
       "title": "You Can Finally Drive A Dreamcast, Thanks To Sonic",
       "url": "https://gamespot.com/articles/you-can-finally-drive-a-dreamcast-thanks-to-sonic",
@@ -20508,7 +20491,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/01/gta-6-jason-m4-1796084582769.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-01T01:17:02.524566+00:00"
+    },
+    {
+      "fingerprint": "876ff4dffdd4e8749a587b94",
+      "title": "The Legend of Zelda: Ocarina of Time Remake Players Are Experiencing the Sheik Reveal for the First Time, and Their Reactions Are Priceless",
+      "url": "https://ign.com/articles/the-legend-of-zelda-ocarina-of-time-remake-players-are-experiencing-the-sheik-reveal-for-the-first-time-and-their-reactions-are-priceless",
+      "source": "IGN",
+      "published_at_source": "2026-12-01T00:35:20+00:00",
+      "score": 11,
+      "event_key": "zelda ocarina of time remake sheik reveal reactions",
+      "title_ru": "Игроки впервые узнают тайну Sheik в ремейке The Legend of Zelda: Ocarina of Time",
+      "threads_teaser_ru": "Ремейк The Legend of Zelda: Ocarina of Time на Nintendo Switch 2 подарил новому поколению игроков эмоции от культового сюжетного поворота с участием Sheik, о котором многие не знали почти 30 лет.",
+      "telegram_message_id": "3499",
+      "telegram_url": "https://t.me/gamepulse_newss/3499",
+      "telegram_published_at": "2026-12-01T01:32:15.103533+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/01/the-legend-of-zelda-ocarina-of-time-sheik-1796084002312.png?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-01T01:17:02.524656+00:00"
+  "updated_at": "2026-12-01T01:32:15.103619+00:00"
 }
