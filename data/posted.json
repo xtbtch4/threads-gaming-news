@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "ed148cb6281cf62d8464bd2f",
-      "title": "What we've been playing - \"Sniffing out the warehouses on Prawn Island\"",
-      "url": "https://eurogamer.net/what-weve-been-playing-vice-city-zelda-world-of-warcraft-forever",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-07T08:02:00+00:00",
-      "score": 9,
-      "event_key": "Eurogamer editors discuss current gaming experiences",
-      "title_ru": "Редакция Eurogamer поделилась подборкой игр недели",
-      "threads_teaser_ru": "Редакция Eurogamer рассказала о своих текущих игровых предпочтениях: от перепрохождения Vice City в ожидании Grand Theft Auto 6 до погружения в World of Warcraft: Forever и визуального обновления Tears of the Kingdom для Switch 2.",
-      "telegram_message_id": "2334",
-      "telegram_url": "https://t.me/gamepulse_newss/2334",
-      "telegram_published_at": "2026-11-07T08:47:32.162034+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/gtavc_header.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-07T08:47:33.503805+00:00"
-    },
-    {
       "fingerprint": "f1468e14a0b6b1c9b391bc36",
       "title": "38 Years Later, Calvin and Hobbes' Lost Character Remains Bill Watterson's Biggest Failure",
       "url": "https://polygon.com/uncle-max-calvin-hobbes",
@@ -20510,7 +20493,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/01/skyblivion-2-1796141666714.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-01T17:03:04.750110+00:00"
+    },
+    {
+      "fingerprint": "adb3e61ab09365397f5f9d7b",
+      "title": "Coming to XBOX Game Pass: There Are No Ghosts at the Grand, Schedule I, Doki Doki Literature Club Plus!, and More",
+      "url": "https://news.xbox.com/en-us/2026/12/01/xbox-game-pass-december-2026-wave-1",
+      "source": "Xbox Wire",
+      "published_at_source": "2026-12-01T17:00:00+00:00",
+      "score": 16,
+      "event_key": "xbox-game-pass-december-2026-wave-1-lineup",
+      "title_ru": "Xbox Game Pass в декабре 2026: пополнение библиотеки",
+      "threads_teaser_ru": "Объявлена первая волна игр для Xbox Game Pass на декабрь 2026 года. В каталог войдут The Outer Worlds 2, Hela: of Mice & Magic, Schedule I, Doki Doli Literature Club Plus! и другие проекты.",
+      "telegram_message_id": "3538",
+      "telegram_url": "https://t.me/gamepulse_newss/3538",
+      "telegram_published_at": "2026-12-01T18:17:04.713359+00:00",
+      "threads_id": null,
+      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/XGP_ComingSoon011226_16x9_FBXTH_N_CW90_GBL_MGP_N_N_1_EN-US-441f6a9e568cdcc928ff.jpg"
     }
   ],
-  "updated_at": "2026-12-01T17:03:04.750210+00:00"
+  "updated_at": "2026-12-01T18:17:04.713445+00:00"
 }
