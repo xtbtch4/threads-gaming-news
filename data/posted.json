@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "0e1bbf85fd01b8a619f665f2",
-      "title": "The GTPlayer Ace Pro Gaming Chair Has Built-In Speakers for Less Than $130 for Black Friday",
-      "url": "https://ign.com/articles/gtplayer-ace-pro-gaming-chair-deal-november-2026",
-      "source": "IGN",
-      "published_at_source": "2026-11-06T21:10:00+00:00",
-      "score": 9,
-      "event_key": "gtplayer ace pro gaming chair black friday sale amazon",
-      "title_ru": "Скидка на игровой стул GTPLAYER Ace Pro в преддверии Black Friday",
-      "threads_teaser_ru": "Игровой стул GTPLAYER Ace Pro со встроенными динамиками и беспроводным питанием аудиосистемы можно приобрести на Amazon дешевле 130 долларов в рамках ранних скидок Black Friday.",
-      "telegram_message_id": "2304",
-      "telegram_url": "https://t.me/gamepulse_newss/2304",
-      "telegram_published_at": "2026-11-06T22:17:02.216063+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/06/gtplayeracepro-1793998462912.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-06T22:17:03.425653+00:00"
-    },
-    {
       "fingerprint": "ee4acf019d768c45eff42ccb",
       "title": "Dead by Daylight Jumps to Positive Ratings After Steam Hides 'Off-Topic' Reviews Following BurntPeanut Backlash",
       "url": "https://ign.com/articles/dead-by-daylight-jumps-to-positive-ratings-after-steam-hides-off-topic-reviews-following-burntpeanut-backlash",
@@ -20508,7 +20491,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/11/30/ibuypower-rtx-5070-ti-gaming-pc-cyber-monday-deal-1796079716247.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-01T05:17:17.167808+00:00"
+    },
+    {
+      "fingerprint": "0209080de96e93951470a072",
+      "title": "Arc Raiders PvE returns as a permanent map condition in December, after 86% of surveyed players asked for it to stay",
+      "url": "https://eurogamer.net/arc-raiders-pve-returns-permanent-map",
+      "source": "Eurogamer",
+      "published_at_source": "2026-11-30T17:59:30+00:00",
+      "score": 8,
+      "event_key": "arc raiders permanent pve map condition december",
+      "title_ru": "В Arc Raiders появится постоянный PvE-режим",
+      "threads_teaser_ru": "В игре Arc Raiders появится постоянный PvE-режим под названием Ceasefire. Нововведение запустят уже 8 декабря после того, как 86% игроков поддержали эту идею в опросе.",
+      "telegram_message_id": "3508",
+      "telegram_url": "https://t.me/gamepulse_newss/3508",
+      "telegram_published_at": "2026-12-01T05:32:26.011620+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/arc-raiders-headline.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-01T05:17:17.167892+00:00"
+  "updated_at": "2026-12-01T05:32:26.011718+00:00"
 }
