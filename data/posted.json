@@ -20506,10 +20506,11 @@
       "telegram_message_id": "3525",
       "telegram_url": "https://t.me/gamepulse_newss/3525",
       "telegram_published_at": "2026-12-01T12:02:50.486122+00:00",
-      "threads_id": null,
+      "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/tanuki-pon-s-summer.png?w=1600&h=900&fit=crop",
-      "video_url": "https://video.polygonimages.com/2026/09/milki-delivery-official-announcement-trailer-1788974629.mp4"
+      "video_url": "https://video.polygonimages.com/2026/09/milki-delivery-official-announcement-trailer-1788974629.mp4",
+      "threads_published_at": "2026-12-01T12:02:52.156535+00:00"
     }
   ],
-  "updated_at": "2026-12-01T12:02:50.486229+00:00"
+  "updated_at": "2026-12-01T12:02:52.156647+00:00"
 }
