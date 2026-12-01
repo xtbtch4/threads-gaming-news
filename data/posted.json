@@ -20505,9 +20505,10 @@
       "telegram_message_id": "3494",
       "telegram_url": "https://t.me/gamepulse_newss/3494",
       "telegram_published_at": "2026-12-01T00:02:37.557558+00:00",
-      "threads_id": null,
-      "image_url": "https://assetsio.gnwcdn.com/An-image-from-Hideo-Kojima's-upcoming-game-OD-showing-a-female-with-her-mouth-open-in-a-scream-as-two-large-hand-looking-shapes-clasp-her-face.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+      "threads_id": "disabled",
+      "image_url": "https://assetsio.gnwcdn.com/An-image-from-Hideo-Kojima's-upcoming-game-OD-showing-a-female-with-her-mouth-open-in-a-scream-as-two-large-hand-looking-shapes-clasp-her-face.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "threads_published_at": "2026-12-01T00:02:38.880645+00:00"
     }
   ],
-  "updated_at": "2026-12-01T00:02:37.557645+00:00"
+  "updated_at": "2026-12-01T00:02:38.880734+00:00"
 }
