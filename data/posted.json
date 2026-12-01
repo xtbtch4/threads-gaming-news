@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "591923066c78da2703a413a4",
-      "title": "25 Things You STILL Didn’t Know In Ocarina Of Time Remake",
-      "url": "https://gamespot.com/videos/25-things-you-still-didnt-know-in-ocarina-of-time-remake",
-      "source": "GameSpot",
-      "published_at_source": "2026-11-06T20:45:00+00:00",
-      "score": 6,
-      "event_key": "new secrets and mechanics discovered in Ocarina Of Time Remake",
-      "title_ru": "В Ocarina Of Time Remake нашли новые секреты и механики",
-      "threads_teaser_ru": "Авторы GameSpot раскрыли 25 малоизвестных фактов о Ocarina Of Time Remake. Среди находок — перекочевавшая из старой демо-версии механика прыжка, скрытые диалоги с NPC и неожиданное изменение в характере одного из стражников.",
-      "telegram_message_id": "2324",
-      "telegram_url": "https://t.me/gamepulse_newss/2324",
-      "telegram_published_at": "2026-11-07T04:17:06.971785+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/11/OOTRXThings_ThumbSITE.jpg?w=300",
-      "threads_published_at": "2026-11-07T04:17:08.345684+00:00"
-    },
-    {
       "fingerprint": "e8e839c9aaffd435581f575d",
       "title": "The Best Warzone Perks May Surprise You After The MW4 Overhaul",
       "url": "https://gamespot.com/articles/the-best-warzone-perks-may-surprise-you-after-the-mw4-overhaul",
@@ -20510,7 +20493,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/11/28/lg-c85-oled-tv-black-friday-deal-cover-1-1795877403758.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-01T12:32:33.480669+00:00"
+    },
+    {
+      "fingerprint": "7a48cb0e33fa39f4b29e9c70",
+      "title": "Swery Says He Might Have to Stop Playing GTA 6 Because of NPC Road Rage",
+      "url": "https://ign.com/articles/swery-says-he-might-have-to-stop-playing-gta-6-because-of-npc-road-rage",
+      "source": "IGN",
+      "published_at_source": "2026-12-01T12:46:07+00:00",
+      "score": 11,
+      "event_key": "Swery65 complains about NPC road rage in GTA 6",
+      "title_ru": "Разработчик Deadly Premonition может бросить GTA 6 из-за агрессивных водителей",
+      "threads_teaser_ru": "Хидэтака Суэхиро (автор Deadly Premonition) готов бросить прохождение GTA 6. Причина оказалась весьма специфичной: геймдизайнера морально истощает дорожная агрессия NPC в игре.",
+      "telegram_message_id": "3528",
+      "telegram_url": "https://t.me/gamepulse_newss/3528",
+      "telegram_published_at": "2026-12-01T13:03:06.988732+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/01/gtavi-15-1796129075003.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-01T12:32:33.480766+00:00"
+  "updated_at": "2026-12-01T13:03:06.988824+00:00"
 }
