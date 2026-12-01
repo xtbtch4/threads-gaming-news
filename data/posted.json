@@ -1,24 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "c64267220e3dfcfc57fc0472",
-      "title": "Critical Role Officially Returns to Its Roots for New Campaign with Hololive",
-      "url": "https://polygon.com/critical-role-new-campaign-shattered-legends-hololive",
-      "source": "Polygon",
-      "published_at_source": "2026-11-06T21:07:41+00:00",
-      "score": 12,
-      "event_key": "Critical Role Hololive Shattered Legends campaign announcement",
-      "title_ru": "Critical Role анонсировала новую кампанию Shattered Legends с участием Hololive",
-      "threads_teaser_ru": "Стали известны детали предстоящей кампании Shattered Legends: коллаборация Critical Role и Hololive стартует 13 ноября. В проекте на системе Daggerheart примут участие Мэтт Мерсер и Мариша Рэй вместе с популярными VTuber-ами.",
-      "telegram_message_id": "2302",
-      "telegram_url": "https://t.me/gamepulse_newss/2302",
-      "telegram_published_at": "2026-11-06T21:32:39.881569+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/shattered-legends-critical-role-hololive.png?w=1600&h=900&fit=crop",
-      "video_url": "https://video.polygonimages.com/2026/10/hololive-production-x-critical-role-you-ready-for-some-daggerheart-shatteredlegends-1791881524.mp4",
-      "threads_published_at": "2026-11-06T21:32:41.425091+00:00"
-    },
-    {
       "fingerprint": "41e3c6993e362697e7ba9869",
       "title": "Ed Boon Wants to Know What Fans Want the Next Mortal Kombat Game to Be Called",
       "url": "https://ign.com/articles/ed-boon-wants-to-know-what-fans-want-the-next-mortal-kombat-game-to-be-called",
@@ -20509,7 +20491,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/11/09/james-gunn-peter-safran-1794244910487.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-01T04:47:08.645559+00:00"
+    },
+    {
+      "fingerprint": "b6925419a454efb0803c5b51",
+      "title": "The PS5-Compatible SanDisk Optimus 1TB SSD Drops to $160.50 for Cyber Monday",
+      "url": "https://ign.com/articles/sandisk-optimus-ps5-ssd-deal-cyber-monday-2026",
+      "source": "IGN",
+      "published_at_source": "2026-12-01T00:10:00+00:00",
+      "score": 6,
+      "event_key": "SanDisk Optimus 1TB SSD Cyber Monday PS5 deal",
+      "title_ru": "SSD SanDisk Optimus 1TB для PS5 подешевел в рамках Cyber Monday",
+      "threads_teaser_ru": "На Amazon в рамках Cyber Monday снижена цена на SSD SanDisk Optimus GX 7100 1TB. Устройство полностью соответствует требованиям PlayStation 5, но поставляется без радиатора. Детали характеристик и текущая стоимость — в посте.",
+      "telegram_message_id": "3506",
+      "telegram_url": "https://t.me/gamepulse_newss/3506",
+      "telegram_published_at": "2026-12-01T05:02:45.271936+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/01/sandiskoptimusgx-1796083552759.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-01T04:47:08.645651+00:00"
+  "updated_at": "2026-12-01T05:02:45.272025+00:00"
 }
