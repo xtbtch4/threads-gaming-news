@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "d56678a53369295429382d89",
-      "title": "ENDIX, the Fully Free, Digital Gaming Expo, Is Now Live With More Than 50 Games, World Premieres, Exclusive Trailers, and More",
-      "url": "https://ign.com/articles/endix-the-fully-free-digital-gaming-expo-is-now-live-with-more-than-50-games-world-premieres-exclusive-trailers-and-more",
-      "source": "IGN",
-      "published_at_source": "2026-11-06T18:00:00+00:00",
-      "score": 13,
-      "event_key": "ENDIX fully digital free gaming expo 2026",
-      "title_ru": "Цифровая игровая выставка ENDIX начала свою работу",
-      "threads_teaser_ru": "Началась бесплатная цифровая выставка ENDIX, доступная в Steam и Epic Games Store. С 6 по 8 ноября посетители могут посещать виртуальные стенды, знакомиться с более чем 50 проектами и напрямую общаться с разработчиками через встроенный голосовой чат.",
-      "telegram_message_id": "2292",
-      "telegram_url": "https://t.me/gamepulse_newss/2292",
-      "telegram_published_at": "2026-11-06T18:17:39.152871+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/06/en-1793979330258.png?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-06T18:17:40.638321+00:00"
-    },
-    {
       "fingerprint": "e0ca0c439ce58600179c9469",
       "title": "Marvel Comics Is Relaunching Hulk in 2027, and the First Issue Is Free",
       "url": "https://ign.com/articles/marvel-comics-is-relaunching-hulk-in-2027-and-the-first-issue-is-free",
@@ -20508,7 +20491,23 @@
       "threads_id": "disabled",
       "image_url": "https://www.gamespot.com/wp-content/uploads/2026/11/qb-image.jpg?w=300",
       "threads_published_at": "2026-12-01T00:17:50.051426+00:00"
+    },
+    {
+      "fingerprint": "52c0ec54d5aaaba0de54b84e",
+      "title": "LA Noire 2 Theories Heat Up After Fans Dig Into GTA 6 Credits",
+      "url": "https://ign.com/articles/la-noire-2-theories-heat-up-after-fans-dig-into-gta-6-credits",
+      "source": "IGN",
+      "published_at_source": "2026-11-30T16:14:00+00:00",
+      "score": 10,
+      "event_key": "la-noire-sequel-theories-gta-6-credits",
+      "title_ru": "Теории о сиквеле LA Noire возникли после изучения титров GTA 6",
+      "threads_teaser_ru": "Изучение титров GTA 6 заставило фанатов задуматься о возможном сиквеле LA Noire. Внимание игроков привлекли особенности упоминания студии Video Games Deluxe.",
+      "telegram_message_id": "3496",
+      "telegram_url": "https://t.me/gamepulse_newss/3496",
+      "telegram_published_at": "2026-12-01T00:32:11.104780+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/07/07/la-noire-cover-art-1783462785433.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-01T00:17:50.051519+00:00"
+  "updated_at": "2026-12-01T00:32:11.104869+00:00"
 }
