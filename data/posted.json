@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "f1d05fb26cca180e5d1aa233",
-      "title": "Avery the Poké Kid's Father Pleads With The Pokémon Company to Make a Trading Card in Honor of His Late Son",
-      "url": "https://ign.com/articles/avery-the-pok-kids-father-pleads-with-the-pokmon-company-to-make-a-trading-card-in-honor-of-his-late-son",
-      "source": "IGN",
-      "published_at_source": "2026-11-06T22:58:25+00:00",
-      "score": 9,
-      "event_key": "father asks The Pokémon Company for memorial card for Avery the Poké Kid",
-      "title_ru": "Отец Avery the Poké Kid просит The Pokémon Company выпустить карту в память о сыне",
-      "threads_teaser_ru": "Отец покойного инфлюенсера Avery the Poké Kid обратился к The Pokémon Company с просьбой выпустить памятную карту. Семья надеется, что это поможет увековечить память о мальчике, который был преданным фанатом Pokémon Trading Card Game.",
-      "telegram_message_id": "2308",
-      "telegram_url": "https://t.me/gamepulse_newss/2308",
-      "telegram_published_at": "2026-11-06T23:17:24.151653+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/06/avery-the-poke-kid-father-pleads-card-pokemon-company-1794005824978.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-06T23:17:25.586166+00:00"
-    },
-    {
       "fingerprint": "3e281cee4c7c17f95c5e0948",
       "title": "Terrific fantasy RPG Queen's Domain gets first proper update, adding a new throwing weapon and options to make puzzles \"less frustrating\"",
       "url": "https://rockpapershotgun.com/terrific-fantasy-rpg-queens-blade-gets-first-proper-update-adding-a-new-throwing-weapon-and-options-to-make-puzzles-less-frustrating",
@@ -20507,7 +20490,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/Dawn-of-War-4-AdMech-cinematic.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-01T06:16:46.783048+00:00"
+    },
+    {
+      "fingerprint": "5c5dd014c8d5bdc767e26a73",
+      "title": "Warhammer 40,000: Dawn of War 4's campaign is a search for finesse in a strategy game of enveloping attrition",
+      "url": "https://rockpapershotgun.com/warhammer-40000-dawn-of-war-4s-campaign-is-a-search-for-finesse-in-a-strategy-game-of-enveloping-attrition",
+      "source": "Rock Paper Shotgun",
+      "published_at_source": "2026-11-30T09:30:00+00:00",
+      "score": 6,
+      "event_key": "warhammer_40000_dawn_of_war_4_campaign_overview",
+      "title_ru": "Кампания Warhammer 40,000: Dawn of War 4",
+      "threads_teaser_ru": "Кампания Warhammer 40,000: Dawn of War 4 предлагает 70 миссий за четыре фракции на планете Kronus. У каждой стороны уникальные механики: от зеленокожих орков до древних роботов-некронов.",
+      "telegram_message_id": "3512",
+      "telegram_url": "https://t.me/gamepulse_newss/3512",
+      "telegram_published_at": "2026-12-01T06:32:17.480169+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/20261128224135_1.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-01T06:16:46.783139+00:00"
+  "updated_at": "2026-12-01T06:32:17.480253+00:00"
 }
