@@ -1,24 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "becb1faee0fe10336ab2b75e",
-      "title": "Sydney Sweeney’s Extremely R-Rated 131-Minute Thriller Is Officially Streaming on HBO",
-      "url": "https://polygon.com/sydney-sweeney-erotic-thriller-the-housemaid-hbo-max",
-      "source": "Polygon",
-      "published_at_source": "2026-11-08T09:09:17+00:00",
-      "score": 8,
-      "event_key": "The Housemaid film streaming on HBO Max release",
-      "title_ru": "Эротический триллер The Housemaid с Сидни Суини вышел на HBO Max",
-      "threads_teaser_ru": "Эротический триллер The Housemaid с Сидни Суини и Амандой Сейфрид уже доступен на HBO Max. Фильм от режиссера Пола Фига рассказывает о домработнице, оказавшейся в центре опасных семейных интриг. Делимся подробностями сюжета и тем, чего ждать от экранизации популярного романа.",
-      "telegram_message_id": "2369",
-      "telegram_url": "https://t.me/gamepulse_newss/2369",
-      "telegram_published_at": "2026-11-08T09:16:54.884057+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/opera-snapshot_2026-10-08_005752_www-imdb-com.png?w=1200&h=675&fit=crop",
-      "video_url": "https://video.polygonimages.com/2025/09/sr_the-housemaid_official-trailer-2-1759174898.mp4",
-      "threads_published_at": "2026-11-08T09:16:56.127727+00:00"
-    },
-    {
       "fingerprint": "6d70339b07a3a198aea12c0b",
       "title": "Bethesda's Most Reviled Game Becomes a 10/10 If You Ignore the Story",
       "url": "https://polygon.com/starfield-retrospective-bethesda-story",
@@ -20505,7 +20487,23 @@
       "threads_id": "disabled",
       "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Hero-1920×1080@2x-10c793c829b6468836a8-scaled.png",
       "threads_published_at": "2026-12-02T19:10:59.698952+00:00"
+    },
+    {
+      "fingerprint": "d0c2d6789e69c5e2db65fae6",
+      "title": "You Can Pet The New Dog In Modern Warfare 4’s DMZ But There’s A Catch",
+      "url": "https://gamespot.com/articles/you-can-pet-the-new-dog-in-modern-warfare-4s-dmz-but-theres-a-catch",
+      "source": "GameSpot",
+      "published_at_source": "2026-12-02T18:53:17+00:00",
+      "score": 15,
+      "event_key": "modern-warfare-4-dmz-pet-dog-blackcell",
+      "title_ru": "В DMZ в Modern Warfare 4 появилась возможность погладить собаку, но есть нюанс",
+      "threads_teaser_ru": "В DMZ в Modern Warfare 4 добавили собаку, которую можно погладить, но функция потребовала покупки набора BlackCell за 30 долларов. Игроки надеются на возвращение пса Rex в будущих сезонах.",
+      "telegram_message_id": "3573",
+      "telegram_url": "https://t.me/gamepulse_newss/3573",
+      "telegram_published_at": "2026-12-02T19:18:30.328005+00:00",
+      "threads_id": null,
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/DMZ-JIN.jpg?w=300"
     }
   ],
-  "updated_at": "2026-12-02T19:10:59.699060+00:00"
+  "updated_at": "2026-12-02T19:18:30.328301+00:00"
 }
