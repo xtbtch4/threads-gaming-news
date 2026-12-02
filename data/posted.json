@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "1b7a0eaac5c265f10c786f7d",
-      "title": "Godzilla Minus Zero: Where Is the Rest of Godzilla’s Rogues' Gallery?",
-      "url": "https://ign.com/articles/godzilla-minus-zero-where-is-the-rest-of-godzillas-rogues-gallery",
-      "source": "IGN",
-      "published_at_source": "2026-11-07T13:00:00+00:00",
-      "score": 7,
-      "event_key": "criticism of recurring monster roster in Godzilla movies",
-      "title_ru": "Анализ списка противников Godzilla: почему франшиза ограничивается одними и теми же монстрами?",
-      "threads_teaser_ru": "В современных фильмах франшизы Godzilla почти не появляются классические kaiju — их место стабильно занимают лишь несколько популярных монстров. Разбираемся, почему забытые герои вроде Gigan и Biollante остаются за бортом, несмотря на запросы фанатов.",
-      "telegram_message_id": "2341",
-      "telegram_url": "https://t.me/gamepulse_newss/2341",
-      "telegram_published_at": "2026-11-07T13:16:55.469871+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/06/godzillaminuszero-rogues-1794006924348.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-07T13:16:56.796504+00:00"
-    },
-    {
       "fingerprint": "15c8f1178fcd47f97438f91f",
       "title": "BioWare Lives On: Here Are All The Post-BioWare Projects Currently In Production",
       "url": "https://gamespot.com/articles/bioware-lives-on-here-are-all-the-post-bioware-projects-currently-in-production",
@@ -20507,7 +20490,23 @@
       "threads_id": "disabled",
       "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/Port_Gellhorn_03.00c2b0eh7smq.jpg?w=300",
       "threads_published_at": "2026-12-02T09:32:25.819557+00:00"
+    },
+    {
+      "fingerprint": "24cb644d8536ccb52698cb30",
+      "title": "Kirby™ and the World Beyond – Latest trailer – Nintendo Official Site",
+      "url": "https://nintendo.com/us/whatsnew/see-a-boulder-side-of-kirby-in-the-latest-trailer-for-kirby-and-the-world-beyond",
+      "source": "Nintendo",
+      "published_at_source": "2026-12-01T17:00:00+00:00",
+      "score": 11,
+      "event_key": "Nintendo reveals new Kirby and the World Beyond trailer",
+      "title_ru": "Nintendo представила новый трейлер Kirby and the World Beyond",
+      "threads_teaser_ru": "Nintendo выпустила новый трейлер Kirby and the World Beyond. В ролике показаны игровые локации и способности персонажа, а также представлена Thelecia — новая спутница главного героя. Релиз игры состоится 4 марта для Nintendo Switch 2.",
+      "telegram_message_id": "3545",
+      "telegram_url": "https://t.me/gamepulse_newss/3545",
+      "telegram_published_at": "2026-12-02T09:47:31.151928+00:00",
+      "threads_id": null,
+      "image_url": "https://assets.nintendo.com/image/upload/v1643742733/ncom/global/social-share.jpg"
     }
   ],
-  "updated_at": "2026-12-02T09:32:25.819634+00:00"
+  "updated_at": "2026-12-02T09:47:31.152032+00:00"
 }
