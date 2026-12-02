@@ -20503,9 +20503,10 @@
       "telegram_message_id": "3563",
       "telegram_url": "https://t.me/gamepulse_newss/3563",
       "telegram_published_at": "2026-12-02T15:16:59.346247+00:00",
-      "threads_id": null,
-      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/Food-Devils.jpg?w=300"
+      "threads_id": "disabled",
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/Food-Devils.jpg?w=300",
+      "threads_published_at": "2026-12-02T15:17:01.947360+00:00"
     }
   ],
-  "updated_at": "2026-12-02T15:16:59.346348+00:00"
+  "updated_at": "2026-12-02T15:17:01.947446+00:00"
 }
