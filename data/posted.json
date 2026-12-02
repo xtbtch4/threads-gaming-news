@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "8ac9557e5e4de76117187a67",
-      "title": "Sony Announces Indefinite Delay for PlayStation's Pulse Elevate Wireless Speakers Days Before Launch",
-      "url": "https://ign.com/articles/sony-announces-indefinite-delay-for-playstations-pulse-elevate-wireless-speakers-days-before-launch",
-      "source": "IGN",
-      "published_at_source": "2026-11-07T18:26:15+00:00",
-      "score": 15,
-      "event_key": "sony indefinite delay pulse elevate wireless speakers",
-      "title_ru": "Sony бессрочно отложила релиз беспроводных колонок Pulse Elevate",
-      "threads_teaser_ru": "Sony объявила о бессрочной задержке релиза беспроводных колонок Pulse Elevate всего за несколько дней до запланированного выхода. Причиной стала выявленная проблема на производстве.",
-      "telegram_message_id": "2351",
-      "telegram_url": "https://t.me/gamepulse_newss/2351",
-      "telegram_published_at": "2026-11-07T19:02:04.720041+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/07/sony-playstation-pulse-elevate-wireless-speakers-1794075420373.png?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-07T19:02:05.983205+00:00"
-    },
-    {
       "fingerprint": "8c807376710cc1ff54a77034",
       "title": "Assassin's Creed is reportedly going to ancient Rome, while a mobile spin-off heads to Jerusalem",
       "url": "https://eurogamer.net/assassins-creed-mars-ancient-rome-pocket-mobile-jerusalem-rumour",
@@ -20506,7 +20489,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/itchio-logo.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-02T12:32:31.704863+00:00"
+    },
+    {
+      "fingerprint": "b67b39a282b9055ad0afc33f",
+      "title": "Call of Duty: Modern Warfare 4 and Call of Duty: Warzone Season 1 Reloaded",
+      "url": "https://news.xbox.com/en-us/2026/12/01/call-of-duty-modern-warfare-4-and-call-of-duty-warzone-season-1-reloaded",
+      "source": "Xbox Wire",
+      "published_at_source": "2026-12-01T18:30:00+00:00",
+      "score": 10,
+      "event_key": "Call of Duty Modern Warfare 4 Warzone Season 1 Reloaded announced",
+      "title_ru": "Анонсирован сезон 1 Reloaded для Call of Duty: Modern Warfare 4 и Call of Duty: Warzone",
+      "threads_teaser_ru": "Для Call of Duty: Modern Warfare 4 и Call of Duty: Warzone анонсировали обновление «Сезон 1 Reloaded». Информация об этом появилась на Xbox Wire, однако деталей о самом контенте обновления пока не раскрыто.",
+      "telegram_message_id": "3555",
+      "telegram_url": "https://t.me/gamepulse_newss/3555",
+      "telegram_published_at": "2026-12-02T12:47:21.754094+00:00",
+      "threads_id": null,
+      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/MW4-S1RELOADED-ANNOUNCEMENT-TOUT-7d61b29de6375574f7b8.jpg"
     }
   ],
-  "updated_at": "2026-12-02T12:32:31.704954+00:00"
+  "updated_at": "2026-12-02T12:47:21.754184+00:00"
 }
