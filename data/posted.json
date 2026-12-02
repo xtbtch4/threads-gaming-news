@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "de987a25377c2f67fc3b9cef",
-      "title": "BioWare May Be Dead, But a Modder Has Rebuilt Mass Effect 3's Multiplayer Into the Legendary Edition",
-      "url": "https://ign.com/articles/bioware-may-be-dead-but-a-modder-has-rebuilt-mass-effect-3s-multiplayer-into-the-legendary-edition",
-      "source": "IGN",
-      "published_at_source": "2026-11-07T17:00:00+00:00",
-      "score": 11,
-      "event_key": "mass_effect_3_multiplayer_modded_into_legendary_edition",
-      "title_ru": "Моддеры перенесли мультиплеер Mass Effect 3 в Mass Effect Legendary Edition",
-      "threads_teaser_ru": "Команда энтузиастов выпустила модификацию, которая переносит мультиплеер Mass Effect 3 в сборник Mass Effect Legendary Edition с улучшенной графикой и освещением.",
-      "telegram_message_id": "2348",
-      "telegram_url": "https://t.me/gamepulse_newss/2348",
-      "telegram_published_at": "2026-11-07T17:46:49.723772+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/06/masseffect-multiplayermod-interview-blogroll-1793999260678.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-07T17:46:50.978171+00:00"
-    },
-    {
       "fingerprint": "71fa693ee15ee4dddcebc923",
       "title": "Grand Theft Auto 6 Physical Copies Are Officially in the Wild",
       "url": "https://polygon.com/gta-6-grand-theft-auto-physical-copies-retail",
@@ -20506,7 +20489,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/rayman-legends-retold-luchador-boss-battle.jpg?w=1600&h=900&fit=crop",
       "threads_published_at": "2026-12-02T11:47:23.029479+00:00"
+    },
+    {
+      "fingerprint": "0e0c49f2d86a1fb3f42a4daf",
+      "title": "Happy Holidays From EA Play!",
+      "url": "https://news.xbox.com/en-us/2026/12/01/ea-play-december",
+      "source": "Xbox Wire",
+      "published_at_source": "2026-12-01T19:00:00+00:00",
+      "score": 10,
+      "event_key": "ea play december holiday rewards and trials",
+      "title_ru": "Праздничные акции и награды в EA Play с 1 по 15 декабря",
+      "threads_teaser_ru": "С 1 по 15 декабря подписчикам EA Play предлагают серию бонусов, пробных версий и внутриигровых наград. Акции затронут линейку спортивных симуляторов от EA Sports, а также проекты вроде It Takes Two, A Way Out и Apex Legends.",
+      "telegram_message_id": "3552",
+      "telegram_url": "https://t.me/gamepulse_newss/3552",
+      "telegram_published_at": "2026-12-02T12:02:37.820142+00:00",
+      "threads_id": null,
+      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/11/EAP_Holiday2026_Group_Xbox_Wire_Taglines_1920x1080-e0dd31a542309f403297.jpg"
     }
   ],
-  "updated_at": "2026-12-02T11:47:23.029563+00:00"
+  "updated_at": "2026-12-02T12:02:37.820266+00:00"
 }
