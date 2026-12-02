@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "acb17822587d3217a025c237",
-      "title": "Star Wars Zero Company studio Bit Reactor lays off staff, a month after bringing furloughed developers back",
-      "url": "https://eurogamer.net/star-wars-zero-company-bit-reactor-layoffs",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-07T20:06:10+00:00",
-      "score": 9,
-      "event_key": "Bit Reactor studio lays off staff after returns from furlough",
-      "title_ru": "Студия Bit Reactor провела сокращения после возвращения сотрудников из отпусков",
-      "threads_teaser_ru": "Студия Bit Reactor снова пошла на сокращения. Всего месяц назад разработчики Star Wars Zero Company начали возвращаться на свои рабочие места после длительных вынужденных отпусков, но теперь команда вновь столкнулась с увольнениями.",
-      "telegram_message_id": "2355",
-      "telegram_url": "https://t.me/gamepulse_newss/2355",
-      "telegram_published_at": "2026-11-07T21:47:07.107143+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/star-wars-zero-company-screen.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-07T21:47:08.413125+00:00"
-    },
-    {
       "fingerprint": "2a636c7f2095d0e9fe54c58b",
       "title": "County of Fortune, now out in early access, is a medieval city builder that asks, why limit yourself to just one city?",
       "url": "https://rockpapershotgun.com/county-of-fortune-now-out-in-early-access-is-a-medieval-city-builder-that-asks-why-limit-yourself-to-just-one-city",
@@ -20507,7 +20490,23 @@
       "threads_id": "disabled",
       "image_url": "",
       "threads_published_at": "2026-12-02T13:32:41.537624+00:00"
+    },
+    {
+      "fingerprint": "a7eb7fe54274ad7db1a8e8fd",
+      "title": "The number of Steam games with gen-AI disclosures is on the rise, and it's making Steam's already challenging discoverability problem worse",
+      "url": "https://eurogamer.net/steam-generative-ai-disclosures-game-releases-increase",
+      "source": "Eurogamer",
+      "published_at_source": "2026-12-02T13:44:00+00:00",
+      "score": 13,
+      "event_key": "steam generative ai disclosures and discoverability issues increase",
+      "title_ru": "Число игр в Steam с использованием генеративного ИИ продолжает расти",
+      "threads_teaser_ru": "Число игр в Steam с отметками об использовании генеративного ИИ продолжает расти, усиливая проблемы с видимостью проектов на платформе и увеличивая нагрузку на модерацию Valve.",
+      "telegram_message_id": "3559",
+      "telegram_url": "https://t.me/gamepulse_newss/3559",
+      "telegram_published_at": "2026-12-02T13:46:59.224358+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/steam-as-a-memorial.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-02T13:32:41.537709+00:00"
+  "updated_at": "2026-12-02T13:46:59.224455+00:00"
 }
