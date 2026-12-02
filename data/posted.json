@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "ebb32b9082ba017b11540736",
-      "title": "Assassin's Creed Hexe Reportedly Delayed As New Assassin's Creed Games Leak",
-      "url": "https://polygon.com/assassins-creed-hexe-delay-leak",
-      "source": "Polygon",
-      "published_at_source": "2026-11-08T15:07:40+00:00",
-      "score": 12,
-      "event_key": "Assassin's Creed Hexe delayed and new titles reported",
-      "title_ru": "Assassin's Creed Hexe могут отложить до 2028 года",
-      "threads_teaser_ru": "СМИ сообщают о переносе Assassin's Creed Hexe на 2028 год и возможной разработке новых проектов серии, включая игру с кодовым названием Mars и мобильную Assassin's Creed Pocket.",
-      "telegram_message_id": "2376",
-      "telegram_url": "https://t.me/gamepulse_newss/2376",
-      "telegram_published_at": "2026-11-08T15:47:14.460117+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/03/assassin-s-creed-codename-hexe-official-announcement-trailer-_-ubisoft-forward-2022-0-18-screenshot.jpg?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-08T15:47:15.848962+00:00"
-    },
-    {
       "fingerprint": "93ab81c6af7a616a52f2b26d",
       "title": "The Legend Of Zelda: Ocarina of Time For Switch 2 Could Bring Back A Classic Mode",
       "url": "https://polygon.com/ocarina-of-time-master-quest-switch-2",
@@ -20504,7 +20487,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/State-of-decay-3-jugg.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-02T23:17:31.477482+00:00"
+    },
+    {
+      "fingerprint": "4b26a4949ef4035a8788f97a",
+      "title": "\"Our studio is now facing more than $80k in debt\": Food Devils devs detail consequences of Steam's approval backlog delaying its launch",
+      "url": "https://rockpapershotgun.com/our-studio-is-now-facing-more-than-80k-in-debt-food-devils-devs-detail-consequences-of-steams-approval-backlog-delaying-its-launch",
+      "source": "Rock Paper Shotgun",
+      "published_at_source": "2026-12-02T17:00:10+00:00",
+      "score": 10,
+      "event_key": "Studio Daimon faces debt after Steam review delays",
+      "title_ru": "Разработчики Food Devils столкнулись с долгом более $80 000 из-за задержек проверки в Steam",
+      "threads_teaser_ru": "Студия Daimon рассказала о критических последствиях задержки релиза Food Devils в Steam. Ошибки в модерации и неверная возрастная маркировка лишили игру видимости, из-за чего разработчики оказались в долгах на $80 000.",
+      "telegram_message_id": "3580",
+      "telegram_url": "https://t.me/gamepulse_newss/3580",
+      "telegram_published_at": "2026-12-02T23:32:52.934496+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/food-devils-open-letter.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-02T23:17:31.477572+00:00"
+  "updated_at": "2026-12-02T23:32:52.934568+00:00"
 }
