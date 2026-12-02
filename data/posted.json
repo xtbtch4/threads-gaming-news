@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "6d70339b07a3a198aea12c0b",
-      "title": "Bethesda's Most Reviled Game Becomes a 10/10 If You Ignore the Story",
-      "url": "https://polygon.com/starfield-retrospective-bethesda-story",
-      "source": "Polygon",
-      "published_at_source": "2026-11-08T10:00:17+00:00",
-      "score": 10,
-      "event_key": "Starfield retrospective and gameplay analysis by Polygon",
-      "title_ru": "Ретроспектива Starfield: почему игру стоит ценить за пределами сюжета",
-      "threads_teaser_ru": "Starfield часто критикуют за слабый сюжет, но если абстрагироваться от него, игра может подарить десятки часов удовольствия. Исследование, строительство баз, сражения на кораблях и фракционные квесты — рассказываем, чем еще привлекательна RPG от Bethesda.",
-      "telegram_message_id": "2370",
-      "telegram_url": "https://t.me/gamepulse_newss/2370",
-      "telegram_published_at": "2026-11-08T10:02:43.139336+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/sam-coe-starfield.jpg?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-08T10:02:44.408375+00:00"
-    },
-    {
       "fingerprint": "9b78f8714eeafc43ddd614c5",
       "title": "68 Years Later, Peanuts’ Most Mysterious Character Is Finally Making Her Official Debut — But There's a Catch",
       "url": "https://polygon.com/charlie-brown-pencil-pal-history-peanuts",
@@ -20504,7 +20487,24 @@
       "threads_id": "disabled",
       "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/DMZ-JIN.jpg?w=300",
       "threads_published_at": "2026-12-02T19:18:31.946734+00:00"
+    },
+    {
+      "fingerprint": "bea4f445c4279ab9d5f19dad",
+      "title": "Marvel’s Iron Man game returns to the spotlight in first official teaser",
+      "url": "https://polygon.com/marvel-iron-man-game-ea-motive-first-teaser",
+      "source": "Polygon",
+      "published_at_source": "2026-12-02T09:01:00+00:00",
+      "score": 13,
+      "event_key": "EA Motive releases first teaser for Marvel's Iron Man game",
+      "title_ru": "EA Motive представила первый тизер Marvel's Iron Man",
+      "threads_teaser_ru": "EA Motive показала первый официальный тизер Marvel's Iron Man. В коротком видео Тони Старк готовится к полету. Трейлер с новыми подробностями выйдет 3 декабря, а сама игра заявлена для PlayStation 5, Windows PC и Xbox Series X.",
+      "telegram_message_id": "3574",
+      "telegram_url": "https://t.me/gamepulse_newss/3574",
+      "telegram_published_at": "2026-12-02T19:20:33.018230+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/mcdirma_ec017.jpg?w=1600&h=900&fit=crop",
+      "video_url": "https://video.polygonimages.com/2026/11/ep14-v2-1795808813.mp4"
     }
   ],
-  "updated_at": "2026-12-02T19:18:31.946825+00:00"
+  "updated_at": "2026-12-02T19:20:33.018361+00:00"
 }
