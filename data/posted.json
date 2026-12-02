@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "2a636c7f2095d0e9fe54c58b",
-      "title": "County of Fortune, now out in early access, is a medieval city builder that asks, why limit yourself to just one city?",
-      "url": "https://rockpapershotgun.com/county-of-fortune-now-out-in-early-access-is-a-medieval-city-builder-that-asks-why-limit-yourself-to-just-one-city",
-      "source": "Rock Paper Shotgun",
-      "published_at_source": "2026-11-07T21:30:50+00:00",
-      "score": 8,
-      "event_key": "County of Fortune early access launch",
-      "title_ru": "В раннем доступе Steam вышел градостроительный симулятор County of Fortune",
-      "threads_teaser_ru": "Вышел градостроительный симулятор County of Fortune: вместо одного города игроки развивают целое графство. Нужно размещать поселения, учитывать ресурсы, налаживать торговые связи и управлять политикой между знатными домами. Проект уже доступен в раннем доступе Steam.",
-      "telegram_message_id": "2356",
-      "telegram_url": "https://t.me/gamepulse_newss/2356",
-      "telegram_published_at": "2026-11-07T22:47:23.145965+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/county-of-fortune.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-07T22:47:24.642927+00:00"
-    },
-    {
       "fingerprint": "f4a965337be5c5bb3d67555c",
       "title": "Echoes of Mirror's Edge, Dishonored and a dream set in Italy I once had can be found in Boars in Rome, an expressive parkour platformer set in dystopian Rome",
       "url": "https://rockpapershotgun.com/echoes-of-mirrors-edge-dishonored-and-a-dream-set-in-italy-i-once-had-can-be-found-in-boars-in-rome-an-expressive-parkour-platformer-set-in-dystopian-rome",
@@ -20507,7 +20490,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/steam-as-a-memorial.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-02T13:47:01.149269+00:00"
+    },
+    {
+      "fingerprint": "6f33c4da3499494539fce2a2",
+      "title": "Rockstar Co-Founder Announces New Satirical Open-World Adventure Game",
+      "url": "https://polygon.com/rockstar-games-dan-houser-new-open-world-game-absurdaverse",
+      "source": "Polygon",
+      "published_at_source": "2026-12-02T14:00:18+00:00",
+      "score": 12,
+      "event_key": "dan houser absurdaverse open world game smilegate",
+      "title_ru": "Соучредитель Rockstar Games анонсировал новую сатирическую игру в открытом мире",
+      "threads_teaser_ru": "Дэн Хаузер и Absurd Ventures вместе со Smilegate создают безымянную AAA-игру в открытом мире по сатирической вселенной Absurdaverse. Проект находится в разработке.",
+      "telegram_message_id": "3560",
+      "telegram_url": "https://t.me/gamepulse_newss/3560",
+      "telegram_published_at": "2026-12-02T14:02:41.517954+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/01/ABSURDAVERSE_Characters.jpg?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-12-02T13:47:01.149349+00:00"
+  "updated_at": "2026-12-02T14:02:41.518040+00:00"
 }
