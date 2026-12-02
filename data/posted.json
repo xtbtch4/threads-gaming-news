@@ -20504,9 +20504,10 @@
       "telegram_message_id": "3557",
       "telegram_url": "https://t.me/gamepulse_newss/3557",
       "telegram_published_at": "2026-12-02T13:17:15.004641+00:00",
-      "threads_id": null,
-      "image_url": "https://assetsio.gnwcdn.com/MH_Wilds_Ascendance.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+      "threads_id": "disabled",
+      "image_url": "https://assetsio.gnwcdn.com/MH_Wilds_Ascendance.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "threads_published_at": "2026-12-02T13:17:17.368286+00:00"
     }
   ],
-  "updated_at": "2026-12-02T13:17:15.004742+00:00"
+  "updated_at": "2026-12-02T13:17:17.368413+00:00"
 }
