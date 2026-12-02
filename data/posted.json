@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "9c889b7c732a7ac62e002c75",
-      "title": "'I Feel Like Modding is Kind Of Dying' – Mass Effect 3 Multiplayer Modder on AI's Impact on the Scene",
-      "url": "https://ign.com/articles/i-feel-like-modding-is-kind-of-dying-mass-effect-3-multiplayer-modder-on-ais-impact-on-the-scene",
-      "source": "IGN",
-      "published_at_source": "2026-11-07T17:00:00+00:00",
-      "score": 6,
-      "event_key": "Mass Effect 3 modder warns about AI impact on modding scene",
-      "title_ru": "Моддер Mass Effect 3 высказался о влиянии ИИ на индустрию модификаций",
-      "threads_teaser_ru": "Моддер Mass Effect 3 Mgamerz считает, что использование ИИ в создании модификаций негативно сказывается на качестве контента. Он предупреждает о проблемах с производительностью и отсутствием поддержки таких работ, что усложняет жизнь всему сообществу.",
-      "telegram_message_id": "2361",
-      "telegram_url": "https://t.me/gamepulse_newss/2361",
-      "telegram_published_at": "2026-11-08T04:02:48.795533+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/10/29/me3-1793234529955.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-08T04:02:50.191786+00:00"
-    },
-    {
       "fingerprint": "5fead62273d823b2b1eeab11",
       "title": "Paramount’s 4-Part Action Fantasy Epic Has One of the Best Seasons in TV History",
       "url": "https://polygon.com/the-legend-of-korra-season-3-best-season",
@@ -20506,7 +20489,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/11/18/gta-6s-ultimate-edition-locks-off-exclusive-mission-and-shop-mk6v-1794994870424.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-02T15:32:21.266198+00:00"
+    },
+    {
+      "fingerprint": "b060028450ea3255028364f9",
+      "title": "UFC 6 Pride FC Expansion gameplay details revealed, out December 11",
+      "url": "https://blog.playstation.com/2026/12/02/ufc-6-pride-fc-expansion-gameplay-details-revealed-out-december-11",
+      "source": "PlayStation Blog",
+      "published_at_source": "2026-12-02T16:00:23+00:00",
+      "score": 16,
+      "event_key": "ea-sports-ufc-6-pride-fc-expansion-december-11",
+      "title_ru": "Анонсировано дополнение Pride FC Expansion для EA Sports UFC 6",
+      "threads_teaser_ru": "Для EA Sports UFC 6 анонсировано первое в истории серии дополнение Pride FC Expansion. Оно добавит ринг с канатами, 20 бойцов, новые правила и режим Grand Prix, где травмы переносятся между боями.",
+      "telegram_message_id": "3565",
+      "telegram_url": "https://t.me/gamepulse_newss/3565",
+      "telegram_published_at": "2026-12-02T16:03:02.147794+00:00",
+      "threads_id": null,
+      "image_url": "https://blog.playstation.com/tachyon/2048/12/d1220f834a0749bf8ac76c4863ea9e93c15eda20.jpg"
     }
   ],
-  "updated_at": "2026-12-02T15:32:21.266281+00:00"
+  "updated_at": "2026-12-02T16:03:02.147889+00:00"
 }
