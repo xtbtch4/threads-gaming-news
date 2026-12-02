@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "14784712a0272bb11f0769e2",
-      "title": "\"This trailer is my way of saying goodbye\": Have a listen to the Mass Effect 5 score that could have been, courtesy of one of the original games' composers",
-      "url": "https://rockpapershotgun.com/this-trailer-is-my-way-of-saying-goodbye-have-a-listen-to-the-mass-effect-5-score-that-could-have-been-courtesy-of-one-of-the-original-games-composers",
-      "source": "Rock Paper Shotgun",
-      "published_at_source": "2026-11-07T19:49:20+00:00",
-      "score": 14,
-      "event_key": "Sam Hulick shares rescore for cancelled Mass Effect 5 trailer",
-      "title_ru": "Композитор оригинальной трилогии Mass Effect представил альтернативный саундтрек к отмененной Mass Effect 5",
-      "threads_teaser_ru": "Сэм Хьюлик опубликовал собственную аранжировку для трейлера отмененной Mass Effect 5. Композитор хотел привнести в проект атмосферу оригинальной трилогии и добавить больше песен с вокалом, но закрытие BioWare поставило точку в этих планах.",
-      "telegram_message_id": "2354",
-      "telegram_url": "https://t.me/gamepulse_newss/2354",
-      "telegram_published_at": "2026-11-07T20:02:54.729188+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/mass-effect-legendary-edition-thane.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-07T20:02:56.163402+00:00"
-    },
-    {
       "fingerprint": "acb17822587d3217a025c237",
       "title": "Star Wars Zero Company studio Bit Reactor lays off staff, a month after bringing furloughed developers back",
       "url": "https://eurogamer.net/star-wars-zero-company-bit-reactor-layoffs",
@@ -20507,7 +20490,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/MH_Wilds_Ascendance.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-02T13:17:17.368286+00:00"
+    },
+    {
+      "fingerprint": "7af5929d96cf26a148cd31ac",
+      "title": "Double Trouble: How Elta: Defy All Gods Brings Companion Action to Metroidvania",
+      "url": "https://news.xbox.com/en-us/2026/12/01/elta-defy-all-gods-brings-companion-action-to-metroidvania",
+      "source": "Xbox Wire",
+      "published_at_source": "2026-12-01T16:00:00+00:00",
+      "score": 10,
+      "event_key": "announcement of action platformer Elta: Defy All Gods",
+      "title_ru": "Анонсирован экшен-платформер Elta: Defy All Gods",
+      "threads_teaser_ru": "Авторы анонсировали экшен-платформер Elta: Defy All Gods, релиз которого намечен на 2 февраля 2027 года. Одной из центральных механик игры станет взаимодействие с драконом-компаньоном, сопровождающим героя в пути.",
+      "telegram_message_id": "3558",
+      "telegram_url": "https://t.me/gamepulse_newss/3558",
+      "telegram_published_at": "2026-12-02T13:32:39.762570+00:00",
+      "threads_id": null,
+      "image_url": ""
     }
   ],
-  "updated_at": "2026-12-02T13:17:17.368413+00:00"
+  "updated_at": "2026-12-02T13:32:39.762663+00:00"
 }
