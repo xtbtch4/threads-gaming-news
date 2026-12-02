@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "5fead62273d823b2b1eeab11",
-      "title": "Paramount’s 4-Part Action Fantasy Epic Has One of the Best Seasons in TV History",
-      "url": "https://polygon.com/the-legend-of-korra-season-3-best-season",
-      "source": "Polygon",
-      "published_at_source": "2026-11-08T04:00:17+00:00",
-      "score": 5,
-      "event_key": "The Legend of Korra season 3 retrospective analysis",
-      "title_ru": "Аналитики высоко оценили третий сезон The Legend of Korra",
-      "threads_teaser_ru": "В свежем разборе третий сезон The Legend of Korra назвали одним из лучших в истории ТВ. Сюжет акцентирует внимание на последствиях решений героини, представлении запоминающихся антагонистов из организации Red Lotus и отказе от любовной линии ради более глубокого развития персонажей.",
-      "telegram_message_id": "2362",
-      "telegram_url": "https://t.me/gamepulse_newss/2362",
-      "telegram_published_at": "2026-11-08T04:17:51.378679+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/legend-of-korra-outlook.jpeg?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-08T04:17:52.923975+00:00"
-    },
-    {
       "fingerprint": "60a4f16f65d869d641bf917d",
       "title": "9 Near-Perfect Dragon Age Replacements For Fans of Fantasy RPGs",
       "url": "https://polygon.com/best-dragon-age-replacements",
@@ -20506,7 +20489,23 @@
       "threads_id": "disabled",
       "image_url": "https://blog.playstation.com/tachyon/2048/12/d1220f834a0749bf8ac76c4863ea9e93c15eda20.jpg",
       "threads_published_at": "2026-12-02T16:03:03.652996+00:00"
+    },
+    {
+      "fingerprint": "2632016647870d27018cfc1f",
+      "title": "Marvel’s Iron Man Is Suiting Up For Its First Trailer This Week",
+      "url": "https://gamespot.com/articles/marvel-iron-man-trailer",
+      "source": "GameSpot",
+      "published_at_source": "2026-12-02T08:10:00+00:00",
+      "score": 14,
+      "event_key": "ea iron man first trailer december 2026",
+      "title_ru": "Первый трейлер Marvel's Iron Man покажут на этой неделе",
+      "threads_teaser_ru": "После нескольких лет разработки EA Motive наконец-то покажет первый трейлер игры Marvel's Iron Man. Долгожданную презентацию проведут уже 3 декабря.",
+      "telegram_message_id": "3566",
+      "telegram_url": "https://t.me/gamepulse_newss/3566",
+      "telegram_published_at": "2026-12-02T16:21:21.151173+00:00",
+      "threads_id": null,
+      "image_url": ""
     }
   ],
-  "updated_at": "2026-12-02T16:03:03.653102+00:00"
+  "updated_at": "2026-12-02T16:21:21.151294+00:00"
 }
