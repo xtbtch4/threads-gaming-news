@@ -1,24 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "c256b645e346bf5c45f63ab0",
-      "title": "Mass Effect’s Cruelest Moral Choice Remains Gaming's Most Haunting Mission 19 Years Later",
-      "url": "https://polygon.com/mass-effect-homecoming-samesh-bhatia-choice",
-      "source": "Polygon",
-      "published_at_source": "2026-11-07T12:00:17+00:00",
-      "score": 8,
-      "event_key": "Mass Effect Homecoming quest moral choice analysis",
-      "title_ru": "Анализ морального выбора в квесте Mass Effect: Homecoming",
-      "threads_teaser_ru": "Почему миссия «Homecoming» в Mass Effect считается одной из самых запоминающихся? История о поиске тела морпеха Nirali Bhatia заставляет игрока выбирать между научной пользой для Альянса и правом вдовца на прощание с женой.",
-      "telegram_message_id": "2338",
-      "telegram_url": "https://t.me/gamepulse_newss/2338",
-      "telegram_published_at": "2026-11-07T12:02:58.386270+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/mass-effect-geth.jpg?w=1600&h=900&fit=crop",
-      "video_url": "https://video.polygonimages.com/2026/11/mass-effect-tm-legendary-edition-official-reveal-trailer-4k-1793915643.mp4",
-      "threads_published_at": "2026-11-07T12:02:59.783467+00:00"
-    },
-    {
       "fingerprint": "950aacd4f329c9fc6092e5bc",
       "title": "10 Funniest 'Far Side' Comics About Cows",
       "url": "https://polygon.com/funniest-far-side-comics-cows",
@@ -20508,7 +20490,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/01/agentspiderthumb-1796144870487.png?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-02T00:46:51.795154+00:00"
+    },
+    {
+      "fingerprint": "ae9c13e6c3bffa61659866a8",
+      "title": "'Slopaganda' Is Oxford's Word of the Year",
+      "url": "https://ign.com/articles/slopaganda-is-oxfords-word-of-the-year",
+      "source": "IGN",
+      "published_at_source": "2026-12-01T22:36:59+00:00",
+      "score": 13,
+      "event_key": "Oxford University selects Slopaganda as Word of the Year 2026",
+      "title_ru": "Oxford выбрал «Slopaganda» словом 2026 года",
+      "threads_teaser_ru": "Оксфордский университет назвал главным словом 2026 года «Slopaganda». Термин обозначает низкокачественную ИИ-пропаганду, заполонившую социальные сети, а популярность этого выражения за год подскочила на 1300%. В финал отбора также попали «doomerism» и «microdrama».",
+      "telegram_message_id": "3542",
+      "telegram_url": "https://t.me/gamepulse_newss/3542",
+      "telegram_published_at": "2026-12-02T01:03:09.301281+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/01/oxford-slopaganda-word-of-the-year-1796164469878.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-02T00:46:51.795247+00:00"
+  "updated_at": "2026-12-02T01:03:09.301381+00:00"
 }
