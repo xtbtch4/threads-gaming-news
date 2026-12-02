@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "9b78f8714eeafc43ddd614c5",
-      "title": "68 Years Later, Peanuts’ Most Mysterious Character Is Finally Making Her Official Debut — But There's a Catch",
-      "url": "https://polygon.com/charlie-brown-pencil-pal-history-peanuts",
-      "source": "Polygon",
-      "published_at_source": "2026-11-08T10:30:17+00:00",
-      "score": 8,
-      "event_key": "new Peanuts animated special Snoopy Unleashed release 2027",
-      "title_ru": "В новом анимационном спецвыпуске Peanuts появится «карандашный друг» Чарли Брауна",
-      "threads_teaser_ru": "В грядущем спецвыпуске Snoopy Unleashed, который выйдет в 2027 году, Чарли Браун наконец-то встретится со своим «карандашным другом» вживую. Новым персонажем станет девочка по имени Миа, чей визит спровоцирует неожиданный побег Снупи в большой город.",
-      "telegram_message_id": "2371",
-      "telegram_url": "https://t.me/gamepulse_newss/2371",
-      "telegram_published_at": "2026-11-08T10:32:13.965432+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/snoopy-unleashed-2027-apple-tv.jpg?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-08T10:32:15.103803+00:00"
-    },
-    {
       "fingerprint": "6c62422eabc2cf3124cb0057",
       "title": "Zelda: Ocarina of Time Beats The Elder Scrolls 5: Skyrim in One Major Way",
       "url": "https://polygon.com/zelda-ocarina-of-time-better-than-elder-scrolls-skyrim",
@@ -20505,7 +20488,23 @@
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/mcdirma_ec017.jpg?w=1600&h=900&fit=crop",
       "video_url": "https://video.polygonimages.com/2026/11/ep14-v2-1795808813.mp4",
       "threads_published_at": "2026-12-02T19:20:35.181206+00:00"
+    },
+    {
+      "fingerprint": "8f30b839d488cfc60aea9d89",
+      "title": "Despite Rockstar's code-in-a-box strategy, GTA 6 is the US' best-selling physical game launch since The Legend of Zelda: Tears of the Kingdom",
+      "url": "https://eurogamer.net/gta-6-best-selling-physical-game-zelda",
+      "source": "Eurogamer",
+      "published_at_source": "2026-12-02T20:26:20+00:00",
+      "score": 12,
+      "event_key": "GTA 6 best selling physical game launch US",
+      "title_ru": "GTA 6 стала самым продаваемым физическим изданием игры в США за полтора года",
+      "threads_teaser_ru": "GTA 6 побила рекорды продаж на физических носителях в США, несмотря на то, что коробки с игрой содержат только код для загрузки. Это лучший старт продаж в рознице с момента выхода The Legend of Zelda: Tears of the Kingdom.",
+      "telegram_message_id": "3575",
+      "telegram_url": "https://t.me/gamepulse_newss/3575",
+      "telegram_published_at": "2026-12-02T20:32:28.313366+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/gta-6-jason_9MumaLo.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-02T19:20:35.181315+00:00"
+  "updated_at": "2026-12-02T20:32:28.313456+00:00"
 }
