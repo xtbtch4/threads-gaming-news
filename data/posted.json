@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "1bb00dd47ab9aa0e5ab09eb2",
-      "title": "Path of Exile 2 Sets The Stage For Massive Update Alongside December Launch",
-      "url": "https://polygon.com/path-of-exile-2-launch-update",
-      "source": "Polygon",
-      "published_at_source": "2026-11-07T16:13:09+00:00",
-      "score": 10,
-      "event_key": "path of exile 2 December launch 1.0 update",
-      "title_ru": "Path of Exile 2 готовится к масштабному обновлению к релизу версии 1.0 в декабре",
-      "threads_teaser_ru": "Студия Grinding Gear Games раскрыла подробности масштабного обновления Path of Exile 2 перед релизом версии 1.0, который состоится 11 декабря на ПК и консолях.",
-      "telegram_message_id": "2345",
-      "telegram_url": "https://t.me/gamepulse_newss/2345",
-      "telegram_published_at": "2026-11-07T16:16:56.559329+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/shadow_closeup3.jpg?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-07T16:16:58.050730+00:00"
-    },
-    {
       "fingerprint": "21e8431c2a7d1b9d88398ee0",
       "title": "Commander Shepard’s Actors Are ‘Wildly Hopeful’ for Mass Effect, Despite Everything",
       "url": "https://polygon.com/mass-effect-commander-shepard-jennifer-hale-mark-meer-interview-n7-day-2026",
@@ -20507,7 +20490,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/steam-chart-down.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-02T10:32:07.045022+00:00"
+    },
+    {
+      "fingerprint": "6ef73e60174aeb313d7c1601",
+      "title": "Despite seemingly healthy margins, Crusader Kings pub Paradox are trying out quiet layoffs by offering Swedish staff a \"voluntary severance program\"",
+      "url": "https://rockpapershotgun.com/despite-seemingly-healthy-margins-crusader-kings-pub-paradox-are-trying-out-quiet-layoffs-by-offering-swedish-staff-a-voluntary-severance-program",
+      "source": "Rock Paper Shotgun",
+      "published_at_source": "2026-12-02T10:20:30+00:00",
+      "score": 12,
+      "event_key": "paradox interactive voluntary severance program sweden",
+      "title_ru": "Paradox Interactive запустила программу добровольного увольнения для сотрудников в Швеции",
+      "threads_teaser_ru": "Издательство Paradox Interactive предложило шведским сотрудникам программу добровольного увольнения на фоне общего роста выручки и операционной прибыли компании. Подать заявку можно будет в начале 2027 года.",
+      "telegram_message_id": "3549",
+      "telegram_url": "https://t.me/gamepulse_newss/3549",
+      "telegram_published_at": "2026-12-02T10:46:49.965184+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/crusader-kings-3-by-god-alone-key-art.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-02T10:32:07.045116+00:00"
+  "updated_at": "2026-12-02T10:46:49.965276+00:00"
 }
