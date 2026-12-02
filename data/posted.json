@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "93ab81c6af7a616a52f2b26d",
-      "title": "The Legend Of Zelda: Ocarina of Time For Switch 2 Could Bring Back A Classic Mode",
-      "url": "https://polygon.com/ocarina-of-time-master-quest-switch-2",
-      "source": "Polygon",
-      "published_at_source": "2026-11-08T15:38:32+00:00",
-      "score": 10,
-      "event_key": "Master Quest potentially coming as DLC to Ocarina of Time remake",
-      "title_ru": "В ремейк The Legend of Zelda: Ocarina of Time для Nintendo Switch 2 может вернуться Master Quest",
-      "threads_teaser_ru": "Энтузиасты нашли в коде свежего ремейка The Legend of Zelda: Ocarina of Time для Nintendo Switch 2 упоминания режима Master Quest. Файлы указывают на то, что это может быть не бесплатное обновление, а платное дополнение.",
-      "telegram_message_id": "2377",
-      "telegram_url": "https://t.me/gamepulse_newss/2377",
-      "telegram_published_at": "2026-11-08T16:32:34.638536+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/the-legend-of-zelda-ocarina-of-time-goron-and-link.png?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-08T16:32:36.085687+00:00"
-    },
-    {
       "fingerprint": "92b5923e523b559530333608",
       "title": "Phasmophobia players raise over $230,000 for heart charity, more than double last year's total",
       "url": "https://eurogamer.net/phasmophobia-ghost-hunts-for-hearts-230000-american-heart-association",
@@ -20504,7 +20487,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/food-devils-open-letter.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-02T23:32:54.215121+00:00"
+    },
+    {
+      "fingerprint": "d2f32b7740449157bb68feac",
+      "title": "A year after its ban from Steam and Epic, controversial farmyard horror Horses is back with an Anniversary Edition",
+      "url": "https://eurogamer.net/horses-controversy-steam-epic-anniversary-edition",
+      "source": "Eurogamer",
+      "published_at_source": "2026-12-02T15:58:30+00:00",
+      "score": 10,
+      "event_key": "Horses horror game anniversary edition release GOG preservation",
+      "title_ru": "Хоррор Horses получил Anniversary Edition спустя год после удаления из Steam и Epic Games Store",
+      "threads_teaser_ru": "Спустя год после скандального отказа Steam и Epic Games Store в публикации, хоррор Horses отмечает первый день рождения выходом Anniversary Edition. Игра получила не только патчи, но и масштабный Supporter Pack с закулисными материалами и включение в программу сохранения GOG.",
+      "telegram_message_id": "3581",
+      "telegram_url": "https://t.me/gamepulse_newss/3581",
+      "telegram_published_at": "2026-12-02T23:48:02.952449+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/horses-review-header.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-02T23:32:54.215204+00:00"
+  "updated_at": "2026-12-02T23:48:02.952550+00:00"
 }
