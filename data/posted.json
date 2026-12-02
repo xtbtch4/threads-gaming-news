@@ -1,24 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "6c6a85b4e4bc5d6f745d8cee",
-      "title": "8 Near-Perfect BioWare Games That Aged Like Fine Wine",
-      "url": "https://polygon.com/top-bioware-games",
-      "source": "Polygon",
-      "published_at_source": "2026-11-08T02:43:33+00:00",
-      "score": 8,
-      "event_key": "Polygon lists 8 BioWare games that aged well",
-      "title_ru": "Polygon составил список из восьми игр BioWare, которые прошли проверку временем",
-      "threads_teaser_ru": "Издание Polygon выбрало восемь игр BioWare, которые отлично сохранились спустя годы. В списке не только признанные хиты вроде Mass Effect 2 и Dragon Age: Origins, но и такие неожиданные проекты, как Sonic Chronicles: The Dark Brotherhood.",
-      "telegram_message_id": "2359",
-      "telegram_url": "https://t.me/gamepulse_newss/2359",
-      "telegram_published_at": "2026-11-08T03:32:57.789637+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/07/Neverwinter-Nights-2-Enhanced-Edition-cover-image-Shadow-King.jpg?w=1200&h=675&fit=crop",
-      "video_url": "https://video.polygonimages.com/2026/11/short-why-did-ea-close-bioware-v2-1793735562.mp4",
-      "threads_published_at": "2026-11-08T03:32:59.261152+00:00"
-    },
-    {
       "fingerprint": "11fc538b90cb7724de8ee52c",
       "title": "Missing Teen Saved From Alleged Kidnapper After Seeking Help in Among Us",
       "url": "https://ign.com/articles/missing-teen-saved-from-alleged-kidnapper-after-seeking-help-in-among-us",
@@ -20507,7 +20489,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/Brian_Heder_01_y9CwJAd.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-02T15:02:50.030122+00:00"
+    },
+    {
+      "fingerprint": "1e856631526490414d118ac0",
+      "title": "Food Devils Dev Breaks Down How Steam Screwed The Sexy Tactics Game’s Launch Up",
+      "url": "https://gamespot.com/articles/food-devil-dev-breaks-down-how-steam-screwed-the-sexy-tactics-games-launch-up",
+      "source": "GameSpot",
+      "published_at_source": "2026-12-02T14:52:16+00:00",
+      "score": 12,
+      "event_key": "food-devils-steam-launch-issues-studio-daimon",
+      "title_ru": "Разработчики Food Devils обвинили Steam в провале релиза",
+      "threads_teaser_ru": "Создатели Food Devils рассказали, как проблемы с модерацией и алгоритмами в Steam испортили запуск их игры в раннем доступе и привели к серьезным финансовым трудностям для студии.",
+      "telegram_message_id": "3563",
+      "telegram_url": "https://t.me/gamepulse_newss/3563",
+      "telegram_published_at": "2026-12-02T15:16:59.346247+00:00",
+      "threads_id": null,
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/Food-Devils.jpg?w=300"
     }
   ],
-  "updated_at": "2026-12-02T15:02:50.030202+00:00"
+  "updated_at": "2026-12-02T15:16:59.346348+00:00"
 }
