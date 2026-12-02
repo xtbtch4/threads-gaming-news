@@ -20504,9 +20504,10 @@
       "telegram_message_id": "3544",
       "telegram_url": "https://t.me/gamepulse_newss/3544",
       "telegram_published_at": "2026-12-02T09:32:24.380256+00:00",
-      "threads_id": null,
-      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/Port_Gellhorn_03.00c2b0eh7smq.jpg?w=300"
+      "threads_id": "disabled",
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/Port_Gellhorn_03.00c2b0eh7smq.jpg?w=300",
+      "threads_published_at": "2026-12-02T09:32:25.819557+00:00"
     }
   ],
-  "updated_at": "2026-12-02T09:32:24.380354+00:00"
+  "updated_at": "2026-12-02T09:32:25.819634+00:00"
 }
