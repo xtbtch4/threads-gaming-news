@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "e07e7e13ec3dc2bd99e0343a",
-      "title": "Cyberpunk 2077 Meets Papers, Please in Steam’s Latest Surprise Viral Hit",
-      "url": "https://polygon.com/probably-stolen-cyberpunk-shopkeeping-simulator-steam-hit",
-      "source": "Polygon",
-      "published_at_source": "2026-11-08T00:00:17+00:00",
-      "score": 10,
-      "event_key": "indie game Probably Stolen surges in popularity on Steam",
-      "title_ru": "Инди-игра Probably Stolen стала хитом в Steam",
-      "threads_teaser_ru": "В Steam набирает популярность Probably Stolen — новый инди-хит от Questing Goose. Игроки управляют лавкой на космической станции, балансируя между легальным бизнесом и нелегальной торговлей ради прибыли. Проект уже получил «крайне положительные» отзывы в магазине.",
-      "telegram_message_id": "2358",
-      "telegram_url": "https://t.me/gamepulse_newss/2358",
-      "telegram_published_at": "2026-11-08T00:03:02.706727+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/probably-stolen-steam-hit-header.jpg?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-08T00:03:04.249483+00:00"
-    },
-    {
       "fingerprint": "6c6a85b4e4bc5d6f745d8cee",
       "title": "8 Near-Perfect BioWare Games That Aged Like Fine Wine",
       "url": "https://polygon.com/top-bioware-games",
@@ -20507,7 +20490,23 @@
       "threads_id": "disabled",
       "image_url": "",
       "threads_published_at": "2026-12-02T14:17:33.708544+00:00"
+    },
+    {
+      "fingerprint": "609524866c045f4e7ab9abe2",
+      "title": "What happens if you block the roads in GTA 6? Someone has decided to find out",
+      "url": "https://eurogamer.net/grand-theft-auto-6-traffic-blocked-npc-driver-reaction",
+      "source": "Eurogamer",
+      "published_at_source": "2026-12-02T15:00:00+00:00",
+      "score": 15,
+      "event_key": "gta-6-npc-traffic-block-experiment",
+      "title_ru": "Как NPC реагируют на заблокированную дорогу в Grand Theft Auto 6",
+      "threads_teaser_ru": "Игрок в Grand Theft Auto 6 перекрыл четырехполосную дорогу длинным грузовиком более чем на час, чтобы проверить реакцию NPC на заблокированное движение. Результаты удивили своей мирностью.",
+      "telegram_message_id": "3562",
+      "telegram_url": "https://t.me/gamepulse_newss/3562",
+      "telegram_published_at": "2026-12-02T15:02:47.981787+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/Brian_Heder_01_y9CwJAd.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-02T14:17:33.708636+00:00"
+  "updated_at": "2026-12-02T15:02:47.981878+00:00"
 }
