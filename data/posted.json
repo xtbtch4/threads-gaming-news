@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "a0c505cc10a52e96119f1644",
-      "title": "5 Incredible Anime Arcs That Are 10/10, No Notes",
-      "url": "https://polygon.com/perfect-anime-arcs-everyone-needs-to-watch",
-      "source": "Polygon",
-      "published_at_source": "2026-11-07T21:04:17+00:00",
-      "score": 5,
-      "event_key": "polygon lists five incredible anime arcs perfect examples",
-      "title_ru": "Пять примеров идеальных сюжетных арок в аниме по версии Polygon",
-      "threads_teaser_ru": "Polygon составили список из пяти эталонных сюжетных арок в аниме. В подборку вошли значимые события из таких серий, как Hunter x Hunter, Jujutsu Kaisen, Fullmetal Alchemist: Brotherhood, Mob Psycho 100, Naruto и трилогии Berserk: The Golden Age Arc.",
-      "telegram_message_id": "2367",
-      "telegram_url": "https://t.me/gamepulse_newss/2367",
-      "telegram_published_at": "2026-11-08T06:02:43.821670+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/07/mob-psycho-scary-painting.webp?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-08T06:02:45.402968+00:00"
-    },
-    {
       "fingerprint": "61cc03c7cd291f7e9d8ecaf9",
       "title": "Epic Reveals Drop Rate for Fortnite's Pirate Token Following Pressure From Fans",
       "url": "https://ign.com/articles/epic-reveals-drop-rate-for-fortnites-pirate-token-following-pressure-from-fans",
@@ -20505,7 +20488,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/11/05/rulesetsthumb-1793902309981.png?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-02T18:23:48.280926+00:00"
+    },
+    {
+      "fingerprint": "390ca6435aa7def49d8ddd33",
+      "title": "Elf On A Shelf Is About To Make Fortnite A Little Jollier",
+      "url": "https://gamespot.com/articles/elf-on-a-shelf-is-about-to-make-fortnite-a-little-jollier",
+      "source": "GameSpot",
+      "published_at_source": "2026-12-02T18:18:24+00:00",
+      "score": 15,
+      "event_key": "elf on a shelf comes to fortnite",
+      "title_ru": "Elf on a Shelf появится в Fortnite",
+      "threads_teaser_ru": "В Fortnite скоро появится Elf on a Shelf в качестве настраиваемого компаньона, который будет сопровождать игроков в матчах. Новинка станет доступна 5 ноября с выходом главы Fortnite Infinite.",
+      "telegram_message_id": "3571",
+      "telegram_url": "https://t.me/gamepulse_newss/3571",
+      "telegram_published_at": "2026-12-02T18:32:11.129629+00:00",
+      "threads_id": null,
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/elf-on-a-shelf.jpg?w=300"
     }
   ],
-  "updated_at": "2026-12-02T18:23:48.281022+00:00"
+  "updated_at": "2026-12-02T18:32:11.129743+00:00"
 }
