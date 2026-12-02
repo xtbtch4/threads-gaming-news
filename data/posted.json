@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "11fc538b90cb7724de8ee52c",
-      "title": "Missing Teen Saved From Alleged Kidnapper After Seeking Help in Among Us",
-      "url": "https://ign.com/articles/missing-teen-saved-from-alleged-kidnapper-after-seeking-help-in-among-us",
-      "source": "IGN",
-      "published_at_source": "2026-11-07T20:06:52+00:00",
-      "score": 6,
-      "event_key": "teenager rescued from captivity after contact in Among Us",
-      "title_ru": "Подростка спасли из плена благодаря игре Among Us",
-      "threads_teaser_ru": "В США спасли 17-летнюю девушку, которую удерживали в плену более 500 дней. Она смогла попросить о помощи, когда похититель дал ей доступ к устройству с Wi-Fi. Спасение стало возможным благодаря обычному игровому чату в Among Us.",
-      "telegram_message_id": "2360",
-      "telegram_url": "https://t.me/gamepulse_newss/2360",
-      "telegram_published_at": "2026-11-08T03:47:06.152545+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/07/among-us-1794081958488.png?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-08T03:47:07.770489+00:00"
-    },
-    {
       "fingerprint": "9c889b7c732a7ac62e002c75",
       "title": "'I Feel Like Modding is Kind Of Dying' – Mass Effect 3 Multiplayer Modder on AI's Impact on the Scene",
       "url": "https://ign.com/articles/i-feel-like-modding-is-kind-of-dying-mass-effect-3-multiplayer-modder-on-ais-impact-on-the-scene",
@@ -20506,7 +20489,23 @@
       "threads_id": "disabled",
       "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/Food-Devils.jpg?w=300",
       "threads_published_at": "2026-12-02T15:17:01.947360+00:00"
+    },
+    {
+      "fingerprint": "1fd4581a55d032fd1c02e7d9",
+      "title": "GTA 6 PC Port Purge Intensifies as Take-Two Forces 7,900 GitHub Repositories Offline",
+      "url": "https://ign.com/articles/gta-6-pc-port-purge-intensifies-as-take-two-forces-7900-github-repositories-offline",
+      "source": "IGN",
+      "published_at_source": "2026-12-02T14:15:54+00:00",
+      "score": 11,
+      "event_key": "take-two-github-gta-6-pc-port-purge",
+      "title_ru": "Take-Two добилась блокировки 7900 репозиториев на GitHub из-за неофициальных портов GTA 6 на PC",
+      "threads_teaser_ru": "Take-Two добилась отключения около 7900 репозиториев на GitHub в рамках масштабной борьбы с неофициальными проектами по переносу GRAND THEFT AUTO VI на PC.",
+      "telegram_message_id": "3564",
+      "telegram_url": "https://t.me/gamepulse_newss/3564",
+      "telegram_published_at": "2026-12-02T15:32:19.638505+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/11/18/gta-6s-ultimate-edition-locks-off-exclusive-mission-and-shop-mk6v-1794994870424.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-02T15:17:01.947446+00:00"
+  "updated_at": "2026-12-02T15:32:19.638596+00:00"
 }
