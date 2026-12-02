@@ -1,24 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "25d72e6111ead139f4c735d1",
-      "title": "Magic: The Gathering Star Trek Perfectly Captures the Sci-Fi Show’s Most Brutal Running Joke",
-      "url": "https://polygon.com/star-trek-redshirts-tokens-explainer",
-      "source": "Polygon",
-      "published_at_source": "2026-11-07T11:00:17+00:00",
-      "score": 6,
-      "event_key": "Magic: The Gathering Star Trek redshirt tokens mechanic",
-      "title_ru": "В наборе Magic: The Gathering Star Trek отразили судьбу «краснорубашечников»",
-      "threads_teaser_ru": "В наборе Magic: The Gathering Star Trek появились 1/1 красные жетоны Officer. Дизайнеры сделали их такими в качестве отсылки к «краснорубашечникам» — персонажам, которые в оригинальном сериале гибли первыми. В игре они выполняют роль «расходного материала» для защиты важных карт.",
-      "telegram_message_id": "2337",
-      "telegram_url": "https://t.me/gamepulse_newss/2337",
-      "telegram_published_at": "2026-11-07T11:46:59.131060+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/he-s-dead-jim-art-star-trek-114-2c309b0d-94b4-405e-be6c-18b407323e51-art.jpg?w=1200&h=675&fit=crop",
-      "video_url": "https://video.polygonimages.com/2026/11/ytdown-com_youtube_media_g5ol_rhoqfu_presenting-a-new-mtgxstartrek-mechanic-and-these-unique-cards-to-our-friends-at_001_1080p-1793903113.mp4",
-      "threads_published_at": "2026-11-07T11:47:00.365390+00:00"
-    },
-    {
       "fingerprint": "c256b645e346bf5c45f63ab0",
       "title": "Mass Effect’s Cruelest Moral Choice Remains Gaming's Most Haunting Mission 19 Years Later",
       "url": "https://polygon.com/mass-effect-homecoming-samesh-bhatia-choice",
@@ -20509,7 +20491,23 @@
       "threads_id": "disabled",
       "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Hero-e810484fb6ddc65a8cda.jpg",
       "threads_published_at": "2026-12-01T22:32:06.893560+00:00"
+    },
+    {
+      "fingerprint": "ad97fe1ac0d330b126f73086",
+      "title": "Invincible VS Has a Hilariously Messed Up Parody of Gwen Stacy's Spider-Man Death Scene",
+      "url": "https://ign.com/articles/invincible-vs-has-a-hilariously-messed-up-parody-of-gwen-stacys-spider-man-death-scene",
+      "source": "IGN",
+      "published_at_source": "2026-12-01T23:37:15+00:00",
+      "score": 13,
+      "event_key": "Agent Spider added to Invincible VS with Gwen Stacy parody",
+      "title_ru": "В Invincible VS появится пародия на смерть Gwen Stacy из Spider-Man",
+      "threads_teaser_ru": "В файтинге Invincible VS появится Agent Spider, чьи приемы обыгрывают классические моменты из комиксов. Одной из самых ярких деталей трейлера стала мрачная пародия на смерть Gwen Stacy, где герой случайно ломает позвоночник противнику во время «спасения».",
+      "telegram_message_id": "3541",
+      "telegram_url": "https://t.me/gamepulse_newss/3541",
+      "telegram_published_at": "2026-12-02T00:46:50.401467+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/01/agentspiderthumb-1796144870487.png?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-01T22:32:06.893650+00:00"
+  "updated_at": "2026-12-02T00:46:50.401531+00:00"
 }
