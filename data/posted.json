@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "2819ab001fe4f72af6cb2938",
-      "title": "Saving Mass Effect would take $200m+, says BioWare co-founder",
-      "url": "https://eurogamer.net/mass-effect-5-save-cost-200m-bioware-co-founder-trent-oster",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-08T14:31:00+00:00",
-      "score": 9,
-      "event_key": "BioWare co-founder estimates Mass Effect development cost",
-      "title_ru": "Сооснователь BioWare оценил стоимость разработки новой Mass Effect",
-      "threads_teaser_ru": "Сколько стоит спасти Mass Effect? Сооснователь BioWare Трент Остер оценил разработку новой игры франшизы в 200 млн долларов. Тем временем фанаты продолжают борьбу за продолжение серии после закрытия студии и отмены Mass Effect 5.",
-      "telegram_message_id": "2374",
-      "telegram_url": "https://t.me/gamepulse_newss/2374",
-      "telegram_published_at": "2026-11-08T14:32:47.462345+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/mass-effect-shepard-sad.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-08T14:32:48.867190+00:00"
-    },
-    {
       "fingerprint": "b96ec5e7748cef8cbdf414ef",
       "title": "Cairn 'Belongs' Next to Death Stranding in ‘History of Grand Adventure Games'",
       "url": "https://polygon.com/cairn-game-bakers-interview",
@@ -20505,7 +20488,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/02/gta-6-jason-bags-1796244934007.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-02T22:02:45.688847+00:00"
+    },
+    {
+      "fingerprint": "a1961803bc8189effdb3f6bf",
+      "title": "New Spider-Man: Brand New Day Post-Credits Scene Leaks With Big Doomsday Reveal",
+      "url": "https://polygon.com/avengers-doomsday-leak-spider-man-brand-new-day-post-credits",
+      "source": "Polygon",
+      "published_at_source": "2026-12-02T20:47:19+00:00",
+      "score": 10,
+      "event_key": "Spider-Man Brand New Day post-credits scene leak Avengers Doomsday",
+      "title_ru": "В кинотеатрах перевыпускают Spider-Man: Brand New Day с новой сценой после титров",
+      "threads_teaser_ru": "В сеть попала утечка сцены после титров из повторного проката Spider-Man: Brand New Day. В ней фигурируют Доктор Стрэндж и Вонг, обсуждающие мультивселенную и приближение Доктора Дума. Означает ли это возвращение героев в Avengers: Doomsday, пока официально не подтверждено.",
+      "telegram_message_id": "3578",
+      "telegram_url": "https://t.me/gamepulse_newss/3578",
+      "telegram_published_at": "2026-12-02T22:17:32.017537+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/spider-man-brand-new-day.jpg?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-12-02T22:02:45.688936+00:00"
+  "updated_at": "2026-12-02T22:17:32.017621+00:00"
 }
