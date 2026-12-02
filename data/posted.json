@@ -1,24 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "60a4f16f65d869d641bf917d",
-      "title": "9 Near-Perfect Dragon Age Replacements For Fans of Fantasy RPGs",
-      "url": "https://polygon.com/best-dragon-age-replacements",
-      "source": "Polygon",
-      "published_at_source": "2026-11-08T03:40:49+00:00",
-      "score": 5,
-      "event_key": "polygon lists games similar to dragon age",
-      "title_ru": "Polygon составил список из 9 игр, похожих на Dragon Age",
-      "threads_teaser_ru": "Ищете замену Dragon Age? Polygon собрал 9 RPG, где важны отношения с напарниками и тяжелые моральные выборы. В списке как классика вроде Neverwinter Nights, так и масштабные приключения вроде Pathfinder: Kingmaker и Warhammer 40,000: Rogue Trader.",
-      "telegram_message_id": "2363",
-      "telegram_url": "https://t.me/gamepulse_newss/2363",
-      "telegram_published_at": "2026-11-08T04:32:34.791111+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/9450027/dragon_age.jpg?w=1600&h=900&fit=crop",
-      "video_url": "https://video.polygonimages.com/2026/11/short-why-did-ea-close-bioware-v2-1793735562.mp4",
-      "threads_published_at": "2026-11-08T04:32:36.226519+00:00"
-    },
-    {
       "fingerprint": "06ab55b134e796e70583e002",
       "title": "4 Years Later, Captain Pike's Most Inspiring Star Trek Quote Is Still the Best Sci-Fi Line of the Decade",
       "url": "https://polygon.com/star-trek-captain-pike-most-inspiring-quote",
@@ -20506,7 +20488,23 @@
       "threads_id": "disabled",
       "image_url": "",
       "threads_published_at": "2026-12-02T16:21:23.246040+00:00"
+    },
+    {
+      "fingerprint": "efe4449531103db12ebe8d4b",
+      "title": "Pokémon Pokopia DLC Officially Reveals Brand-New Pokémon Design",
+      "url": "https://polygon.com/pokemon-pokopia-dlc-2-dazzling-decorations-nintendo-release-date-announced",
+      "source": "Polygon",
+      "published_at_source": "2026-12-02T16:26:32+00:00",
+      "score": 14,
+      "event_key": "pokemon-pokopia-dazzling-decorations-dlc-release-date",
+      "title_ru": "Анонсирована дата выхода DLC Dazzling Decorations для Pokémon Pokopia",
+      "threads_teaser_ru": "Nintendo назвала дату выхода дополнения Dazzling Decorations для Pokémon Pokopia на Nintendo Switch 2. Релиз состоится 9 декабря, а вместе с ним выйдет крупное бесплатное обновление Ver. 3.0.0 с новыми функциями для фотосъемки.",
+      "telegram_message_id": "3567",
+      "telegram_url": "https://t.me/gamepulse_newss/3567",
+      "telegram_published_at": "2026-12-02T16:47:50.171094+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/pokemon_pokopia_expansion_pass_dazzling_decorations_screenshot_1.jpg?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-12-02T16:21:23.246125+00:00"
+  "updated_at": "2026-12-02T16:47:50.171192+00:00"
 }
