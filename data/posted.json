@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "00d531ee96e782f7e2ede740",
-      "title": "Exterminauts Is Like Helldivers 2 Starring Home Depot Dads",
-      "url": "https://gamespot.com/articles/exterminauts-is-like-helldivers-2-starring-home-depot-dads",
-      "source": "GameSpot",
-      "published_at_source": "2026-11-09T14:42:14+00:00",
-      "score": 12,
-      "event_key": "Behaviour Interactive announces Exterminauts co-op shooter",
-      "title_ru": "Анонсирован кооперативный шутер Exterminauts",
-      "threads_teaser_ru": "Студия Behaviour Interactive анонсировала шутер Exterminauts, который напоминает Helldivers 2 по механикам, но выделяется уникальным стилем: главные герои здесь — обычные работяги, которые выполняют миссии как мелкий ремонт по дому.",
-      "telegram_message_id": "2409",
-      "telegram_url": "https://t.me/gamepulse_newss/2409",
-      "telegram_published_at": "2026-11-09T15:02:58.068159+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/11/Exterminauts-Screenshot-1.png?w=300",
-      "threads_published_at": "2026-11-09T15:02:59.548715+00:00"
-    },
-    {
       "fingerprint": "7b882961e8cee7c02372123e",
       "title": "Sony Officially Announces New Playstation Handheld",
       "url": "https://polygon.com/sony-playstation-portal-japan-only-internal-storage",
@@ -20504,7 +20487,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/07/halo-campaign-evolved-ending-explained-header.jpg?w=1600&h=900&fit=crop",
       "threads_published_at": "2026-12-03T17:47:10.792358+00:00"
+    },
+    {
+      "fingerprint": "cc0908885853ffd398599a97",
+      "title": "After handing Halo over to Activision as part of devastating \"reset\", Microsoft acquires team of \"industry veterans\" to develop next Halo game",
+      "url": "https://eurogamer.net/halo-new-developer-announced-activision-methodical-games",
+      "source": "Eurogamer",
+      "published_at_source": "2026-12-03T18:18:10+00:00",
+      "score": 15,
+      "event_key": "microsoft-activision-methodical-games-next-halo-game",
+      "title_ru": "Microsoft передала права на Halo издателю Activision и приобрела студию Methodical Games для создания новой части",
+      "threads_teaser_ru": "Microsoft передала серию Halo компании Activision и купила студию Methodical Games, которая займется созданием следующей игры франшизы. Проект находится на ранней стадии разработки.",
+      "telegram_message_id": "3612",
+      "telegram_url": "https://t.me/gamepulse_newss/3612",
+      "telegram_published_at": "2026-12-03T19:02:35.660813+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/halo-infinite-master-chief.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-03T17:47:10.792453+00:00"
+  "updated_at": "2026-12-03T19:02:35.660904+00:00"
 }
