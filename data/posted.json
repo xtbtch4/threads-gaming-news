@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "f14ff33176647c4db9a465f3",
-      "title": "Nintendo's legendary Kirby designer Masahiro Sakurai weighs in on gen-AI, saying \"it has yet to gain my trust\" but not to reject it completely",
-      "url": "https://eurogamer.net/masahiro-sakurai-generative-ai-famitsu",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-09T14:35:20+00:00",
-      "score": 11,
-      "event_key": "masahiro sakurai shares perspective on generative ai in game development",
-      "title_ru": "Масахиро Сакураи высказался об использовании генеративного ИИ в разработке игр",
-      "threads_teaser_ru": "Создатель Super Smash Bros. и Kirby Масахиро Сакураи поделился мнением о генеративном ИИ в разработке игр. Технология пока не завоевала его доверие, но полностью отказываться от нее разработчик не советует.",
-      "telegram_message_id": "2408",
-      "telegram_url": "https://t.me/gamepulse_newss/2408",
-      "telegram_published_at": "2026-11-09T14:46:58.576950+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/Kirby-Air-Riders-Direct-8.19.2025-27-3-screenshot.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-09T14:47:00.450582+00:00"
-    },
-    {
       "fingerprint": "00d531ee96e782f7e2ede740",
       "title": "Exterminauts Is Like Helldivers 2 Starring Home Depot Dads",
       "url": "https://gamespot.com/articles/exterminauts-is-like-helldivers-2-starring-home-depot-dads",
@@ -20504,7 +20487,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/hudson-hero-trailer-overwatch-screenshot.jpeg?w=1600&h=900&fit=crop",
       "threads_published_at": "2026-12-03T17:17:04.103522+00:00"
+    },
+    {
+      "fingerprint": "cd09f8aa1b8a927e44e8137d",
+      "title": "Activision Officially Reveals New Halo Development Studio Taking Over Franchise",
+      "url": "https://polygon.com/halo-activision-reveals-new-studio",
+      "source": "Polygon",
+      "published_at_source": "2026-12-03T17:40:39+00:00",
+      "score": 14,
+      "event_key": "activision-announces-methodical-games-new-halo-studio",
+      "title_ru": "Activision анонсировала новую студию Methodical Games для разработки Halo",
+      "threads_teaser_ru": "Activision официально объявила, что разработкой следующей игры в серии Halo займется новая студия Methodical Games, состоящая из ветеранов индустрии.",
+      "telegram_message_id": "3611",
+      "telegram_url": "https://t.me/gamepulse_newss/3611",
+      "telegram_published_at": "2026-12-03T17:47:09.297218+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/07/halo-campaign-evolved-ending-explained-header.jpg?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-12-03T17:17:04.103612+00:00"
+  "updated_at": "2026-12-03T17:47:09.297309+00:00"
 }
