@@ -20501,9 +20501,10 @@
       "telegram_message_id": "3602",
       "telegram_url": "https://t.me/gamepulse_newss/3602",
       "telegram_published_at": "2026-12-03T14:46:58.744406+00:00",
-      "threads_id": null,
-      "image_url": "https://blog.playstation.com/tachyon/2048/12/063c3d008987e0409fb726a9fbb70ceaaa4bdf17-scaled.jpg"
+      "threads_id": "disabled",
+      "image_url": "https://blog.playstation.com/tachyon/2048/12/063c3d008987e0409fb726a9fbb70ceaaa4bdf17-scaled.jpg",
+      "threads_published_at": "2026-12-03T14:47:00.491298+00:00"
     }
   ],
-  "updated_at": "2026-12-03T14:46:58.744488+00:00"
+  "updated_at": "2026-12-03T14:47:00.491391+00:00"
 }
