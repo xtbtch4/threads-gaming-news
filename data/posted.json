@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "d73a91667e41367ad7ad2523",
-      "title": "GTA 6 reportedly has 55 achievements/trophies, more than both GTA 5 and Red Dead Redemption 2 had at launch",
-      "url": "https://eurogamer.net/gta-6-achievements-trophies-55",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-09T09:41:40+00:00",
-      "score": 15,
-      "event_key": "gta-6-will-have-55-achievements-trophies",
-      "title_ru": "Утечка: в GTA 6 будет 55 достижений и трофеев",
-      "threads_teaser_ru": "По данным новой утечки, в GTA 6 будет 55 достижений и трофеев — это больше, чем было на релизе у GTA 5 и Red Dead Redemption 2. Награды будут связаны с одиночным режимом.",
-      "telegram_message_id": "2395",
-      "telegram_url": "https://t.me/gamepulse_newss/2395",
-      "telegram_published_at": "2026-11-09T09:46:27.723935+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/Lucia-trophies-achievements.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-09T09:46:28.960347+00:00"
-    },
-    {
       "fingerprint": "3a0de3935185f195fa418623",
       "title": "Popular Nintendo Blogger Supper Mario Broth Says He May Only Have a Year to Live",
       "url": "https://ign.com/articles/supper-mario-broth-health-condition",
@@ -20504,7 +20487,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/03/rockstar-1796298168126.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-03T13:32:27.669182+00:00"
+    },
+    {
+      "fingerprint": "29ac7740b44b5887a3174844",
+      "title": "Big Walk and Ball x Pit Are Apple's App Store Games of the Year",
+      "url": "https://ign.com/articles/big-walk-and-ball-x-pit-are-apples-app-store-games-of-the-year",
+      "source": "IGN",
+      "published_at_source": "2026-12-03T14:00:00+00:00",
+      "score": 13,
+      "event_key": "apple_app_store_games_of_the_year_winners_announced",
+      "title_ru": "Apple назвала лучшие игры года в App Store",
+      "threads_teaser_ru": "Apple объявила победителей ежегодной премии App Store Awards. Лучшей игрой для iPhone стала Ball x Pit, на Mac победил Big Walk, а на iPad награду забрала Arknights Endfield. Узнайте, кто еще вошел в число победителей.",
+      "telegram_message_id": "3599",
+      "telegram_url": "https://t.me/gamepulse_newss/3599",
+      "telegram_published_at": "2026-12-03T14:02:40.347359+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/03/192229b2-c891-43b3-b78c-34fbb79783dd-1796304093871.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-03T13:32:27.669282+00:00"
+  "updated_at": "2026-12-03T14:02:40.347454+00:00"
 }
