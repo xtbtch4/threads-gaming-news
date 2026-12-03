@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "b28cee6f070f84276ee41493",
-      "title": "The Legend of Zelda: Ocarina of Time Speedrunners Have Already Found New Ways to Break the Remake",
-      "url": "https://ign.com/articles/the-legend-of-zelda-ocarina-of-time-speedrunners-have-already-found-new-ways-to-break-the-remake",
-      "source": "IGN",
-      "published_at_source": "2026-11-08T17:04:56+00:00",
-      "score": 9,
-      "event_key": "The Legend of Zelda: Ocarina of Time speedrunning new strategies",
-      "title_ru": "Спидраннеры начали активно ломать ремейк The Legend of Zelda: Ocarina of Time",
-      "threads_teaser_ru": "Ремейк The Legend of Zelda: Ocarina of Time на Nintendo Switch 2 оказался полон лазеек для спидраннеров. Игроки уже научились отправлять Линка в полет, ускорять передвижение и даже менять возраст персонажа в обход сюжета, сокращая время прохождения до 4,5 часов.",
-      "telegram_message_id": "2381",
-      "telegram_url": "https://t.me/gamepulse_newss/2381",
-      "telegram_published_at": "2026-11-08T20:02:30.819734+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/08/the-legend-of-zelda-ocarina-of-time-remake-glitch-1794157471719.png?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-08T20:02:32.089147+00:00"
-    },
-    {
       "fingerprint": "22d4fb6535a0a2f31a789da0",
       "title": "Godzilla Minus Zero Stomps on Expectations With $63 Million Box Office Opening Weekend",
       "url": "https://ign.com/articles/godzilla-minus-zero-stomps-on-expectations-with-63-million-box-office-opening-weekend",
@@ -20504,7 +20487,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/03/hybgs05wyaaefo7-1796257537251.jpeg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-03T01:02:38.900844+00:00"
+    },
+    {
+      "fingerprint": "4f4f9d8cfb5fc928482ef29b",
+      "title": "EA and Coda Partnership adds payment methods to the EA App",
+      "url": "https://ea.com/news/coda-partnership",
+      "source": "Electronic Arts",
+      "published_at_source": "2026-12-03T07:00:00+00:00",
+      "score": 11,
+      "event_key": "Electronic Arts Coda partnership expansion payment methods EA App",
+      "title_ru": "Electronic Arts расширяет варианты оплаты в EA App",
+      "threads_teaser_ru": "Electronic Arts и Coda добавили 25 локальных способов оплаты в EA App для игроков из Азии и на Ближнем Востоке. Теперь пользователи из 9 стран могут покупать игры и контент, используя привычные им платежные методы, от местных электронных кошельков до банковских переводов.",
+      "telegram_message_id": "3585",
+      "telegram_url": "https://t.me/gamepulse_newss/3585",
+      "telegram_published_at": "2026-12-03T05:02:42.714105+00:00",
+      "threads_id": null,
+      "image_url": "https://drop-assets.ea.com/images/B4EOxBE4GHeMnMZpdov9m/561b5168eb70a9a77011d7cd52542eb5/Coda_x_EA_-_Coda_Press_Page__1_.png?im=AspectCrop=(16,9),xPosition=0.4140625,yPosition=0.49537037037037035"
     }
   ],
-  "updated_at": "2026-12-03T01:02:38.900946+00:00"
+  "updated_at": "2026-12-03T05:02:42.714189+00:00"
 }
