@@ -20501,9 +20501,10 @@
       "telegram_message_id": "3598",
       "telegram_url": "https://t.me/gamepulse_newss/3598",
       "telegram_published_at": "2026-12-03T13:32:26.007736+00:00",
-      "threads_id": null,
-      "image_url": "https://assets-prd.ignimgs.com/2026/12/03/rockstar-1796298168126.jpg?width=1280&format=jpg&auto=webp&quality=80"
+      "threads_id": "disabled",
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/03/rockstar-1796298168126.jpg?width=1280&format=jpg&auto=webp&quality=80",
+      "threads_published_at": "2026-12-03T13:32:27.669182+00:00"
     }
   ],
-  "updated_at": "2026-12-03T13:32:26.007835+00:00"
+  "updated_at": "2026-12-03T13:32:27.669282+00:00"
 }
