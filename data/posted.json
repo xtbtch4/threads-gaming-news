@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "3a0de3935185f195fa418623",
-      "title": "Popular Nintendo Blogger Supper Mario Broth Says He May Only Have a Year to Live",
-      "url": "https://ign.com/articles/supper-mario-broth-health-condition",
-      "source": "IGN",
-      "published_at_source": "2026-11-09T10:55:22+00:00",
-      "score": 11,
-      "event_key": "Supper Mario Broth blogger health condition announcement",
-      "title_ru": "Автор блога Supper Mario Broth сообщил о серьезных проблемах со здоровьем",
-      "threads_teaser_ru": "Автор известного блога Supper Mario Broth рассказал о серьезном генетическом заболевании. Несмотря на неутешительные прогнозы, он пообещал продолжать делиться фактами о любимой франшизе, пока это физически возможно.",
-      "telegram_message_id": "2396",
-      "telegram_url": "https://t.me/gamepulse_newss/2396",
-      "telegram_published_at": "2026-11-09T11:02:58.495086+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/09/gettyimages-1229469375-1794221614141.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-09T11:02:59.856471+00:00"
-    },
-    {
       "fingerprint": "611472c8c92222a486b6fa69",
       "title": "WoW: Forever Boosts Dungeon XP As Blizzard Struggles to Get Leveling Balance Right",
       "url": "https://polygon.com/wow-forever-dungeon-xp-boost-leveling",
@@ -20504,7 +20487,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/03/192229b2-c891-43b3-b78c-34fbb79783dd-1796304093871.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-03T14:02:42.166593+00:00"
+    },
+    {
+      "fingerprint": "8eae9d364d56753c40d402d0",
+      "title": "Rockstar Hinted At GTA 6's Big Early Game Twist Without Any Of Us Realizing",
+      "url": "https://ign.com/articles/rockstar-hinted-at-gta-6s-big-early-game-twist-without-any-of-us-realizing",
+      "source": "IGN",
+      "published_at_source": "2026-12-03T13:13:09+00:00",
+      "score": 13,
+      "event_key": "rockstar-gta-6-secret-plot-twist-screenshot-clue",
+      "title_ru": "Rockstar оставила скрытый намек на сюжетный поворот в GTA 6 на ранних скриншотах",
+      "threads_teaser_ru": "Фанаты GTA 6 нашли на предрелизных скриншотах игры скрытый намек на важный сюжетный поворот, связанный с детьми главных героев, который разработчики успешно прятали до самого релиза.",
+      "telegram_message_id": "3600",
+      "telegram_url": "https://t.me/gamepulse_newss/3600",
+      "telegram_published_at": "2026-12-03T14:17:07.393917+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/03/lucia-caminos-10-1796302191126.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-03T14:02:42.166699+00:00"
+  "updated_at": "2026-12-03T14:17:07.394005+00:00"
 }
