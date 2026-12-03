@@ -20501,9 +20501,10 @@
       "telegram_message_id": "3588",
       "telegram_url": "https://t.me/gamepulse_newss/3588",
       "telegram_published_at": "2026-12-03T10:17:17.356157+00:00",
-      "threads_id": null,
-      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/Feature_GTA6_TalesOfLeonida_Bodies_20261201V1.jpg?w=300"
+      "threads_id": "disabled",
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/Feature_GTA6_TalesOfLeonida_Bodies_20261201V1.jpg?w=300",
+      "threads_published_at": "2026-12-03T10:17:19.254603+00:00"
     }
   ],
-  "updated_at": "2026-12-03T10:17:17.356220+00:00"
+  "updated_at": "2026-12-03T10:17:19.254678+00:00"
 }
