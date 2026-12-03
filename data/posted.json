@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "62c2a58bb81e0513ea3280b5",
-      "title": "Ahead of The Witcher 3: Songs of the Past, here's a \"lore friendly unofficial expansion to Geralt's life in Toussaint\" from a well-established quest modder",
-      "url": "https://rockpapershotgun.com/ahead-of-the-witcher-3-songs-of-the-past-heres-a-lore-friendly-unofficial-expansion-to-geralts-life-in-toussaint-from-a-well-established-quest-modder",
-      "source": "Rock Paper Shotgun",
-      "published_at_source": "2026-11-09T11:25:50+00:00",
-      "score": 10,
-      "event_key": "modder releases Annals of the Duchy for The Witcher 3",
-      "title_ru": "Моддер выпустил дополнение для The Witcher 3: Blood and Wine",
-      "threads_teaser_ru": "Пока фанаты ждут The Witcher 3: Songs of the Past, моддер Jontej выпустил фанатское дополнение Annals of the Duchy. Оно расширяет историю Геральта в Toussaint, предлагает профессиональную озвучку и новые квесты, действие которых разворачивается после финала Blood and Wine.",
-      "telegram_message_id": "2398",
-      "telegram_url": "https://t.me/gamepulse_newss/2398",
-      "telegram_published_at": "2026-11-09T11:47:17.935344+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/witcher-3-mod-quest-annals-of-the-duchy-01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-09T11:47:19.410753+00:00"
-    },
-    {
       "fingerprint": "99a8762869bc1669f9c871d2",
       "title": "Iconic British Retail Store Gets GTA 6 Takeover Featuring Exclusive $3,355 Varsity Jacket",
       "url": "https://ign.com/articles/selfridges-gta-6-takeover-varsity-jacket",
@@ -20504,7 +20487,23 @@
       "threads_id": "disabled",
       "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/3763074-smashmelee_c5a694.jpg?w=300",
       "threads_published_at": "2026-12-03T14:32:38.097114+00:00"
+    },
+    {
+      "fingerprint": "df33a0bd57005c18dd3ad1b7",
+      "title": "PlayStation Link wireless technology expands to more gaming accessories",
+      "url": "https://blog.playstation.com/2026/12/03/playstation-link-wireless-technology-expands-to-more-gaming-accessories",
+      "source": "PlayStation Blog",
+      "published_at_source": "2026-12-03T14:31:04+00:00",
+      "score": 12,
+      "event_key": "playstation-link-expands-to-more-gaming-accessories",
+      "title_ru": "Беспроводная технология PlayStation Link поддерживается новыми аксессуарами",
+      "threads_teaser_ru": "Беспроводная технология PlayStation Link расширяется на аксессуары от новых партнеров, включая Razer, JBL и Turtle Beach. Первым таким устройством стал контроллер Backbone Neo – PlayStation Edition.",
+      "telegram_message_id": "3602",
+      "telegram_url": "https://t.me/gamepulse_newss/3602",
+      "telegram_published_at": "2026-12-03T14:46:58.744406+00:00",
+      "threads_id": null,
+      "image_url": "https://blog.playstation.com/tachyon/2048/12/063c3d008987e0409fb726a9fbb70ceaaa4bdf17-scaled.jpg"
     }
   ],
-  "updated_at": "2026-12-03T14:32:38.097202+00:00"
+  "updated_at": "2026-12-03T14:46:58.744488+00:00"
 }
