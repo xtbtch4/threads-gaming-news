@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "31eae73337bea31938fcd1b1",
-      "title": "6 Modern Fantasy Books That Rival The Lord of the Rings",
-      "url": "https://polygon.com/modern-fantasy-books-like-lord-of-the-rings",
-      "source": "Polygon",
-      "published_at_source": "2026-11-09T09:00:17+00:00",
-      "score": 6,
-      "event_key": "Polygon article modern fantasy books like The Lord of the Rings",
-      "title_ru": "Polygon представил подборку современных фэнтези-серий, сопоставимых с The Lord of the Rings",
-      "threads_teaser_ru": "Издание Polygon составило список современных фэнтези-саг, способных потягаться с The Lord of the Rings. В подборку вошли масштабные серии от Брэндона Сандерсона, Джо Аберкромби, Н. К. Джемисин и других авторов, переосмысливающих жанр.",
-      "telegram_message_id": "2393",
-      "telegram_url": "https://t.me/gamepulse_newss/2393",
-      "telegram_published_at": "2026-11-09T09:17:25.593929+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22923785/4k_fellowship_movie_screencaps.com_10644.jpg?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-09T09:17:27.229260+00:00"
-    },
-    {
       "fingerprint": "bf4e431f25aef06056e1e84d",
       "title": "COD: Modern Warfare 4 gets a surprisingly sudden free trial, so you can see what the game's extraction mode DMZ is like",
       "url": "https://eurogamer.net/call-of-duty-modern-warfare-4-dmz-free-trial-november",
@@ -20504,7 +20487,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/state-of-decay-3-headline-steam.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-03T12:46:53.938929+00:00"
+    },
+    {
+      "fingerprint": "105c6422ed7f5e0adc83a2a0",
+      "title": "PlayStation Partner Awards 2026 Japan Asia winners announced",
+      "url": "https://blog.playstation.com/2026/12/03/playstation-partner-awards-2026-japan-asia-winners-announced",
+      "source": "PlayStation Blog",
+      "published_at_source": "2026-12-03T13:00:09+00:00",
+      "score": 16,
+      "event_key": "playstation_partner_awards_2026_japan_asia_winners",
+      "title_ru": "Объявлены победители PlayStation Partner Awards 2026 Japan Asia",
+      "threads_teaser_ru": "Sony Interactive Entertainment подвела итоги PlayStation Partner Awards 2026 Japan Asia. В этом году церемония прошла в 32-й раз и представила три новые категории наряду с привычными номинациями.",
+      "telegram_message_id": "3597",
+      "telegram_url": "https://t.me/gamepulse_newss/3597",
+      "telegram_published_at": "2026-12-03T13:02:51.376768+00:00",
+      "threads_id": null,
+      "image_url": "https://blog.playstation.com/tachyon/2048/12/c2ca073e43d80186da1c4baa7d3a19b75854a1e2.jpg"
     }
   ],
-  "updated_at": "2026-12-03T12:46:53.939020+00:00"
+  "updated_at": "2026-12-03T13:02:51.376865+00:00"
 }
