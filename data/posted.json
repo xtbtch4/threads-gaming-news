@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "92b5923e523b559530333608",
-      "title": "Phasmophobia players raise over $230,000 for heart charity, more than double last year's total",
-      "url": "https://eurogamer.net/phasmophobia-ghost-hunts-for-hearts-230000-american-heart-association",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-08T16:41:10+00:00",
-      "score": 9,
-      "event_key": "Phasmophobia community raises funds for American Heart Association",
-      "title_ru": "Сообщество Phasmophobia собрало более $230 000 для American Heart Association",
-      "threads_teaser_ru": "Игроки в Phasmophobia установили новый рекорд благотворительности: в рамках акции Ghost Hunts for Hearts было собрано свыше $230 000 для American Heart Association. Узнайте, какую награду получили все пользователи за преодоление поставленной цели.",
-      "telegram_message_id": "2378",
-      "telegram_url": "https://t.me/gamepulse_newss/2378",
-      "telegram_published_at": "2026-11-08T16:47:08.806137+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/phasmophobia_header_AdobeStock_291529108.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-08T16:47:10.192596+00:00"
-    },
-    {
       "fingerprint": "c6b47781cfebdb3e115abab0",
       "title": "Zelda: Ocarina of Time Is Guaranteed a GOTY Nomination. It Will Never Win",
       "url": "https://polygon.com/zelda-ocarina-of-time-switch-2-remake-goty-game-awards",
@@ -20504,7 +20487,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/horses-review-header.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-02T23:48:04.814935+00:00"
+    },
+    {
+      "fingerprint": "5ec49ba1413fa263873b9e16",
+      "title": "Turtle Beach Is Doing a Scavenger Hunt Inside GTA 6, And You Can Win $25,000 IRL",
+      "url": "https://ign.com/articles/turtle-beach-is-doing-a-scavenger-hunt-inside-gta-6-and-you-can-win-25000-irl",
+      "source": "IGN",
+      "published_at_source": "2026-12-02T23:18:43+00:00",
+      "score": 15,
+      "event_key": "turtle beach scavenger hunt gta 6 cash prize",
+      "title_ru": "Turtle Beach анонсировала конкурс с призом в $25 000 в GTA 6",
+      "threads_teaser_ru": "Turtle Beach запустила необычный конкурс в GTA 6: игрокам нужно найти виртуальную пальму, похожую на логотип компании. Победитель получит 25 000 долларов.",
+      "telegram_message_id": "3582",
+      "telegram_url": "https://t.me/gamepulse_newss/3582",
+      "telegram_published_at": "2026-12-03T00:02:28.488186+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/11/17/gta-6-spekulationen-beziehungssystem-1794933650291.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-02T23:48:04.815031+00:00"
+  "updated_at": "2026-12-03T00:02:28.488300+00:00"
 }
