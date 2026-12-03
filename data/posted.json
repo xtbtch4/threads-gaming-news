@@ -1,24 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "b2652320c17cacaccaabfd29",
-      "title": "Mass Effect Creator Is ‘Optimistic’ the Series Will Live On",
-      "url": "https://polygon.com/mass-effect-future-casey-hudson-optimistic",
-      "source": "Polygon",
-      "published_at_source": "2026-11-09T12:00:14+00:00",
-      "score": 10,
-      "event_key": "Casey Hudson discusses future of canceled Mass Effect project",
-      "title_ru": "Создатель Mass Effect оптимистично оценивает будущее серии",
-      "threads_teaser_ru": "Разработчики и фанаты продолжают бороться за возвращение Mass Effect после закрытия BioWare и отмены новой игры в серии. Кейси Хадсон поддерживает сообщество и верит, что проект еще может получить второй шанс, хотя права на него остаются у EA.",
-      "telegram_message_id": "2400",
-      "telegram_url": "https://t.me/gamepulse_newss/2400",
-      "telegram_published_at": "2026-11-09T12:17:10.213142+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/mass-effect-universe.jpg?w=1600&h=900&fit=crop",
-      "video_url": "https://video.polygonimages.com/2026/11/mass-effect-tm-legendary-edition-official-reveal-trailer-4k-1793915643.mp4",
-      "threads_published_at": "2026-11-09T12:17:11.581110+00:00"
-    },
-    {
       "fingerprint": "76b090c435df21846b9b83db",
       "title": "London department store Selfridges launches sizeable GTA 6 takeover, featuring a varsity jacket that costs an eye-watering £2,500",
       "url": "https://eurogamer.net/selfridges-gta-6-collab-takeover",
@@ -20504,7 +20486,24 @@
       "threads_id": "disabled",
       "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2025/12/ArcRaiders_Keyart_Main-014b1343ab13b8fee7b2.jpg",
       "threads_published_at": "2026-12-03T15:02:52.655243+00:00"
+    },
+    {
+      "fingerprint": "32d8cf3e08775026daf48adb",
+      "title": "The Witcher 4 Officially Set for Big Reveal at The Game Awards",
+      "url": "https://polygon.com/the-witcher-4-news-the-game-awards-2026",
+      "source": "Polygon",
+      "published_at_source": "2026-12-03T14:56:38+00:00",
+      "score": 12,
+      "event_key": "the witcher 4 big reveal at the game awards 2026",
+      "title_ru": "The Witcher 4 получит новый показ на The Game Awards 2026",
+      "threads_teaser_ru": "CD Projekt Red и Джефф Кили подтвердили, что на церемонии The Game Awards 2026 покажут новый материал по The Witcher 4. Релиз самой игры намечен на 2028 год.",
+      "telegram_message_id": "3604",
+      "telegram_url": "https://t.me/gamepulse_newss/3604",
+      "telegram_published_at": "2026-12-03T15:17:05.054537+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/the-witcher-4-ciri.jpg?w=1600&h=900&fit=crop",
+      "video_url": "https://video.polygonimages.com/2026/12/actiongamesgoty-1796175749.mp4"
     }
   ],
-  "updated_at": "2026-12-03T15:02:52.655349+00:00"
+  "updated_at": "2026-12-03T15:17:05.054633+00:00"
 }
