@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "1d6005034e76a4b7b1c24438",
-      "title": "Petit Planet, aka HoYoverse's Take on Animal Crossing, Is Packed With Charm and Attention to Detail | IGN Preview",
-      "url": "https://ign.com/articles/petit-planet-aka-hoyoverses-take-on-animal-crossing-is-packed-with-charm-and-attention-to-detail-ign-preview",
-      "source": "IGN",
-      "published_at_source": "2026-11-09T01:00:00+00:00",
-      "score": 5,
-      "event_key": "HoYoverse introduces cozy life simulation game Petit Planet",
-      "title_ru": "Превью Petit Planet от студии HoYoverse",
-      "threads_teaser_ru": "HoYoverse представила симулятор жизни Petit Planet, который во многом опирается на формулу Animal Crossing. В игре предстоит развивать собственную планету, выращивать дерево Luca для трансформации ландшафта и выстраивать отношения с соседями.",
-      "telegram_message_id": "2389",
-      "telegram_url": "https://t.me/gamepulse_newss/2389",
-      "telegram_published_at": "2026-11-09T01:32:46.760528+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/06/14-1794006993620.png?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-09T01:32:48.195525+00:00"
-    },
-    {
       "fingerprint": "e83ee57ad02d39bd2645f356",
       "title": "Denis Villeneuve Praises Human Creativity Over AI Prompts, Almost Announces New Bond",
       "url": "https://ign.com/articles/denis-villeneuve-praises-human-creativity-over-ai-prompts-almost-announces-new-bond",
@@ -20503,7 +20486,24 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/gta-6-headline-launch-gallery-15.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-03T11:32:29.603233+00:00"
+    },
+    {
+      "fingerprint": "f046856acf52f8611d5824ea",
+      "title": "Forget Crimes, GTA 6 Players Are Spending Hours on Its Most Peaceful Activity",
+      "url": "https://polygon.com/gta-6-birdwatchers-birding",
+      "source": "Polygon",
+      "published_at_source": "2026-12-02T18:48:47+00:00",
+      "score": 8,
+      "event_key": "birdwatching in GTA 6 becomes popular hobby",
+      "title_ru": "В GTA 6 игроки увлеклись наблюдением за птицами",
+      "threads_teaser_ru": "Пока одни игроки устраивают хаос, другие посвящают часы мирному хобби: изучению фауны Leonida. В GTA 6 обнаружили 60 видов птиц, поведение и локации которых соответствуют реальным экологическим зонам Южной Флориды.",
+      "telegram_message_id": "3593",
+      "telegram_url": "https://t.me/gamepulse_newss/3593",
+      "telegram_published_at": "2026-12-03T11:47:13.557642+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-flamingos-grasslands.webp?w=1600&h=900&fit=crop",
+      "video_url": "https://video.polygonimages.com/2026/12/actiongamesgoty-1796175749.mp4"
     }
   ],
-  "updated_at": "2026-12-03T11:32:29.603321+00:00"
+  "updated_at": "2026-12-03T11:47:13.557757+00:00"
 }
