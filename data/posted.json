@@ -20501,9 +20501,10 @@
       "telegram_message_id": "3603",
       "telegram_url": "https://t.me/gamepulse_newss/3603",
       "telegram_published_at": "2026-12-03T15:02:51.214219+00:00",
-      "threads_id": null,
-      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2025/12/ArcRaiders_Keyart_Main-014b1343ab13b8fee7b2.jpg"
+      "threads_id": "disabled",
+      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2025/12/ArcRaiders_Keyart_Main-014b1343ab13b8fee7b2.jpg",
+      "threads_published_at": "2026-12-03T15:02:52.655243+00:00"
     }
   ],
-  "updated_at": "2026-12-03T15:02:51.214293+00:00"
+  "updated_at": "2026-12-03T15:02:52.655349+00:00"
 }
