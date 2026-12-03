@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "99a8762869bc1669f9c871d2",
-      "title": "Iconic British Retail Store Gets GTA 6 Takeover Featuring Exclusive $3,355 Varsity Jacket",
-      "url": "https://ign.com/articles/selfridges-gta-6-takeover-varsity-jacket",
-      "source": "IGN",
-      "published_at_source": "2026-11-09T11:30:49+00:00",
-      "score": 15,
-      "event_key": "selfridges gta 6 takeover london activation",
-      "title_ru": "В лондонском универмаге Selfridges открылась масштабная промо-акция GTA 6",
-      "threads_teaser_ru": "В лондонском универмаге Selfridges открылась масштабная промо-акция в честь GTA 6 с эксклюзивным мерчем и автомобилем Grotti Cheetah Classic на витрине.",
-      "telegram_message_id": "2399",
-      "telegram_url": "https://t.me/gamepulse_newss/2399",
-      "telegram_published_at": "2026-11-09T12:02:24.709474+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/09/gta-main-1794223738435.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-09T12:02:26.477169+00:00"
-    },
-    {
       "fingerprint": "b2652320c17cacaccaabfd29",
       "title": "Mass Effect Creator Is ‘Optimistic’ the Series Will Live On",
       "url": "https://polygon.com/mass-effect-future-casey-hudson-optimistic",
@@ -20504,7 +20487,23 @@
       "threads_id": "disabled",
       "image_url": "https://blog.playstation.com/tachyon/2048/12/063c3d008987e0409fb726a9fbb70ceaaa4bdf17-scaled.jpg",
       "threads_published_at": "2026-12-03T14:47:00.491298+00:00"
+    },
+    {
+      "fingerprint": "4df9d910bf2411bfdfdd68dc",
+      "title": "ARC Raiders Drops Into XBOX Game Pass on December 3",
+      "url": "https://news.xbox.com/en-us/2026/12/03/arc-raiders-game-pass",
+      "source": "Xbox Wire",
+      "published_at_source": "2026-12-03T15:00:00+00:00",
+      "score": 14,
+      "event_key": "arc_raiders_xbox_game_pass_release",
+      "title_ru": "ARC Raiders вышла в XBOX Game Pass",
+      "threads_teaser_ru": "Экстракшн-адвенчура ARC Raiders от Embark Studios теперь доступна подписчикам XBOX Game Pass на XBOX Series X|С и PC. Игроков жлают вылазки на поверхность за ресурсами, опасные машины ARC и встречи с другими выжившими.",
+      "telegram_message_id": "3603",
+      "telegram_url": "https://t.me/gamepulse_newss/3603",
+      "telegram_published_at": "2026-12-03T15:02:51.214219+00:00",
+      "threads_id": null,
+      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2025/12/ArcRaiders_Keyart_Main-014b1343ab13b8fee7b2.jpg"
     }
   ],
-  "updated_at": "2026-12-03T14:47:00.491391+00:00"
+  "updated_at": "2026-12-03T15:02:51.214293+00:00"
 }
