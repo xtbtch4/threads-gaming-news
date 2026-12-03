@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "739921f81a4abe05cbb3bc14",
-      "title": "Father Arrested After Leaving Sleeping 6-Year-Old Daughter in Line for Pokémon Cards",
-      "url": "https://ign.com/articles/father-arrested-after-leaving-sleeping-6-year-old-daughter-in-line-for-pokmon-cards",
-      "source": "IGN",
-      "published_at_source": "2026-11-08T16:00:00+00:00",
-      "score": 7,
-      "event_key": "man arrested for leaving daughter in line for Pokemon cards",
-      "title_ru": "Мужчина оставил шестилетнюю дочь в очереди за Pokémon cards и был арестован",
-      "threads_teaser_ru": "В Южной Каролине арестовали отца, который оставил 6-летнюю дочь спать на улице в очереди за Pokémon cards, чтобы самому уйти домой. Девочку нашли неравнодушные свидетели, когда мужчина не вернулся спустя час.",
-      "telegram_message_id": "2391",
-      "telegram_url": "https://t.me/gamepulse_newss/2391",
-      "telegram_published_at": "2026-11-09T04:47:04.016060+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2025/02/27/pokemon-tcg-trailer-blog-1740667087951.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-09T04:47:05.457465+00:00"
-    },
-    {
       "fingerprint": "645f82bd75c6aec39f7598cd",
       "title": "U2's The Edge Apparently Wrote a Full Script for Elf 2 But Was Never Able to Bring It to Life",
       "url": "https://ign.com/articles/u2s-the-edge-apparently-wrote-a-full-script-for-elf-2-but-was-never-able-to-bring-it-to-life",
@@ -20504,7 +20487,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/rockstar-union-gta-6.webp?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-03T12:02:34.735539+00:00"
+    },
+    {
+      "fingerprint": "643af2c67f5093f5d6c72791",
+      "title": "Love and destruction in Vice City: the captivating dynamic at the heart of GTA 6",
+      "url": "https://eurogamer.net/gta-6-love-and-destruction-captivating-dynamic-at-heart",
+      "source": "Eurogamer",
+      "published_at_source": "2026-12-03T11:58:00+00:00",
+      "score": 13,
+      "event_key": "gta 6 balance of creation and destruction features",
+      "title_ru": "Баланс созидания и разрушения в Grand Theft Auto 6",
+      "threads_teaser_ru": "В Grand Theft Auto 6 знаменитая разрушительная свобода уравновешена механикой созидания: ремонт, уход за персонажами, рутина и забота об отношениях.",
+      "telegram_message_id": "3595",
+      "telegram_url": "https://t.me/gamepulse_newss/3595",
+      "telegram_published_at": "2026-12-03T12:16:52.208851+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/gta-hug-header.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-03T12:02:34.735628+00:00"
+  "updated_at": "2026-12-03T12:16:52.208936+00:00"
 }
