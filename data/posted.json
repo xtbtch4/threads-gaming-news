@@ -1,24 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "adf9237ff1fff5aa0e94e038",
-      "title": "Sega’s Most Influential Platformer Deserves Its Big Remake Moment Next",
-      "url": "https://polygon.com/super-monkey-ball-retrospective-25-years-sega",
-      "source": "Polygon",
-      "published_at_source": "2026-11-09T00:00:17+00:00",
-      "score": 8,
-      "event_key": "Super Monkey Ball 25th anniversary and potential remake",
-      "title_ru": "Серия Super Monkey Ball отмечает 25-летие",
-      "threads_teaser_ru": "Серия Super Monkey Ball отмечает 25-летие. В ноябре выходит сборник Super Monkey Ball Triple Pack для Nintendo Switch, включающий Banana Rumble и Banana Mania. Однако аналитики считают, что франшизе не помешал бы полноценный амбициозный ремейк оригинальной игры.",
-      "telegram_message_id": "2387",
-      "telegram_url": "https://t.me/gamepulse_newss/2387",
-      "telegram_published_at": "2026-11-09T00:03:08.106126+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/assets/4489221/gamecube-controller-photo_1280.jpg?w=1200&h=675&fit=crop",
-      "video_url": "https://video.polygonimages.com/2026/11/pio-ep11-v2-1793888604.mp4",
-      "threads_published_at": "2026-11-09T00:03:09.514702+00:00"
-    },
-    {
       "fingerprint": "ef4856e8de57b9b397e96ad6",
       "title": "Zelda: Ocarina of Time and WoW: Forever Are the Good Kind of Remakes",
       "url": "https://polygon.com/patch-notes-remakes-zelda-ocarina-of-time-wow-forever",
@@ -20504,7 +20486,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2025/02/26/ps5console-1740609475402.jpeg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-03T11:02:46.137614+00:00"
+    },
+    {
+      "fingerprint": "b1b81ff6f31928ce7567221d",
+      "title": "Ringworld colony builder Arc of Icarus challenges you to raise a culture inside a tiny green oasis while tramping away from an icy apocalypse",
+      "url": "https://rockpapershotgun.com/ringworld-colony-builder-arc-of-icarus-challenges-you-to-raise-a-culture-inside-a-tiny-green-oasis-while-tramping-away-from-an-icy-apocalypse",
+      "source": "Rock Paper Shotgun",
+      "published_at_source": "2026-12-03T11:01:10+00:00",
+      "score": 10,
+      "event_key": "Arc of Icarus sci-fi colony builder announcement",
+      "title_ru": "Анонсирован градостроительный симулятор Arc of Icarus",
+      "threads_teaser_ru": "В игре Arc of Icarus вы не просто строите город, а постоянно убегаете от ледяного апокалипсиса. Выживать нужно на узкой полоске пригодной земли на вращающемся мире-кольце, где с одной стороны царит смертельный зной, а с другой — бесконечные морозы.",
+      "telegram_message_id": "3591",
+      "telegram_url": "https://t.me/gamepulse_newss/3591",
+      "telegram_published_at": "2026-12-03T11:17:04.515592+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/arc-of-icarus.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-03T11:02:46.137707+00:00"
+  "updated_at": "2026-12-03T11:17:04.515681+00:00"
 }
