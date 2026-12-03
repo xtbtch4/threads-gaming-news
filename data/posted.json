@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "611472c8c92222a486b6fa69",
-      "title": "WoW: Forever Boosts Dungeon XP As Blizzard Struggles to Get Leveling Balance Right",
-      "url": "https://polygon.com/wow-forever-dungeon-xp-boost-leveling",
-      "source": "Polygon",
-      "published_at_source": "2026-11-09T10:59:17+00:00",
-      "score": 10,
-      "event_key": "Blizzard increases dungeon monster XP in World of Warcraft: Forever",
-      "title_ru": "Blizzard увеличила опыт за убийство монстров в подземельях World of Warcraft: Forever",
-      "threads_teaser_ru": "Blizzard изменила баланс прокачки в World of Warcraft: Forever: опыт за убийство монстров в подземельях увеличен на 50%. Разработчики пытаются найти оптимальный баланс между скоростью получения уровней и важностью открытого мира, отвечая на критику сообщества.",
-      "telegram_message_id": "2397",
-      "telegram_url": "https://t.me/gamepulse_newss/2397",
-      "telegram_published_at": "2026-11-09T11:17:06.946003+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/wow_forever_announce_dungeon_dalaran_073.jpg?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-09T11:17:08.399258+00:00"
-    },
-    {
       "fingerprint": "62c2a58bb81e0513ea3280b5",
       "title": "Ahead of The Witcher 3: Songs of the Past, here's a \"lore friendly unofficial expansion to Geralt's life in Toussaint\" from a well-established quest modder",
       "url": "https://rockpapershotgun.com/ahead-of-the-witcher-3-songs-of-the-past-heres-a-lore-friendly-unofficial-expansion-to-geralts-life-in-toussaint-from-a-well-established-quest-modder",
@@ -20504,7 +20487,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/03/lucia-caminos-10-1796302191126.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-03T14:17:09.013861+00:00"
+    },
+    {
+      "fingerprint": "2c8def91dd746b8b0e6aa699",
+      "title": "Super Smash Bros. Melee’s Fans Have Finally Taken the Game Apart",
+      "url": "https://gamespot.com/articles/super-smash-bros-melees-fans-have-finally-taken-the-game-apart",
+      "source": "GameSpot",
+      "published_at_source": "2026-12-03T14:30:00+00:00",
+      "score": 15,
+      "event_key": "super-smash-bros-melee-fully-decompiled-by-fans",
+      "title_ru": "Фанатам Super Smash Bros. Melee удалось полностью декомпилировать игру",
+      "threads_teaser_ru": "Сообщество Super Smash Bros. Melee полностью декомпилировало игру спустя более чем шесть лет работы. Проект пересоздал программный код в языке C, открывая путь к новым модам, ПК-версии и глубокому изучению классики с GameCube.",
+      "telegram_message_id": "3601",
+      "telegram_url": "https://t.me/gamepulse_newss/3601",
+      "telegram_published_at": "2026-12-03T14:32:36.077922+00:00",
+      "threads_id": null,
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/3763074-smashmelee_c5a694.jpg?w=300"
     }
   ],
-  "updated_at": "2026-12-03T14:17:09.013952+00:00"
+  "updated_at": "2026-12-03T14:32:36.078020+00:00"
 }
