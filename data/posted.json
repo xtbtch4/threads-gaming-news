@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "cbb02b2830d28cdda51ee2b2",
-      "title": "\"The lesson learned is you can have both\": Skyrim lead designer reckons there's merit in Baldur's Gate 3-style tough choices and Bethesda's do-anything approach",
-      "url": "https://rockpapershotgun.com/the-lesson-learned-is-you-can-have-both-skyrim-lead-designer-reckons-theres-merit-in-baldurs-gate-3-style-tough-choices-and-bethesdas-do-anything-approach",
-      "source": "Rock Paper Shotgun",
-      "published_at_source": "2026-11-09T14:30:40+00:00",
-      "score": 12,
-      "event_key": "skyrim-lead-designer-bruce-nesmith-baldurs-gate-3-choices",
-      "title_ru": "Дизайнер Skyrim оценил подход Baldur's Gate 3 к выборам в RPG",
-      "threads_teaser_ru": "Бывший ведущий дизайнер Skyrim Брюс Несмит рассказал, что думает о влиятельных решениях в Baldur's Gate 3 и философии полной свободы в играх Bethesda.",
-      "telegram_message_id": "2407",
-      "telegram_url": "https://t.me/gamepulse_newss/2407",
-      "telegram_published_at": "2026-11-09T14:32:43.452422+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/skyrim-mod-in-game-patcher-get-rid-of-conflicts-01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-09T14:32:45.465868+00:00"
-    },
-    {
       "fingerprint": "f14ff33176647c4db9a465f3",
       "title": "Nintendo's legendary Kirby designer Masahiro Sakurai weighs in on gen-AI, saying \"it has yet to gain my trust\" but not to reject it completely",
       "url": "https://eurogamer.net/masahiro-sakurai-generative-ai-famitsu",
@@ -20504,7 +20487,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/02/marvels-iron-man-poster-1796243548455.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-03T17:02:58.332556+00:00"
+    },
+    {
+      "fingerprint": "025fac5b471aa0d2e636057e",
+      "title": "Overwatch Officially Reveals New Hero Hudson in First Trailer",
+      "url": "https://polygon.com/overwatch-hudson-reveal-trailer-hero-55-season-6-2026",
+      "source": "Polygon",
+      "published_at_source": "2026-12-03T17:06:04+00:00",
+      "score": 14,
+      "event_key": "overwatch reveals new hero hudson season 6",
+      "title_ru": "Blizzard представила нового героя Hudson для Overwatch",
+      "threads_teaser_ru": "В Overwatch анонсировали нового героя — омника-детектива Hudson, который пополнит игру 8 декабря с началом шестого сезона Chasing Shadows. Изначально его планировали сделать персонажем поддержки, но в итоге перевели в класс урона.",
+      "telegram_message_id": "3610",
+      "telegram_url": "https://t.me/gamepulse_newss/3610",
+      "telegram_published_at": "2026-12-03T17:17:02.774452+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/hudson-hero-trailer-overwatch-screenshot.jpeg?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-12-03T17:02:58.332653+00:00"
+  "updated_at": "2026-12-03T17:17:02.774536+00:00"
 }
