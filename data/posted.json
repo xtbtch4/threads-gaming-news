@@ -20501,9 +20501,10 @@
       "telegram_message_id": "3606",
       "telegram_url": "https://t.me/gamepulse_newss/3606",
       "telegram_published_at": "2026-12-03T16:02:16.809047+00:00",
-      "threads_id": null,
-      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/FY26-Social-FPD_12-3-2026_1920x1080-393c8b59cb9925984b42.jpg"
+      "threads_id": "disabled",
+      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/FY26-Social-FPD_12-3-2026_1920x1080-393c8b59cb9925984b42.jpg",
+      "threads_published_at": "2026-12-03T16:02:18.441605+00:00"
     }
   ],
-  "updated_at": "2026-12-03T16:02:16.809127+00:00"
+  "updated_at": "2026-12-03T16:02:18.441694+00:00"
 }
