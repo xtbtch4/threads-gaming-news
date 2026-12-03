@@ -20501,9 +20501,10 @@
       "telegram_message_id": "3589",
       "telegram_url": "https://t.me/gamepulse_newss/3589",
       "telegram_published_at": "2026-12-03T10:32:23.709552+00:00",
-      "threads_id": null,
-      "image_url": "https://assets-prd.ignimgs.com/2026/12/02/103-year-old-woman-competes-tekken-tournament-1796252716705.jpg?width=1280&format=jpg&auto=webp&quality=80"
+      "threads_id": "disabled",
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/02/103-year-old-woman-competes-tekken-tournament-1796252716705.jpg?width=1280&format=jpg&auto=webp&quality=80",
+      "threads_published_at": "2026-12-03T10:32:25.792057+00:00"
     }
   ],
-  "updated_at": "2026-12-03T10:32:23.709653+00:00"
+  "updated_at": "2026-12-03T10:32:25.792144+00:00"
 }
