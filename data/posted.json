@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "252a3b35b8c900369ef26567",
-      "title": "Mortal Kombat 2 Is Winning The Race To Become Mortal Kombat 2",
-      "url": "https://gamespot.com/articles/mortal-kombat-2-is-winning-the-race-to-become-mortal-kombat-2",
-      "source": "GameSpot",
-      "published_at_source": "2026-11-09T12:58:56+00:00",
-      "score": 12,
-      "event_key": "ed-boon-mortal-kombat-name-poll",
-      "title_ru": "Ed Boon проводит опрос о названии для следующей части Mortal Kombat",
-      "threads_teaser_ru": "Креативный директор NetherRealm Studios Ed Boon запустил опрос о возможном названии следующей игры серии Mortal Kombat. Узнайте, какой вариант сейчас лидирует и почему это может запутать игроков.",
-      "telegram_message_id": "2405",
-      "telegram_url": "https://t.me/gamepulse_newss/2405",
-      "telegram_published_at": "2026-11-09T13:46:49.740346+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://www.gamespot.com/wp-content/uploads/original/1601/16018044/4460326-mk-2-poster.jpg?w=300",
-      "threads_published_at": "2026-11-09T13:46:51.391011+00:00"
-    },
-    {
       "fingerprint": "57f739d31ccb7f1e7e428e3e",
       "title": "Skyrim lead designer hopes Sentinel will finally solve The Elder Scrolls' ladder problem",
       "url": "https://eurogamer.net/the-elder-scrolls-6-sentinel-ladders-skyrim-bethesda-designer",
@@ -20504,7 +20487,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/01/resident_evil_requiem_-_re_showcase_screenshot_9.jpeg?w=1600&h=900&fit=crop",
       "threads_published_at": "2026-12-03T16:32:33.505767+00:00"
+    },
+    {
+      "fingerprint": "9cc26c2099cb8cadf72bbdb7",
+      "title": "How Accurate Are GTA 6’s Motorcycles?",
+      "url": "https://gamespot.com/videos/how-accurate-are-gta-6s-motorcycles",
+      "source": "GameSpot",
+      "published_at_source": "2026-12-03T16:00:00+00:00",
+      "score": 13,
+      "event_key": "gta 6 motorcycles realism analysis",
+      "title_ru": "Реалистичны ли мотоциклы в GTA 6?",
+      "threads_teaser_ru": "Мотоциклы в Grand Theft Auto 6 далеки от строгих симуляторов в угоду геймплею, но разработчики всё же спрятали в них массу неожиданно точных и реалистичных деталей.",
+      "telegram_message_id": "3608",
+      "telegram_url": "https://t.me/gamepulse_newss/3608",
+      "telegram_published_at": "2026-12-03T16:47:56.156303+00:00",
+      "threads_id": null,
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/Feature_GTA6Bike_ThumbSITE.jpg?w=300"
     }
   ],
-  "updated_at": "2026-12-03T16:32:33.505872+00:00"
+  "updated_at": "2026-12-03T16:47:56.156399+00:00"
 }
