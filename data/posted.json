@@ -20500,10 +20500,11 @@
       "telegram_message_id": "3604",
       "telegram_url": "https://t.me/gamepulse_newss/3604",
       "telegram_published_at": "2026-12-03T15:17:05.054537+00:00",
-      "threads_id": null,
+      "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/the-witcher-4-ciri.jpg?w=1600&h=900&fit=crop",
-      "video_url": "https://video.polygonimages.com/2026/12/actiongamesgoty-1796175749.mp4"
+      "video_url": "https://video.polygonimages.com/2026/12/actiongamesgoty-1796175749.mp4",
+      "threads_published_at": "2026-12-03T15:17:06.616581+00:00"
     }
   ],
-  "updated_at": "2026-12-03T15:17:05.054633+00:00"
+  "updated_at": "2026-12-03T15:17:06.616687+00:00"
 }
