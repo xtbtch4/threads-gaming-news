@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "dc077a82ae10e4f6e3a0cb32",
-      "title": "Modern Warfare 4 DMZ Players Desperate To Save The Dog Find New Clues",
-      "url": "https://gamespot.com/articles/modern-warfare-4-dmz-players-desperate-to-save-the-dog-find-new-clues",
-      "source": "GameSpot",
-      "published_at_source": "2026-11-09T15:47:45+00:00",
-      "score": 11,
-      "event_key": "modern warfare 4 dmz players search clues to save dog",
-      "title_ru": "Игроки в Modern Warfare 4 обнаружили новые намеки на спасение собаки",
-      "threads_teaser_ru": "Игроки в Modern Warfare 4 DMZ обнаружили новый предмет «Rex's Goggles», породивший надежды на добавление миссии по спасению раненой собаки Rex из обучающего задания.",
-      "telegram_message_id": "2413",
-      "telegram_url": "https://t.me/gamepulse_newss/2413",
-      "telegram_published_at": "2026-11-09T16:02:37.580628+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/11/DMZ-Rex-the-dog.jpg?w=300",
-      "threads_published_at": "2026-11-09T16:02:39.215254+00:00"
-    },
-    {
       "fingerprint": "d9943beee238fd8ab66d423f",
       "title": "A Free GTA 6 Competitor Is Blowing Up on Steam",
       "url": "https://polygon.com/gta-6-competitor-rob-run-blowing-up-steam",
@@ -20503,7 +20486,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/the-talos-principle-3-release-date.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-03T22:03:07.891031+00:00"
+    },
+    {
+      "fingerprint": "6324415f8f618ea4774c6f3a",
+      "title": "25 Years Later, Super Smash Bros. Melee Is Still The Perfect Sequel",
+      "url": "https://gamespot.com/articles/super-smash-bros-melee-is-still-the-perfect-sequel",
+      "source": "GameSpot",
+      "published_at_source": "2026-12-03T20:30:00+00:00",
+      "score": 12,
+      "event_key": "Super Smash Bros. Melee 25th anniversary celebration",
+      "title_ru": "Super Smash Bros. Melee отмечает 25-летие",
+      "threads_teaser_ru": "Super Smash Bros. Melee исполнилось 25 лет. Проект называют эталонным сиквелом, который смог сбалансировать простоту и глубину игрового процесса, а также укрепил культовый статус контроллера GameCube. Вспоминаем, почему игра остается важной частью индустрии.",
+      "telegram_message_id": "3616",
+      "telegram_url": "https://t.me/gamepulse_newss/3616",
+      "telegram_published_at": "2026-12-03T22:47:17.859402+00:00",
+      "threads_id": null,
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/Screenshot-2026-12-03-at-9.58.08-AM.png?w=300"
     }
   ],
-  "updated_at": "2026-12-03T22:03:07.891117+00:00"
+  "updated_at": "2026-12-03T22:47:17.859516+00:00"
 }
