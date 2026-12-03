@@ -20501,9 +20501,10 @@
       "telegram_message_id": "3601",
       "telegram_url": "https://t.me/gamepulse_newss/3601",
       "telegram_published_at": "2026-12-03T14:32:36.077922+00:00",
-      "threads_id": null,
-      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/3763074-smashmelee_c5a694.jpg?w=300"
+      "threads_id": "disabled",
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/3763074-smashmelee_c5a694.jpg?w=300",
+      "threads_published_at": "2026-12-03T14:32:38.097114+00:00"
     }
   ],
-  "updated_at": "2026-12-03T14:32:36.078020+00:00"
+  "updated_at": "2026-12-03T14:32:38.097202+00:00"
 }
