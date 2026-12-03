@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "22d4fb6535a0a2f31a789da0",
-      "title": "Godzilla Minus Zero Stomps on Expectations With $63 Million Box Office Opening Weekend",
-      "url": "https://ign.com/articles/godzilla-minus-zero-stomps-on-expectations-with-63-million-box-office-opening-weekend",
-      "source": "IGN",
-      "published_at_source": "2026-11-08T18:47:03+00:00",
-      "score": 7,
-      "event_key": "Godzilla Minus Zero global box office opening success",
-      "title_ru": "Godzilla Minus Zero успешно стартовал в мировом прокате",
-      "threads_teaser_ru": "Новый фильм Godzilla Minus Zero оправдал ожидания, собрав 63 миллиона долларов на старте. Картина установила рекорд для зарубежных лент и показала лучший результат для японского кино в IMAX, а в центре сюжета оказалось противостояние с Кинг Гидорой.",
-      "telegram_message_id": "2382",
-      "telegram_url": "https://t.me/gamepulse_newss/2382",
-      "telegram_published_at": "2026-11-08T20:17:05.770943+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/08/godzilla-minus-zero-box-office-1794161947960.png?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-08T20:17:07.268583+00:00"
-    },
-    {
       "fingerprint": "2a4f9b59caf39d146fbef293",
       "title": "2026’s Games You Should Play Before The Game Awards, Described In One Sentence",
       "url": "https://gamespot.com/articles/2026s-games-you-should-play-before-the-game-awards-described-in-one-sentence",
@@ -20504,7 +20487,23 @@
       "threads_id": "disabled",
       "image_url": "https://drop-assets.ea.com/images/B4EOxBE4GHeMnMZpdov9m/561b5168eb70a9a77011d7cd52542eb5/Coda_x_EA_-_Coda_Press_Page__1_.png?im=AspectCrop=(16,9),xPosition=0.4140625,yPosition=0.49537037037037035",
       "threads_published_at": "2026-12-03T05:02:44.150639+00:00"
+    },
+    {
+      "fingerprint": "37e99b03c2d5f75955456de2",
+      "title": "December Store Update 2026",
+      "url": "https://store.steampowered.com/news/app/578080/view/719048701512779976",
+      "source": "Steam",
+      "published_at_source": "2026-11-30T14:00:00+00:00",
+      "score": 11,
+      "event_key": "steam store update december 2026 announcement",
+      "title_ru": "Обновление игрового магазина Steam за декабрь 2026 года",
+      "threads_teaser_ru": "Steam выпустил обновление своего магазина за декабрь 2026 года. Анонс, опубликованный 30 ноября, коснулся расширения способов подключения и взаимодействия пользователей. В тексте также упоминаются изменения, связанные с играми категории Free To Play.",
+      "telegram_message_id": "3586",
+      "telegram_url": "https://t.me/gamepulse_newss/3586",
+      "telegram_published_at": "2026-12-03T09:32:44.202449+00:00",
+      "threads_id": null,
+      "image_url": "https://clan.fastly.steamstatic.com/images/27971017/50f606e60b8a0f46e0b7afddb395c6cfed4bd75f.png"
     }
   ],
-  "updated_at": "2026-12-03T05:02:44.150718+00:00"
+  "updated_at": "2026-12-03T09:32:44.202543+00:00"
 }
