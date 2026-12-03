@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "d9943beee238fd8ab66d423f",
-      "title": "A Free GTA 6 Competitor Is Blowing Up on Steam",
-      "url": "https://polygon.com/gta-6-competitor-rob-run-blowing-up-steam",
-      "source": "Polygon",
-      "published_at_source": "2026-11-09T16:15:47+00:00",
-      "score": 14,
-      "event_key": "rob run gains popularity on steam early access",
-      "title_ru": "Бесплатная игра ROB RUN набирает популярность в Steam",
-      "threads_teaser_ru": "Бесплатная криминальная песочница ROB RUN от Kefir Games привлекла внимание сотен тысяч игроков в Steam в преддверии релиза Grand Theft Auto 6. Что известно о новом проекте?",
-      "telegram_message_id": "2414",
-      "telegram_url": "https://t.me/gamepulse_newss/2414",
-      "telegram_published_at": "2026-11-09T16:17:15.645824+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/gta-6-couple-in-car.webp?w=1200&h=675&fit=crop",
-      "threads_published_at": "2026-11-09T16:17:17.181657+00:00"
-    },
-    {
       "fingerprint": "b9ed6b13e6e5578c9228a325",
       "title": "Cyberattack on Sega third-party newsletter distributor reportedly sees over two million email addresses leaked, but Sega accounts unaffected",
       "url": "https://rockpapershotgun.com/cyberattack-on-sega-third-party-newsletter-distributor-reportedly-sees-over-two-million-email-addresses-leaked-but-sega-accounts-unaffected",
@@ -20503,7 +20486,23 @@
       "threads_id": "disabled",
       "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/Screenshot-2026-12-03-at-9.58.08-AM.png?w=300",
       "threads_published_at": "2026-12-03T22:47:19.227485+00:00"
+    },
+    {
+      "fingerprint": "dc4b54ba51da0befcb8ef21a",
+      "title": "Darkshaper Caeser, a Stealth-Action Game Set in Supernatural Ancient Rome, Announced for PC",
+      "url": "https://ign.com/articles/darkshaper-caeser-a-stealth-action-game-set-in-supernatural-ancient-rome-announced-for-pc",
+      "source": "IGN",
+      "published_at_source": "2026-12-03T23:00:00+00:00",
+      "score": 15,
+      "event_key": "darkshaper-caesar-announced-for-pc",
+      "title_ru": "Анонсирована стелс-экшен игра Darkshaper Caesar в сеттинге сверхъестественного Древнего Рима",
+      "threads_teaser_ru": "Анонсирован стелс-экшен Darkshaper Caesar от Stormind Games в сеттинге мистического Древнего Рима для PC. Игрокам предстоит сыграть за убийцу Артемиуса, использующего силы света и тени.",
+      "telegram_message_id": "3617",
+      "telegram_url": "https://t.me/gamepulse_newss/3617",
+      "telegram_published_at": "2026-12-03T23:02:42.607259+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/02/darkshaper-caesar-kill-1796244093796.png?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-03T22:47:19.227598+00:00"
+  "updated_at": "2026-12-03T23:02:42.607354+00:00"
 }
