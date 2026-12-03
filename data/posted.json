@@ -20501,9 +20501,10 @@
       "telegram_message_id": "3596",
       "telegram_url": "https://t.me/gamepulse_newss/3596",
       "telegram_published_at": "2026-12-03T12:46:52.189828+00:00",
-      "threads_id": null,
-      "image_url": "https://assetsio.gnwcdn.com/state-of-decay-3-headline-steam.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+      "threads_id": "disabled",
+      "image_url": "https://assetsio.gnwcdn.com/state-of-decay-3-headline-steam.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "threads_published_at": "2026-12-03T12:46:53.938929+00:00"
     }
   ],
-  "updated_at": "2026-12-03T12:46:52.189914+00:00"
+  "updated_at": "2026-12-03T12:46:53.939020+00:00"
 }
