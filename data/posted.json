@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "d878801c15bfb6a4e56068f9",
-      "title": "Sony Launches New PS Portal Model in Japan With Internal Storage for 'Future Functionality,' Changes Official Name",
-      "url": "https://ign.com/articles/sony-launches-new-ps-portal-model-in-japan-with-internal-storage-for-future-functionality-changes-official-name",
-      "source": "IGN",
-      "published_at_source": "2026-11-09T16:23:27+00:00",
-      "score": 13,
-      "event_key": "sony-launches-new-playstation-portal-model-in-japan",
-      "title_ru": "Sony выпустит новую модель PlayStation Portal в Японии",
-      "threads_teaser_ru": "Sony анонсировала новую модель PlayStation Portal в Японии со встроенной памятью для будущих функций. Устройство поступит в продажу 12 декабря.",
-      "telegram_message_id": "2419",
-      "telegram_url": "https://t.me/gamepulse_newss/2419",
-      "telegram_published_at": "2026-11-09T17:32:18.566203+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/09/portal-main-1794241328785.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-09T17:32:20.255212+00:00"
-    },
-    {
       "fingerprint": "ee06bdd695d2e3dce8bf43d3",
       "title": "DC Studios Hit with Major Shakeup: James Gunn & Peter Safran Officially Leaving",
       "url": "https://polygon.com/dc-studios-james-gunn-peter-safran-jeremy-latcham-skydance",
@@ -20503,7 +20486,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/02/11-1796242029016.png?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-04T00:02:52.606342+00:00"
+    },
+    {
+      "fingerprint": "1ff01d2ffa1d42ea90b15fd1",
+      "title": "Honking geese aren’t the only danger in North Shore, an \"atmospheric coming-of-age adventure\" about ice skating through rural Canada",
+      "url": "https://rockpapershotgun.com/honking-geese-arent-the-only-danger-in-north-shore-an-atmospheric-coming-of-age-adventure-about-ice-skating-through-rural-canada",
+      "source": "Rock Paper Shotgun",
+      "published_at_source": "2026-12-03T15:00:00+00:00",
+      "score": 13,
+      "event_key": "Devolver Direct announcement of North Shore ice skating game",
+      "title_ru": "Анонсирована North Shore — атмосферная игра о катании на коньках по замерзшей Канаде",
+      "threads_teaser_ru": "На Devolver Direct представили North Shore — атмосферное приключение, где нужно кататься на коньках по замерзшей Канаде. Вместо обычного спорта игроков ждут мрачные всадники, агрессивные гуси и даже гигантская лягушка. Дата релиза пока неизвестна.",
+      "telegram_message_id": "3622",
+      "telegram_url": "https://t.me/gamepulse_newss/3622",
+      "telegram_published_at": "2026-12-04T00:17:41.737020+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/North-Shore-announcement.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-04T00:02:52.606425+00:00"
+  "updated_at": "2026-12-04T00:17:41.737105+00:00"
 }
