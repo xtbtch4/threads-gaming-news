@@ -1,24 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "5b507f4b76e301022d8fd839",
-      "title": "Superman Sequel Will Officially Introduce the DCU’s Wonder Woman, Report Says",
-      "url": "https://polygon.com/superman-2-man-of-tomorrow-wonder-woman-adria-arjona",
-      "source": "Polygon",
-      "published_at_source": "2026-11-09T21:12:33+00:00",
-      "score": 7,
-      "event_key": "Wonder Woman debut in Superman Man of Tomorrow movie",
-      "title_ru": "В сиквеле Superman: Man of Tomorrow появится Wonder Woman",
-      "threads_teaser_ru": "Появились новые подробности о грядущем фильме DC Studios Man of Tomorrow. Отчеты указывают на то, что в ленте дебютирует Wonder Woman, а также раскрыты планы на будущий фильм о Batman и возможные сиквелы про Superman.",
-      "telegram_message_id": "2450",
-      "telegram_url": "https://t.me/gamepulse_newss/2450",
-      "telegram_published_at": "2026-11-10T04:17:19.218261+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/wonder-woman-alex-ross-dc.jpg?w=1600&h=900&fit=crop",
-      "video_url": "https://video.polygonimages.com/2026/11/sq-deborah-ann-woll-4draft-1793633350.mp4",
-      "threads_published_at": "2026-11-10T04:17:20.712305+00:00"
-    },
-    {
       "fingerprint": "1a5bb0fb37ae594c3c02e309",
       "title": "Cops Arrest Dad For Leaving 6-Year-Old In Line Overnight To Save Spot For Pokemon Cards",
       "url": "https://gamespot.com/articles/cops-arrest-dad-for-leaving-6-year-old-in-line-overnight-to-save-spot-for-pokemon-cards",
@@ -20504,7 +20486,23 @@
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/violet-patty-shermy-the-snoopy-show.jpg?w=1600&h=900&fit=crop",
       "video_url": "https://video.polygonimages.com/2026/08/how-are-comics-made-and-who-makes-them-1787662417.mp4",
       "threads_published_at": "2026-12-04T09:16:46.499613+00:00"
+    },
+    {
+      "fingerprint": "91cbc112354be9d5f7a84828",
+      "title": "Amid ongoing legal troubles, Build a Rocket Boy quietly removes controversial influencer-hunting mission from MindsEye",
+      "url": "https://eurogamer.net/build-a-rocket-boy-mindseye-blacklisted-mission-cyberboi-lawsuit",
+      "source": "Eurogamer",
+      "published_at_source": "2026-12-03T14:13:20+00:00",
+      "score": 7,
+      "event_key": "Build a Rocket Boy removes Blacklisted mission from MindsEye",
+      "title_ru": "Из MindsEye удалили спорную миссию Blacklisted",
+      "threads_teaser_ru": "В MindsEye без предупреждения удалили миссию Blacklisted, где нужно было устранить инфлюенсера. Игроки и наблюдатели связывают это с продолжающейся тяжбой разработчиков против блогера Cyberboi, которого обвиняют в саботаже релиза.",
+      "telegram_message_id": "3653",
+      "telegram_url": "https://t.me/gamepulse_newss/3653",
+      "telegram_published_at": "2026-12-04T09:32:53.710269+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/MindsEye-header-showing-a-male-character-bathed-in-a-red-light.jfif?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-04T09:16:46.499711+00:00"
+  "updated_at": "2026-12-04T09:32:53.710361+00:00"
 }
