@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "7fe1ca8602311b8ad0ad049f",
-      "title": "GTA 6 Officially Breaks Pre-order Records on PlayStation and Xbox Stores",
-      "url": "https://polygon.com/gta-6-pre-order-records-ps5-xbox-series-x",
-      "source": "Polygon",
-      "published_at_source": "2026-11-10T16:40:33+00:00",
-      "score": 14,
-      "event_key": "gta-6-breaks-pre-order-records-playstation-xbox",
-      "title_ru": "GTA 6 установила рекорд по предзаказам на PlayStation и Xbox",
-      "threads_teaser_ru": "Grand Theft Auto 6 установила исторический рекорд по предзаказам в цифровых магазинах PlayStation и Xbox, значительно превзойдя ожидания издателя Take-Two Interactive. Релиз игры состоится уже 19 ноября.",
-      "telegram_message_id": "2480",
-      "telegram_url": "https://t.me/gamepulse_newss/2480",
-      "telegram_published_at": "2026-11-10T17:32:04.958747+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/gta-6-new-zealand-trick-header.jpg?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-10T17:32:06.228726+00:00"
-    },
-    {
       "fingerprint": "fe01a29c394ac75f63ddf6d8",
       "title": "5 Years Later, One of Anime’s Biggest Mysteries Has Officially Been Solved",
       "url": "https://polygon.com/dandadan-okarun-backstory-reveal-traumatic",
@@ -20503,7 +20486,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/04/mixcollage-04-dec-2026-08-02-am-8888-1796389383892.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-04T18:32:17.622985+00:00"
+    },
+    {
+      "fingerprint": "451dc7748791b84e14b9b9f6",
+      "title": "Sean Murray Reassures Fans He's Been Working on Light No Fire 'Every Day for Like 7 Years Now,' and There Will Be More To See Soon",
+      "url": "https://ign.com/articles/sean-murray-working-on-light-no-fire-every-day",
+      "source": "IGN",
+      "published_at_source": "2026-12-04T15:58:15+00:00",
+      "score": 9,
+      "event_key": "sean-murray-light-no-fire-development-update",
+      "title_ru": "Sean Murray рассказал о разработке Light No Fire",
+      "threads_teaser_ru": "Сооснователь Hello Games Sean Murray поделился редкими новостями о разработке Light No Fire. По его словам, он работает над проектом каждый день уже около семи лет, а сама игра остается самым амбициозным релизом студии.",
+      "telegram_message_id": "3683",
+      "telegram_url": "https://t.me/gamepulse_newss/3683",
+      "telegram_published_at": "2026-12-04T18:46:53.912917+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2023/12/08/light-no-fire-1702006722334.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-04T18:32:17.623076+00:00"
+  "updated_at": "2026-12-04T18:46:53.913004+00:00"
 }
