@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "d06e6239babccc0504e21bf0",
-      "title": "FragPunk Reveals Farlands: New Delivery PvPvE Adventure Now Available in Early Access",
-      "url": "https://news.xbox.com/en-us/2026/11/09/fragpunk-farlands-early-access",
-      "source": "Xbox Wire",
-      "published_at_source": "2026-11-09T16:00:00+00:00",
-      "score": 15,
-      "event_key": "fragpunk_farlands_early_access_launch",
-      "title_ru": "FragPunk получила новое PvPvE-приключение Farlands в раннем доступе",
-      "threads_teaser_ru": "Для FragPunk вышло масштабное обновление Farlands — постоянное PvPvE-приключение с доставкой грузов в общем развивающемся мире. Новинка уже доступна в раннем доступе на ПК и консолях.",
-      "telegram_message_id": "2433",
-      "telegram_url": "https://t.me/gamepulse_newss/2433",
-      "telegram_published_at": "2026-11-09T23:02:26.538313+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/11/Key-Art_xbox-1920x1080-en-e14c4b3b0b968bc86a4b-1024x576.png",
-      "threads_published_at": "2026-11-09T23:02:27.938691+00:00"
-    },
-    {
       "fingerprint": "fff48260d7fa3e259891e91b",
       "title": "As investors ask about GTA 6 and AI, Take-Two CEO once again puts faith in dev creativity, states making hit games \"remains the purview of human beings\"",
       "url": "https://eurogamer.net/gta-6-ai-strauss-zelnick-earnings-call-purview",
@@ -20502,7 +20485,23 @@
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/suicune-pokemon-sleep-2023.jpg?w=1600&h=900&fit=crop",
       "video_url": "https://video.polygonimages.com/2026/12/pok-mon-tcg-pocket-legend-of-the-silver-ocean-official-trailer-1796222794.mp4",
       "threads_published_at": "2026-12-04T04:32:53.663297+00:00"
+    },
+    {
+      "fingerprint": "10c5fb89af429fa3b1efdc15",
+      "title": "Sony Opens Refurbished PS5 Slim Model Bundles for Pre-Order as Console Demand Soars",
+      "url": "https://ign.com/articles/sony-opens-refurbished-ps5-slim-model-bundles-for-pre-order-as-console-demand-soars",
+      "source": "IGN",
+      "published_at_source": "2026-12-03T23:29:21+00:00",
+      "score": 8,
+      "event_key": "Sony opens pre-orders for refurbished PS5 Slim bundles",
+      "title_ru": "Sony открыла предзаказ на восстановленные консоли PS5 Slim",
+      "threads_teaser_ru": "Из-за высокого спроса на фоне выхода GTA 6 и приближающихся праздников Sony открыла предзаказ на восстановленные консоли PS5 Slim. Старт продаж намечен на 18 декабря.",
+      "telegram_message_id": "3636",
+      "telegram_url": "https://t.me/gamepulse_newss/3636",
+      "telegram_published_at": "2026-12-04T04:47:06.606937+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2024/09/23/ps5-pro-1-blogroll-1727135689150.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-04T04:32:53.663408+00:00"
+  "updated_at": "2026-12-04T04:47:06.607041+00:00"
 }
