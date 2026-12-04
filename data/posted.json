@@ -20500,9 +20500,10 @@
       "telegram_message_id": "3692",
       "telegram_url": "https://t.me/gamepulse_newss/3692",
       "telegram_published_at": "2026-12-04T21:02:52.354892+00:00",
-      "threads_id": null,
-      "image_url": "https://assets-prd.ignimgs.com/2026/12/04/pokemon-gcds-fashion-collab-1796416411773.jpg?width=1280&format=jpg&auto=webp&quality=80"
+      "threads_id": "disabled",
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/04/pokemon-gcds-fashion-collab-1796416411773.jpg?width=1280&format=jpg&auto=webp&quality=80",
+      "threads_published_at": "2026-12-04T21:02:53.745230+00:00"
     }
   ],
-  "updated_at": "2026-12-04T21:02:52.354983+00:00"
+  "updated_at": "2026-12-04T21:02:53.745327+00:00"
 }
