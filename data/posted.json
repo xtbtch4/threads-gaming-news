@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "7354692dc714b8c8d2d7cb82",
-      "title": "PlayStation Officially Cancels Live-service Shooter Fairgames",
-      "url": "https://polygon.com/sony-cancels-fairgames-live-service-shooter-ps5",
-      "source": "Polygon",
-      "published_at_source": "2026-11-10T21:27:49+00:00",
-      "score": 14,
-      "event_key": "Sony cancels Fairgames shooter development at Haven Studios",
-      "title_ru": "Sony отменила разработку шутера Fairgames",
-      "threads_teaser_ru": "Sony официально отменила разработку Fairgames, дебютного проекта Haven Studios. Несмотря на техническую готовность, отзывы игроков и показатели удержания не оправдали ожиданий компании в условиях сложного рынка PVP-шутеров. Студия теперь займется поддержкой других команд Sony.",
-      "telegram_message_id": "2493",
-      "telegram_url": "https://t.me/gamepulse_newss/2493",
-      "telegram_published_at": "2026-11-10T21:33:00.488371+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/9a417a36-b37d-4788-8a49-0111aee41351.jpeg?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-10T21:33:01.893959+00:00"
-    },
-    {
       "fingerprint": "4d17f60388a380f4c5bc2de4",
       "title": "Get a 20,000mAh 45W Power Bank With Integrated USB Cable for Under $20 Ahead of Black Friday",
       "url": "https://ign.com/articles/cuktech-power-bank-deal-november-2026",
@@ -20503,7 +20486,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/5c93d77d-78b4-4b61-8eca-2f6083e8f1cf.png?w=1600&h=900&fit=crop",
       "threads_published_at": "2026-12-04T21:47:00.484537+00:00"
+    },
+    {
+      "fingerprint": "112fd885ec0fa10059ef84d6",
+      "title": "The GTA 6 Story Won’t Take You To Lummox County, But Here’s Why You Should Make Time For It Anyway",
+      "url": "https://gamespot.com/articles/the-gta-6-story-wont-take-you-to-lummox-county-but-heres-why-you-should-make-time-for-it-anyway",
+      "source": "GameSpot",
+      "published_at_source": "2026-12-04T21:40:54+00:00",
+      "score": 10,
+      "event_key": "Lummox County is not visited during Grand Theft Auto 6 story",
+      "title_ru": "В Grand Theft Auto 6 есть регион Lummox County, который не задействован в сюжете",
+      "threads_teaser_ru": "В Grand Theft Auto 6 есть огромный регион, который разработчики полностью обошли вниманием в основном сюжете. Речь идет о горной местности Lummox County — там нет обязательных заданий, но полно развлечений, от охоты до уникальных пасхалок.",
+      "telegram_message_id": "3696",
+      "telegram_url": "https://t.me/gamepulse_newss/3696",
+      "telegram_published_at": "2026-12-04T22:02:51.731032+00:00",
+      "threads_id": null,
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/Mount_Kalaga_National_Park_06.166ouq5pjd7h0.jpg?w=300"
     }
   ],
-  "updated_at": "2026-12-04T21:47:00.484664+00:00"
+  "updated_at": "2026-12-04T22:02:51.731121+00:00"
 }
