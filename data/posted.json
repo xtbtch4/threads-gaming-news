@@ -20500,9 +20500,10 @@
       "telegram_message_id": "3654",
       "telegram_url": "https://t.me/gamepulse_newss/3654",
       "telegram_published_at": "2026-12-04T09:46:58.654070+00:00",
-      "threads_id": null,
-      "image_url": ""
+      "threads_id": "disabled",
+      "image_url": "",
+      "threads_published_at": "2026-12-04T09:47:00.010478+00:00"
     }
   ],
-  "updated_at": "2026-12-04T09:46:58.654158+00:00"
+  "updated_at": "2026-12-04T09:47:00.010580+00:00"
 }
