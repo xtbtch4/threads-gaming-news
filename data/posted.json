@@ -1,24 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "65c635e5cc32ca7484e1c6c0",
-      "title": "PlayStation Pulls Back Further From PC With End of PS Plus App",
-      "url": "https://polygon.com/sony-shuts-down-playstation-plus-pc-app-december-2026",
-      "source": "Polygon",
-      "published_at_source": "2026-11-10T18:05:04+00:00",
-      "score": 14,
-      "event_key": "sony shuts down playstation plus pc app",
-      "title_ru": "Sony закрывает приложение PlayStation Plus на PC",
-      "threads_teaser_ru": "Sony закрывает приложение PlayStation Plus на PC уже 10 декабря. Облачный стриминг игр для подписчиков Premium на компьютерах станет недоступен. Компания объяснила это тем, что приложением пользовались менее 0,4% подписчиков.",
-      "telegram_message_id": "2483",
-      "telegram_url": "https://t.me/gamepulse_newss/2483",
-      "telegram_published_at": "2026-11-10T18:17:02.606718+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2024/10/ps5-pro-games-list.jpg?w=1600&h=900&fit=crop",
-      "video_url": "https://video.polygonimages.com/2026/11/pio-ep11-v2-1793888604.mp4",
-      "threads_published_at": "2026-11-10T18:17:03.897505+00:00"
-    },
-    {
       "fingerprint": "0ed0cf5e37de1debd1a3d349",
       "title": "Side Effects Guaranteed in the First DLC For The Outer Worlds 2, Coming December 2",
       "url": "https://news.xbox.com/en-us/2026/11/10/side-effects-guaranteed-the-outer-worlds-2-dlc",
@@ -20503,7 +20485,24 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/GTA-6-Lucia_bnyTxLW.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-04T19:17:22.608113+00:00"
+    },
+    {
+      "fingerprint": "b71a30c8552a68349e0bbee8",
+      "title": "The Hunger Games Movies Are Officially Being Cut From Streaming on Peacock and Hulu",
+      "url": "https://polygon.com/hunger-games-movies-leaving-hulu-peacock-december-2026",
+      "source": "Polygon",
+      "published_at_source": "2026-12-04T18:39:10+00:00",
+      "score": 8,
+      "event_key": "hunger-games-movies-leaving-hulu-peacock-december",
+      "title_ru": "Фильмы франшизы The Hunger Games покидают Hulu и Peacock",
+      "threads_teaser_ru": "Все пять фильмов серии The Hunger Games удалят из библиотек Hulu и Peacock уже 13 декабря. Узнайте, какие картины покидают стриминговые сервисы и как это связано с прокатом новой части The Hunger Games: Sunrise on the Reaping.",
+      "telegram_message_id": "3686",
+      "telegram_url": "https://t.me/gamepulse_newss/3686",
+      "telegram_published_at": "2026-12-04T19:32:25.173892+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/hunger-games-katniss-everdeen.jpg?w=1600&h=900&fit=crop",
+      "video_url": "https://video.polygonimages.com/2026/12/ep15-v2-1796310344.mp4"
     }
   ],
-  "updated_at": "2026-12-04T19:17:22.608192+00:00"
+  "updated_at": "2026-12-04T19:32:25.174007+00:00"
 }
