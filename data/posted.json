@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "d4cdc36fc57b408820a632c9",
-      "title": "\"Something's really possible\" - Mass Effect cast rally around efforts to save the franchise on the first N7 Day after BioWare's closure",
-      "url": "https://eurogamer.net/mass-effect-cast-save-bioware-n7-day",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-09T20:09:50+00:00",
-      "score": 11,
-      "event_key": "Mass Effect cast supports SaveMassEffect movement after BioWare closure",
-      "title_ru": "Актеры озвучки Mass Effect поддержали кампанию #SaveMassEffect",
-      "threads_teaser_ru": "Актеры оригинальной трилогии Mass Effect объединились, чтобы поддержать фанатское движение #SaveMassEffect. Jennifer Hale, Mark Meer и другие участники озвучки записали видеообращение в день N7, прошедший без участия BioWare.",
-      "telegram_message_id": "2428",
-      "telegram_url": "https://t.me/gamepulse_newss/2428",
-      "telegram_published_at": "2026-11-09T20:17:19.730119+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/maxresdefault_wbxErkr.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-09T20:17:21.105642+00:00"
-    },
-    {
       "fingerprint": "5c44ac8ec3cb9e244a7a314c",
       "title": "DC Studios Is Getting A Marvel Veteran To Replace James Gunn And Peter Safran",
       "url": "https://gamespot.com/articles/dc-studios-is-getting-a-marvel-veteran-to-replace-james-gunn-and-peter-safran",
@@ -20501,7 +20484,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/roadless-key-art.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-04T02:47:36.738610+00:00"
+    },
+    {
+      "fingerprint": "4eb539a85d9f12a3520b2dfa",
+      "title": "Warhammer 40,000: Dawn of War 4 gets a day one patch that makes painting your fidgety units easier, appeals to the ultrawide monitor crowd, and fixes some bugs",
+      "url": "https://rockpapershotgun.com/warhammer-40000-dawn-of-war-4-gets-a-day-one-patch-that-makes-painting-your-fidgety-units-easier-appeals-to-the-ultrawide-mointor-crowd-and-fixes-some-bugs",
+      "source": "Rock Paper Shotgun",
+      "published_at_source": "2026-12-03T20:09:20+00:00",
+      "score": 9,
+      "event_key": "Warhammer 40000 Dawn of War 4 day one patch",
+      "title_ru": "Warhammer 40,000: Dawn of War 4 получила патч первого дня",
+      "threads_teaser_ru": "Вышедшая сегодня Warhammer 40,000: Dawn of War 4 обзавелась патчем первого дня. В игру добавили экспериментальную поддержку ультрашироких мониторов 32:9 и упростили покраску юнитов, позволив ставить их анимацию на паузу в редакторе.",
+      "telegram_message_id": "3631",
+      "telegram_url": "https://t.me/gamepulse_newss/3631",
+      "telegram_published_at": "2026-12-04T03:02:43.881633+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/warhammer-40k-dawn-of-war-4-01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-04T02:47:36.738719+00:00"
+  "updated_at": "2026-12-04T03:02:43.881719+00:00"
 }
