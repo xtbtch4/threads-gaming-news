@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "cd2d60db591e3de7abf859f2",
-      "title": "GTA 5’s Trevor Should Be In GTA 6 Sitting On The Toilet To “Pass The Torch,” Actor Says",
-      "url": "https://gamespot.com/articles/gta-5s-trevor-should-be-in-gta-6-sitting-on-the-toilet-to-pass-the-torch-actor-says",
-      "source": "GameSpot",
-      "published_at_source": "2026-11-09T19:30:17+00:00",
-      "score": 15,
-      "event_key": "steven ogg wants trevor cameo in gta 6",
-      "title_ru": "Актёр Steven Ogg высказался о возможном появлении Trevor в GTA 6",
-      "threads_teaser_ru": "Исполнитель роли Trevor в Grand Theft Auto 5 считает, что его персонаж мог бы появиться в начале GTA 6 ради символической передачи эстафеты новым героям.",
-      "telegram_message_id": "2427",
-      "telegram_url": "https://t.me/gamepulse_newss/2427",
-      "telegram_published_at": "2026-11-09T20:02:06.608803+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/11/trevor.jpg?w=300",
-      "threads_published_at": "2026-11-09T20:02:08.204081+00:00"
-    },
-    {
       "fingerprint": "d4cdc36fc57b408820a632c9",
       "title": "\"Something's really possible\" - Mass Effect cast rally around efforts to save the franchise on the first N7 Day after BioWare's closure",
       "url": "https://eurogamer.net/mass-effect-cast-save-bioware-n7-day",
@@ -20501,7 +20484,23 @@
       "threads_id": "disabled",
       "image_url": "https://sm.ign.com/t/ign_pk/news/b/brotherwis/brotherwise-games-confirms-the-future-of-the-cosmere-rpg_r22d.1200.jpg",
       "threads_published_at": "2026-12-04T02:32:57.581331+00:00"
+    },
+    {
+      "fingerprint": "4edf156262405e250f8fe936",
+      "title": "One of the prettiest and deepest retro RPGs in recent years, Roadwarden, is getting a spiritual sequel",
+      "url": "https://eurogamer.net/roadwarden-spiritual-sequel-roadless-fantasy-rpg",
+      "source": "Eurogamer",
+      "published_at_source": "2026-12-03T22:00:00+00:00",
+      "score": 9,
+      "event_key": "Moral Anxiety announces Roadless spiritual sequel to Roadwarden",
+      "title_ru": "Анонсирована Roadless — духовный наследник RPG Roadwarden",
+      "threads_teaser_ru": "Разработчики Roadwarden анонсировали свой следующий проект — Roadless. Это вновь текстовая фэнтези-RPG в той же вселенной, но с важным нововведением: теперь под контролем игрока будет целый отряд из трех человек. Релиз для PC ожидается в 2028 году.",
+      "telegram_message_id": "3630",
+      "telegram_url": "https://t.me/gamepulse_newss/3630",
+      "telegram_published_at": "2026-12-04T02:47:35.260541+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/roadless-key-art.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-04T02:32:57.581449+00:00"
+  "updated_at": "2026-12-04T02:47:35.260630+00:00"
 }
