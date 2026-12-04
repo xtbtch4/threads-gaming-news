@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "f5c050fe553d8eede8614e70",
-      "title": "Warhammer’s Brutal Fantasy Football Game Just Suffered Another Setback",
-      "url": "https://polygon.com/warhammer-blood-bowl-delayed-2027",
-      "source": "Polygon",
-      "published_at_source": "2026-11-09T19:00:33+00:00",
-      "score": 14,
-      "event_key": "Warhammer Blood Bowl release date delay to 2027",
-      "title_ru": "Релиз Warhammer Blood Bowl перенесли на 2027 год",
-      "threads_teaser_ru": "Разработчики Warhammer Blood Bowl объявили о переносе игры на начало 2027 года. Студия хочет уделить больше времени полировке проекта, чтобы не разочаровать фанатов. Владельцев Blood Bowl 3 ждет приятный бонус: они получат новую игру бесплатно.",
-      "telegram_message_id": "2424",
-      "telegram_url": "https://t.me/gamepulse_newss/2424",
-      "telegram_published_at": "2026-11-09T19:02:56.557400+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/warhammer-blood-bowl.jpg?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-09T19:02:57.851284+00:00"
-    },
-    {
       "fingerprint": "5d27a0d0309b02f1ea38ad9a",
       "title": "Zelda: Ocarina Of Time Players Are Creating Incredible Cover Songs In The Game",
       "url": "https://gamespot.com/articles/zelda-ocarina-of-time-players-are-creating-incredible-cover-songs-in-the-game",
@@ -20502,7 +20485,23 @@
       "threads_id": "disabled",
       "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Steambot_KA_NOLOGO_16x9_CLOSEUP-cd2a6426d727ea6578e7.jpg",
       "threads_published_at": "2026-12-04T01:32:47.856618+00:00"
+    },
+    {
+      "fingerprint": "b745c104ff5352c9a6846dc9",
+      "title": "Backbone Announces Neo Controller, Finally Brings Game Streaming To Roku",
+      "url": "https://gamespot.com/articles/backbone-announces-neo-controller-game-streaming-roku-tv-remote-play",
+      "source": "GameSpot",
+      "published_at_source": "2026-12-03T06:30:00+00:00",
+      "score": 11,
+      "event_key": "backbone-announces-neo-controller-and-roku-game-streaming",
+      "title_ru": "Backbone анонсировала контроллер Neo и поддержку стриминга на Roku",
+      "threads_teaser_ru": "Компания Backbone анонсировала самую крупную линейку новинок со времен выхода первого контроллера. В список вошли устройство Neo, а также долгожданная поддержка игрового стриминга на телевизионных платформах Roku.",
+      "telegram_message_id": "3627",
+      "telegram_url": "https://t.me/gamepulse_newss/3627",
+      "telegram_published_at": "2026-12-04T01:47:34.125696+00:00",
+      "threads_id": null,
+      "image_url": ""
     }
   ],
-  "updated_at": "2026-12-04T01:32:47.856729+00:00"
+  "updated_at": "2026-12-04T01:47:34.125823+00:00"
 }
