@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "0ed0cf5e37de1debd1a3d349",
-      "title": "Side Effects Guaranteed in the First DLC For The Outer Worlds 2, Coming December 2",
-      "url": "https://news.xbox.com/en-us/2026/11/10/side-effects-guaranteed-the-outer-worlds-2-dlc",
-      "source": "Xbox Wire",
-      "published_at_source": "2026-11-10T18:00:00+00:00",
-      "score": 14,
-      "event_key": "The Outer Worlds 2 Side Effects Guaranteed DLC release date",
-      "title_ru": "Первое дополнение для The Outer Worlds 2 выйдет 2 декабря",
-      "threads_teaser_ru": "Стала известна дата выхода первого сюжетного расширения для The Outer Worlds 2. Дополнение Side Effects Guaranteed предложит игрокам новый регион, повышение лимита уровня до 36, свежие перки и оружие. Релиз состоится уже 2 декабря.",
-      "telegram_message_id": "2484",
-      "telegram_url": "https://t.me/gamepulse_newss/2484",
-      "telegram_published_at": "2026-11-10T18:47:12.140910+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/11/XBOX_TOW-Expansion_KeyArt_Horizontal-3ff701b040bc3de8c709.jpg",
-      "threads_published_at": "2026-11-10T18:47:13.539149+00:00"
-    },
-    {
       "fingerprint": "ee6cbe50f0e823224b139859",
       "title": "Nintendo Officially Shuts Down Switch 2 Jailbreak in New Update",
       "url": "https://polygon.com/nintendo-switch-2-jailbreak-update",
@@ -20503,7 +20486,23 @@
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/hunger-games-katniss-everdeen.jpg?w=1600&h=900&fit=crop",
       "video_url": "https://video.polygonimages.com/2026/12/ep15-v2-1796310344.mp4",
       "threads_published_at": "2026-12-04T19:32:26.627646+00:00"
+    },
+    {
+      "fingerprint": "b181a2a21cf361251cfd3f17",
+      "title": "Star Wars Galactic Racer Update Officially Brings Iconic Legends to The Game",
+      "url": "https://polygon.com/free-star-wars-galactic-racer-update",
+      "source": "Polygon",
+      "published_at_source": "2026-12-04T18:23:20+00:00",
+      "score": 8,
+      "event_key": "star-wars-galactic-racer-speed-legends-update-released",
+      "title_ru": "Бесплатное обновление Speed Legends для Star Wars: Galactic Racer добавляет новых персонажей и приватные лобби",
+      "threads_teaser_ru": "Для Star Wars: Galactic Racer вышло бесплатное обновление Speed Legends. Оно добавило двух новых гонщиков, восемь сценариев, приватные лобби и перенастройку управления.",
+      "telegram_message_id": "3687",
+      "telegram_url": "https://t.me/gamepulse_newss/3687",
+      "telegram_published_at": "2026-12-04T19:47:28.061114+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/star-wars_-galactic-racer-launch-screenshot-2.png?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-12-04T19:32:26.627752+00:00"
+  "updated_at": "2026-12-04T19:47:28.061195+00:00"
 }
