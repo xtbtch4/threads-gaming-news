@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "3b111df39b667311b842089e",
-      "title": "This week in PC games: solve the disappearance of 700 people, build a night market for spirits, and play chess on a board that disobeys physics",
-      "url": "https://rockpapershotgun.com/this-week-in-pc-games-solve-the-disappearance-of-700-people-build-a-night-market-for-spirits-and-play-chess-on-a-board-that-disobeys-physics",
-      "source": "Rock Paper Shotgun",
-      "published_at_source": "2026-11-09T14:00:00+00:00",
-      "score": 6,
-      "event_key": "gta 6 release preparation and weekly game round up",
-      "title_ru": "Релиз GTA 6 на следующей неделе и другие события в индустрии",
-      "threads_teaser_ru": "На следующей неделе состоится релиз GTA 6, к которому активно готовится вся редакция Rock Paper Shotgun. Что еще происходит в индустрии на этой неделе — читайте в нашем материале.",
-      "telegram_message_id": "2468",
-      "telegram_url": "https://t.me/gamepulse_newss/2468",
-      "telegram_published_at": "2026-11-10T12:02:18.792583+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/Oboro-no-Ichi-night-market.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-10T12:02:20.109944+00:00"
-    },
-    {
       "fingerprint": "86bb5d0717ef6243a33012b8",
       "title": "Steam's new Steam Deck framerate graphs are good news for handheld players, though I wouldn't fully trust the numbers yet",
       "url": "https://rockpapershotgun.com/steams-new-steam-deck-framerate-graphs-are-good-news-for-handheld-players-though-i-wouldnt-fully-trust-the-numbers-yet",
@@ -20503,7 +20486,23 @@
       "threads_id": "disabled",
       "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/Steam.jpg?w=300",
       "threads_published_at": "2026-12-04T14:47:30.404277+00:00"
+    },
+    {
+      "fingerprint": "39670e1f10900ba861e541ab",
+      "title": "Upcoming LEGO Sets: Release Dates for 2027",
+      "url": "https://ign.com/articles/upcoming-lego-set-release-dates",
+      "source": "IGN",
+      "published_at_source": "2026-12-04T05:00:00+00:00",
+      "score": 12,
+      "event_key": "IGN updates list of upcoming official LEGO set releases",
+      "title_ru": "IGN обновили график выхода новых наборов LEGO",
+      "threads_teaser_ru": "IGN обновили список всех анонсированных наборов LEGO с актуальными датами выхода. В подборку попали новинки из серий Star Wars, Harry Potter и Nintendo. Редакция исключила все слухи и неанонсированные проекты, оставив только официальную информацию.",
+      "telegram_message_id": "3671",
+      "telegram_url": "https://t.me/gamepulse_newss/3671",
+      "telegram_published_at": "2026-12-04T15:32:57.947686+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/04/untitled-design-3-1787852407526-1796391979054.png?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-04T14:47:30.404370+00:00"
+  "updated_at": "2026-12-04T15:32:57.947789+00:00"
 }
