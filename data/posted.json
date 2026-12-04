@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "b5f3170445bf00db550d76a6",
-      "title": "God of War: Ragnarok is reportedly the highest-earning PlayStation Studios game this generation, but Marvel's Spider-Man 2 isn't far behind",
-      "url": "https://eurogamer.net/god-of-war-ragnarok-highest-earning-playstation-game",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-09T19:02:00+00:00",
-      "score": 6,
-      "event_key": "god of war ragnarok highest earning playstation game report",
-      "title_ru": "God of War: Ragnarok стала самой прибыльной игрой PlayStation Studios этого поколения",
-      "threads_teaser_ru": "Новый отчет раскрыл финансовые успехи игр PlayStation Studios текущего поколения. Лидером по сборам стала God of War: Ragnarok, а следом за ней расположилась Marvel's Spider-Man 2.",
-      "telegram_message_id": "2459",
-      "telegram_url": "https://t.me/gamepulse_newss/2459",
-      "telegram_published_at": "2026-11-10T09:46:59.022247+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/God-of-War-Ragnar%C3%B6k---State-of-Play-Sep-2022-Story-Trailer-_-PS5-%26-PS4-Games-1-1-screenshot.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-10T09:47:00.482713+00:00"
-    },
-    {
       "fingerprint": "ebee2f9078b67c958d47c337",
       "title": "Warhammer Survivors Out Now on XBOX Game Pass! Defeat the Gloomspite Gitz With These Tips",
       "url": "https://news.xbox.com/en-us/2026/11/10/warhammer-survivors-gloomspite-gitz",
@@ -20504,7 +20487,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/11/30/bosesmartultrasoundbar2-1796052827649.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-04T11:32:59.683936+00:00"
+    },
+    {
+      "fingerprint": "1a1a0538f18a24e887f30214",
+      "title": "GTA 6’s Motorcycles Have One Terrifyingly Realistic Feature That Riders Will Recognize",
+      "url": "https://gamespot.com/articles/gta-6-motorcycles-have-one-terrifyingly-realistic-feature-that-riders-will-recognize",
+      "source": "GameSpot",
+      "published_at_source": "2026-12-03T17:27:09+00:00",
+      "score": 5,
+      "event_key": "GTA 6 motorcycle realism details Rockstar Games",
+      "title_ru": "Реалистичные детали мотоциклов в GTA 6",
+      "threads_teaser_ru": "Мотоциклы в GTA 6 получили неожиданно высокую степень детализации. Rockstar Games проработали даже такие мелочи, как характерный звук остывающего двигателя и реалистичное управление байками руками и ногами персонажей.",
+      "telegram_message_id": "3662",
+      "telegram_url": "https://t.me/gamepulse_newss/3662",
+      "telegram_published_at": "2026-12-04T11:47:07.129309+00:00",
+      "threads_id": null,
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-launch-screens-4.jpg?w=300"
     }
   ],
-  "updated_at": "2026-12-04T11:32:59.684036+00:00"
+  "updated_at": "2026-12-04T11:47:07.129393+00:00"
 }
