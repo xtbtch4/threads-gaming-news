@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "5c44ac8ec3cb9e244a7a314c",
-      "title": "DC Studios Is Getting A Marvel Veteran To Replace James Gunn And Peter Safran",
-      "url": "https://gamespot.com/articles/dc-studios-is-getting-a-marvel-veteran-to-replace-james-gunn-and-peter-safran",
-      "source": "GameSpot",
-      "published_at_source": "2026-11-09T18:15:39+00:00",
-      "score": 14,
-      "event_key": "jeremy_latcham_replaces_gunn_safran_dc_studios",
-      "title_ru": "Jeremy Latcham сменит James Gunn и Peter Safran во главе DC Studios",
-      "threads_teaser_ru": "Руководители DC Studios James Gunn и Peter Safran покидают свои посты, а их преемником станет ветерен Marvel Jeremy Latcham. Что это значит для будущего киновселенной и видеоигр по комиксам?",
-      "telegram_message_id": "2429",
-      "telegram_url": "https://t.me/gamepulse_newss/2429",
-      "telegram_published_at": "2026-11-09T22:02:10.858387+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/11/DC-Studios.jpg?w=300",
-      "threads_published_at": "2026-11-09T22:02:12.376852+00:00"
-    },
-    {
       "fingerprint": "b3270606011353bb3cff6ac8",
       "title": "GTA 6 pre-orders are tracking \"well above expectations\" and the game will \"set a new baseline\" for Take-Two, says CEO Strauss Zelnick",
       "url": "https://eurogamer.net/gta-6-preorders-tracking-take-two-earnings-call",
@@ -20501,7 +20484,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/warhammer-40k-dawn-of-war-4-01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-04T03:02:45.323744+00:00"
+    },
+    {
+      "fingerprint": "aeea5aa4df4320ae18265f3f",
+      "title": "Activision QA worker union secure guaranteed pay rises, limits on mandatory crunch and \"guardrails on unilateral AI implementations\" in first contract",
+      "url": "https://rockpapershotgun.com/activision-qa-worker-union-secure-guaranteed-pay-rises-limits-on-mandatory-crunch-and-guardrails-on-unilateral-ai-implementations-in-first-contract",
+      "source": "Rock Paper Shotgun",
+      "published_at_source": "2026-12-03T16:59:50+00:00",
+      "score": 9,
+      "event_key": "Activision QA workers ratify first union contract",
+      "title_ru": "QA-тестировщики Activision ратифицировали первый профсоюзный контракт",
+      "threads_teaser_ru": "QA-тестировщики Activision, работающие над Call of Duty, спустя два года переговоров добились первого профсоюзного контракта. В числе условий — ограничения на принудительные переработки, защита от одностороннего внедрения ИИ и гарантированный рост зарплат.",
+      "telegram_message_id": "3632",
+      "telegram_url": "https://t.me/gamepulse_newss/3632",
+      "telegram_published_at": "2026-12-04T03:17:11.713306+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/call-of-duty-modern-warfare-4-beta-dates-01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-04T03:02:45.323835+00:00"
+  "updated_at": "2026-12-04T03:17:11.713394+00:00"
 }
