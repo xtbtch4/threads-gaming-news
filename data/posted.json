@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "c6315bdbf19651aa80d5b039",
-      "title": "Switch 2 and Switch consoles updated to version 23.5.0 as Nintendo quietly re-introduces eShop gifting",
-      "url": "https://eurogamer.net/switch-2-and-switch-consoles-updated-to-version-2350-as-nintendo-quietly-re-introduces-eshop-gifting",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-10T09:22:50+00:00",
-      "score": 13,
-      "event_key": "Nintendo updates Switch and Switch 2 to version 23.5.0",
-      "title_ru": "Nintendo выпустила обновление 23.5.0 для Switch и Switch 2",
-      "threads_teaser_ru": "Nintendo обновила прошивку Switch и Switch 2 до версии 23.5.0. Главное изменение — подготовка к запуску системы дарения игр между участниками семейной группы, который запланирован на 17 ноября 2026 года.",
-      "telegram_message_id": "2458",
-      "telegram_url": "https://t.me/gamepulse_newss/2458",
-      "telegram_published_at": "2026-11-10T09:32:17.545553+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/switch-2-gifting.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-10T09:32:18.802312+00:00"
-    },
-    {
       "fingerprint": "b5f3170445bf00db550d76a6",
       "title": "God of War: Ragnarok is reportedly the highest-earning PlayStation Studios game this generation, but Marvel's Spider-Man 2 isn't far behind",
       "url": "https://eurogamer.net/god-of-war-ragnarok-highest-earning-playstation-game",
@@ -20504,7 +20487,23 @@
       "threads_id": "disabled",
       "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/6_2977fc.png?w=300",
       "threads_published_at": "2026-12-04T11:17:28.278776+00:00"
+    },
+    {
+      "fingerprint": "9f8cc3e2d161be03a11d1aad",
+      "title": "Better Than Black Friday: Save $400 On the Bose Smart Ultra Soundbar With Dolby Atmos",
+      "url": "https://ign.com/articles/bose-smart-ultra-dolby-atmos-soundbar-deal-cyber-monday-sale-2026",
+      "source": "IGN",
+      "published_at_source": "2026-12-03T21:10:00+00:00",
+      "score": 5,
+      "event_key": "Bose Smart Ultra Soundbar Cyber Monday discount",
+      "title_ru": "Bose Smart Ultra Soundbar доступен со скидкой $400 на Cyber Monday",
+      "threads_teaser_ru": "В рамках распродажи Cyber Monday на Amazon цена на Bose Smart Ultra Soundbar снизилась до исторического минимума. Это предложение выгоднее акций «Черной пятницы» и позволяет сэкономить $400 на флагманской акустической системе с поддержкой Dolby Atmos.",
+      "telegram_message_id": "3661",
+      "telegram_url": "https://t.me/gamepulse_newss/3661",
+      "telegram_published_at": "2026-12-04T11:32:58.225906+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/11/30/bosesmartultrasoundbar2-1796052827649.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-04T11:17:28.278862+00:00"
+  "updated_at": "2026-12-04T11:32:58.225980+00:00"
 }
