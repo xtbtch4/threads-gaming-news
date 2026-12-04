@@ -20498,9 +20498,10 @@
       "telegram_message_id": "3631",
       "telegram_url": "https://t.me/gamepulse_newss/3631",
       "telegram_published_at": "2026-12-04T03:02:43.881633+00:00",
-      "threads_id": null,
-      "image_url": "https://assetsio.gnwcdn.com/warhammer-40k-dawn-of-war-4-01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+      "threads_id": "disabled",
+      "image_url": "https://assetsio.gnwcdn.com/warhammer-40k-dawn-of-war-4-01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "threads_published_at": "2026-12-04T03:02:45.323744+00:00"
     }
   ],
-  "updated_at": "2026-12-04T03:02:43.881719+00:00"
+  "updated_at": "2026-12-04T03:02:45.323835+00:00"
 }
