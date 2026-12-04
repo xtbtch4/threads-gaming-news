@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "a210e4c436aa6837e3d14e95",
-      "title": "Sony have cancelled Fairgame$, once again reminding us that chasing live service big bucks basically never works",
-      "url": "https://rockpapershotgun.com/sony-have-cancelled-fairgame-once-again-reminding-us-that-chasing-live-service-big-bucks-basically-never-works",
-      "source": "Rock Paper Shotgun",
-      "published_at_source": "2026-11-10T21:28:00+00:00",
-      "score": 11,
-      "event_key": "Sony cancels development of Fairgame$ project",
-      "title_ru": "Sony отменила разработку игры Fairgame$",
-      "threads_teaser_ru": "Sony официально закрыла разработку Fairgame$. Несмотря на отмену проекта, увольнений в Haven Studios не планируется: разработчики перераспределят свои силы на другие проекты внутри PlayStation Studios. Причиной решения стали неудовлетворительные результаты тестирования игры.",
-      "telegram_message_id": "2498",
-      "telegram_url": "https://t.me/gamepulse_newss/2498",
-      "telegram_published_at": "2026-11-11T01:17:15.520346+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/fairgames_gqqTAs3.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-11T01:17:16.775812+00:00"
-    },
-    {
       "fingerprint": "42337a2bdbd9e1edddc9783c",
       "title": "Christopher Nolan's The Odyssey Officially Sets Home Release Date",
       "url": "https://polygon.com/the-odyssey-christopher-nolan-home-release-date",
@@ -20503,7 +20486,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2025/01/30/pc-first-mins-br-1738277933414.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-04T23:02:30.190097+00:00"
+    },
+    {
+      "fingerprint": "dc81b24e09bcf3cbae11e863",
+      "title": "Survival Machine Arrives on XBOX: How We Built a Base on Wheels",
+      "url": "https://news.xbox.com/en-us/2026/12/04/survival-machine-arrives-on-xbox",
+      "source": "Xbox Wire",
+      "published_at_source": "2026-12-04T23:00:00+00:00",
+      "score": 12,
+      "event_key": "survival_machine_released_on_xbox_series_xs",
+      "title_ru": "Survival Machine вышла на Xbox Series X|S",
+      "threads_teaser_ru": "Релиз Survival Machine состоялся на Xbox Series X|S. В игре нужно выживать в одиночку или в кооперативе на колесной базе, отбиваясь от зомби.",
+      "telegram_message_id": "3701",
+      "telegram_url": "https://t.me/gamepulse_newss/3701",
+      "telegram_published_at": "2026-12-04T23:16:50.863677+00:00",
+      "threads_id": null,
+      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Survival-hero-Wire1-8b0cf71b23067523828b.jpg"
     }
   ],
-  "updated_at": "2026-12-04T23:02:30.190180+00:00"
+  "updated_at": "2026-12-04T23:16:50.863769+00:00"
 }
