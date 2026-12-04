@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "86c62147e507ae387605c9fc",
-      "title": "Burger King Italy Gets Official Magic: The Gathering Meal With Whopper-Themed Deck Boxes",
-      "url": "https://ign.com/articles/burger-king-italy-gets-magic-the-gathering-meal-with-whopper-themed-deck-boxes",
-      "source": "IGN",
-      "published_at_source": "2026-11-10T19:16:40+00:00",
-      "score": 13,
-      "event_key": "burger king italy magic the gathering collaboration launch",
-      "title_ru": "Burger King в Италии запустил коллаборацию с Magic: The Gathering",
-      "threads_teaser_ru": "В Италии Burger King выпустил лимитированный набор с аксессуарами для Magic: The Gathering. В комплект The Great Gathering Bundle входят тематический декбокс и 100 протекторов, оформленных в стиле бургера Whopper. Акция продлится до 30 ноября, но доступна только в итальянских ресторанах.",
-      "telegram_message_id": "2488",
-      "telegram_url": "https://t.me/gamepulse_newss/2488",
-      "telegram_published_at": "2026-11-10T20:17:23.848747+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/10/burgerkingmtg-1794335089331.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-10T20:17:25.245360+00:00"
-    },
-    {
       "fingerprint": "232c1f00369fcabc6de60895",
       "title": "GTA 6 Was Never Going to Hit 60 Frames per Second on Consoles",
       "url": "https://ign.com/articles/gta-6-was-never-going-to-be-60-frames-per-second-on-consoles",
@@ -20503,7 +20486,23 @@
       "threads_id": "disabled",
       "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/Game-Informer-Vault.png?w=300",
       "threads_published_at": "2026-12-04T20:32:26.880669+00:00"
+    },
+    {
+      "fingerprint": "15243fa3753021de56f6e384",
+      "title": "Invincible VS: Get an Exclusive, Behind-the-Scenes Look at Agent Spider Ahead of His December 8 Debut",
+      "url": "https://news.xbox.com/en-us/2026/12/04/invincible-vs-agent-spider",
+      "source": "Xbox Wire",
+      "published_at_source": "2026-12-04T20:30:00+00:00",
+      "score": 12,
+      "event_key": "Agent Spider joins Invincible VS Season 3",
+      "title_ru": "Agent Spider появится в Invincible VS 8 декабря",
+      "threads_teaser_ru": "8 декабря в Invincible VS начнётся третий сезон, с которым в файтинге появится новый играбельный боец Agent Spider. Персонаж получит высокую мобильность, способность передвигаться по стенам и арсенал гаджетов.",
+      "telegram_message_id": "3691",
+      "telegram_url": "https://t.me/gamepulse_newss/3691",
+      "telegram_published_at": "2026-12-04T20:46:52.373432+00:00",
+      "threads_id": null,
+      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/VS_Keyart_1d_horz-529b0ad2322e82c2b92d.jpg"
     }
   ],
-  "updated_at": "2026-12-04T20:32:26.880762+00:00"
+  "updated_at": "2026-12-04T20:46:52.373498+00:00"
 }
