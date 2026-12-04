@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "ee6cbe50f0e823224b139859",
-      "title": "Nintendo Officially Shuts Down Switch 2 Jailbreak in New Update",
-      "url": "https://polygon.com/nintendo-switch-2-jailbreak-update",
-      "source": "Polygon",
-      "published_at_source": "2026-11-10T17:51:01+00:00",
-      "score": 12,
-      "event_key": "nintendo-switches-2-firmware-update-blocks-jailbreak",
-      "title_ru": "Nintendo выпустила обновление, блокирующее джейлбрейк Switch 2",
-      "threads_teaser_ru": "Nintendo выпустила обновление 23.5.0 для Switch 2, которое закрыло популярный эксплойт для джейлбрейка. Ранее хакеры смогли получить доступ к системным файлам и запустить модифицированную Mario Kart World.",
-      "telegram_message_id": "2485",
-      "telegram_url": "https://t.me/gamepulse_newss/2485",
-      "telegram_published_at": "2026-11-10T19:02:47.926705+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/03/mario-clash.jpg?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-10T19:02:49.248274+00:00"
-    },
-    {
       "fingerprint": "e5b21a72438aaa1824a50210",
       "title": "WoW: Forever Just Received Its First Big Post-Launch Changes",
       "url": "https://gamespot.com/articles/wow-forever-just-received-its-first-big-post-launch-changes",
@@ -20503,7 +20486,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/star-wars_-galactic-racer-launch-screenshot-2.png?w=1600&h=900&fit=crop",
       "threads_published_at": "2026-12-04T19:47:29.502253+00:00"
+    },
+    {
+      "fingerprint": "00d9641669b156167adcce23",
+      "title": "6 Steam Games on the Horizon That Officially Earned a Spot on Our Wishlists",
+      "url": "https://polygon.com/wishlister-dec-4",
+      "source": "Polygon",
+      "published_at_source": "2026-12-04T19:50:07+00:00",
+      "score": 12,
+      "event_key": "polygon_wishlister_steam_games_demos_dec_2026",
+      "title_ru": "6 игр для Steam с бесплатными демоверсиями",
+      "threads_teaser_ru": "Издание Polygon выбрало шесть предстоящих игр для Steam, доступных в виде бесплатных демоверсий. Среди них — детектив Inkblood, симулятор Ballistic.exe и кооператив Haunted Paws.",
+      "telegram_message_id": "3688",
+      "telegram_url": "https://t.me/gamepulse_newss/3688",
+      "telegram_published_at": "2026-12-04T20:02:21.844494+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/haunted-paws-key-art.jpg?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-12-04T19:47:29.502341+00:00"
+  "updated_at": "2026-12-04T20:02:21.844584+00:00"
 }
