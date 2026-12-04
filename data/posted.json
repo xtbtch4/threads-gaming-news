@@ -20500,9 +20500,10 @@
       "telegram_message_id": "3650",
       "telegram_url": "https://t.me/gamepulse_newss/3650",
       "telegram_published_at": "2026-12-04T08:32:41.659256+00:00",
-      "threads_id": null,
-      "image_url": "https://drop-assets.ea.com/images/5rMrhfPxdWKuWDx5v63HIN/74ab711b43a9760641431131515174fe/BF6_RS_S5B1_Action_RapidRoyale_1920x1080_NoLogo.jpg"
+      "threads_id": "disabled",
+      "image_url": "https://drop-assets.ea.com/images/5rMrhfPxdWKuWDx5v63HIN/74ab711b43a9760641431131515174fe/BF6_RS_S5B1_Action_RapidRoyale_1920x1080_NoLogo.jpg",
+      "threads_published_at": "2026-12-04T08:32:43.087977+00:00"
     }
   ],
-  "updated_at": "2026-12-04T08:32:41.659345+00:00"
+  "updated_at": "2026-12-04T08:32:43.088063+00:00"
 }
