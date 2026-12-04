@@ -1,24 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "ee06bdd695d2e3dce8bf43d3",
-      "title": "DC Studios Hit with Major Shakeup: James Gunn & Peter Safran Officially Leaving",
-      "url": "https://polygon.com/dc-studios-james-gunn-peter-safran-jeremy-latcham-skydance",
-      "source": "Polygon",
-      "published_at_source": "2026-11-09T17:36:44+00:00",
-      "score": 12,
-      "event_key": "james_gunn_peter_safran_leave_dc_studios",
-      "title_ru": "James Gunn и Peter Safran покидают DC Studios",
-      "threads_teaser_ru": "Руководители DC Studios James Gunn и Peter Safran покидают свои посты спустя четыре года после начала работы во главе объединенной киновселенной.",
-      "telegram_message_id": "2420",
-      "telegram_url": "https://t.me/gamepulse_newss/2420",
-      "telegram_published_at": "2026-11-09T17:46:59.124205+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/mcdsupe_wb003.jpg?w=1600&h=900&fit=crop",
-      "video_url": "https://video.polygonimages.com/2026/11/pio-ep11-v2-1793888604.mp4",
-      "threads_published_at": "2026-11-09T17:47:00.570449+00:00"
-    },
-    {
       "fingerprint": "b5830c2ab2adb43f5ad72670",
       "title": "Hollow Knight Silksong physical editions mention multiple \"free content packs\" incoming, and call Sea of Sorrow a \"giant expansion\"",
       "url": "https://eurogamer.net/hollow-knight-silksong-physical-free-content-packs-sea-of-sorrow",
@@ -20503,7 +20485,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/North-Shore-announcement.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-04T00:17:43.212980+00:00"
+    },
+    {
+      "fingerprint": "8f8742843e8c1ea8496bba3b",
+      "title": "EA expands accessibility patent pledge with new innovations for 2026",
+      "url": "https://ea.com/news/accessibility-patent-pledge-2026",
+      "source": "Electronic Arts",
+      "published_at_source": "2026-12-03T17:00:00+00:00",
+      "score": 12,
+      "event_key": "EA expands accessibility patent pledge with new innovations",
+      "title_ru": "EA расширила программу патентного залога для доступности видеоигр",
+      "threads_teaser_ru": "EA расширила свою программу патентного залога, добавив 5 новых технологий из игр skate. и STAR WARS Jedi: Survivor™. Теперь разработчикам доступен 51 патент для повышения доступности видеоигр, включая инструменты для улучшения навигации и настройки интерфейсов.",
+      "telegram_message_id": "3623",
+      "telegram_url": "https://t.me/gamepulse_newss/3623",
+      "telegram_published_at": "2026-12-04T00:33:51.671780+00:00",
+      "threads_id": null,
+      "image_url": "https://drop-assets.ea.com/images/4vxXpHS0Mp9SUOyI1dC34M/9a862019f739dfbe00e8ec36e162ed9f/eacom-news-featured-image-shapes-inverted.png.adapt.crop16x9.431p.png?im=AspectCrop=(16,9),xPosition=0.5,yPosition=0.5"
     }
   ],
-  "updated_at": "2026-12-04T00:17:43.213069+00:00"
+  "updated_at": "2026-12-04T00:33:51.671861+00:00"
 }
