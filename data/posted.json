@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "a5c0d52443701086d0d9205a",
-      "title": "Big Walk developer House House reveal genAI use in final stretch of development, only revealing it now as \"it has become a matter of public interest\"",
-      "url": "https://rockpapershotgun.com/big-walk-developer-house-house-reveal-genai-use-in-final-stretch-of-development-only-revealing-it-now-as-it-has-become-a-matter-of-public-interest",
-      "source": "Rock Paper Shotgun",
-      "published_at_source": "2026-11-10T10:19:30+00:00",
-      "score": 10,
-      "event_key": "house house reveals genai use in big walk",
-      "title_ru": "Разработчики Big Walk признались в использовании генеративного ИИ",
-      "threads_teaser_ru": "Студия House House рассказала об использовании генеративного ИИ при создании Big Walk. По словам разработчиков, языковые модели применялись ограничено для решения технических проблем, составив менее 0,1% кода игры.",
-      "telegram_message_id": "2462",
-      "telegram_url": "https://t.me/gamepulse_newss/2462",
-      "telegram_published_at": "2026-11-10T10:31:58.092199+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/Big-Walk_SivZWZr.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-10T10:31:59.428623+00:00"
-    },
-    {
       "fingerprint": "96986563946646a6aeefa189",
       "title": "A Sci-Fi Novel Just Won the Booker Prize for the First Time",
       "url": "https://polygon.com/booker-prize-2026-the-end-of-everything-harrison-sci-fi",
@@ -20504,7 +20487,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/overwatch-2-loot-box-uk-government.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-04T12:16:44.984092+00:00"
+    },
+    {
+      "fingerprint": "3ecaf36769bbcf8d5b724641",
+      "title": "GameStop Is Auctioning Off Game Informer's Massive Gaming Collection, and Ex-Staff Are Extremely Frustrated About It",
+      "url": "https://ign.com/articles/gamestop-is-auctioning-off-game-informers-massive-gaming-collection-and-ex-staff-are-extremely-frustrated-about-it",
+      "source": "IGN",
+      "published_at_source": "2026-12-03T12:57:00+00:00",
+      "score": 5,
+      "event_key": "GameStop auctions off Game Informer gaming collection",
+      "title_ru": "GameStop выставила на аукцион игровую коллекцию закрытого Game Informer",
+      "threads_teaser_ru": "Бывшие сотрудники Game Informer возмущены тем, что GameStop выставила на аукцион огромную коллекцию редких игр и артефактов, которую журналисты собирали десятилетиями. Ставки уже достигли $100 млн, а руководство компании отклонило просьбы о безвозмездной передаче архива.",
+      "telegram_message_id": "3665",
+      "telegram_url": "https://t.me/gamepulse_newss/3665",
+      "telegram_published_at": "2026-12-04T12:32:57.006359+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/03/gamestop-1796323131927.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-04T12:16:44.984204+00:00"
+  "updated_at": "2026-12-04T12:32:57.006461+00:00"
 }
