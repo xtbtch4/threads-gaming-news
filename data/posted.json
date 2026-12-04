@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "a6b9e3023210f10d9096271c",
-      "title": "Ahead of GTA 6 and as concerns over genAI PC ports grow, Take-Two's CEO says they're revving up their \"technical defences\" and \"legal activites\" over piracy",
-      "url": "https://rockpapershotgun.com/ahead-of-gta-6-and-as-concerns-over-genai-pc-ports-grow-take-twos-ceo-says-theyre-revving-up-their-technical-defences-and-legal-activites-over-piracy",
-      "source": "Rock Paper Shotgun",
-      "published_at_source": "2026-11-10T19:59:40+00:00",
-      "score": 12,
-      "event_key": "Take-Two CEO on piracy and technical defenses ahead of GTA 6",
-      "title_ru": "Take-Two усилит техническую и юридическую защиту от пиратства перед выходом GTA 6",
-      "threads_teaser_ru": "Глава Take-Two Strauss Zelnick рассказал, как компания собирается защищать GTA 6 и другие проекты от пиратства и несанкционированного использования ИИ. Издатель намерен усилить юридическую и техническую составляющие защиты своей интеллектуальной собственности.",
-      "telegram_message_id": "2490",
-      "telegram_url": "https://t.me/gamepulse_newss/2490",
-      "telegram_published_at": "2026-11-10T20:47:08.679432+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/gta-6-grand-theft-auto-6-main-characters-hot-4.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-10T20:47:10.058330+00:00"
-    },
-    {
       "fingerprint": "69cfdb032acdea1621354fdb",
       "title": "Sony Cancels Live-Service PS5 Game Fairgames, But No Layoffs",
       "url": "https://gamespot.com/articles/sony-cancels-live-service-ps5-game-fairgames-but-no-layoffs",
@@ -20503,7 +20486,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/04/pokemon-gcds-fashion-collab-1796416411773.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-04T21:02:53.745230+00:00"
+    },
+    {
+      "fingerprint": "1885f900ed0faffbdd3a2772",
+      "title": "Fortnite Confirms Extended Treasure Hours After Fans Campaign for the Pirate Token at Season's End",
+      "url": "https://ign.com/articles/fortnite-confirms-extended-treasure-hours-after-fans-campaign-for-the-pirate-token-at-seasons-end",
+      "source": "IGN",
+      "published_at_source": "2026-12-04T20:17:04+00:00",
+      "score": 9,
+      "event_key": "fortnite extends treasure hours pirate token drop rates",
+      "title_ru": "Epic Games объявила о продлении Treasure Hours в Fortnite",
+      "threads_teaser_ru": "После флешмоба игроков с хэштегом #ExtendTheTreasureHour компания Epic Games объявила о дополнительных часах с повышенным шансом выпадения редкого Pirate Token в Fortnite.",
+      "telegram_message_id": "3693",
+      "telegram_url": "https://t.me/gamepulse_newss/3693",
+      "telegram_published_at": "2026-12-04T21:17:28.383400+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/04/fortnite-extended-treasure-hours-1796413748466.png?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-04T21:02:53.745327+00:00"
+  "updated_at": "2026-12-04T21:17:28.383493+00:00"
 }
