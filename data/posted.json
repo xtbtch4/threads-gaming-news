@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "a616f175c3e00d0c33384597",
-      "title": "Microsoft Flight Simulator 2024 Celebrates Halo’s 25th Anniversary with the Release of the Halo Pelican",
-      "url": "https://news.xbox.com/en-us/2026/11/10/microsoft-flight-simulator-2024-celebrates-halos-25th-anniversary-with-the-release-of-the-halo-pelican",
-      "source": "Xbox Wire",
-      "published_at_source": "2026-11-10T22:00:00+00:00",
-      "score": 12,
-      "event_key": "Microsoft Flight Simulator 2024 adds Halo Pelican",
-      "title_ru": "В Microsoft Flight Simulator 2024 добавили Pelican из Halo",
-      "threads_teaser_ru": "В Microsoft Flight Simulator 2024 добавили Pelican в честь 25-летия франшизы Halo. Культовый десантный корабль уже доступен для полетов в авиасимуляторе. Рассказываем подробнее о том, как получить доступ к транспорту и чем он интересен.",
-      "telegram_message_id": "2495",
-      "telegram_url": "https://t.me/gamepulse_newss/2495",
-      "telegram_published_at": "2026-11-11T00:17:23.550316+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/11/MSFS_Pelican_NoSnipe_NoLogo-JPG-42121210f81587927ca3.jpg",
-      "threads_published_at": "2026-11-11T00:17:25.193802+00:00"
-    },
-    {
       "fingerprint": "62fea153babc3eb66a99b4db",
       "title": "We Asked Nintendo of America's Nate Bihldorff About Localizing Ocarina of Time's Most Obscure Secrets",
       "url": "https://ign.com/articles/we-asked-nintendo-of-americas-nate-bihldorff-about-localizing-ocarina-of-times-most-obscure-secrets",
@@ -20503,7 +20486,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/brendan-greene-pubg.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-04T22:16:57.818250+00:00"
+    },
+    {
+      "fingerprint": "ae89a9bc7ce2e0829d5fa98f",
+      "title": "How To Solve The Mystery Of The Black Cat And Pet Cemetery In GTA 6",
+      "url": "https://gamespot.com/articles/gta-6-pet-cemetery-black-cat-benson-real-estate",
+      "source": "GameSpot",
+      "published_at_source": "2026-12-04T21:56:03+00:00",
+      "score": 7,
+      "event_key": "GTA 6 black cat and pet cemetery mystery solution",
+      "title_ru": "Как раскрыть тайну черного кота и кладбища домашних животных в GTA 6",
+      "threads_teaser_ru": "В GTA 6 нашли пугающий секрет: в городе Grayson можно выйти на след мистического черного кота. Если проследить за ним и посетить закрытое здание Benson Real Estate, откроется доступ к жуткому ритуалу на местном кладбище домашних животных.",
+      "telegram_message_id": "3698",
+      "telegram_url": "https://t.me/gamepulse_newss/3698",
+      "telegram_published_at": "2026-12-04T22:32:24.869084+00:00",
+      "threads_id": null,
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/gta-6-pet-cemetery-black-cat-grayson-locked-building-.jpg?w=300"
     }
   ],
-  "updated_at": "2026-12-04T22:16:57.818343+00:00"
+  "updated_at": "2026-12-04T22:32:24.869174+00:00"
 }
