@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "e27abcdd3e3fc95cf66778f3",
-      "title": "Following site-wide discussion on AI use, Nexus Mods add a \"daily limit\" to the spots in the new mods tab one person can hog via multiple rapid-fire uploads",
-      "url": "https://rockpapershotgun.com/following-site-wide-discussion-on-ai-use-nexus-mods-add-a-daily-limit-to-the-spots-in-the-new-mods-tab-one-person-can-hog-via-multiple-rapid-fire-uploads",
-      "source": "Rock Paper Shotgun",
-      "published_at_source": "2026-11-10T11:17:50+00:00",
-      "score": 8,
-      "event_key": "nexus-mods-daily-limit-mass-uploads",
-      "title_ru": "Nexus Mods ввели суточный лимит на массовую загрузку модов",
-      "threads_teaser_ru": "На Nexus Mods заработал временный суточный лимит на отображение новых работ от одного автора в специальной вкладке. Как это работает и почему администрация пошла на такой шаг?",
-      "telegram_message_id": "2466",
-      "telegram_url": "https://t.me/gamepulse_newss/2466",
-      "telegram_published_at": "2026-11-10T11:31:49.823466+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/skyrim-ikea-mod-02.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-10T11:31:51.325204+00:00"
-    },
-    {
       "fingerprint": "d46c7cf4e8cc9c03415f391e",
       "title": "4 most disappointing game franchises that never topped their original",
       "url": "https://polygon.com/gaming-series-first-entry-best",
@@ -20503,7 +20486,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/11/19/early-weapons1-1795092418085.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-04T14:17:06.369104+00:00"
+    },
+    {
+      "fingerprint": "ecfa42f810d953acfae4cea7",
+      "title": "How a \"keen ear\" helped save Thief: The Dark Project Remastered from a potential copyright showdown with Silent Hill",
+      "url": "https://rockpapershotgun.com/how-a-keen-ear-helped-save-thief-the-dark-project-remastered-from-a-potential-copyright-showdown-with-silent-hill",
+      "source": "Rock Paper Shotgun",
+      "published_at_source": "2026-12-04T14:21:40+00:00",
+      "score": 12,
+      "event_key": "thief_remaster_avoided_silent_hill_copyright_issue_with_audio",
+      "title_ru": "Как внимание к звуку уберегло Thief: The Dark Project Remastered от проблем с авторскими правами",
+      "threads_teaser_ru": "Разработчики Thief: The Dark Project Remastered чуть не включили в релиз знаменитый фанатский мод The Black Parade, но вовремя заметили там чужие звуковые эффекты из Silent Hill.",
+      "telegram_message_id": "3669",
+      "telegram_url": "https://t.me/gamepulse_newss/3669",
+      "telegram_published_at": "2026-12-04T14:32:09.865823+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/20261202130437_1.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-04T14:17:06.369191+00:00"
+  "updated_at": "2026-12-04T14:32:09.865927+00:00"
 }
