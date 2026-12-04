@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "86bb5d0717ef6243a33012b8",
-      "title": "Steam's new Steam Deck framerate graphs are good news for handheld players, though I wouldn't fully trust the numbers yet",
-      "url": "https://rockpapershotgun.com/steams-new-steam-deck-framerate-graphs-are-good-news-for-handheld-players-though-i-wouldnt-fully-trust-the-numbers-yet",
-      "source": "Rock Paper Shotgun",
-      "published_at_source": "2026-11-10T12:26:20+00:00",
-      "score": 12,
-      "event_key": "valve-adds-framerate-graphs-to-steam-deck-games",
-      "title_ru": "В Steam появились графики частоты кадров для Steam Deck",
-      "threads_teaser_ru": "В Steam появились графики частоты кадров для Steam Deck, показывающие реальную производительность игр на OLED и LCD моделях. Функция призвана дополнить привычные статусы совместимости.",
-      "telegram_message_id": "2469",
-      "telegram_url": "https://t.me/gamepulse_newss/2469",
-      "telegram_published_at": "2026-11-10T12:32:22.744564+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/Steam-Deck-OLED-Baldurs-Gate-3.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-10T12:32:24.304698+00:00"
-    },
-    {
       "fingerprint": "9471637cb52ae3e5f3785916",
       "title": "Tripwire Interactive says it's laying off 36 staff in a \"necessary\" decision, while reassuring that Killing Floor 3 and Maneater 2 are still in active development",
       "url": "https://rockpapershotgun.com/tripwire-interactive-says-its-laying-off-36-staff-in-a-necessary-decision-while-reassuring-that-killing-floor-3-and-maneater-2-are-still-in-active-development",
@@ -20503,7 +20486,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/04/untitled-design-3-1787852407526-1796391979054.png?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-04T15:32:59.813579+00:00"
+    },
+    {
+      "fingerprint": "ae27e45f3f92d7f0b37a272b",
+      "title": "More Previously Unseen Clips of Avengers: Doomsday Are Hitting the Internet",
+      "url": "https://ign.com/articles/more-previously-unseen-clips-of-avengers-doomsday-are-hitting-the-internet",
+      "source": "IGN",
+      "published_at_source": "2026-12-04T14:17:55+00:00",
+      "score": 11,
+      "event_key": "new_clips_and_footage_from_avengers_doomsday_emerge",
+      "title_ru": "В сети появились новые кадры фильма Avengers: Doomsday",
+      "threads_teaser_ru": "В сети появились новые видеофрагменты и кадры из грядущего фильма Avengers: Doomsday, демонстрирующие битвы с участием Тора, Дума, Рида Ричардса и мутантов.",
+      "telegram_message_id": "3672",
+      "telegram_url": "https://t.me/gamepulse_newss/3672",
+      "telegram_published_at": "2026-12-04T15:47:41.593127+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/11/23/avengers-doomsday-mask-poster-1795452633173.png?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-04T15:32:59.813675+00:00"
+  "updated_at": "2026-12-04T15:47:41.593213+00:00"
 }
