@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "4895e97fb0fc5cc2e47ed52b",
-      "title": "The mFish 4-in-1 Lighted USB Type-C Cable Is So Worth It for Less Than $7",
-      "url": "https://ign.com/articles/mfish-usb-cable-deal-november-2026",
-      "source": "IGN",
-      "published_at_source": "2026-11-10T00:15:00+00:00",
-      "score": 6,
-      "event_key": "mFish 4-in-1 USB cable Amazon discount Black Friday",
-      "title_ru": "Кабель mFish 4-в-1 доступен со скидкой 60%",
-      "threads_teaser_ru": "На Amazon стартовала распродажа кабеля mFish 4-в-1: универсальный провод с разъемами USB-A, USB-C и Lightning теперь можно купить за $6,59 по промокоду. Устройство поддерживает передачу питания до 240 Вт и подходит для зарядки смартфонов и ноутбуков.",
-      "telegram_message_id": "2454",
-      "telegram_url": "https://t.me/gamepulse_newss/2454",
-      "telegram_published_at": "2026-11-10T08:17:37.318123+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/06/mfishcable-1793990930191.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-10T08:17:38.578935+00:00"
-    },
-    {
       "fingerprint": "3e12032e356f5c926f08d631",
       "title": "15 Minutes of Attack on Titan 3 Gameplay",
       "url": "https://gamespot.com/videos/15-minutes-of-attack-on-titan-3-gameplay",
@@ -20503,7 +20486,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets.nintendo.com/image/upload/v1643742733/ncom/global/social-share.jpg",
       "threads_published_at": "2026-12-04T10:17:08.074008+00:00"
+    },
+    {
+      "fingerprint": "d092b10046228a2768ddcb7d",
+      "title": "Epic makes near-perfect cozy detective game free for a limited time",
+      "url": "https://polygon.com/epic-games-store-free-games-12-3-2026-download",
+      "source": "Polygon",
+      "published_at_source": "2026-12-03T07:07:00+00:00",
+      "score": 7,
+      "event_key": "Strange Antiquities free giveaway on Epic Games Store",
+      "title_ru": "В Epic Games Store бесплатно раздают Strange Antiquities",
+      "threads_teaser_ru": "В Epic Games Store стала бесплатной Strange Antiquities — «уютная» игра про управление магазином оккультных предметов и решение загадок. Проект от создателей Strange Horticulture доступен для получения до 10 декабря.",
+      "telegram_message_id": "3657",
+      "telegram_url": "https://t.me/gamepulse_newss/3657",
+      "telegram_published_at": "2026-12-04T10:33:53.432486+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/05/polygon-graphic-free-game-sale-banner-epic-games.jpg?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-12-04T10:17:08.074090+00:00"
+  "updated_at": "2026-12-04T10:33:53.432582+00:00"
 }
