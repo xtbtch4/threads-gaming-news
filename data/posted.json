@@ -1,24 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "42337a2bdbd9e1edddc9783c",
-      "title": "Christopher Nolan's The Odyssey Officially Sets Home Release Date",
-      "url": "https://polygon.com/the-odyssey-christopher-nolan-home-release-date",
-      "source": "Polygon",
-      "published_at_source": "2026-11-10T22:52:17+00:00",
-      "score": 10,
-      "event_key": "Christopher Nolan The Odyssey home media release",
-      "title_ru": "Фильм The Odyssey Кристофера Нолана выходит на цифровых носителях и физических дисках",
-      "threads_teaser_ru": "Эпическая картина Кристофера Нолана The Odyssey выходит на физических носителях и в «цифре» 17 ноября. Домашний релиз включает 90 минут бонусов, подготовленных режиссером, а премьера на стримингах состоится только в 2027 году.",
-      "telegram_message_id": "2499",
-      "telegram_url": "https://t.me/gamepulse_newss/2499",
-      "telegram_published_at": "2026-11-11T01:32:52.979607+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/the-odyssey.jpg?w=1600&h=900&fit=crop",
-      "video_url": "https://video.polygonimages.com/2026/07/horse-1783437129.mp4",
-      "threads_published_at": "2026-11-11T01:32:54.301597+00:00"
-    },
-    {
       "fingerprint": "a5c499c72fe58edfc3ac9395",
       "title": "Fortis Games Closes With Over 400 Jobs Impacted",
       "url": "https://ign.com/articles/fortis-games-closes-with-over-400-jobs-impacted",
@@ -20503,7 +20485,23 @@
       "threads_id": "disabled",
       "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Survival-hero-Wire1-8b0cf71b23067523828b.jpg",
       "threads_published_at": "2026-12-04T23:16:52.504995+00:00"
+    },
+    {
+      "fingerprint": "56b76376baa26c788288e799",
+      "title": "Spider-Man: Beyond the Spider-Verse Officially Reveals New Teaser and Story Details",
+      "url": "https://polygon.com/spider-man-beyond-the-spider-verse-teaser-poster-official-synopsis",
+      "source": "Polygon",
+      "published_at_source": "2026-12-04T23:18:27+00:00",
+      "score": 10,
+      "event_key": "sony_reveals_beyond_the_spider_verse_teaser_and_synopsis",
+      "title_ru": "Sony представила новый тизер, постер и сюжетные детали Spider-Man: Beyond the Spider-Verse",
+      "threads_teaser_ru": "Sony показала новые материалы по фильму Spider-Man: Beyond the Spider-Verse, включая тизер и синопсис. Заключительная часть трилогии выйдет 18 июня 2027 года.",
+      "telegram_message_id": "3702",
+      "telegram_url": "https://t.me/gamepulse_newss/3702",
+      "telegram_published_at": "2026-12-04T23:32:39.772539+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/spider-man_-beyond-the-spider-verse-location-found-0-20-screenshot.jpg?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-12-04T23:16:52.505088+00:00"
+  "updated_at": "2026-12-04T23:32:39.772634+00:00"
 }
