@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "aa74daf0d47873bb02a47c27",
-      "title": "Activision cracking down on popular Call of Duty: Warzone app that basically constituted cheating",
-      "url": "https://eurogamer.net/call-of-duty-warzone-agent-cheating-software-shutdown",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-09T15:23:30+00:00",
-      "score": 10,
-      "event_key": "activision-cracks-down-on-warzone-agent-app",
-      "title_ru": "Activision борется с приложением Warzone Agent в Call of Duty: Warzone",
-      "threads_teaser_ru": "Античит-команда Ricochet начала блокировать пользователей Call of Duty: Warzone за применение приложения Warzone Agent. Этот сторонний инструмент позволял проверять уровень соперников до матча.",
-      "telegram_message_id": "2439",
-      "telegram_url": "https://t.me/gamepulse_newss/2439",
-      "telegram_published_at": "2026-11-10T01:02:22.069765+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/call-of-duty-warzone-modern-warfare-4-screen-4.jpeg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-10T01:02:23.694592+00:00"
-    },
-    {
       "fingerprint": "51ffbcbddf3df3d78c6cbb71",
       "title": "Get Final Fantasy VII Remake and Rebirth Switch 2 Editions for Less Than $7 Each With This One Easy Step",
       "url": "https://ign.com/articles/final-fantasy-switch-2-video-game-deals-november-2026",
@@ -20503,7 +20486,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/03/mixcollage-03-dec-2026-11-53-am-9054-1796316816554.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-04T06:03:00.192767+00:00"
+    },
+    {
+      "fingerprint": "ec4d1bc4f584595aa5c898ff",
+      "title": "Save 40% Off the Popular Sonos Era 100 Smart Speaker Through the Sonos' Official Recertified Store",
+      "url": "https://ign.com/articles/sonos-era-100-smart-speaker-deal-december-2026",
+      "source": "IGN",
+      "published_at_source": "2026-12-03T19:40:00+00:00",
+      "score": 8,
+      "event_key": "Sonos Era 100 official recertified store 40 percent discount",
+      "title_ru": "Sonos Era 100 подешевела на 40% в официальном магазине восстановленных товаров",
+      "threads_teaser_ru": "Официальный магазин Sonos снизил цену на восстановленную колонку Era 100. Сейчас устройство можно приобрести за 134 доллара, что на 40% выгоднее стандартной стоимости. Рассказываем, чем отличается эта версия от новой и почему это предложение интереснее покупки Era 100 SL.",
+      "telegram_message_id": "3642",
+      "telegram_url": "https://t.me/gamepulse_newss/3642",
+      "telegram_published_at": "2026-12-04T06:17:04.773160+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/01/sonosera100-1796153173697.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-04T06:03:00.192853+00:00"
+  "updated_at": "2026-12-04T06:17:04.773235+00:00"
 }
