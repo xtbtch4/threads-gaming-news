@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "8eb1a2bdaec9851c2f8fba58",
-      "title": "Epic Games Claims Ownership Over Jazz Jackrabbit in Fortnite Legal Tussle With Gears of War Creator",
-      "url": "https://ign.com/articles/epic-games-claims-ownership-over-jazz-jackrabbit-in-fortnite-legal-tussle-with-gears-of-war-creator",
-      "source": "IGN",
-      "published_at_source": "2026-11-09T20:55:15+00:00",
-      "score": 8,
-      "event_key": "Cliff Bleszinski Epic Games Jazz Jackrabbit rights dispute",
-      "title_ru": "Epic Games и Cliff Bleszinski спорят о правах на Jazz Jackrabbit",
-      "threads_teaser_ru": "Cliff Bleszinski не смог вернуть права на Jazz Jackrabbit у Epic Games. Разработчик планирует создать «духовный наследник» игры, так как попытка договориться с компанией зашла в тупик.",
-      "telegram_message_id": "2449",
-      "telegram_url": "https://t.me/gamepulse_newss/2449",
-      "telegram_published_at": "2026-11-10T03:32:50.580551+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/09/image-1794257178609.png?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-10T03:32:51.936541+00:00"
-    },
-    {
       "fingerprint": "5b507f4b76e301022d8fd839",
       "title": "Superman Sequel Will Officially Introduce the DCU’s Wonder Woman, Report Says",
       "url": "https://polygon.com/superman-2-man-of-tomorrow-wonder-woman-adria-arjona",
@@ -20503,7 +20486,24 @@
       "threads_id": "disabled",
       "image_url": "https://drop-assets.ea.com/images/4vTJQ81jiaEdJwn2R5hdiY/97902ba5295c600118363bf176ec4b3d/ApexS31_Winter_Express_1920x1080.jpg?im=AspectCrop=(16,9),xPosition=0.5,yPosition=0.5",
       "threads_published_at": "2026-12-04T08:46:57.010737+00:00"
+    },
+    {
+      "fingerprint": "26f12b75a04ddf50e178971a",
+      "title": "76 Years Ago, 'Peanuts' Officially Debuted with a Delightfully Cruel First Comic",
+      "url": "https://polygon.com/peanuts-first-comic-strip-76th-anniversary-retrospective",
+      "source": "Polygon",
+      "published_at_source": "2026-12-04T09:04:18+00:00",
+      "score": 8,
+      "event_key": "peanuts-76th-anniversary-retrospective-polygon",
+      "title_ru": "Эволюция ранних комиксов Peanuts",
+      "threads_teaser_ru": "Материал о 76-летней истории комикса Peanuts напоминает о забытых ранних персонажах Shermy и Patty, которые участвовали в самых первых выпусках 1950 года вместе с ранней версией Snoopy.",
+      "telegram_message_id": "3652",
+      "telegram_url": "https://t.me/gamepulse_newss/3652",
+      "telegram_published_at": "2026-12-04T09:16:45.122585+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/violet-patty-shermy-the-snoopy-show.jpg?w=1600&h=900&fit=crop",
+      "video_url": "https://video.polygonimages.com/2026/08/how-are-comics-made-and-who-makes-them-1787662417.mp4"
     }
   ],
-  "updated_at": "2026-12-04T08:46:57.010828+00:00"
+  "updated_at": "2026-12-04T09:16:45.122677+00:00"
 }
