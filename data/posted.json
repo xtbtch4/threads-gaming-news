@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "23fc94b100722496774231c6",
-      "title": "GTA 6 Will Run at 30fps On All Consoles, Features Ray Tracing Improvements on PS5 Pro",
-      "url": "https://ign.com/articles/gta-6-will-run-at-30fps-on-all-consoles-features-ray-tracing-improvements-on-ps5-pro",
-      "source": "IGN",
-      "published_at_source": "2026-11-10T14:17:08+00:00",
-      "score": 15,
-      "event_key": "gta 6 console performance 30fps ray tracing",
-      "title_ru": "Rockstar раскрыла производительность GTA 6 на консолях",
-      "threads_teaser_ru": "Rockstar объявила, что GTA 6 будет работать при 30 кадрах в секунду на всех консолях, а владельцы PS5 Pro получат улучшенную трассировку лучей. Игра также будет доступна через облачный сервис Xbox.",
-      "telegram_message_id": "2474",
-      "telegram_url": "https://t.me/gamepulse_newss/2474",
-      "telegram_published_at": "2026-11-10T15:46:53.419132+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/09/ultimate-edition-hawk-and-little-morgan-revolvers-01-1794266239211.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-10T15:46:54.967240+00:00"
-    },
-    {
       "fingerprint": "5340d36daf85ba6280fd673e",
       "title": "Sony Confirms GTA 6 Is Now the Most Preordered Game in PlayStation Store History, Issues Official Preload Warning",
       "url": "https://ign.com/articles/sony-confirms-gta-6-is-now-the-most-preordered-game-in-playstation-store-history-issues-official-preload-warning",
@@ -20503,7 +20486,23 @@
       "image_url": "https://blog.playstation.com/tachyon/2026/12/8523703e7f7c92d92c44a3573741d5b820fb4c39.jpg",
       "video_url": "https://blog.playstation.com/uploads/2048/12/45d27e2a7ea762205847941b9a9a358a76f07c57.mp4?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Security-Token=IQoJb3JpZ2luX2VjELn%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLWVhc3QtMSJHMEUCID3WkGWDzOADDm%2F4kTON5AyRDnTVUfEFcL9v62N88IE7AiEAyCmRC%2BuH%2BQoAlxMTCatDvbGpRhNLtderTMq73GVDoa8qhgQIgv%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgw1Nzc0MTg4MTg0MTMiDHyawhOral8VBXjTrSraA%2B%2BifQEFdLnJoNlUz6yhBqnLRSSW0QyIGSmmQzRsO%2F9huhHxZKVJi3sFKc5ok5vpb3i%2BJFwCCoKn0rZTP9mni3pD137nb4jiiRd%2BuwD5o1vmd2z48mtr5wcfTJ2lwvCHX3IPnKSMA9UMmk5KV5wWhb0EdXmChKlATWoT9N8Lw8aT%2FiLK9F2MOExRzHVF%2BwhUrhmDKXWeoA7cB9kPs7pSptirDnAwIhzKO5tKiUArbvgGBZrn2PScRI2DSM%2BK8WJuyQO2F8W7T1wAU0tCcUvjNBZRFvP5l%2BGckSb9uPASmkxjU0kru7gGj4rfQUQDrRqAF3f7R%2BP9LMQ42upiGOXfSZIjNeU1PXq6lzuEBcx%2BP6ncgJbhn45Q0PtI5wVPoxw7jXzx2FzOXQk0vsin%2F5qINibSv9SwrF8o6UhyIwwsyfYaF7m4f57XxWtqCrQvSRKM0giUda0MzL6OILWQ8XXl7ts8FFIlG3rDH16ffzgOT9wFQCL0aX2GL%2FzpY4kE8sQ1F3NzRTUZ5%2FqHEF0tJR2Jqz6d3d9e%2Bd%2Fxqwu%2FtkHkuyg2YUesdeSa2KqIeewVKt9a8w3vOfqq%2FeUORCSJa%2BKtOtqyy77tInIGtgMrxQmw0JzZbmLV7LhbDgaQVjD21MvYBjqlAUzdy0IRKBqrSmzLEa4Kb9792iFxEHHxSzWmSl1F5SQFW4BV9rU3vnWbyP7wBFWN5P%2BLuHiM33WbHPzvCF4qpKt%2F7SqOdXuGWdJPammtVyDoLHCZ%2FtO%2FVUzt5wnryPIoKZUtuBiS2FVUcofBmcwwspKOGPtmmoUyu54t%2B2qQiiVT8p9p8bdV5oD%2FJymz8l2ANBrvNlu%2Bbfzu3NdNGjrNxHVdbfwUoQ%3D%3D&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAYM4GX6NWTNH6GQYK%2F20261204%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261204T164344Z&X-Amz-SignedHeaders=host&X-Amz-Expires=900&X-Amz-Signature=6f8d1e745883da149f6f017ef756945703e8d8c3b3b80345a8989f93be77ad58",
       "threads_published_at": "2026-12-04T16:47:19.213411+00:00"
+    },
+    {
+      "fingerprint": "6945445db31732d0c0c07bb4",
+      "title": "WoW Forever Gets Pirate Raid Teaser — Check Out a First Look",
+      "url": "https://ign.com/articles/wow-forever-gets-pirate-raid-teaser-check-out-a-first-look",
+      "source": "IGN",
+      "published_at_source": "2026-12-04T16:56:31+00:00",
+      "score": 13,
+      "event_key": "Blizzard teases pirate themed raid for WoW Forever",
+      "title_ru": "Blizzard анонсировала первый пост-релизный рейд для WoW Forever",
+      "threads_teaser_ru": "Blizzard показали тизер первого после релиза рейда для WoW Forever. Судя по видео, игроков ждет пиратская тематика, 10-местный формат и новые локации в окрестностях Booty Bay. Раскрываем детали того, что известно о грядущем контенте.",
+      "telegram_message_id": "3677",
+      "telegram_url": "https://t.me/gamepulse_newss/3677",
+      "telegram_published_at": "2026-12-04T17:17:34.963441+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/04/wow-forever-1796403363748.png?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-04T16:47:19.213522+00:00"
+  "updated_at": "2026-12-04T17:17:34.963539+00:00"
 }
