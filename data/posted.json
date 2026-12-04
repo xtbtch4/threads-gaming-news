@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "9471637cb52ae3e5f3785916",
-      "title": "Tripwire Interactive says it's laying off 36 staff in a \"necessary\" decision, while reassuring that Killing Floor 3 and Maneater 2 are still in active development",
-      "url": "https://rockpapershotgun.com/tripwire-interactive-says-its-laying-off-36-staff-in-a-necessary-decision-while-reassuring-that-killing-floor-3-and-maneater-2-are-still-in-active-development",
-      "source": "Rock Paper Shotgun",
-      "published_at_source": "2026-11-10T13:01:00+00:00",
-      "score": 12,
-      "event_key": "tripwire interactive layoffs 36 staff killing floor 3 maneater 2",
-      "title_ru": "Tripwire Interactive объявила об увольнении 36 сотрудников",
-      "threads_teaser_ru": "Студия Tripwire Interactive объявила о сокращении 36 сотрудников в рамках оптимизации. Несмотря на увольнения, разработчики заверили, что Killing Floor 3 и Maneater 2 продолжают создаваться.",
-      "telegram_message_id": "2470",
-      "telegram_url": "https://t.me/gamepulse_newss/2470",
-      "telegram_published_at": "2026-11-10T13:02:36.121805+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/Killing-Floor-3-Flesh-Pound.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-10T13:02:37.612315+00:00"
-    },
-    {
       "fingerprint": "f9a469b788f6d8d1b2659f64",
       "title": "Steam now shows average Steam Deck framerates when browsing games, but Valve says it's considering expanding the feature to other hardware",
       "url": "https://eurogamer.net/steam-deck-framerate-average-data-store-widget",
@@ -20503,7 +20486,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/11/23/avengers-doomsday-mask-poster-1795452633173.png?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-04T15:47:43.270861+00:00"
+    },
+    {
+      "fingerprint": "7ad0f6eee524ed205c1c294c",
+      "title": "After being handed Halo amid Xbox's mass cuts, Activision acquire a relatively new studio to work on the shooter series' next entry",
+      "url": "https://rockpapershotgun.com/after-being-handed-halo-amid-xboxs-mass-cuts-activision-acquire-a-relatively-new-studio-to-work-on-the-shooter-series-next-entry",
+      "source": "Rock Paper Shotgun",
+      "published_at_source": "2026-12-04T12:42:20+00:00",
+      "score": 11,
+      "event_key": "activision-acquires-methodical-games-for-halo-development",
+      "title_ru": "Activision приобрела студию Methodical Games для работы над серией Halo",
+      "threads_teaser_ru": "Activision купила молодую студию Methodical Games для создания следующих игр в серии Halo. Это произошло на фоне масштабных сокращений в Xbox.",
+      "telegram_message_id": "3673",
+      "telegram_url": "https://t.me/gamepulse_newss/3673",
+      "telegram_published_at": "2026-12-04T16:03:03.000773+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/halo-campaign-evolved-apprent-halo-studios-layoffs-01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-04T15:47:43.270946+00:00"
+  "updated_at": "2026-12-04T16:03:03.000860+00:00"
 }
