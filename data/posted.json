@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "f9fc98c0bd91e17ef45c5a19",
-      "title": "Sony delays PlayStation's Pulse Elevate speakers indefinitely, less than a week before launch",
-      "url": "https://eurogamer.net/playstation-pulse-elevate-speakers-delayed-indefinitely-production-issue",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-07T11:36:00+00:00",
-      "score": 11,
-      "event_key": "sony_delays_pulse_elevate_speakers_indefinitely",
-      "title_ru": "Sony бессрочно отложила релиз беспроводных колонок Pulse Elevate",
-      "threads_teaser_ru": "Sony объявила о бессрочной задержке релиза беспроводных колонок Pulse Elevate всего за несколько дней до запланированного выхода из-за неожиданных проблем на производстве.",
-      "telegram_message_id": "2438",
-      "telegram_url": "https://t.me/gamepulse_newss/2438",
-      "telegram_published_at": "2026-11-10T00:32:08.212230+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/Screenshot-2026-11-07-at-19.29.39.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-10T00:32:09.493345+00:00"
-    },
-    {
       "fingerprint": "aa74daf0d47873bb02a47c27",
       "title": "Activision cracking down on popular Call of Duty: Warzone app that basically constituted cheating",
       "url": "https://eurogamer.net/call-of-duty-warzone-agent-cheating-software-shutdown",
@@ -20503,7 +20486,23 @@
       "threads_id": "disabled",
       "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/Thief_ROA_KeyArt_1920-x-1080-1.png?w=300",
       "threads_published_at": "2026-12-04T05:47:26.034096+00:00"
+    },
+    {
+      "fingerprint": "842510038180166dfff67ae9",
+      "title": "Hulk War: Infernal Rage Is the Ultimate Bruce Banner vs. Hulk Story",
+      "url": "https://ign.com/articles/hulk-war-infernal-rage-is-the-ultimate-bruce-banner-vs-hulk-story",
+      "source": "IGN",
+      "published_at_source": "2026-12-03T20:00:00+00:00",
+      "score": 8,
+      "event_key": "Hulk War: Infernal Rage comic series announcement",
+      "title_ru": "Анонсирован финал саги о Hulk в комиксе Hulk War: Infernal Rage",
+      "threads_teaser_ru": "Marvel завершает многолетнюю сагу о Hulk масштабным кроссовером Hulk War: Infernal Rage. Авторы обещают финал противостояния Bruce Banner и его демонической версии, собравшей армию из оскверненных супергероев. Старт серии запланирован на начало 2027 года.",
+      "telegram_message_id": "3641",
+      "telegram_url": "https://t.me/gamepulse_newss/3641",
+      "telegram_published_at": "2026-12-04T06:02:58.607308+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/03/mixcollage-03-dec-2026-11-53-am-9054-1796316816554.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-04T05:47:26.034185+00:00"
+  "updated_at": "2026-12-04T06:02:58.607398+00:00"
 }
