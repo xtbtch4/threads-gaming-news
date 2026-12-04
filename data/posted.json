@@ -20500,9 +20500,10 @@
       "telegram_message_id": "3696",
       "telegram_url": "https://t.me/gamepulse_newss/3696",
       "telegram_published_at": "2026-12-04T22:02:51.731032+00:00",
-      "threads_id": null,
-      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/Mount_Kalaga_National_Park_06.166ouq5pjd7h0.jpg?w=300"
+      "threads_id": "disabled",
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/Mount_Kalaga_National_Park_06.166ouq5pjd7h0.jpg?w=300",
+      "threads_published_at": "2026-12-04T22:02:53.589583+00:00"
     }
   ],
-  "updated_at": "2026-12-04T22:02:51.731121+00:00"
+  "updated_at": "2026-12-04T22:02:53.589670+00:00"
 }
