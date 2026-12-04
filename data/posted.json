@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "d46c7cf4e8cc9c03415f391e",
-      "title": "4 most disappointing game franchises that never topped their original",
-      "url": "https://polygon.com/gaming-series-first-entry-best",
-      "source": "Polygon",
-      "published_at_source": "2026-11-09T16:00:00+00:00",
-      "score": 6,
-      "event_key": "four disappointing game franchises that never topped originals",
-      "title_ru": "Четыре разочаровывающие игроковые франшизы, которые не смогли превзойти оригиналы",
-      "threads_teaser_ru": "Игровые серии часто достигают пика в самом начале, после чего их качество начинает снижаться. В обзоре рассматриваются четыре франшизы, включая Dragon Age, Marvel's Spider-Man, Banjo-Kazooie и Halo, которые не смогли превзойти собственные оригиналы.",
-      "telegram_message_id": "2467",
-      "telegram_url": "https://t.me/gamepulse_newss/2467",
-      "telegram_published_at": "2026-11-10T11:47:13.431934+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/assets_2026_06_1780857686_3b-hce_energy_sword_no_logo_3840x2180.png?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-10T11:47:14.830697+00:00"
-    },
-    {
       "fingerprint": "3b111df39b667311b842089e",
       "title": "This week in PC games: solve the disappearance of 700 people, build a night market for spirits, and play chess on a board that disobeys physics",
       "url": "https://rockpapershotgun.com/this-week-in-pc-games-solve-the-disappearance-of-700-people-build-a-night-market-for-spirits-and-play-chess-on-a-board-that-disobeys-physics",
@@ -20503,7 +20486,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/20261202130437_1.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-04T14:32:11.810382+00:00"
+    },
+    {
+      "fingerprint": "dbfe76d63a2c4a5414577691",
+      "title": "More Than 9,000 New Steam Releases Couldn’t Find 10 Concurrent Players Last Month",
+      "url": "https://gamespot.com/articles/more-than-9000-new-steam-releases-couldnt-find-10-players-last-month",
+      "source": "GameSpot",
+      "published_at_source": "2026-12-04T14:14:40+00:00",
+      "score": 12,
+      "event_key": "steam_releases_low_player_counts_report",
+      "title_ru": "Более 9000 релизов в Steam не смогли собрать даже 10 игроков за месяц",
+      "threads_teaser_ru": "Новый отчет показал тревожную статистику: из более чем 11 тысяч релизов в Steam за прошлый месяц около 83% проектов не смогли набрать даже 10 одновременных игроков.",
+      "telegram_message_id": "3670",
+      "telegram_url": "https://t.me/gamepulse_newss/3670",
+      "telegram_published_at": "2026-12-04T14:47:28.269131+00:00",
+      "threads_id": null,
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/Steam.jpg?w=300"
     }
   ],
-  "updated_at": "2026-12-04T14:32:11.810481+00:00"
+  "updated_at": "2026-12-04T14:47:28.269242+00:00"
 }
