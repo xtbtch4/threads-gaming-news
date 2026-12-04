@@ -1,24 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "5ac1809e67da415aeac02bc1",
-      "title": "Zelda: Ocarina of Time’s Coolest Dungeon Hides a Secret Tribute to a Beloved Classic",
-      "url": "https://polygon.com/zelda-ocarina-time-forest-temple-little-women",
-      "source": "Polygon",
-      "published_at_source": "2026-11-09T21:05:21+00:00",
-      "score": 9,
-      "event_key": "zelda ocarina of time forest temple little women reference",
-      "title_ru": "Скрытая отсылка к классической литературе в The Legend of Zelda: Ocarina of Time",
-      "threads_teaser_ru": "В ремейке The Legend of Zelda: Ocarina of Time для Switch 2 игроки продолжают находить интересные детали, включая давнюю пасхалку в Forest Temple, отсылающую к известному литературному произведению.",
-      "telegram_message_id": "2446",
-      "telegram_url": "https://t.me/gamepulse_newss/2446",
-      "telegram_published_at": "2026-11-10T02:47:00.702087+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/screenshot-2026-11-09-at-12-26-53-pm.jpg?w=1600&h=900&fit=crop",
-      "video_url": "https://video.polygonimages.com/2026/10/pio-ep9-v3-1080p-1792636453.mp4",
-      "threads_published_at": "2026-11-10T02:47:02.052634+00:00"
-    },
-    {
       "fingerprint": "2d1d3a4715cfe519b894e6c7",
       "title": "Microsoft workers accuse company of trying to get customers \"addicted\" to AI while forcing it on their own staff and making them party to \"human rights violations\"",
       "url": "https://rockpapershotgun.com/microsoft-workers-accuse-company-of-trying-to-get-customers-addicted-to-ai-while-forcing-it-on-their-own-staff-and-making-them-party-to-human-rights-violations",
@@ -20504,7 +20486,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/10/23/dispatchthumb-1792763807932.png?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-04T08:02:34.914333+00:00"
+    },
+    {
+      "fingerprint": "ae9cdb07ccbc349193769c5f",
+      "title": "Thief has escaped the boring first-person stealth genre and finally achieved its glorious true form as a deckbuilder, created by former Looking Glass devs",
+      "url": "https://rockpapershotgun.com/thief-has-escaped-the-boring-first-person-stealth-genre-and-finally-achieved-its-glorious-true-form-as-a-deckbuilder-created-by-former-looking-glass-devs",
+      "source": "Rock Paper Shotgun",
+      "published_at_source": "2026-12-03T21:30:00+00:00",
+      "score": 7,
+      "event_key": "thief-reign-of-ash-card-game-announced",
+      "title_ru": "Анонсирована Thief: Reign of Ash — тактическая карточная игра по мотивам серии Thief",
+      "threads_teaser_ru": "Бывшие разработчики Looking Glass анонсировали тактический карточный спин-офф Thief: Reign of Ash. Игра выйдет на ПК летом 2027 года.",
+      "telegram_message_id": "3649",
+      "telegram_url": "https://t.me/gamepulse_newss/3649",
+      "telegram_published_at": "2026-12-04T08:16:55.554953+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/Thief_ROA_KeyArt_NoLogo_3840-x-2160.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-04T08:02:34.914416+00:00"
+  "updated_at": "2026-12-04T08:16:55.555041+00:00"
 }
