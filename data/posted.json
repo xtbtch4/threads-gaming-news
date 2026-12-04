@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "b5830c2ab2adb43f5ad72670",
-      "title": "Hollow Knight Silksong physical editions mention multiple \"free content packs\" incoming, and call Sea of Sorrow a \"giant expansion\"",
-      "url": "https://eurogamer.net/hollow-knight-silksong-physical-free-content-packs-sea-of-sorrow",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-09T17:51:10+00:00",
-      "score": 15,
-      "event_key": "hollow knight silksong physical editions free content packs",
-      "title_ru": "Физические издания Hollow Knight: Silksong намекают на бесплатные контентные паки",
-      "threads_teaser_ru": "Физические копии Hollow Knight: Silksong начали доставлять игрокам раньше срока. Внутри обнаружился буклет, который подтверждает разработку нескольких бесплатных контентных паков и крупного дополнения Sea of Sorrow.",
-      "telegram_message_id": "2421",
-      "telegram_url": "https://t.me/gamepulse_newss/2421",
-      "telegram_published_at": "2026-11-09T18:02:24.719092+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/silksong-sea-of-sorrows.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-09T18:02:26.290374+00:00"
-    },
-    {
       "fingerprint": "48a59bc6241541c68fbdd6af",
       "title": "GTA 6: The Festival Officially Announced by Rockstar",
       "url": "https://polygon.com/gta-6-festival-tickets-announcement",
@@ -20502,7 +20485,23 @@
       "threads_id": "disabled",
       "image_url": "https://drop-assets.ea.com/images/4vxXpHS0Mp9SUOyI1dC34M/9a862019f739dfbe00e8ec36e162ed9f/eacom-news-featured-image-shapes-inverted.png.adapt.crop16x9.431p.png?im=AspectCrop=(16,9),xPosition=0.5,yPosition=0.5",
       "threads_published_at": "2026-12-04T00:33:53.615425+00:00"
+    },
+    {
+      "fingerprint": "3776361ef5e8e98552d31e91",
+      "title": "Battlefield 6 - Community Update - Snow Hits the Strip",
+      "url": "https://ea.com/games/battlefield/battlefield-6/news/battlefield-6-community-update-snow-hits-the-strip",
+      "source": "Battlefield Studios / DICE",
+      "published_at_source": "2026-12-03T16:00:00+00:00",
+      "score": 12,
+      "event_key": "Battlefield 6 Frozen Aces update and Operation High Roller launch",
+      "title_ru": "Анонсировано обновление Frozen Aces для Battlefield 6",
+      "threads_teaser_ru": "8 декабря в Battlefield 6 стартует финальный этап 5-го сезона — Frozen Aces. В игре появятся обновленные карты, зимнее событие с метелью на Vegas Strip, режим Operation: High Roller и новое оружие, включая нож Karambit и винтовку Mk 1 Mod 0.",
+      "telegram_message_id": "3624",
+      "telegram_url": "https://t.me/gamepulse_newss/3624",
+      "telegram_published_at": "2026-12-04T01:16:00.966531+00:00",
+      "threads_id": null,
+      "image_url": "https://drop-assets.ea.com/images/47iUTDqXB3NuhMUTMl28Cf/fb60b8fbea2a0c4fa559116deba3605c/CMTY-CU-2511KJ-EN.jpg?im=AspectCrop=(16,9),xPosition=0.5,yPosition=0.5"
     }
   ],
-  "updated_at": "2026-12-04T00:33:53.615513+00:00"
+  "updated_at": "2026-12-04T01:16:00.966602+00:00"
 }
