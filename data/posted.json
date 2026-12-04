@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "b590e7052da5bcdb46172a48",
-      "title": "Dungeons in World of Warcraft: Forever get a huge XP buff, but power-levellers shouldn't celebrate just yet",
-      "url": "https://eurogamer.net/world-of-warcraft-forever-dungeon-mob-xp-rate-buff",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-09T11:41:20+00:00",
-      "score": 7,
-      "event_key": "World of Warcraft Forever dungeon mob experience buff",
-      "title_ru": "В World of Warcraft: Forever увеличили опыт за убийство врагов в подземельях",
-      "threads_teaser_ru": "В World of Warcraft: Forever серьезно увеличили опыт за убийство мобов в подземельях. Разработчики хотят сделать повторные прохождения инстансов более выгодными, но означает ли это возвращение «пауэр-левелинга»?",
-      "telegram_message_id": "2452",
-      "telegram_url": "https://t.me/gamepulse_newss/2452",
-      "telegram_published_at": "2026-11-10T07:47:21.434072+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/world-of-warcraft-forever-dwarf-shaman-jpg.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-10T07:47:23.082621+00:00"
-    },
-    {
       "fingerprint": "6f159866e59734a092d5a13a",
       "title": "Zelda And Tim Robinson Almost Work Too Well Together",
       "url": "https://gamespot.com/articles/zelda-and-tim-robinson-almost-work-too-well-together",
@@ -20503,7 +20486,23 @@
       "threads_id": "disabled",
       "image_url": "",
       "threads_published_at": "2026-12-04T09:47:00.010478+00:00"
+    },
+    {
+      "fingerprint": "e5eb18ba006331ffc4494b97",
+      "title": "From Picking Up Lucia to Becoming Irredeemable, Here Are All the Ways People Are Already Speedrunning GTA 6",
+      "url": "https://ign.com/articles/gta-6-speedrunning-irredeemable-pick-up-lucia-1-million-dollars",
+      "source": "IGN",
+      "published_at_source": "2026-12-04T09:06:29+00:00",
+      "score": 11,
+      "event_key": "gta 6 unofficial speedrun categories emergence",
+      "title_ru": "Игроки уже соревнуются в неофициальных спидран-категориях GTA 6",
+      "threads_teaser_ru": "Пока официальные таблицы лидеров спидраннеров GTA 6 еще не открылись, игроки соревнуются в необычных категориях вроде прохождения до ключевых моментов, смены криминального статуса и заработка миллиона.",
+      "telegram_message_id": "3655",
+      "telegram_url": "https://t.me/gamepulse_newss/3655",
+      "telegram_published_at": "2026-12-04T10:02:19.051637+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/11/25/gtavi-10-1795610461067.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-04T09:47:00.010580+00:00"
+  "updated_at": "2026-12-04T10:02:19.051726+00:00"
 }
