@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "4bcea2cbce2235d114152dfd",
-      "title": "Swarmbreaker is an uncommonly mesmerising tower defence game in which enemies \"cluster, collide and flow like a fluid\"",
-      "url": "https://rockpapershotgun.com/swarmbreaker-is-an-uncommonly-mesmerising-tower-defence-game-in-which-enemies-cluster-collide-and-flow-like-a-fluid",
-      "source": "Rock Paper Shotgun",
-      "published_at_source": "2026-11-09T17:05:10+00:00",
-      "score": 6,
-      "event_key": "swarmbreaker_steam_release_tower_defence",
-      "title_ru": "Выходит Swarmbreaker — необычная стратегия в жанре tower defence с жидкими роями врагов",
-      "threads_teaser_ru": "В Steam выходит Swarmbreaker — необычная tower defence, где вражеские насекомые текут по карте единым потоком, сметая постройки и меняя ландшафт.",
-      "telegram_message_id": "2461",
-      "telegram_url": "https://t.me/gamepulse_newss/2461",
-      "telegram_published_at": "2026-11-10T10:16:45.679963+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/Swarmbraeker.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-10T10:16:47.024913+00:00"
-    },
-    {
       "fingerprint": "a5c0d52443701086d0d9205a",
       "title": "Big Walk developer House House reveal genAI use in final stretch of development, only revealing it now as \"it has become a matter of public interest\"",
       "url": "https://rockpapershotgun.com/big-walk-developer-house-house-reveal-genai-use-in-final-stretch-of-development-only-revealing-it-now-as-it-has-become-a-matter-of-public-interest",
@@ -20504,7 +20487,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/04/home-alone-1796382585906.png?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-04T12:02:37.136398+00:00"
+    },
+    {
+      "fingerprint": "59109ef4542164d34b96653f",
+      "title": "UK government: games industry \"must strengthen protections around loot boxes\" because it's not been protecting children",
+      "url": "https://eurogamer.net/uk-government-loot-boxes-report",
+      "source": "Eurogamer",
+      "published_at_source": "2026-12-04T12:03:50+00:00",
+      "score": 13,
+      "event_key": "uk government loot boxes research protection report",
+      "title_ru": "Правительство Великобритании требует усилить защиту от лутбоксов",
+      "threads_teaser_ru": "Правительство Великобритании представило итоги исследования лутбоксов в видеоиграх: почти половина опрошенных детей тратят на них деньги, а родители часто не осознают риски. Индустрию призвали усилить защиту.",
+      "telegram_message_id": "3664",
+      "telegram_url": "https://t.me/gamepulse_newss/3664",
+      "telegram_published_at": "2026-12-04T12:16:43.456628+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/overwatch-2-loot-box-uk-government.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-04T12:02:37.136496+00:00"
+  "updated_at": "2026-12-04T12:16:43.456733+00:00"
 }
