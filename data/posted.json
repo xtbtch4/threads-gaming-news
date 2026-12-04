@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "232c1f00369fcabc6de60895",
-      "title": "GTA 6 Was Never Going to Hit 60 Frames per Second on Consoles",
-      "url": "https://ign.com/articles/gta-6-was-never-going-to-be-60-frames-per-second-on-consoles",
-      "source": "IGN",
-      "published_at_source": "2026-11-10T19:15:00+00:00",
-      "score": 13,
-      "event_key": "GTA 6 performance targets 30 fps on consoles",
-      "title_ru": "Rockstar подтвердила целевую частоту кадров в GTA 6 на консолях",
-      "threads_teaser_ru": "Rockstar Games официально подтвердила, что целевая производительность GTA 6 на всех консолях, включая PS5 Pro, составляет 30 кадров в секунду. Главным препятствием для более высокой частоты кадров называют архитектурные ограничения процессоров и нагрузку при симуляции открытого мира.",
-      "telegram_message_id": "2489",
-      "telegram_url": "https://t.me/gamepulse_newss/2489",
-      "telegram_published_at": "2026-11-10T20:32:42.393792+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/09/ultimate-edition-electric-fang-03-1794260488819.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-10T20:32:43.640802+00:00"
-    },
-    {
       "fingerprint": "a6b9e3023210f10d9096271c",
       "title": "Ahead of GTA 6 and as concerns over genAI PC ports grow, Take-Two's CEO says they're revving up their \"technical defences\" and \"legal activites\" over piracy",
       "url": "https://rockpapershotgun.com/ahead-of-gta-6-and-as-concerns-over-genai-pc-ports-grow-take-twos-ceo-says-theyre-revving-up-their-technical-defences-and-legal-activites-over-piracy",
@@ -20503,7 +20486,23 @@
       "threads_id": "disabled",
       "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/VS_Keyart_1d_horz-529b0ad2322e82c2b92d.jpg",
       "threads_published_at": "2026-12-04T20:46:54.153491+00:00"
+    },
+    {
+      "fingerprint": "f18c8c024f5f6105a63ceba0",
+      "title": "Pokémon Gets Runway Ready With 30th Anniversary GCDS Luxury Fashion Collab",
+      "url": "https://ign.com/articles/pokemon-gets-runway-ready-with-30th-anniversary-gcds-luxury-fashion-collab",
+      "source": "IGN",
+      "published_at_source": "2026-12-04T20:36:33+00:00",
+      "score": 9,
+      "event_key": "pokemon-gcds-30th-anniversary-fashion-collaboration",
+      "title_ru": "Pokémon отмечает 30-летие коллаборацией с брендом GCDS",
+      "threads_teaser_ru": "Pokémon и итальянский бренд GCDS представили совместную коллекцию одежды и аксессуаров в честь 30-летия франшизы. В линейку вошли платья, куртки, сумки и обувь с узнаваемыми персонажами.",
+      "telegram_message_id": "3692",
+      "telegram_url": "https://t.me/gamepulse_newss/3692",
+      "telegram_published_at": "2026-12-04T21:02:52.354892+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/04/pokemon-gcds-fashion-collab-1796416411773.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-04T20:46:54.153584+00:00"
+  "updated_at": "2026-12-04T21:02:52.354983+00:00"
 }
