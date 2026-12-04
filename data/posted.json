@@ -20500,9 +20500,10 @@
       "telegram_message_id": "3671",
       "telegram_url": "https://t.me/gamepulse_newss/3671",
       "telegram_published_at": "2026-12-04T15:32:57.947686+00:00",
-      "threads_id": null,
-      "image_url": "https://assets-prd.ignimgs.com/2026/12/04/untitled-design-3-1787852407526-1796391979054.png?width=1280&format=jpg&auto=webp&quality=80"
+      "threads_id": "disabled",
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/04/untitled-design-3-1787852407526-1796391979054.png?width=1280&format=jpg&auto=webp&quality=80",
+      "threads_published_at": "2026-12-04T15:32:59.813579+00:00"
     }
   ],
-  "updated_at": "2026-12-04T15:32:57.947789+00:00"
+  "updated_at": "2026-12-04T15:32:59.813675+00:00"
 }
