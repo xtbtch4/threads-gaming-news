@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "9d64750135a657af3aa0aa27",
-      "title": "Chainsaw Man Box Set Drops to Lowest Price of the Year — Less Than $6 Per Volume",
-      "url": "https://ign.com/articles/chainsaw-man-box-set-drops-to-lowest-price-of-the-year-amazon-early-black-friday-2026",
-      "source": "IGN",
-      "published_at_source": "2026-11-10T08:02:18+00:00",
-      "score": 9,
-      "event_key": "Chainsaw Man box set price drop on Amazon",
-      "title_ru": "На бокс-сет манги Chainsaw Man действует максимальная скидка года на Amazon",
-      "threads_teaser_ru": "Бокс-сет первых 11 томов манги Chainsaw Man подешевел на Amazon до 63,27 доллара. Это самая выгодная цена в году — около 6 долларов за том. Комплект включает все главы арки Public Safety и двусторонний постер.",
-      "telegram_message_id": "2456",
-      "telegram_url": "https://t.me/gamepulse_newss/2456",
-      "telegram_published_at": "2026-11-10T09:02:57.437702+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/09/chainsawboxset-1794260995824.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-10T09:02:59.007471+00:00"
-    },
-    {
       "fingerprint": "a9df03328faf3d629c30e755",
       "title": "The Legend of Zelda Chess Set Is Buy 1, Get 1 50% Off Before Black Friday",
       "url": "https://ign.com/articles/the-legend-of-zelda-chess-set-is-buy-1-get-1-50-off-before-black-friday-2026",
@@ -20504,7 +20487,23 @@
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/02/peter-claffey_1.jpg?w=1600&h=900&fit=crop",
       "video_url": "https://video.polygonimages.com/2026/08/ira-parker_seasons-1786567800.mp4",
       "threads_published_at": "2026-12-04T10:46:58.033294+00:00"
+    },
+    {
+      "fingerprint": "eb8fb486017ab100de863e07",
+      "title": "Classic Alien Trilogy Game Officially Returns With a Full Remaster",
+      "url": "https://polygon.com/alien-trilogy-remaster-nightdive",
+      "source": "Polygon",
+      "published_at_source": "2026-12-04T10:54:05+00:00",
+      "score": 8,
+      "event_key": "Nightdive announces Alien Trilogy Definitive Edition remaster",
+      "title_ru": "Nightdive анонсировала Alien Trilogy: Definitive Edition",
+      "threads_teaser_ru": "Nightdive Studios анонсировала Alien Trilogy: Definitive Edition — полноценный ремастер классического шутера 1996 года. Игра получит обновленную графику на движке KEX, современные улучшения и выйдет в 2027 году.",
+      "telegram_message_id": "3659",
+      "telegram_url": "https://t.me/gamepulse_newss/3659",
+      "telegram_published_at": "2026-12-04T11:02:45.685762+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/aliens-trilogy-remaster.jpg?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-12-04T10:46:58.033398+00:00"
+  "updated_at": "2026-12-04T11:02:45.685859+00:00"
 }
