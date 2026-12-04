@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "5d27a0d0309b02f1ea38ad9a",
-      "title": "Zelda: Ocarina Of Time Players Are Creating Incredible Cover Songs In The Game",
-      "url": "https://gamespot.com/articles/zelda-ocarina-of-time-players-are-creating-incredible-cover-songs-in-the-game",
-      "source": "GameSpot",
-      "published_at_source": "2026-11-09T18:00:46+00:00",
-      "score": 12,
-      "event_key": "players creating cover songs in Zelda Ocarina of Time remake",
-      "title_ru": "Игроки исполняют популярные треки в The Legend of Zelda: Ocarina of Time",
-      "threads_teaser_ru": "В вышедшем на прошлой неделе ремейке The Legend of Zelda: Ocarina of Time игроки начали массово записывать каверы на известные песни. От саундтрека к «Властелину колец» до Linkin Park — механика игры на инструменте оказалась достаточно гибкой для творчества.",
-      "telegram_message_id": "2425",
-      "telegram_url": "https://t.me/gamepulse_newss/2425",
-      "telegram_published_at": "2026-11-09T19:16:54.865639+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/10/TheLegendOfZeldaOcarinaOfTime_46.jpg?w=300",
-      "threads_published_at": "2026-11-09T19:16:56.121764+00:00"
-    },
-    {
       "fingerprint": "adde155290e4f04c535cbd57",
       "title": "Even More Free DLC for Hollow Knight: Silksong Might Be on the Way",
       "url": "https://polygon.com/hollow-knight-silksong-free-dlc-rumor",
@@ -20502,7 +20485,23 @@
       "threads_id": "disabled",
       "image_url": "",
       "threads_published_at": "2026-12-04T01:47:36.209231+00:00"
+    },
+    {
+      "fingerprint": "7655e9c77fdf85bdc8401e91",
+      "title": "RAMageddon Seems to Be Coming for Physical Switch Games Now, Too",
+      "url": "https://ign.com/articles/ramageddon-seems-to-be-coming-for-physical-switch-games-now-too",
+      "source": "IGN",
+      "published_at_source": "2026-12-03T21:26:14+00:00",
+      "score": 10,
+      "event_key": "rising costs of Nintendo Switch game cartridges due to AI memory demand",
+      "title_ru": "Физические копии игр для Nintendo Switch дорожают из-за нехватки чипов памяти",
+      "threads_teaser_ru": "Мировой дефицит памяти, вызванный бумом ИИ, добрался до Nintendo. Издатель все активнее отказывается от полноценных физических копий в пользу «game-key» картриджей, которые требуют скачивания игры из сети. Это связано с резким ростом стоимости NAND-чипов, используемых в производстве.",
+      "telegram_message_id": "3628",
+      "telegram_url": "https://t.me/gamepulse_newss/3628",
+      "telegram_published_at": "2026-12-04T02:02:59.891759+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2025/06/09/switch-2-games-on-sale-ign-1749483472293.png?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-04T01:47:36.209355+00:00"
+  "updated_at": "2026-12-04T02:02:59.891846+00:00"
 }
