@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "1032794c64995d02add6285d",
-      "title": "GTA 6 Preloads Are Now Available",
-      "url": "https://ign.com/articles/gta-6-preloads-are-now-available-ps5-xbox",
-      "source": "IGN",
-      "published_at_source": "2026-11-10T15:00:07+00:00",
-      "score": 13,
-      "event_key": "gta-6-preloads-available-ps5-xbox",
-      "title_ru": "Стартовали предзагрузки Grand Theft Auto 6 на консолях",
-      "threads_teaser_ru": "Для обладателей цифровых предзаказов Grand Theft Auto 6 на PS5 и Xbox Series X|S стали доступны предзагрузки игры. Сколько свободного места на накопителе потребуется для установки и какие особенности есть у физических изданий проекта?",
-      "telegram_message_id": "2477",
-      "telegram_url": "https://t.me/gamepulse_newss/2477",
-      "telegram_published_at": "2026-11-10T16:32:31.424776+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/10/gta-6-preload-1794322351146.jpeg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-10T16:32:32.981597+00:00"
-    },
-    {
       "fingerprint": "e32ebe5418f6ebb4882590b3",
       "title": "Death Stranding 2 Headlines PlayStation Plus Game Catalog For November",
       "url": "https://gamespot.com/articles/death-stranding-2-headlines-playstation-plus-game-catalog-for-november",
@@ -20503,7 +20486,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/brickstation-lego-playstation-2.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-04T17:47:34.380591+00:00"
+    },
+    {
+      "fingerprint": "f87af036b8f8331103f53f22",
+      "title": "Celebrating 25 Years of Jak and Daxter || Naughty Dog",
+      "url": "https://naughtydog.com/blog/celebrating-25-years-of-jak-and-daxter",
+      "source": "Naughty Dog",
+      "published_at_source": "2026-12-04T18:00:00+00:00",
+      "score": 11,
+      "event_key": "naughty_dog_celebrates_25_years_of_jak_and_daxter",
+      "title_ru": "Naughty Dog отпраздновала 25-летие франшизы Jak and Daxter",
+      "threads_teaser_ru": "Naughty Dog отметила 25-летие серии Jak and Daxter специальным видео, сувенирами для PS5 и обоями. Узнайте, какие материалы и Welcome Hub подготовили разработчики.",
+      "telegram_message_id": "3680",
+      "telegram_url": "https://t.me/gamepulse_newss/3680",
+      "telegram_published_at": "2026-12-04T18:03:00.798607+00:00",
+      "threads_id": null,
+      "image_url": "https://cdn.craft.cloud/22b11234-f633-4f7c-8ac2-099f2dba995c/assets/uploads/Anniversary25_Blog_16x9.png"
     }
   ],
-  "updated_at": "2026-12-04T17:47:34.380696+00:00"
+  "updated_at": "2026-12-04T18:03:00.798693+00:00"
 }
