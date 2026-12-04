@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "d18bebfc58dc6f230120edac",
-      "title": "Lego Is Teasing A Yoshi Set, But You’ll Have To Wait Until 2027",
-      "url": "https://gamespot.com/articles/lego-is-teasing-a-yoshi-set-but-youll-have-to-wait-until-2027",
-      "source": "GameSpot",
-      "published_at_source": "2026-11-09T16:44:21+00:00",
-      "score": 15,
-      "event_key": "lego_yoshi_set_teased_for_2027_release",
-      "title_ru": "Lego анонсировала набор с Yoshi, но релиз придется ждать до 2027 года",
-      "threads_teaser_ru": "Lego тизерит новый крупный набор с Yoshi, который пополнит коллекцию для взрослых фанатов. Однако в продажу новинка поступит еще нескоро.",
-      "telegram_message_id": "2418",
-      "telegram_url": "https://t.me/gamepulse_newss/2418",
-      "telegram_published_at": "2026-11-09T17:16:49.765981+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/11/Lego-Yoshi.jpg?w=300",
-      "threads_published_at": "2026-11-09T17:16:51.148536+00:00"
-    },
-    {
       "fingerprint": "d878801c15bfb6a4e56068f9",
       "title": "Sony Launches New PS Portal Model in Japan With Internal Storage for 'Future Functionality,' Changes Official Name",
       "url": "https://ign.com/articles/sony-launches-new-ps-portal-model-in-japan-with-internal-storage-for-future-functionality-changes-official-name",
@@ -20503,7 +20486,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/03/lisenusbcable-1796332042955.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-03T23:47:07.262376+00:00"
+    },
+    {
+      "fingerprint": "22434bbdd37f5d7af72b2825",
+      "title": "Fourteen Years of Flames: New Far-East WWII-Era FPS Revealed",
+      "url": "https://ign.com/articles/fourteen-years-of-flames-new-far-east-wwii-era-fps-revealed",
+      "source": "IGN",
+      "published_at_source": "2026-12-04T00:00:00+00:00",
+      "score": 15,
+      "event_key": "fourteen years of flames wwii fps announced",
+      "title_ru": "Анонсирован сюжетный шутер Fourteen Years of Flames о Второй мировой войне",
+      "threads_teaser_ru": "Flames Studio представила Fourteen Years of Flames — сюжетный шутер от первого лица на движке Unreal Engine 5, посвященный событиям 1930-40-х годов. Игроков ждут 16 сражений за семи персонажей.",
+      "telegram_message_id": "3621",
+      "telegram_url": "https://t.me/gamepulse_newss/3621",
+      "telegram_published_at": "2026-12-04T00:02:51.171144+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/02/11-1796242029016.png?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-03T23:47:07.262461+00:00"
+  "updated_at": "2026-12-04T00:02:51.171231+00:00"
 }
