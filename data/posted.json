@@ -1,24 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "adde155290e4f04c535cbd57",
-      "title": "Even More Free DLC for Hollow Knight: Silksong Might Be on the Way",
-      "url": "https://polygon.com/hollow-knight-silksong-free-dlc-rumor",
-      "source": "Polygon",
-      "published_at_source": "2026-11-09T19:20:53+00:00",
-      "score": 12,
-      "event_key": "physical edition of Hollow Knight: Silksong hints at free DLC",
-      "title_ru": "Физические копии Hollow Knight: Silksong намекают на бесплатные DLC",
-      "threads_teaser_ru": "Физические копии Hollow Knight: Silksong содержат буклет, намекающий на выход бесплатных «контент-паков» в дополнение к ранее анонсированному расширению Sea of Sorrow. Детали — в нашем посте.",
-      "telegram_message_id": "2426",
-      "telegram_url": "https://t.me/gamepulse_newss/2426",
-      "telegram_published_at": "2026-11-09T19:32:43.352075+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/12/hollow-knight-silksong-sea-sorrow.png?w=1600&h=900&fit=crop",
-      "video_url": "https://video.polygonimages.com/2026/11/pio-ep11-v2-1793888604.mp4",
-      "threads_published_at": "2026-11-09T19:32:44.781413+00:00"
-    },
-    {
       "fingerprint": "cd2d60db591e3de7abf859f2",
       "title": "GTA 5’s Trevor Should Be In GTA 6 Sitting On The Toilet To “Pass The Torch,” Actor Says",
       "url": "https://gamespot.com/articles/gta-5s-trevor-should-be-in-gta-6-sitting-on-the-toilet-to-pass-the-torch-actor-says",
@@ -20502,7 +20484,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2025/06/09/switch-2-games-on-sale-ign-1749483472293.png?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-04T02:03:02.628309+00:00"
+    },
+    {
+      "fingerprint": "7a9260ce37297b98c8aec67f",
+      "title": "Brotherwise Games Confirms the Future of the Cosmere RPG",
+      "url": "https://pk.ign.com/cosmere-rpg/264822/brotherwise-games-confirms-the-future-of-the-cosmere-rpg",
+      "source": "IGN",
+      "published_at_source": "2026-12-03T10:00:00+00:00",
+      "score": 11,
+      "event_key": "Brotherwise Games confirms 2026 roadmap for Cosmere RPG",
+      "title_ru": "Brotherwise Games раскрыла планы по развитию Cosmere RPG",
+      "threads_teaser_ru": "Brotherwise Games поделилась планами на 2026 год для настольной игры во вселенной Cosmere. Уже известны точные месяцы релиза для нового руководства и приключения, которые ждут поклонников в рамках развития проекта.",
+      "telegram_message_id": "3629",
+      "telegram_url": "https://t.me/gamepulse_newss/3629",
+      "telegram_published_at": "2026-12-04T02:32:55.664418+00:00",
+      "threads_id": null,
+      "image_url": "https://sm.ign.com/t/ign_pk/news/b/brotherwis/brotherwise-games-confirms-the-future-of-the-cosmere-rpg_r22d.1200.jpg"
     }
   ],
-  "updated_at": "2026-12-04T02:03:02.628413+00:00"
+  "updated_at": "2026-12-04T02:32:55.664533+00:00"
 }
