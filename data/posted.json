@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "b04daa3b72bfd842f505111d",
-      "title": "Under pressure, Big Walk studio reveals it used generative AI \"sparingly\" while making its hit 2026 game",
-      "url": "https://eurogamer.net/house-house-big-walk-generative-ai-development",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-10T10:51:40+00:00",
-      "score": 13,
-      "event_key": "house house used generative ai for big walk development",
-      "title_ru": "House House призналась в использовании генеративного ИИ при создании Big Walk",
-      "threads_teaser_ru": "Студия House House призналась, что использовала генеративный ИИ при разработке Big Walk. Это выяснилось после того, как часть жюри Independent Games Festival бойкотировала проекты с использованием таких технологий.",
-      "telegram_message_id": "2464",
-      "telegram_url": "https://t.me/gamepulse_newss/2464",
-      "telegram_published_at": "2026-11-10T11:02:22.714672+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/big-walk-house-house.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-10T11:02:24.162004+00:00"
-    },
-    {
       "fingerprint": "7e981b109aedb537b0bb4735",
       "title": "World of Warcraft: Forever might live officially on PC, but people are playing it on phones and handhelds already",
       "url": "https://eurogamer.net/world-of-warcraft-forever-ipad-handheld",
@@ -20503,7 +20486,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/GGS-header.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-04T13:16:39.844564+00:00"
+    },
+    {
+      "fingerprint": "c5e9e0cf057be38a57b1d29c",
+      "title": "'This Is the New Benchmark for All of Us' — Video Game Developers Explain Why GTA 6 Is So Special",
+      "url": "https://ign.com/articles/this-is-the-new-benchmark-video-game-developers-blown-away-by-gta-6",
+      "source": "IGN",
+      "published_at_source": "2026-12-04T12:36:15+00:00",
+      "score": 11,
+      "event_key": "video game developers reactions to GTA 6 technological leap",
+      "title_ru": "Разработчики видеоигр оценили технические и игровые особенности GTA 6",
+      "threads_teaser_ru": "Разработчики игр поделились впечатлениями от GTA 6. Профессионалы отмечают невероятную детализацию NPC, глубокую симуляцию мира и то, как игра поощряет свободу действий, избегая жестких ограничений. Проект уже называют новой планкой для всей индустрии.",
+      "telegram_message_id": "3667",
+      "telegram_url": "https://t.me/gamepulse_newss/3667",
+      "telegram_published_at": "2026-12-04T13:47:24.298715+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/04/gtavi-16-1796387738542.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-04T13:16:39.844652+00:00"
+  "updated_at": "2026-12-04T13:47:24.298802+00:00"
 }
