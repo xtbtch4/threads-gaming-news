@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "ebee2f9078b67c958d47c337",
-      "title": "Warhammer Survivors Out Now on XBOX Game Pass! Defeat the Gloomspite Gitz With These Tips",
-      "url": "https://news.xbox.com/en-us/2026/11/10/warhammer-survivors-gloomspite-gitz",
-      "source": "Xbox Wire",
-      "published_at_source": "2026-11-10T10:00:00+00:00",
-      "score": 11,
-      "event_key": "warhammer-survivors-release-xbox-game-pass",
-      "title_ru": "Warhammer Survivors вышла на Xbox Game Pass",
-      "threads_teaser_ru": "Новый bullet-heaven экшен Warhammer Survivors уже доступен на Xbox Series X|S и в каталоге Xbox Game Pass. Разработчики поделились советами по выживанию и борьбе с опасными врагами.",
-      "telegram_message_id": "2460",
-      "telegram_url": "https://t.me/gamepulse_newss/2460",
-      "telegram_published_at": "2026-11-10T10:02:50.289077+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/10/TitledHeroArt_1920x1080_null-97506590992fed78eeac.jpg",
-      "threads_published_at": "2026-11-10T10:02:51.629386+00:00"
-    },
-    {
       "fingerprint": "4bcea2cbce2235d114152dfd",
       "title": "Swarmbreaker is an uncommonly mesmerising tower defence game in which enemies \"cluster, collide and flow like a fluid\"",
       "url": "https://rockpapershotgun.com/swarmbreaker-is-an-uncommonly-mesmerising-tower-defence-game-in-which-enemies-cluster-collide-and-flow-like-a-fluid",
@@ -20504,7 +20487,23 @@
       "threads_id": "disabled",
       "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-launch-screens-4.jpg?w=300",
       "threads_published_at": "2026-12-04T11:47:09.109517+00:00"
+    },
+    {
+      "fingerprint": "9feed64ed27642af78da26a0",
+      "title": "The Home Alone House Is Coming to Disney Dreamlight Valley",
+      "url": "https://ign.com/articles/disney-dreamlight-valleys-lilo-stitch-update-home-alone",
+      "source": "IGN",
+      "published_at_source": "2026-12-04T11:09:55+00:00",
+      "score": 9,
+      "event_key": "home-alone-house-coming-to-disney-dreamlight-valley",
+      "title_ru": "Дом из Home Alone появится в Disney Dreamlight Valley",
+      "threads_teaser_ru": "Бесплатное обновление Ohana Holidays для Disney Dreamlight Valley выйдет 9 декабря и принесет контент по Lilo & Stitch, события и улучшения. А в магазине игры можно будет купить дом из фильма Home Alone.",
+      "telegram_message_id": "3663",
+      "telegram_url": "https://t.me/gamepulse_newss/3663",
+      "telegram_published_at": "2026-12-04T12:02:35.465037+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/04/home-alone-1796382585906.png?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-04T11:47:09.109606+00:00"
+  "updated_at": "2026-12-04T12:02:35.465140+00:00"
 }
