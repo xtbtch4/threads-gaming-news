@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "ea495dd9d60f558eb49e6c00",
-      "title": "Logitech Is Letting Employees Take Work Off for Game Releases, Just Ahead of GTA 6",
-      "url": "https://ign.com/articles/logitech-is-letting-employees-take-work-off-for-game-releases-just-ahead-of-gta-6",
-      "source": "IGN",
-      "published_at_source": "2026-11-10T17:42:00+00:00",
-      "score": 15,
-      "event_key": "logitech_game_day_time_off_gta_6",
-      "title_ru": "Logitech разрешила сотрудникам брать отгулы ради релиза GTA 6 и других игр",
-      "threads_teaser_ru": "Logitech официально разрешила своим сотрудникам брать отгулы в дни релизов видеоигр в преддверии выхода GTA 6. Новая инициатива получила название \"Logi Game Day\".",
-      "telegram_message_id": "2482",
-      "telegram_url": "https://t.me/gamepulse_newss/2482",
-      "telegram_published_at": "2026-11-10T18:02:55.826748+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/03/mnhvfjvxktyweecyny4xem-2560-80-jpg-1793719537543.webp?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-10T18:02:57.501395+00:00"
-    },
-    {
       "fingerprint": "65c635e5cc32ca7484e1c6c0",
       "title": "PlayStation Pulls Back Further From PC With End of PS Plus App",
       "url": "https://polygon.com/sony-shuts-down-playstation-plus-pc-app-december-2026",
@@ -20503,7 +20486,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/jason-duval-grand-theft-auto-6.jpg?w=1200&h=675&fit=crop",
       "threads_published_at": "2026-12-04T19:03:18.232653+00:00"
+    },
+    {
+      "fingerprint": "b80809e3074040a7f89cdfb9",
+      "title": "GTA 6 players manage to boundary break into the zombie minigame, and some fans reckon it looks a lot like Liberty City",
+      "url": "https://eurogamer.net/gta-6-liberty-city-zombie-minigame",
+      "source": "Eurogamer",
+      "published_at_source": "2026-12-04T19:12:30+00:00",
+      "score": 11,
+      "event_key": "gta 6 players explore street trash 3 minigame map",
+      "title_ru": "Игроки GTA 6 исследовали карту зомби-мини-игры",
+      "threads_teaser_ru": "Игрокам в GTA 6 удалось проникнуть на карту зомби-мини-игры Street Trash III. Высокая детализация локации заставила фанатов гадать, не намекает ли это на появление Liberty City.",
+      "telegram_message_id": "3685",
+      "telegram_url": "https://t.me/gamepulse_newss/3685",
+      "telegram_published_at": "2026-12-04T19:17:20.753218+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/GTA-6-Lucia_bnyTxLW.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-04T19:03:18.232744+00:00"
+  "updated_at": "2026-12-04T19:17:20.753316+00:00"
 }
