@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "fe01a29c394ac75f63ddf6d8",
-      "title": "5 Years Later, One of Anime’s Biggest Mysteries Has Officially Been Solved",
-      "url": "https://polygon.com/dandadan-okarun-backstory-reveal-traumatic",
-      "source": "Polygon",
-      "published_at_source": "2026-11-10T16:51:44+00:00",
-      "score": 12,
-      "event_key": "dandadan_okarun_backstory_reveal_chapter_252",
-      "title_ru": "Раскрыто прошлое Окаруна в манге Dandadan",
-      "threads_teaser_ru": "Глава 252 манги Dandadan спустя пять лет раскрыла тяжелое и трагичное прошлое Okarun. Автор Юкинобу Тацу показал его детские травмы, буллинг и попытку суицида, а также объяснил, как появление Момо навсегда изменило жизнь героя.",
-      "telegram_message_id": "2481",
-      "telegram_url": "https://t.me/gamepulse_newss/2481",
-      "telegram_published_at": "2026-11-10T17:46:56.992909+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2024/10/DAN-DA-DAN-Trailer-Still-©Yukinobu-Tatsu_SHUEISHA-DANDADAN-Production-Committee-2.jpg?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-10T17:46:58.311030+00:00"
-    },
-    {
       "fingerprint": "ea495dd9d60f558eb49e6c00",
       "title": "Logitech Is Letting Employees Take Work Off for Game Releases, Just Ahead of GTA 6",
       "url": "https://ign.com/articles/logitech-is-letting-employees-take-work-off-for-game-releases-just-ahead-of-gta-6",
@@ -20503,7 +20486,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2023/12/08/light-no-fire-1702006722334.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-04T18:46:55.354340+00:00"
+    },
+    {
+      "fingerprint": "821454641c917ffa988fafba",
+      "title": "Forget the Main Missions, These 6 GTA Minigames Are Better",
+      "url": "https://polygon.com/best-gta-minigames-ranked",
+      "source": "Polygon",
+      "published_at_source": "2026-12-04T19:00:21+00:00",
+      "score": 12,
+      "event_key": "best minigames in grand theft auto franchise history",
+      "title_ru": "Лучшие мини-игры в серии Grand Theft Auto",
+      "threads_teaser_ru": "От аркадного пазла QUB3D до глубокого симулятора гольфа в Grand Theft Auto 5: вспоминаем самые интересные мини-игры в истории серии Grand Theft Auto. Разбираемся, какие активности заслуживают внимания игроков даже спустя годы.",
+      "telegram_message_id": "3684",
+      "telegram_url": "https://t.me/gamepulse_newss/3684",
+      "telegram_published_at": "2026-12-04T19:03:16.102524+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/jason-duval-grand-theft-auto-6.jpg?w=1200&h=675&fit=crop"
     }
   ],
-  "updated_at": "2026-12-04T18:46:55.354425+00:00"
+  "updated_at": "2026-12-04T19:03:16.102620+00:00"
 }
