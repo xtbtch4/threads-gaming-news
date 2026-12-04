@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "6c5902a5ae9848656b7ba553",
-      "title": "A Real Life GTA 6 Car Is Being Sold for $1.3 Million",
-      "url": "https://ign.com/articles/a-real-life-gta-6-car-is-being-sold-for-13-million",
-      "source": "IGN",
-      "published_at_source": "2026-11-09T21:53:41+00:00",
-      "score": 13,
-      "event_key": "real life grotti cheetah from gta 6 sold for 1.3 million",
-      "title_ru": "Реальная машина из GTA 6 выставлена на продажу за 1,3 миллиона долларов",
-      "threads_teaser_ru": "В Лондоне выставили на продажу кастомный автомобиль Grotti Cheetah из Grand Theft Auto VI, созданный Rockstar Games и West Coast Customs. Его стоимость составляет 1,3 миллиона долларов.",
-      "telegram_message_id": "2431",
-      "telegram_url": "https://t.me/gamepulse_newss/2431",
-      "telegram_published_at": "2026-11-09T22:32:15.588654+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/09/gta-6-car-1794258868198.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-09T22:32:16.879150+00:00"
-    },
-    {
       "fingerprint": "ad689c302e1db42c01437680",
       "title": "GTA 6 Caused Some Gamers to Hold Off on Buying New Games — Including Take-Two's Own NBA 2K27, Strauss Zelnick Says",
       "url": "https://ign.com/articles/gta-6-caused-some-gamers-to-hold-off-on-buying-new-games-including-take-twos-own-nba-2k27-strauss-zelnick-says",
@@ -20501,7 +20484,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/game-key-card-s2-kirby.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-04T03:32:43.494424+00:00"
+    },
+    {
+      "fingerprint": "8b6133ee61dbd31e42553c0c",
+      "title": "Xbox cracks down on Achievement stacking, implementing changes to prevent duplicated shovelware games being used to boost Gamerscore",
+      "url": "https://eurogamer.net/xbox-achievement-stacking-gamerscore-changes-microsoft",
+      "source": "Eurogamer",
+      "published_at_source": "2026-12-03T11:52:20+00:00",
+      "score": 9,
+      "event_key": "Microsoft stops Achievement stacking on Xbox platform",
+      "title_ru": "Microsoft ограничит «накрутку» Gamerscore через Achievement stacking",
+      "threads_teaser_ru": "Microsoft борется с «накруткой» Gamerscore. Корпорация меняет политику Xbox, чтобы пресечь практику Achievement stacking, когда разработчики выпускают одну и ту же игру для разных платформ ради дублирования списков достижений. Теперь релизы без уникального контента должны быть объединены.",
+      "telegram_message_id": "3634",
+      "telegram_url": "https://t.me/gamepulse_newss/3634",
+      "telegram_published_at": "2026-12-04T03:47:26.369009+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/XBOX-SITE_ChXumiv.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-04T03:32:43.494509+00:00"
+  "updated_at": "2026-12-04T03:47:26.369096+00:00"
 }
