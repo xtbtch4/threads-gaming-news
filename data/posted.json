@@ -1,24 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "96986563946646a6aeefa189",
-      "title": "A Sci-Fi Novel Just Won the Booker Prize for the First Time",
-      "url": "https://polygon.com/booker-prize-2026-the-end-of-everything-harrison-sci-fi",
-      "source": "Polygon",
-      "published_at_source": "2026-11-10T10:37:10+00:00",
-      "score": 6,
-      "event_key": "john harrison wins booker prize for the end of everything",
-      "title_ru": "The End of Everything приносит автору научную фантастику впервые в истории Booker Prize",
-      "threads_teaser_ru": "Роман The End of Everything принес своему создателю историческую победу на Booker Prize, став первой научно-фантастической книгой, удостоенной этой престижной премии за всю ее историю.",
-      "telegram_message_id": "2463",
-      "telegram_url": "https://t.me/gamepulse_newss/2463",
-      "telegram_published_at": "2026-11-10T10:46:48.918952+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/bp-2022_trophy-02.jpg?w=1200&h=675&fit=crop",
-      "video_url": "https://video.polygonimages.com/2026/11/what-did-stephen-king-think-of-mike-flanagan-s-carrie-1794246200.mp4",
-      "threads_published_at": "2026-11-10T10:46:50.334882+00:00"
-    },
-    {
       "fingerprint": "b04daa3b72bfd842f505111d",
       "title": "Under pressure, Big Walk studio reveals it used generative AI \"sparingly\" while making its hit 2026 game",
       "url": "https://eurogamer.net/house-house-big-walk-generative-ai-development",
@@ -20504,7 +20486,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/03/gamestop-1796323131927.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-04T12:32:58.852395+00:00"
+    },
+    {
+      "fingerprint": "1489f631874c5a1aed24992d",
+      "title": "Guilty Gear Strive takes a leaf out of Street Fighter 6's book, reintroduces its own version of Capcom's controversial 'Modern Controls'",
+      "url": "https://eurogamer.net/guilty-gear-strive-modern-controls-nexus-simplified",
+      "source": "Eurogamer",
+      "published_at_source": "2026-12-04T13:07:40+00:00",
+      "score": 15,
+      "event_key": "guilty gear strive nexus controls announced",
+      "title_ru": "Arc System Works анонсировала упрощенное управление Nexus Controls для Guilty Gear -Strive-",
+      "threads_teaser_ru": "В файтинге Guilty Gear -Strive- появится новая упрощенная система управления Nexus Controls, напоминающая подход из Street Fighter 6. Разработчики хотят снизить порог вхождения для новых игроков.",
+      "telegram_message_id": "3666",
+      "telegram_url": "https://t.me/gamepulse_newss/3666",
+      "telegram_published_at": "2026-12-04T13:16:38.273702+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/GGS-header.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-04T12:32:58.852505+00:00"
+  "updated_at": "2026-12-04T13:16:38.273798+00:00"
 }
