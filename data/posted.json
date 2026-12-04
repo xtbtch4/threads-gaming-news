@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "69cfdb032acdea1621354fdb",
-      "title": "Sony Cancels Live-Service PS5 Game Fairgames, But No Layoffs",
-      "url": "https://gamespot.com/articles/sony-cancels-live-service-ps5-game-fairgames-but-no-layoffs",
-      "source": "GameSpot",
-      "published_at_source": "2026-11-10T20:43:00+00:00",
-      "score": 15,
-      "event_key": "Sony cancels live-service PS5 game Fairgame$",
-      "title_ru": "Sony отменила игру Fairgame$",
-      "threads_teaser_ru": "Компания Sony официально отменила разработку своего грядущего сетевого шутера Fairgame$ для PS5. При этом сообщается, что закрытие проекта обойдется без увольнений сотрудников.",
-      "telegram_message_id": "2491",
-      "telegram_url": "https://t.me/gamepulse_newss/2491",
-      "telegram_published_at": "2026-11-10T21:02:42.203369+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/11/fairgames.png?w=300",
-      "threads_published_at": "2026-11-10T21:02:43.739220+00:00"
-    },
-    {
       "fingerprint": "5bcebca72f7da5fed5fd1fe3",
       "title": "Someone Got Halo 1 Running on a Sega Dreamcast",
       "url": "https://ign.com/articles/someone-got-halo-1-running-on-a-sega-dreamcast",
@@ -20503,7 +20486,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/04/fortnite-extended-treasure-hours-1796413748466.png?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-04T21:17:29.978467+00:00"
+    },
+    {
+      "fingerprint": "4178c94995f9f927ce08af4a",
+      "title": "Hasbro Recreates the Iconic Sky Hawk Vehicle for G.I. Joe: Classified Series",
+      "url": "https://ign.com/articles/hasbro-recreates-the-iconic-sky-hawk-vehicle-for-gi-joe-classified-series",
+      "source": "IGN",
+      "published_at_source": "2026-12-04T20:15:00+00:00",
+      "score": 9,
+      "event_key": "hasbro-sky-hawk-gi-joe-classified-series",
+      "title_ru": "Hasbro воссоздает культовый транспорт Sky Hawk для линейки G.I. Joe: Classified Series",
+      "threads_teaser_ru": "Компания Hasbro анонсировала возвращение легендарного транспорта Sky Hawk в рамках линейки G.I. Joe: Classified Series. Набор выполнен в 6-ческом масштабе.",
+      "telegram_message_id": "3694",
+      "telegram_url": "https://t.me/gamepulse_newss/3694",
+      "telegram_published_at": "2026-12-04T21:32:14.917676+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/04/mixcollage-04-dec-2026-08-30-am-2262-1796391024454.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-04T21:17:29.978559+00:00"
+  "updated_at": "2026-12-04T21:32:14.917761+00:00"
 }
