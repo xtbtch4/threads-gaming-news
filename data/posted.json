@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "b3270606011353bb3cff6ac8",
-      "title": "GTA 6 pre-orders are tracking \"well above expectations\" and the game will \"set a new baseline\" for Take-Two, says CEO Strauss Zelnick",
-      "url": "https://eurogamer.net/gta-6-preorders-tracking-take-two-earnings-call",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-09T22:02:50+00:00",
-      "score": 13,
-      "event_key": "gta-6-pre-orders-tracking-above-expectations-take-two",
-      "title_ru": "Take-Two: предзаказы Grand Theft Auto 6 идут значительно выше ожиданий",
-      "threads_teaser_ru": "Глава Take-Two Штраус Зельник сообщил, что предзаказы Grand Theft Auto 6 идут намного выше ожиданий компании. Релиз должен установить новый базовый уровень для издателя.",
-      "telegram_message_id": "2430",
-      "telegram_url": "https://t.me/gamepulse_newss/2430",
-      "telegram_published_at": "2026-11-09T22:16:59.684989+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/gta-earnings.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-09T22:17:01.241177+00:00"
-    },
-    {
       "fingerprint": "6c5902a5ae9848656b7ba553",
       "title": "A Real Life GTA 6 Car Is Being Sold for $1.3 Million",
       "url": "https://ign.com/articles/a-real-life-gta-6-car-is-being-sold-for-13-million",
@@ -20501,7 +20484,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/call-of-duty-modern-warfare-4-beta-dates-01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-04T03:17:13.192075+00:00"
+    },
+    {
+      "fingerprint": "d0ae9f37c7f17c08fa5f29d7",
+      "title": "Why is Nintendo reportedly pushing for digital versions of games? Because boxed releases are far \"less profitable\", apparently",
+      "url": "https://eurogamer.net/nintendo-game-key-cards-profit-digital-kirby",
+      "source": "Eurogamer",
+      "published_at_source": "2026-12-03T14:45:00+00:00",
+      "score": 9,
+      "event_key": "Nintendo Game-Key Card distribution format economics report",
+      "title_ru": "Nintendo объяснила экономику Game-Key Card на примере Kirby and the World Beyond",
+      "threads_teaser_ru": "Nintendo выпускает первый эксклюзив для Switch 2, Kirby and the World Beyond, исключительно на носителях Game-Key Card. Стало известно, почему издателям это менее выгодно, чем «цифра», и как устроена экономика такого формата.",
+      "telegram_message_id": "3633",
+      "telegram_url": "https://t.me/gamepulse_newss/3633",
+      "telegram_published_at": "2026-12-04T03:32:41.929534+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/game-key-card-s2-kirby.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-04T03:17:13.192165+00:00"
+  "updated_at": "2026-12-04T03:32:41.929623+00:00"
 }
