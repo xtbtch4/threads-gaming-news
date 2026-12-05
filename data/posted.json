@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "86b75d761fb22c314138f18f",
-      "title": "I Tried the Pokémon Happy Meal — Here’s What I Learned (and What I Pulled)",
-      "url": "https://ign.com/articles/i-tried-the-pokemon-happy-meal-heres-what-i-learned-and-what-i-pulled",
-      "source": "IGN",
-      "published_at_source": "2026-11-10T23:05:40+00:00",
-      "score": 8,
-      "event_key": "pokemon_happy_meal_mcdonalds_return_2026",
-      "title_ru": "Pokémon Happy Meal вернулись в McDonald’s в рамках празднования 30-летия франшизы",
-      "threads_teaser_ru": "В ресторанах McDonald’s в США вновь появились Pokémon Happy Meal, приуроченные к 30-летию франшизы. Акция продлится до 14 декабря и предложит фанатам новые игрушки и промокарты без индивидуальной упаковки.",
-      "telegram_message_id": "2505",
-      "telegram_url": "https://t.me/gamepulse_newss/2505",
-      "telegram_published_at": "2026-11-11T03:17:02.884332+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/10/pokemonhappymeal-2-1794349637448.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-11T03:17:04.306042+00:00"
-    },
-    {
       "fingerprint": "06415a9a5e96a499e866740c",
       "title": "5 Years Later, 'VisionQuest' Officially Fixes 'WandaVision's Disappointing Ending",
       "url": "https://polygon.com/visionquest-fixes-wandavision-ending",
@@ -20503,7 +20486,23 @@
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/peanuts-truffles.jpg?w=1600&h=900&fit=crop",
       "video_url": "https://video.polygonimages.com/2026/08/how-are-comics-made-and-who-makes-them-1787662417.mp4",
       "threads_published_at": "2026-12-05T01:47:10.429119+00:00"
+    },
+    {
+      "fingerprint": "d66fb8381013a8309e5afe45",
+      "title": "Discover new ways to play with your photos in Pictonico! - News - Nintendo Official Site",
+      "url": "https://nintendo.com/us/whatsnew/mobile-news-discover-new-ways-to-play-with-your-photos-in-pictonico",
+      "source": "Nintendo",
+      "published_at_source": "2026-12-04T17:00:00+00:00",
+      "score": 10,
+      "event_key": "pictonico mobile game update and dlc release",
+      "title_ru": "Новые функции и DLC для Pictonico",
+      "threads_teaser_ru": "В мобильной игре Pictonico появилась возможность использовать собственные фотографии и снимки домашних животных, а также добавлять рамки с речевыми пузырями. Кроме того, для игры вышло новое платное DLC.",
+      "telegram_message_id": "3708",
+      "telegram_url": "https://t.me/gamepulse_newss/3708",
+      "telegram_published_at": "2026-12-05T02:02:19.065352+00:00",
+      "threads_id": null,
+      "image_url": "https://assets.nintendo.com/image/upload/v1643742733/ncom/global/social-share.jpg"
     }
   ],
-  "updated_at": "2026-12-05T01:47:10.429227+00:00"
+  "updated_at": "2026-12-05T02:02:19.065431+00:00"
 }
