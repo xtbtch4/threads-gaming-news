@@ -20499,9 +20499,10 @@
       "telegram_message_id": "3718",
       "telegram_url": "https://t.me/gamepulse_newss/3718",
       "telegram_published_at": "2026-12-05T15:02:47.633516+00:00",
-      "threads_id": null,
-      "image_url": "https://assets-prd.ignimgs.com/2026/12/04/gta6-another99details-blogroll3-1796352206911.jpg?width=1280&format=jpg&auto=webp&quality=80"
+      "threads_id": "disabled",
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/04/gta6-another99details-blogroll3-1796352206911.jpg?width=1280&format=jpg&auto=webp&quality=80",
+      "threads_published_at": "2026-12-05T15:02:49.161095+00:00"
     }
   ],
-  "updated_at": "2026-12-05T15:02:47.633605+00:00"
+  "updated_at": "2026-12-05T15:02:49.161197+00:00"
 }
