@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "01d690c52c236a74ecf008e5",
-      "title": "Monster Hunter Wilds' upcoming Ascendance expansion may be getting a beta, some curious Steam backend updates suggest",
-      "url": "https://eurogamer.net/monster-hunter-wilds-ascendance-beta-steam-backend",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-11T11:16:50+00:00",
-      "score": 15,
-      "event_key": "monster hunter wilds ascendance beta steam backend",
-      "title_ru": "Monster Hunter Wilds: Ascendance может получить бета-тестирование",
-      "threads_teaser_ru": "В Steam обнаружили обновление приложения Monster Hunter Wilds Beta, которое теперь называется Monster Hunter Wilds: Ascendance Beta test. Это намекает на скорое тестирование грядущего дополнения.",
-      "telegram_message_id": "2526",
-      "telegram_url": "https://t.me/gamepulse_newss/2526",
-      "telegram_published_at": "2026-11-11T11:32:26.131223+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/monster-hunter-wilds-lagiacrus-monster-screen-1.jpeg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-11T11:32:27.687155+00:00"
-    },
-    {
       "fingerprint": "fa7ff52aa96ad87dab6dc39f",
       "title": "Nintendo Defends Decision to Cut Mario and Yoshi Easter Eggs From The Legend of Zelda: Ocarina of Time Remake",
       "url": "https://ign.com/articles/nintendo-defends-decision-to-cut-mario-and-yoshi-easter-eggs-from-the-legend-of-zelda-ocarina-of-time-remake",
@@ -20501,7 +20484,23 @@
       "threads_id": "disabled",
       "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/fanatical-star-wars-galactic-racer-deal.jpg?w=300",
       "threads_published_at": "2026-12-05T18:32:52.392464+00:00"
+    },
+    {
+      "fingerprint": "00aeb1e14dec0ccf1cf234f7",
+      "title": "15 RPG Masterpieces You Need To Play At Least Once Before You Die",
+      "url": "https://polygon.com/best-must-play-rpgs-ever",
+      "source": "Polygon",
+      "published_at_source": "2026-12-05T18:40:04+00:00",
+      "score": 5,
+      "event_key": "polygon publishes list of 15 essential rpg masterpieces",
+      "title_ru": "Polygon назвал 15 главных RPG в истории видеоигр",
+      "threads_teaser_ru": "Издание Polygon представило подборку из 15 знаковых RPG всех времен, которые стоит пройти каждому игроку. В список вошли легендарные проекты от BioWare и Larian Studios, включая Star Wars: Knights of the Old Republic, Mass Effect 2 и Baldur's Gate 3.",
+      "telegram_message_id": "3729",
+      "telegram_url": "https://t.me/gamepulse_newss/3729",
+      "telegram_published_at": "2026-12-05T18:48:08.709973+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/7675959/mass_effect_2.jpg?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-12-05T18:32:52.392551+00:00"
+  "updated_at": "2026-12-05T18:48:08.710083+00:00"
 }
