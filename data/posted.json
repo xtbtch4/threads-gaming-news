@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "025b8238c725b2fd223a2271",
-      "title": "The Elder Scrolls IV: Oblivion Remastered Physical Edition is Finally Back in Stock for Switch 2",
-      "url": "https://ign.com/articles/elder-scrolls-oblivion-remastered-switch-2-physical-edition-in-stock",
-      "source": "IGN",
-      "published_at_source": "2026-11-11T09:45:36+00:00",
-      "score": 7,
-      "event_key": "elder scrolls iv oblivion remastered switch 2 back in stock",
-      "title_ru": "Физическое издание The Elder Scrolls IV: Oblivion Remastered снова в продаже для Switch 2",
-      "threads_teaser_ru": "Физическое издание The Elder Scrolls IV: Oblivion Remastered для Switch 2 снова появилось в продаже на Amazon по рекомендованной цене. Другие крупные ритейлеры в США пока не имеют товара в наличии.",
-      "telegram_message_id": "2524",
-      "telegram_url": "https://t.me/gamepulse_newss/2524",
-      "telegram_published_at": "2026-11-11T10:16:39.546354+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/11/oblivion-remastered-back-in-stock-for-switch-2-1794389761405.png?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-11T10:16:40.848109+00:00"
-    },
-    {
       "fingerprint": "27a52d5ff4ef424c301d5af4",
       "title": "The Legend of Zelda: Ocarina of Time Remake Players Use In-Game Ocarina to Play Everything From Linkin Park, Titanic, and Japanese Supermarket Themes",
       "url": "https://ign.com/articles/the-legend-of-zelda-ocarina-of-time-remake-players-use-in-game-ocarina-to-play-everything-from-linkin-park-titanic-and-japanese-supermarket-themes",
@@ -20501,7 +20484,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/02/iron-man-1796229948938.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-05T18:02:30.964905+00:00"
+    },
+    {
+      "fingerprint": "8d9be2eb49c9f578b5ca5b28",
+      "title": "8 Side Activities Better Than the Main Game They Live In",
+      "url": "https://polygon.com/best-minigames-ever-retrospective",
+      "source": "Polygon",
+      "published_at_source": "2026-12-05T17:00:18+00:00",
+      "score": 5,
+      "event_key": "polygon_best_video_game_minigames_retrospective",
+      "title_ru": "8 лучших мини-игр в видеоиграх",
+      "threads_teaser_ru": "Издание Polygon вспомнило восемь лучших побочных активностей в видеоиграх: от культового Gwent в The Witcher 3: Wild Hunt и карточной Triple Triad в Final Fantasy 8 до аркад вроде Geometry Wars в Project Gotham Racing 2 и мини-игр в Yakuza 0.",
+      "telegram_message_id": "3727",
+      "telegram_url": "https://t.me/gamepulse_newss/3727",
+      "telegram_published_at": "2026-12-05T18:17:05.821143+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/man-with-mini-gold-club-grand-theft-auto-6.jpg?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-12-05T18:02:30.964981+00:00"
+  "updated_at": "2026-12-05T18:17:05.821228+00:00"
 }
