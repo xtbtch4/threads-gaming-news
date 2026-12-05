@@ -20498,9 +20498,10 @@
       "telegram_message_id": "3728",
       "telegram_url": "https://t.me/gamepulse_newss/3728",
       "telegram_published_at": "2026-12-05T18:32:50.592448+00:00",
-      "threads_id": null,
-      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/fanatical-star-wars-galactic-racer-deal.jpg?w=300"
+      "threads_id": "disabled",
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/fanatical-star-wars-galactic-racer-deal.jpg?w=300",
+      "threads_published_at": "2026-12-05T18:32:52.392464+00:00"
     }
   ],
-  "updated_at": "2026-12-05T18:32:50.592537+00:00"
+  "updated_at": "2026-12-05T18:32:52.392551+00:00"
 }
