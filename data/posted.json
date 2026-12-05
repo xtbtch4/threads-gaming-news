@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "27a52d5ff4ef424c301d5af4",
-      "title": "The Legend of Zelda: Ocarina of Time Remake Players Use In-Game Ocarina to Play Everything From Linkin Park, Titanic, and Japanese Supermarket Themes",
-      "url": "https://ign.com/articles/the-legend-of-zelda-ocarina-of-time-remake-players-use-in-game-ocarina-to-play-everything-from-linkin-park-titanic-and-japanese-supermarket-themes",
-      "source": "IGN",
-      "published_at_source": "2026-11-11T10:37:33+00:00",
-      "score": 13,
-      "event_key": "players performing music on ocarina in The Legend of Zelda: Ocarina of Time remake",
-      "title_ru": "Игроки в ремейк The Legend of Zelda: Ocarina of Time исполняют на окарине известные музыкальные композиции",
-      "threads_teaser_ru": "Игроки в свежий ремейк The Legend of Zelda: Ocarina of Time нашли необычное применение внутриигровой окарине. Пользователи исполняют на ней всё: от треков Linkin Park и саундтреков к Titanic до джинглов японских супермаркетов.",
-      "telegram_message_id": "2525",
-      "telegram_url": "https://t.me/gamepulse_newss/2525",
-      "telegram_published_at": "2026-11-11T11:17:15.001005+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/11/thelegendofzeldaocarinaoftime-46-1794393387768.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-11T11:17:16.565750+00:00"
-    },
-    {
       "fingerprint": "01d690c52c236a74ecf008e5",
       "title": "Monster Hunter Wilds' upcoming Ascendance expansion may be getting a beta, some curious Steam backend updates suggest",
       "url": "https://eurogamer.net/monster-hunter-wilds-ascendance-beta-steam-backend",
@@ -20501,7 +20484,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/man-with-mini-gold-club-grand-theft-auto-6.jpg?w=1600&h=900&fit=crop",
       "threads_published_at": "2026-12-05T18:17:07.548827+00:00"
+    },
+    {
+      "fingerprint": "f6090617c8477b21324c82a6",
+      "title": "Forget Starfighter, Star Wars: Galactic Racer Lets You Become An Action Star For Its Lowest Price Yet",
+      "url": "https://gamespot.com/articles/forget-starfighter-star-wars-galactic-racer-lets-you-become-an-action-star-for-its-lowest-price-yet",
+      "source": "GameSpot",
+      "published_at_source": "2026-12-05T11:00:00+00:00",
+      "score": 4,
+      "event_key": "star wars galactic racer fanatical discount announcement",
+      "title_ru": "Скидка на Star Wars: Galactic Racer в магазине Fanatical",
+      "threads_teaser_ru": "В магазине Fanatical цена на гоночный roguelite Star Wars: Galactic Racer снизилась до минимума — игру можно приобрести со скидкой 29%. Это выгоднее, чем самое крупное предложение, которое когда-либо было в Steam.",
+      "telegram_message_id": "3728",
+      "telegram_url": "https://t.me/gamepulse_newss/3728",
+      "telegram_published_at": "2026-12-05T18:32:50.592448+00:00",
+      "threads_id": null,
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/fanatical-star-wars-galactic-racer-deal.jpg?w=300"
     }
   ],
-  "updated_at": "2026-12-05T18:17:07.548918+00:00"
+  "updated_at": "2026-12-05T18:32:50.592537+00:00"
 }
