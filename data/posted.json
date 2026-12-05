@@ -20501,9 +20501,10 @@
       "telegram_message_id": "3713",
       "telegram_url": "https://t.me/gamepulse_newss/3713",
       "telegram_published_at": "2026-12-05T08:02:25.142332+00:00",
-      "threads_id": null,
-      "image_url": "https://assetsio.gnwcdn.com/jason-gta-6-hooded.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+      "threads_id": "disabled",
+      "image_url": "https://assetsio.gnwcdn.com/jason-gta-6-hooded.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "threads_published_at": "2026-12-05T08:02:26.545223+00:00"
     }
   ],
-  "updated_at": "2026-12-05T08:02:25.142431+00:00"
+  "updated_at": "2026-12-05T08:02:26.545313+00:00"
 }
