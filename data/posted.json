@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "d640550bd02ac727d1502c71",
-      "title": "Valve Is Giving You More Ways To Know If A Game Runs Well On Steam Deck",
-      "url": "https://gamespot.com/articles/valve-is-giving-you-more-ways-to-know-if-a-game-runs-well-on-steam-deck",
-      "source": "GameSpot",
-      "published_at_source": "2026-11-10T19:07:47+00:00",
-      "score": 14,
-      "event_key": "valveaddsframerratedatasteamdeckstorepages",
-      "title_ru": "Valve добавляет данные о частоте кадров для оценки производительности игр на Steam Deck",
-      "threads_teaser_ru": "Valve внедряет новые способы оценки производительности игр на Steam Deck. На страницах магазина теперь появляются данные о средней частоте кадров и подробные гистограммы на основе реального опыта игроков.",
-      "telegram_message_id": "2501",
-      "telegram_url": "https://t.me/gamepulse_newss/2501",
-      "telegram_published_at": "2026-11-11T02:17:06.468093+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/11/2e7f9079b6be9a3c99c5014fc1ee0eaede8d5edb.jpg?w=300",
-      "threads_published_at": "2026-11-11T02:17:07.741584+00:00"
-    },
-    {
       "fingerprint": "bb434f6b5e5cdd69cbd63822",
       "title": "In a reveal that might worry eventual PC players glancing at their GPUs, GTA 6 will target 30fps on all consoles",
       "url": "https://rockpapershotgun.com/in-a-reveal-that-might-worry-eventual-pc-players-glancing-at-their-gpus-gta-6-will-target-30fps-on-all-consoles",
@@ -20502,7 +20485,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/light-no-fire-header.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-04T23:46:45.940289+00:00"
+    },
+    {
+      "fingerprint": "9daeedeef3f857fe9b0b3d95",
+      "title": "All GTA 6 Collectible Cards In Kelly County",
+      "url": "https://gamespot.com/articles/gta-6-collectible-cards-kelly-county-port-gellhorn",
+      "source": "GameSpot",
+      "published_at_source": "2026-12-05T00:50:23+00:00",
+      "score": 12,
+      "event_key": "gta 6 collectible cards kelly county guide",
+      "title_ru": "Где искать коллекционные карты в регионе Kelly County в Grand Theft Auto 6",
+      "threads_teaser_ru": "В Grand Theft Auto 6 можно найти сотни коллекционных карт. Узнайте, где искать их в регионе Kelly County и Port Gellhorn, начиная со второй главы сюжетной кампании.",
+      "telegram_message_id": "3704",
+      "telegram_url": "https://t.me/gamepulse_newss/3704",
+      "telegram_published_at": "2026-12-05T01:02:31.696834+00:00",
+      "threads_id": null,
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/gta-6-collectible-cards-kelly-county-port-gellhorn-.jpg?w=300"
     }
   ],
-  "updated_at": "2026-12-04T23:46:45.940381+00:00"
+  "updated_at": "2026-12-05T01:02:31.696936+00:00"
 }
