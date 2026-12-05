@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "f9326cde6dfc3d51595ebf66",
-      "title": "We Build LEGO Downton Abbey, a Stately Set That's Worthy of the Crawley Name",
-      "url": "https://ign.com/articles/lego-downton-abbey-review-21373",
-      "source": "IGN",
-      "published_at_source": "2026-11-10T20:08:45+00:00",
-      "score": 8,
-      "event_key": "ign-published-review-of-lego-ideas-downton-abbey",
-      "title_ru": "Обзор конструктора LEGO Ideas Downton Abbey",
-      "threads_teaser_ru": "IGN поделилось обзором масштабного набора LEGO Ideas Downton Abbey стоимостью 349,99 долларов. Конструктор состоит почти из 5000 деталей и включает 13 минифигурок.",
-      "telegram_message_id": "2510",
-      "telegram_url": "https://t.me/gamepulse_newss/2510",
-      "telegram_published_at": "2026-11-11T04:32:21.455742+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/10/lego-downton-abbey-blogroll-1794337223830.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-11T04:32:23.040416+00:00"
-    },
-    {
       "fingerprint": "f39acae422e594fff01facdb",
       "title": "Nintendo is officially investing in game preservation",
       "url": "https://polygon.com/nintendo-game-preservation-archivist-job-posting",
@@ -20504,7 +20487,23 @@
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/23239873/Screen_Shot_2022_02_13_at_8.46.21_PM.png?w=1600&h=900&fit=crop",
       "video_url": "https://video.polygonimages.com/2026/12/frank-alvarez-is-a-gamer-dad-_-shelf-quest-1796313393.mp4",
       "threads_published_at": "2026-12-05T05:02:14.561727+00:00"
+    },
+    {
+      "fingerprint": "05182e456ff032f3fd142140",
+      "title": "What we've been playing - \"it was deliriously ridiculous in a way that reminded me sharply of TV series 24\"",
+      "url": "https://eurogamer.net/what-weve-been-playing-reminded-me-of-24",
+      "source": "Eurogamer",
+      "published_at_source": "2026-12-05T08:00:00+00:00",
+      "score": 11,
+      "event_key": "eurogamer editors share thoughts on GTA 6 and Monster Hunter Wilds",
+      "title_ru": "Во что мы играем: впечатления от GTA 6 и Monster Hunter Wilds",
+      "threads_teaser_ru": "Редакторы Eurogamer рассказали о своих текущих игровых предпочтениях. Bertie поделился впечатлениями от масштабных эпизодов в GTA 6, а Dom объяснил, почему предпочитает играть в Monster Hunter Wilds на портативной консоли Switch 2.",
+      "telegram_message_id": "3713",
+      "telegram_url": "https://t.me/gamepulse_newss/3713",
+      "telegram_published_at": "2026-12-05T08:02:25.142332+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/jason-gta-6-hooded.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-05T05:02:14.561834+00:00"
+  "updated_at": "2026-12-05T08:02:25.142431+00:00"
 }
