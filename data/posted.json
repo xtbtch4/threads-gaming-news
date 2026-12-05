@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "727ddd8a3dcf97a915292bdf",
-      "title": "As Arc Raiders celebrates its first birthday, publisher Nexon reveals the extraction shooter has topped 17 million sales, but revenue is set to decline",
-      "url": "https://eurogamer.net/arc-raiders-17-million-sales-nexon-decline",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-10T12:28:00+00:00",
-      "score": 6,
-      "event_key": "arc raiders exceeds 17 million sales nexon",
-      "title_ru": "Продажи Arc Raiders превысили 17 миллионов копий",
-      "threads_teaser_ru": "Экшен Arc Raiders преодолел отметку в 17 миллионов проданных копий за свой первый год, однако издатель Nexon отмечает замедление темпов продаж и ожидает снижения выручки в следующем квартале.",
-      "telegram_message_id": "2518",
-      "telegram_url": "https://t.me/gamepulse_newss/2518",
-      "telegram_published_at": "2026-11-11T06:32:02.973144+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/Arc-Raiders-deluxe-set.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-11T06:32:04.212820+00:00"
-    },
-    {
       "fingerprint": "44c3ba1d3f7966c00b03ce20",
       "title": "Batman Video Game Fans Are Feeling the Pain Too After Today's James Gunn News",
       "url": "https://ign.com/articles/batman-video-game-fans-are-feeling-the-pain-too-after-todays-james-gunn-news",
@@ -20503,7 +20486,23 @@
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/21954329/RVD305b_0121b.jpg?w=1200&h=675&fit=crop",
       "video_url": "https://video.polygonimages.com/2024/06/20170127_riverdale-official-trailer-hd-netflix-1717513994.mp4",
       "threads_published_at": "2026-12-05T15:32:20.621887+00:00"
+    },
+    {
+      "fingerprint": "b80cdc697fe4700991836355",
+      "title": "Rockstar Just Preserved GTA 6's Development In An Unprecedented Way",
+      "url": "https://polygon.com/gta-6-national-library-of-france-archive",
+      "source": "Polygon",
+      "published_at_source": "2026-12-05T15:53:48+00:00",
+      "score": 10,
+      "event_key": "rockstar donated gta 6 development materials to french national library",
+      "title_ru": "Rockstar передала материалы по разработке GTA 6 в Национальную библиотеку Франции",
+      "threads_teaser_ru": "Rockstar передала копию GTA 6 и секретные материалы по разработке в Национальную библиотеку Франции. На основе документов создадут цифровой архив для исследователей.",
+      "telegram_message_id": "3721",
+      "telegram_url": "https://t.me/gamepulse_newss/3721",
+      "telegram_published_at": "2026-12-05T16:02:48.966092+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-jason-and-lucia-kiss.jpg?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-12-05T15:32:20.622042+00:00"
+  "updated_at": "2026-12-05T16:02:48.966178+00:00"
 }
