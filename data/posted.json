@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "fa7ff52aa96ad87dab6dc39f",
-      "title": "Nintendo Defends Decision to Cut Mario and Yoshi Easter Eggs From The Legend of Zelda: Ocarina of Time Remake",
-      "url": "https://ign.com/articles/nintendo-defends-decision-to-cut-mario-and-yoshi-easter-eggs-from-the-legend-of-zelda-ocarina-of-time-remake",
-      "source": "IGN",
-      "published_at_source": "2026-11-11T10:51:26+00:00",
-      "score": 11,
-      "event_key": "Nintendo removes Mario Easter eggs from Zelda Ocarina of Time remake",
-      "title_ru": "Nintendo объяснила удаление отсылок к Mario из ремейка The Legend of Zelda: Ocarina of Time",
-      "threads_teaser_ru": "Nintendo объяснила, почему в новом ремейке The Legend of Zelda: Ocarina of Time для Switch 2 решили отказаться от классических пасхалок с персонажами Mario. Разработчики пересмотрели подход к кроссоверам, чтобы не нарушать атмосферу игры, но одна деталь у персонажа Talon всё же сохранилась.",
-      "telegram_message_id": "2527",
-      "telegram_url": "https://t.me/gamepulse_newss/2527",
-      "telegram_published_at": "2026-11-11T11:47:07.724105+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/11/untitled-1-1794393973423.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-11T11:47:09.376194+00:00"
-    },
-    {
       "fingerprint": "6ddbb32c0d978f4c471bc64b",
       "title": "Avengers Endgame: Encore Finally Gets a Disney+ Release Date, And It's Real Soon",
       "url": "https://ign.com/articles/avengers-endgame-encore-finally-gets-a-disney-release-date-and-its-real-soon",
@@ -20501,7 +20484,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/7675959/mass_effect_2.jpg?w=1600&h=900&fit=crop",
       "threads_published_at": "2026-12-05T18:48:10.454268+00:00"
+    },
+    {
+      "fingerprint": "ed397273e4fa7e7d15f36818",
+      "title": "7 Sports Video Games With Perfect Chill Vibes",
+      "url": "https://polygon.com/best-cozy-sports-games",
+      "source": "Polygon",
+      "published_at_source": "2026-12-05T18:50:38+00:00",
+      "score": 6,
+      "event_key": "polygon_best_cozy_sports_games_list",
+      "title_ru": "Polygon представил подборку уютных спортивных видеоигр",
+      "threads_teaser_ru": "Издание Polygon составило подборку из семи уютных спортивных видеоигр с расслабляющей атмосферой. В список вощли Soccer Story, Go Vacation, Mario Tennis, River King: Mystic Valley, Dodgeball Academia, Golf Story и Moonglow Bay.",
+      "telegram_message_id": "3730",
+      "telegram_url": "https://t.me/gamepulse_newss/3730",
+      "telegram_published_at": "2026-12-05T19:02:28.180849+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/9412515/wall4big.png?w=1200&h=675&fit=crop"
     }
   ],
-  "updated_at": "2026-12-05T18:48:10.454363+00:00"
+  "updated_at": "2026-12-05T19:02:28.180946+00:00"
 }
