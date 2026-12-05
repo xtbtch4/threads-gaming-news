@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "bb434f6b5e5cdd69cbd63822",
-      "title": "In a reveal that might worry eventual PC players glancing at their GPUs, GTA 6 will target 30fps on all consoles",
-      "url": "https://rockpapershotgun.com/in-a-reveal-that-might-worry-eventual-pc-players-glancing-at-their-gpus-gta-6-will-target-30fps-on-all-consoles",
-      "source": "Rock Paper Shotgun",
-      "published_at_source": "2026-11-10T16:19:40+00:00",
-      "score": 10,
-      "event_key": "gta 6 targets 30fps on current generation consoles",
-      "title_ru": "Rockstar подтвердила целевой показатель в 30 кадров в секунду для GTA 6 на консолях",
-      "threads_teaser_ru": "Rockstar подтвердила, что долгожданная Grand Theft Auto VI на текущем поколении консолей будет нацелена на 30 кадров в секунду. Игра также появится на Xbox One через облачный сервис, но до ПК пока не добралась.",
-      "telegram_message_id": "2502",
-      "telegram_url": "https://t.me/gamepulse_newss/2502",
-      "telegram_published_at": "2026-11-11T02:32:38.452565+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/grand-theft-auto-6-cars.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-11T02:32:39.914983+00:00"
-    },
-    {
       "fingerprint": "8f252fefb52f79f8083dfbed",
       "title": "Meet The Bike-Riding, Mail-Delivering Raccoon Who Dares To Challenge GTA 6",
       "url": "https://gamespot.com/articles/meet-the-bike-riding-mail-delivering-raccoon-who-dares-to-challenge-gta-6",
@@ -20502,7 +20485,23 @@
       "threads_id": "disabled",
       "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/gta-6-collectible-cards-kelly-county-port-gellhorn-.jpg?w=300",
       "threads_published_at": "2026-12-05T01:02:33.487665+00:00"
+    },
+    {
+      "fingerprint": "71a90668c44a70a017bef64e",
+      "title": "Sound the hunting horns—Monster Hunter Wilds is approaching! – News – Nintendo Official Site",
+      "url": "https://nintendo.com/us/whatsnew/sound-the-hunting-horns-monster-hunter-wilds-is-approaching",
+      "source": "Nintendo",
+      "published_at_source": "2026-12-04T17:00:00+00:00",
+      "score": 12,
+      "event_key": "Monster Hunter Wilds released on Nintendo Switch 2",
+      "title_ru": "Monster Hunter Wilds вышла на Nintendo Switch 2",
+      "threads_teaser_ru": "Monster Hunter Wilds теперь доступна на Nintendo Switch 2. Игроков ждет исследование The Forbidden Lands, динамическая погода, кроссплей и весь контент обновлений Title Update. Доступна бесплатная демоверсия с переносом прогресса.",
+      "telegram_message_id": "3705",
+      "telegram_url": "https://t.me/gamepulse_newss/3705",
+      "telegram_published_at": "2026-12-05T01:17:12.697514+00:00",
+      "threads_id": null,
+      "image_url": "https://assets.nintendo.com/image/upload/v1643742733/ncom/global/social-share.jpg"
     }
   ],
-  "updated_at": "2026-12-05T01:02:33.487760+00:00"
+  "updated_at": "2026-12-05T01:17:12.697607+00:00"
 }
