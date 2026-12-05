@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "a4f4100b4af56469c577f3a1",
-      "title": "Grand Theft Auto VI Comes to XBOX One and XBOX Series X|S Through XBOX Cloud Gaming on November 19",
-      "url": "https://news.xbox.com/en-us/2026/11/10/grand-theft-auto-6-comes-to-xbox-cloud-gaming-november-19",
-      "source": "Xbox Wire",
-      "published_at_source": "2026-11-10T15:45:00+00:00",
-      "score": 14,
-      "event_key": "Grand Theft Auto VI Xbox Cloud Gaming launch November 19",
-      "title_ru": "Grand Theft Auto VI выйдет на Xbox через облачный сервис 19 ноября",
-      "threads_teaser_ru": "Grand Theft Auto VI станет доступна на Xbox One и Xbox Series X|S через облачный сервис уже 19 ноября. Microsoft предупреждает о невероятном спросе и советует начинать предзагрузку заранее, а также готовит пополнение облачной библиотеки играми от Rockstar Games.",
-      "telegram_message_id": "2532",
-      "telegram_url": "https://t.me/gamepulse_newss/2532",
-      "telegram_published_at": "2026-11-11T13:02:56.445643+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/06/GTA-6-Official_Cover_Art_landscape-c3e36df9ed6c80b13d50.jpg",
-      "threads_published_at": "2026-11-11T13:02:57.829077+00:00"
-    },
-    {
       "fingerprint": "ab47387131acb9ed82c15710",
       "title": "As The Elder Scrolls 5 turns 15, massive mod Beyond Skyrim: Bruma gets a 2.0 update delivering a new quest, extra dungeons and an \"expanded worldspace\"",
       "url": "https://rockpapershotgun.com/as-the-elder-scrolls-5-turns-15-massive-mod-beyond-skyrim-bruma-gets-a-20-update-delivering-a-new-quest-extra-dungeons-and-an-expanded-worldspace",
@@ -20501,7 +20484,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/05/vought-rising-1.jpg?w=1600&h=900&fit=crop",
       "threads_published_at": "2026-12-05T22:47:01.236595+00:00"
+    },
+    {
+      "fingerprint": "b72a1cef2d1feaf1eaf12910",
+      "title": "Vought Rising Reveals Early 2027 Release Date With Trailer Teasing America's Early Supe Struggles",
+      "url": "https://ign.com/articles/vought-rising-reveals-early-2027-release-date-with-trailer-teasing-americas-early-supe-struggles",
+      "source": "IGN",
+      "published_at_source": "2026-12-05T22:30:14+00:00",
+      "score": 15,
+      "event_key": "vought rising release date trailer ccxp 2026",
+      "title_ru": "Vought Rising обзавелся трейлером и датой релиза",
+      "threads_teaser_ru": "Prime Video анонсировал дату выхода сериала Vought Rising во вселенной The Boys. Кровавый приквел о событиях 1950-х годов стартует 3 марта 2027 года.",
+      "telegram_message_id": "3735",
+      "telegram_url": "https://t.me/gamepulse_newss/3735",
+      "telegram_published_at": "2026-12-05T23:47:02.161484+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/05/vought-rising-release-date-1796509440978.png?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-05T22:47:01.236685+00:00"
+  "updated_at": "2026-12-05T23:47:02.161570+00:00"
 }
