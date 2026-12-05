@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "6ddbb32c0d978f4c471bc64b",
-      "title": "Avengers Endgame: Encore Finally Gets a Disney+ Release Date, And It's Real Soon",
-      "url": "https://ign.com/articles/avengers-endgame-encore-finally-gets-a-disney-release-date-and-its-real-soon",
-      "source": "IGN",
-      "published_at_source": "2026-11-11T11:52:42+00:00",
-      "score": 13,
-      "event_key": "avengers endgame encore disney plus release date",
-      "title_ru": "Avengers: Endgame – Encore выходит на Disney+",
-      "threads_teaser_ru": "Расширенная версия Avengers: Endgame – Encore добралась до Disney+. Релиз на стриминге состоится уже в эту пятницу, 13 ноября, для подписчиков в США. Версия включает новые сцены и тизеры к фильму Avengers: Doomsday.",
-      "telegram_message_id": "2528",
-      "telegram_url": "https://t.me/gamepulse_newss/2528",
-      "telegram_published_at": "2026-11-11T12:02:15.805398+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/04/19/avengers-endgame-re-release-1776625157270.png?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-11T12:02:17.341829+00:00"
-    },
-    {
       "fingerprint": "470f9b84f92d1431cf812095",
       "title": "World of Warcraft: Forever secret hunters have found the MMO's first hidden treasure",
       "url": "https://eurogamer.net/world-of-warcraft-forever-secret-dawn-walker-sword",
@@ -20501,7 +20484,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/9412515/wall4big.png?w=1200&h=675&fit=crop",
       "threads_published_at": "2026-12-05T19:02:30.054301+00:00"
+    },
+    {
+      "fingerprint": "b30d4a99f0558a1917aa6798",
+      "title": "How Quickly Can We Make Jason Irredeemable in GTA 6? – Leonida Man: Chapter 1",
+      "url": "https://gamespot.com/videos/how-quickly-can-we-make-jason-irredeemable-in-gta-6-leonida-man-chapter-1",
+      "source": "GameSpot",
+      "published_at_source": "2026-12-05T19:00:00+00:00",
+      "score": 11,
+      "event_key": "jason duvall irredeemable grand theft auto vi gamespot",
+      "title_ru": "Как быстро можно сделать Джейсона из Grand Theft Auto VI безнадежным?",
+      "threads_teaser_ru": "Ведущие GameSpot запустили серию Leonida Man, в которой проверяют, насколько ужасным можно сделать Jason Duvall в первые часы Grand Theft Auto VI.",
+      "telegram_message_id": "3731",
+      "telegram_url": "https://t.me/gamepulse_newss/3731",
+      "telegram_published_at": "2026-12-05T19:32:27.645111+00:00",
+      "threads_id": null,
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/LeonidaMan_site.jpg?w=300"
     }
   ],
-  "updated_at": "2026-12-05T19:02:30.054398+00:00"
+  "updated_at": "2026-12-05T19:32:27.645201+00:00"
 }
