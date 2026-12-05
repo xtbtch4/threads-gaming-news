@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "470f9b84f92d1431cf812095",
-      "title": "World of Warcraft: Forever secret hunters have found the MMO's first hidden treasure",
-      "url": "https://eurogamer.net/world-of-warcraft-forever-secret-dawn-walker-sword",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-11T12:15:50+00:00",
-      "score": 11,
-      "event_key": "World of Warcraft Forever secret sword quest chain discovery",
-      "title_ru": "В World of Warcraft: Forever игроки обнаружили цепочку заданий на скрытый меч",
-      "threads_teaser_ru": "Игроки в World of Warcraft: Forever нашли сложную цепочку заданий, ведущую к загадочному мечу Eluvi'ana. Чтобы продвинуться в поиске этого секрета, сообществу пришлось посетить множество локаций, от Duskwood до Dire Maul, и изучить требования для дальнейшего прогресса.",
-      "telegram_message_id": "2529",
-      "telegram_url": "https://t.me/gamepulse_newss/2529",
-      "telegram_published_at": "2026-11-11T12:17:21.105877+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/WoW_Forever_SCENIC_Announce_Skyborne_Customization_061.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-11T12:17:22.727061+00:00"
-    },
-    {
       "fingerprint": "9117f40bfddeee3cf9215803",
       "title": "World of Warcraft: Forever's magical opening week reminds us all about the power of the MMO, and the threat it poses to your free time",
       "url": "https://eurogamer.net/world-of-warcraft-forever-now-playing",
@@ -20501,7 +20484,23 @@
       "threads_id": "disabled",
       "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/LeonidaMan_site.jpg?w=300",
       "threads_published_at": "2026-12-05T19:32:29.743186+00:00"
+    },
+    {
+      "fingerprint": "e15973e684a983d0cf2092e5",
+      "title": "Game of Thrones Officially Returns in 2029 With Aegon's Conquest",
+      "url": "https://polygon.com/game-of-thrones-aegons-conquest-movie-release-date-2029",
+      "source": "Polygon",
+      "published_at_source": "2026-12-05T20:17:18+00:00",
+      "score": 8,
+      "event_key": "game of thrones aegons conquest movie 2029 release",
+      "title_ru": "Фильм Game of Thrones: Aegon's Conquest выйдет в прокат в 2029 году",
+      "threads_teaser_ru": "Вселенная Game of Thrones впервые получит полнометражный фильм. Картина Game of Thrones: Aegon's Conquest выйдет в кинотеатрах 1 июня 2029 года под руководством режиссера Оуэна Харриса и сценариста Бо Уиллимона.",
+      "telegram_message_id": "3732",
+      "telegram_url": "https://t.me/gamepulse_newss/3732",
+      "telegram_published_at": "2026-12-05T20:32:33.003913+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/16131305/Game_of_Thrones_S08E01_dragon.jpg?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-12-05T19:32:29.743271+00:00"
+  "updated_at": "2026-12-05T20:32:33.004002+00:00"
 }
