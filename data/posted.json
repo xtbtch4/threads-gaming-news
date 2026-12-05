@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "86833b2e672c7bd2a326ae8e",
-      "title": "DC's New Leader Will Reportedly Prioritize More Well-Known Characters Like Batman and Wonder Woman, Reboot Has Yet to Be Decided",
-      "url": "https://ign.com/articles/dcs-new-leader-will-reportedly-prioritize-more-well-known-characters-like-batman-and-wonder-woman-reboot-has-yet-to-be-decided",
-      "source": "IGN",
-      "published_at_source": "2026-11-10T21:15:35+00:00",
-      "score": 8,
-      "event_key": "dc_studios_new_leadership_mainstream_characters_focus",
-      "title_ru": "Новое руководство DC сосредоточится на известных персонажах вроде Batman",
-      "threads_teaser_ru": "Новый глава DC Studios Джереми Латчам планирует сосредоточиться на самых популярных героях и как можно быстрее собрать Justice League на экранах.",
-      "telegram_message_id": "2508",
-      "telegram_url": "https://t.me/gamepulse_newss/2508",
-      "telegram_published_at": "2026-11-11T04:02:23.953339+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2025/04/24/wonder-woman-whatever-happened-thumb-1745538711578.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-11T04:02:25.418599+00:00"
-    },
-    {
       "fingerprint": "61ed71f8229f215ef9fb272b",
       "title": "Save Over 50% Off One of the Coolest Desktop Charging Stations for Black Friday",
       "url": "https://ign.com/articles/save-over-50-off-one-of-the-coolest-desktop-charging-stations-for-black-friday",
@@ -20503,7 +20486,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/sharedimages/2026/08/the-witcher-3-wild-hunt-songs-of-the-past-press-image-8.jpg?w=1600&h=900&fit=crop",
       "threads_published_at": "2026-12-05T02:47:32.764249+00:00"
+    },
+    {
+      "fingerprint": "e22deccc8c643b190eab6a02",
+      "title": "Marvel's Digital App is Officially Shutting Down in 2026",
+      "url": "https://polygon.com/marvel-unlimited-shutting-down-end-date-november-2026",
+      "source": "Polygon",
+      "published_at_source": "2026-12-05T02:58:18+00:00",
+      "score": 12,
+      "event_key": "marvel unlimited shutting down and webtoon app launch",
+      "title_ru": "Закрытие Marvel Unlimited и запуск нового приложения",
+      "threads_teaser_ru": "Приложение Marvel Unlimited закроется в декабре после 19 лет работы, а его место займет новая платформа Marvel Comics от Webtoon, которая запустится 16 ноября.",
+      "telegram_message_id": "3711",
+      "telegram_url": "https://t.me/gamepulse_newss/3711",
+      "telegram_published_at": "2026-12-05T03:02:35.357068+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/spider-man-marvel-comics.jpg?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-12-05T02:47:32.764340+00:00"
+  "updated_at": "2026-12-05T03:02:35.357124+00:00"
 }
