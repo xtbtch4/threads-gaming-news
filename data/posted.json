@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "b3554b158e8997fa952d7663",
-      "title": "Europe is about to get very tough on loot boxes in games, according to a leaked draft of the landmark Digital Fairness Act",
-      "url": "https://eurogamer.net/digital-fairness-act-eu-europe-loot-boxes-regulation",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-10T14:46:50+00:00",
-      "score": 7,
-      "event_key": "EU Digital Fairness Act leaked draft loot boxes regulation",
-      "title_ru": "В ЕС могут ужесточить правила для лутбоксов и монетизации игр",
-      "threads_teaser_ru": "В утечке проекта европейского закона Digital Fairness Act содержатся предложения отключить лутбоксы по умолчанию для несовершеннолетних и запретить для них pay-to-win элементы.",
-      "telegram_message_id": "2516",
-      "telegram_url": "https://t.me/gamepulse_newss/2516",
-      "telegram_published_at": "2026-11-11T06:02:27.631797+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/evil_lootbox.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-11T06:02:28.987019+00:00"
-    },
-    {
       "fingerprint": "7afc8f92f68013cb69505020",
       "title": "Despite promising a heady mix of Vampire Survivors and Warhammer fan-service, Warhammer Survivors is somehow less than the sum of its parts",
       "url": "https://eurogamer.net/warhammer-survivors-now-playing",
@@ -20502,7 +20485,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/04/gta6-another99details-blogroll3-1796352206911.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-05T15:02:49.161095+00:00"
+    },
+    {
+      "fingerprint": "4a55bec913f73f2adaf50efb",
+      "title": "Dawn of War 4 has me hankering for a Warhammer 40K game as lop-sided as terrific boardgame Root",
+      "url": "https://rockpapershotgun.com/dawn-of-war-4-has-me-hankering-for-a-warhammer-40k-game-as-lop-sided-as-terrific-boardgame-root",
+      "source": "Rock Paper Shotgun",
+      "published_at_source": "2026-12-04T10:00:00+00:00",
+      "score": 5,
+      "event_key": "Dawn of War 4 faction mechanics comparison to Root",
+      "title_ru": "Автор Rock Paper Shotgun сравнил фракции Dawn of War 4 с настольной игрой Root",
+      "threads_teaser_ru": "Автор Rock Paper Shotgun размышляет о Dawn of War 4 и проводит интересную параллель с настольной игрой Root. Он считает, что стратегии по Warhammer 40,000 выиграли бы от более радикальной асимметрии между фракциями, превращая каждый матч в уникальное столкновение разных стилей.",
+      "telegram_message_id": "3719",
+      "telegram_url": "https://t.me/gamepulse_newss/3719",
+      "telegram_published_at": "2026-12-05T15:17:15.915852+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/dow-4-header.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-05T15:02:49.161197+00:00"
+  "updated_at": "2026-12-05T15:17:15.915953+00:00"
 }
