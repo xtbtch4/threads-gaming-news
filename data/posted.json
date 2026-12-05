@@ -20498,9 +20498,10 @@
       "telegram_message_id": "3732",
       "telegram_url": "https://t.me/gamepulse_newss/3732",
       "telegram_published_at": "2026-12-05T20:32:33.003913+00:00",
-      "threads_id": null,
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/16131305/Game_of_Thrones_S08E01_dragon.jpg?w=1600&h=900&fit=crop"
+      "threads_id": "disabled",
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/16131305/Game_of_Thrones_S08E01_dragon.jpg?w=1600&h=900&fit=crop",
+      "threads_published_at": "2026-12-05T20:32:34.619014+00:00"
     }
   ],
-  "updated_at": "2026-12-05T20:32:33.004002+00:00"
+  "updated_at": "2026-12-05T20:32:34.619090+00:00"
 }
