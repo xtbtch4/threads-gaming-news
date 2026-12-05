@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "1e03b19acc66aaccc899461c",
-      "title": "Shaquille O'Neal is Starring in a Game Show Where Players Have to Hide Him in Plain Sight",
-      "url": "https://ign.com/articles/shaquille-oneal-is-starring-in-a-game-show-where-players-have-to-hide-him-in-plain-sight",
-      "source": "IGN",
-      "published_at_source": "2026-11-10T23:26:41+00:00",
-      "score": 8,
-      "event_key": "shaquille oneal hide and seek game show abc",
-      "title_ru": "Shaquille O'Neal снимется в игровом шоу о прятках",
-      "threads_teaser_ru": "Shaquille O'Neal примет участие в необычном игровом шоу Can You Hide… Shaq?, где участникам предстоит попытаться скрыть бывшую звезду NBA на виду у всех на улицах Далласа.",
-      "telegram_message_id": "2504",
-      "telegram_url": "https://t.me/gamepulse_newss/2504",
-      "telegram_published_at": "2026-11-11T03:02:43.718501+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/10/can-you-hide-shaq-game-show-1794352958670.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-11T03:02:45.265707+00:00"
-    },
-    {
       "fingerprint": "86b75d761fb22c314138f18f",
       "title": "I Tried the Pokémon Happy Meal — Here’s What I Learned (and What I Pulled)",
       "url": "https://ign.com/articles/i-tried-the-pokemon-happy-meal-heres-what-i-learned-and-what-i-pulled",
@@ -20502,7 +20485,24 @@
       "threads_id": "disabled",
       "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/GTAVI_PublicTransit3.jpg?w=300",
       "threads_published_at": "2026-12-05T01:32:18.745155+00:00"
+    },
+    {
+      "fingerprint": "fa56cc0f855e24203c9e28bb",
+      "title": "51 Years Ago, 'Peanuts' Put Snoopy in Its Weirdest Love Triangle",
+      "url": "https://polygon.com/peanuts-linus-snoopy-truffles",
+      "source": "Polygon",
+      "published_at_source": "2026-12-05T01:00:17+00:00",
+      "score": 8,
+      "event_key": "Truffles character introduction in Peanuts comics 1975",
+      "title_ru": "История появления Truffles в комиксах Peanuts 1975 года",
+      "threads_teaser_ru": "Персонаж Truffles из комиксов Peanuts 1975 года выделяется среди остальных героев необычным дизайном глаз. Почему она стала причиной размолвки между Linus и Snoopy, и при каких обстоятельствах в этой же истории появилось знаменитое прозвище «Sweet Baboo»?",
+      "telegram_message_id": "3707",
+      "telegram_url": "https://t.me/gamepulse_newss/3707",
+      "telegram_published_at": "2026-12-05T01:47:08.952685+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/peanuts-truffles.jpg?w=1600&h=900&fit=crop",
+      "video_url": "https://video.polygonimages.com/2026/08/how-are-comics-made-and-who-makes-them-1787662417.mp4"
     }
   ],
-  "updated_at": "2026-12-05T01:32:18.745247+00:00"
+  "updated_at": "2026-12-05T01:47:08.952776+00:00"
 }
