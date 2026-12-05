@@ -20500,10 +20500,11 @@
       "telegram_message_id": "3712",
       "telegram_url": "https://t.me/gamepulse_newss/3712",
       "telegram_published_at": "2026-12-05T05:02:13.197747+00:00",
-      "threads_id": null,
+      "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/23239873/Screen_Shot_2022_02_13_at_8.46.21_PM.png?w=1600&h=900&fit=crop",
-      "video_url": "https://video.polygonimages.com/2026/12/frank-alvarez-is-a-gamer-dad-_-shelf-quest-1796313393.mp4"
+      "video_url": "https://video.polygonimages.com/2026/12/frank-alvarez-is-a-gamer-dad-_-shelf-quest-1796313393.mp4",
+      "threads_published_at": "2026-12-05T05:02:14.561727+00:00"
     }
   ],
-  "updated_at": "2026-12-05T05:02:13.197843+00:00"
+  "updated_at": "2026-12-05T05:02:14.561834+00:00"
 }
