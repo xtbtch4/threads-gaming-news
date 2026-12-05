@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "8f252fefb52f79f8083dfbed",
-      "title": "Meet The Bike-Riding, Mail-Delivering Raccoon Who Dares To Challenge GTA 6",
-      "url": "https://gamespot.com/articles/meet-the-bike-riding-mail-delivering-raccoon-who-dares-to-challenge-gta-6",
-      "source": "GameSpot",
-      "published_at_source": "2026-11-11T00:35:06+00:00",
-      "score": 9,
-      "event_key": "tanuki pons summer release november gta 6 denkiworks",
-      "title_ru": "Разработчики Tanuki: Pon's Summer объяснили решение выпустить игру в один месяц с GTA 6",
-      "threads_teaser_ru": "Несмотря на релиз GTA 6, студия Denkiworks выпустила приключение Tanuki: Pon's Summer в ноябре. Разработчики объяснили, почему не стали переносить игру.",
-      "telegram_message_id": "2503",
-      "telegram_url": "https://t.me/gamepulse_newss/2503",
-      "telegram_published_at": "2026-11-11T02:47:14.786201+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/11/TANUKI_4K_KEY_EN.jpg?w=300",
-      "threads_published_at": "2026-11-11T02:47:16.120661+00:00"
-    },
-    {
       "fingerprint": "1e03b19acc66aaccc899461c",
       "title": "Shaquille O'Neal is Starring in a Game Show Where Players Have to Hide Him in Plain Sight",
       "url": "https://ign.com/articles/shaquille-oneal-is-starring-in-a-game-show-where-players-have-to-hide-him-in-plain-sight",
@@ -20502,7 +20485,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets.nintendo.com/image/upload/v1643742733/ncom/global/social-share.jpg",
       "threads_published_at": "2026-12-05T01:17:14.399689+00:00"
+    },
+    {
+      "fingerprint": "60de8e983d3a510074408387",
+      "title": "GTA 6 Has The Best Public Transit In Video Game History",
+      "url": "https://gamespot.com/videos/gta-6-has-the-best-public-transit-in-video-game-history",
+      "source": "GameSpot",
+      "published_at_source": "2026-12-05T01:00:00+00:00",
+      "score": 12,
+      "event_key": "gta 6 public transportation system feature",
+      "title_ru": "Общественный транспорт в GTA 6",
+      "threads_teaser_ru": "Журналисты обратили внимание на одну из самых интересных особенностей грядущей Grand Theft Auto VI от Rockstar. По их мнению, местная система транспорта заслуживает особого внимания.",
+      "telegram_message_id": "3706",
+      "telegram_url": "https://t.me/gamepulse_newss/3706",
+      "telegram_published_at": "2026-12-05T01:32:17.326625+00:00",
+      "threads_id": null,
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/GTAVI_PublicTransit3.jpg?w=300"
     }
   ],
-  "updated_at": "2026-12-05T01:17:14.399777+00:00"
+  "updated_at": "2026-12-05T01:32:17.326692+00:00"
 }
