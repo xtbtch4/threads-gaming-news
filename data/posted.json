@@ -20500,9 +20500,10 @@
       "telegram_message_id": "3710",
       "telegram_url": "https://t.me/gamepulse_newss/3710",
       "telegram_published_at": "2026-12-05T02:47:30.975399+00:00",
-      "threads_id": null,
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/sharedimages/2026/08/the-witcher-3-wild-hunt-songs-of-the-past-press-image-8.jpg?w=1600&h=900&fit=crop"
+      "threads_id": "disabled",
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/sharedimages/2026/08/the-witcher-3-wild-hunt-songs-of-the-past-press-image-8.jpg?w=1600&h=900&fit=crop",
+      "threads_published_at": "2026-12-05T02:47:32.764249+00:00"
     }
   ],
-  "updated_at": "2026-12-05T02:47:30.975471+00:00"
+  "updated_at": "2026-12-05T02:47:32.764340+00:00"
 }
