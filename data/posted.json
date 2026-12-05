@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "06415a9a5e96a499e866740c",
-      "title": "5 Years Later, 'VisionQuest' Officially Fixes 'WandaVision's Disappointing Ending",
-      "url": "https://polygon.com/visionquest-fixes-wandavision-ending",
-      "source": "Polygon",
-      "published_at_source": "2026-11-11T03:30:17+00:00",
-      "score": 8,
-      "event_key": "visionquest-finale-fixes-wandavision-ending-with-sitcom-simulation",
-      "title_ru": "VisionQuest исправила финал WandaVision",
-      "threads_teaser_ru": "Финал сериала VisionQuest неожиданно исправил главный недостаток концовки WandaVision пятилетней давности, вернув мета-деструкцию ситкомов и концепцию UltraVision.",
-      "telegram_message_id": "2506",
-      "telegram_url": "https://t.me/gamepulse_newss/2506",
-      "telegram_published_at": "2026-11-11T03:32:12.770623+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22314637/Screen_Shot_2021_02_19_at_5.42.39_AM__2_.png?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-11T03:32:14.476216+00:00"
-    },
-    {
       "fingerprint": "2b9e8628e17325dd176f4646",
       "title": "Nintendo Opens New Job Role to Preserve and Organize its Old Games",
       "url": "https://ign.com/articles/nintendo-opens-new-job-role-to-preserve-and-organize-its-old-games",
@@ -20503,7 +20486,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets.nintendo.com/image/upload/v1643742733/ncom/global/social-share.jpg",
       "threads_published_at": "2026-12-05T02:02:20.649879+00:00"
+    },
+    {
+      "fingerprint": "f6c85e589ee42953022b0cd9",
+      "title": "Level 5 Boss Promises to Relax Professor Layton and the New World of Steam Streaming Restrictions Over Time Amid Backlash",
+      "url": "https://ign.com/articles/level-5-boss-promises-to-relax-professor-layton-and-the-new-world-of-steam-streaming-restrictions-over-time-amid-backlash",
+      "source": "IGN",
+      "published_at_source": "2026-12-05T00:15:44+00:00",
+      "score": 8,
+      "event_key": "level 5 relaxes professor layton streaming restrictions",
+      "title_ru": "Level 5 обещает смягчить ограничения на стримы Professor Layton and The New World of Steam",
+      "threads_teaser_ru": "Level 5 ответила на критику жестких правил публикации контента по игре Professor Layton and The New World of Steam. Глава компании пообещал со временем ослабить ограничения.",
+      "telegram_message_id": "3709",
+      "telegram_url": "https://t.me/gamepulse_newss/3709",
+      "telegram_published_at": "2026-12-05T02:17:26.195500+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/05/professorlaytonandthenewworldofsteam-gben-02-1796429714612.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-05T02:02:20.649965+00:00"
+  "updated_at": "2026-12-05T02:17:26.195597+00:00"
 }
