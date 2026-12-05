@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "e640a16dbbd6f0251acc6b37",
-      "title": "GTA 6 Preorder Numbers Are So Good, Even Take-Two Is Struggling To Believe Them",
-      "url": "https://gamespot.com/articles/gta-6-preorder-numbers-are-so-good-even-take-two-is-struggling-to-believe-them",
-      "source": "GameSpot",
-      "published_at_source": "2026-11-10T06:16:00+00:00",
-      "score": 6,
-      "event_key": "gta 6 preorder numbers surprise take two",
-      "title_ru": "Take-Two удивлен объемами предзаказов GTA 6",
-      "threads_teaser_ru": "Показатели предварительных заказов GTA 6 оказались настолько высокими, что в Take-Two Interactive с трудом верят в подобные результаты. Масштаб спроса превзошел ожидания издателя.",
-      "telegram_message_id": "2521",
-      "telegram_url": "https://t.me/gamepulse_newss/2521",
-      "telegram_published_at": "2026-11-11T08:02:29.610632+00:00",
-      "threads_id": "disabled",
-      "image_url": "",
-      "threads_published_at": "2026-11-11T08:02:31.303905+00:00"
-    },
-    {
       "fingerprint": "81038eb7b485cd1dc31a2644",
       "title": "5 Years Later, Marvel's Greatest Quote About Grief Just Got Even More Devastating",
       "url": "https://polygon.com/visionquest-wandavision-grief-quote-love",
@@ -20502,7 +20485,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/05/fortnite-infinite-launch-trailer-1796488219074.png?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-05T17:17:22.859440+00:00"
+    },
+    {
+      "fingerprint": "5f0620f6616c5ee18252cf67",
+      "title": "Iron Man Shows What Can Get A Game Reveal Kicked Out Of The Game Awards",
+      "url": "https://polygon.com/iron-man-not-in-game-awards",
+      "source": "Polygon",
+      "published_at_source": "2026-12-05T14:37:32+00:00",
+      "score": 12,
+      "event_key": "iron man game awards reveal canceled due to leaks",
+      "title_ru": "Утечки помешали показу Marvel's Iron Man на The Game Awards",
+      "threads_teaser_ru": "Утечка трейлера стоила Marvel's Iron Man показа на The Game Awards. Проект убрали из программы шоу, а новый показ геймплея перенесли на январь 2027 года.",
+      "telegram_message_id": "3724",
+      "telegram_url": "https://t.me/gamepulse_newss/3724",
+      "telegram_published_at": "2026-12-05T17:32:23.744265+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/iron-man-game.png?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-12-05T17:17:22.859537+00:00"
+  "updated_at": "2026-12-05T17:32:23.744350+00:00"
 }
