@@ -1,24 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "e0a9f5a24b7fd1933c5f318a",
-      "title": "Bethesda Officially Shuts Down Elder Scrolls 6 Fan Theory on Skyrim Anniversary",
-      "url": "https://polygon.com/elder-scrolls-6-sentinel-bethesda-skyrim-anniversary-announcement",
-      "source": "Polygon",
-      "published_at_source": "2026-11-11T16:57:40+00:00",
-      "score": 14,
-      "event_key": "bethesda_no_new_elder_scrolls_6_sentinel_news",
-      "title_ru": "Bethesda охладила слухи о новых новостях по The Elder Scrolls 6: Sentinel",
-      "threads_teaser_ru": "Bethesda разочаровала фанатов: новых новостей по игре The Elder Scrolls 6: Sentinel не стоит ждать в ближайшее время. Студия опровергла слухи о крупных анонсах в честь юбилея Skyrim.",
-      "telegram_message_id": "2543",
-      "telegram_url": "https://t.me/gamepulse_newss/2543",
-      "telegram_published_at": "2026-11-11T17:02:30.171465+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/01/skyrim.jpg?w=1600&h=900&fit=crop",
-      "video_url": "https://video.polygonimages.com/2026/11/the-elder-scrolls-vi-official-name-reveal-bethesda-softworks-1080p-1793720803.mp4",
-      "threads_published_at": "2026-11-11T17:02:31.407162+00:00"
-    },
-    {
       "fingerprint": "6a466dc980cfa7b25c9a9611",
       "title": "Bethesda Sets Expectations as Fans Hope for The Elder Scrolls VI: Sentinel News Today",
       "url": "https://ign.com/articles/bethesda-sets-expectations-as-fans-hope-for-the-elder-scrolls-vi-sentinel-news-today",
@@ -20503,7 +20485,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/rockstar-history-1.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-06T12:46:54.083348+00:00"
+    },
+    {
+      "fingerprint": "5a34bb3dea441a4979268af7",
+      "title": "Forgotten Realms Creator’s New D&D Book Is a Return to Form",
+      "url": "https://polygon.com/dnd-forgotten-realms-guide-to-the-dalelands-ed-greenwood-review-interview",
+      "source": "Polygon",
+      "published_at_source": "2026-12-06T12:00:18+00:00",
+      "score": 5,
+      "event_key": "Ed Greenwood releases Guide to the Dalelands book",
+      "title_ru": "Эд Гринвуд выпустил Guide to the Dalelands для Dungeons & Dragons",
+      "threads_teaser_ru": "Эд Гринвуд вернулся в мир Forgotten Realms с новым справочником Guide to the Dalelands. Это первый выпуск амбициозного проекта Realmsbound, предлагающий Мастерам невероятную глубину проработки локаций, культов и опасностей региона Фаэрун. Узнайте, что скрыто в глубинах Далеландс.",
+      "telegram_message_id": "3746",
+      "telegram_url": "https://t.me/gamepulse_newss/3746",
+      "telegram_published_at": "2026-12-06T13:02:55.101664+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/bandit-battle_chloe-andriuzzi.png?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-12-06T12:46:54.083428+00:00"
+  "updated_at": "2026-12-06T13:02:55.101752+00:00"
 }
