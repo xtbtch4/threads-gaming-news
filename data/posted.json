@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "120aa241aa0fb964eef0385e",
-      "title": "New GTA 6 Surprise Gameplay Seemingly Released in Yet Another Viral Marketing Stunt",
-      "url": "https://ign.com/articles/new-gta-6-surprise-gameplay-seemingly-released-in-yet-another-viral-marketing-stunt",
-      "source": "IGN",
-      "published_at_source": "2026-11-11T20:49:53+00:00",
-      "score": 13,
-      "event_key": "rockstar_games_releases_new_gta_6_footage_viral_marketing",
-      "title_ru": "Rockstar Games выпустила новые кадры GTA 6 через вирусный маркетинг",
-      "threads_teaser_ru": "Rockstar Games неожиданно представила новые кадры из GTA 6, воссоздающие недавнюю реальную рекламную акцию студии в Майами. Поклонники долго гадали о подлинности ролика, пока разработчики сами не подтвердили его.",
-      "telegram_message_id": "2552",
-      "telegram_url": "https://t.me/gamepulse_newss/2552",
-      "telegram_published_at": "2026-11-11T21:02:31.435429+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/10/29/gta-6-jason-and-lucia-drive-by-1793234705694.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-11T21:02:32.889448+00:00"
-    },
-    {
       "fingerprint": "adf115e1d7530ed998017500",
       "title": "Answer the Call This Veterans Day",
       "url": "https://news.xbox.com/en-us/2026/11/11/answer-the-call-this-veterans-day",
@@ -20504,7 +20487,23 @@
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/queen-celeste-holds-a-sparkling-ball-of-magic-in-hexed.jpg?w=1600&h=900&fit=crop",
       "video_url": "https://video.polygonimages.com/2026/06/hexed-teaser-trailer-1781700969.mp4",
       "threads_published_at": "2026-12-06T16:46:52.862544+00:00"
+    },
+    {
+      "fingerprint": "bd8e7d417adc44882e620cfe",
+      "title": "GTA 6 Proves More Games Need to Embrace Failure",
+      "url": "https://polygon.com/gta-6-mission-failure-shark-breakfast-run",
+      "source": "Polygon",
+      "published_at_source": "2026-12-06T17:00:17+00:00",
+      "score": 8,
+      "event_key": "GTA 6 mission failure system mechanics consequences",
+      "title_ru": "В GTA 6 можно провалить некоторые миссии и продолжить игру",
+      "threads_teaser_ru": "В Grand Theft Auto 6 некоторые ошибки в миссиях не приводят к автоматическому перезапуску. Игроки могут продолжать прохождение, сталкиваясь с последствиями неудач, включая гибель напарников и уникальные кат-сцены вместо привычного экрана провала задания.",
+      "telegram_message_id": "3755",
+      "telegram_url": "https://t.me/gamepulse_newss/3755",
+      "telegram_published_at": "2026-12-06T17:03:07.378527+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/ultimate_edition_vice_city_style_04.jpg?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-12-06T16:46:52.862641+00:00"
+  "updated_at": "2026-12-06T17:03:07.378619+00:00"
 }
