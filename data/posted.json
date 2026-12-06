@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "90facbc1009900c8553bff5d",
-      "title": "Hell Let Loose's original developers' Napoleonic-era extraction game, Hunger, gets December early access release, and an open beta this month",
-      "url": "https://eurogamer.net/hunger-extraction-napoleonic-era-early-access-date",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-11T15:41:50+00:00",
-      "score": 15,
-      "event_key": "Hunger extraction shooter early access release date announcement",
-      "title_ru": "Extraction-шутер Hunger от авторов Hell Let Loose выйдет в ранний доступ в декабре",
-      "threads_teaser_ru": "Авторы Hell Let Loose объявили дату выхода своего нового проекта Hunger. Extraction-шутер в антураже охваченной чумой альтернативной Европы выйдет в ранний доступ Steam 3 декабря, а перед этим пройдет открытый бета-тест.",
-      "telegram_message_id": "2540",
-      "telegram_url": "https://t.me/gamepulse_newss/2540",
-      "telegram_published_at": "2026-11-11T15:47:22.974273+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/hunger-early-access-screen-2.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-11T15:47:24.359131+00:00"
-    },
-    {
       "fingerprint": "7050c94b7c03e4803bc15768",
       "title": "How Luma Island Was Built For Everyone on XBOX Series X|S",
       "url": "https://news.xbox.com/en-us/2026/11/11/how-luma-island-was-built-for-everyone-on-xbox-series-xs",
@@ -20503,7 +20486,23 @@
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screen-shot-2026-12-02-at-1-13-53-pm.jpg?w=1200&h=675&fit=crop",
       "video_url": "https://video.polygonimages.com/2026/08/how-are-comics-made-and-who-makes-them-1787662417.mp4",
       "threads_published_at": "2026-12-06T10:17:13.996827+00:00"
+    },
+    {
+      "fingerprint": "eef35ac8ae7287d7cd4076a8",
+      "title": "Become a monster wrangler in DRAGON QUEST MONSTERS: The Withered World! – News – Nintendo Official Site",
+      "url": "https://nintendo.com/us/whatsnew/become-a-monster-wrangler-in-dragon-quest-monsters-the-withered-world",
+      "source": "Nintendo",
+      "published_at_source": "2026-12-03T17:00:00+00:00",
+      "score": 9,
+      "event_key": "DRAGON QUEST MONSTERS: The Withered World release Nintendo Switch 2",
+      "title_ru": "Релиз DRAGON QUEST MONSTERS: The Withered World на Nintendo Switch 2",
+      "threads_teaser_ru": "На Nintendo Switch 2 вышла DRAGON QUEST MONSTERS: The Withered World. Игроков ждет полноценная RPG про приручение и синтез монстров, а также онлайн-сражения с пользователями со всего мира. Рассказываем, как получить внутриигровые бонусы за раннюю покупку.",
+      "telegram_message_id": "3743",
+      "telegram_url": "https://t.me/gamepulse_newss/3743",
+      "telegram_published_at": "2026-12-06T10:32:43.301728+00:00",
+      "threads_id": null,
+      "image_url": "https://assets.nintendo.com/image/upload/v1643742733/ncom/global/social-share.jpg"
     }
   ],
-  "updated_at": "2026-12-06T10:17:13.996935+00:00"
+  "updated_at": "2026-12-06T10:32:43.301810+00:00"
 }
