@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "0121add4bc318d3719b65388",
-      "title": "How About a GTA Set Outside the United States? 'Never Say Never,' Rockstar Boss Teases, but Don't Hold Your Breath",
-      "url": "https://ign.com/articles/how-about-a-gta-set-outside-the-united-states-never-say-never-rockstar-boss-teases-but-dont-hold-your-breath",
-      "source": "IGN",
-      "published_at_source": "2026-11-11T17:42:02+00:00",
-      "score": 13,
-      "event_key": "rockstar_boss_teases_gta_outside_united_states",
-      "title_ru": "Rockstar оценила вероятность создания GTA за пределами США",
-      "threads_teaser_ru": "Руководитель Rockstar North Роб Нельсон ответил на вопрос о возможности создания GTA за пределами США. Студия не исключает такой вариант в будущем, но отмечает, что в Америке еще осталось много историй.",
-      "telegram_message_id": "2546",
-      "telegram_url": "https://t.me/gamepulse_newss/2546",
-      "telegram_published_at": "2026-11-11T18:02:29.691130+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/02/gta-6-carjack-1793660725979.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-11T18:02:31.036849+00:00"
-    },
-    {
       "fingerprint": "96961f9d13b91ab0bf3a0509",
       "title": "WoW Forever's First Big Secret Has Been Discovered by Players",
       "url": "https://ign.com/articles/wow-forevers-first-big-secret-has-been-discovered-by-players",
@@ -20502,7 +20485,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/disaptch-season-2.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-06T13:32:36.622250+00:00"
+    },
+    {
+      "fingerprint": "25ef8d64fdf7a3cf4c0a05f5",
+      "title": "Bethesda Gives Terminally Ill Fan A Chance To Play The Elder Scrolls 6 Early",
+      "url": "https://polygon.com/elder-scrolls-6-fan-plays-early",
+      "source": "Polygon",
+      "published_at_source": "2026-12-06T14:37:29+00:00",
+      "score": 10,
+      "event_key": "terminally ill fan plays The Elder Scrolls 6 early",
+      "title_ru": "Терминально больной фанат сыграл в раннюю версию The Elder Scrolls 6: Sentinel",
+      "threads_teaser_ru": "Пользователь, страдающий от терминальной стадии болезни, посетил студию Bethesda и сыграл в раннюю версию The Elder Scrolls 6: Sentinel. Он поделился впечатлениями от встречи с Тоддом Говардом и рассказал, чего ждать от новой части франшизы, несмотря на строгий NDA.",
+      "telegram_message_id": "3749",
+      "telegram_url": "https://t.me/gamepulse_newss/3749",
+      "telegram_published_at": "2026-12-06T14:47:28.402131+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/19958048/tes6.jpg?w=1200&h=675&fit=crop"
     }
   ],
-  "updated_at": "2026-12-06T13:32:36.622337+00:00"
+  "updated_at": "2026-12-06T14:47:28.402220+00:00"
 }
