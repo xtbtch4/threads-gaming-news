@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "6a466dc980cfa7b25c9a9611",
-      "title": "Bethesda Sets Expectations as Fans Hope for The Elder Scrolls VI: Sentinel News Today",
-      "url": "https://ign.com/articles/bethesda-sets-expectations-as-fans-hope-for-the-elder-scrolls-vi-sentinel-news-today",
-      "source": "IGN",
-      "published_at_source": "2026-11-11T16:16:25+00:00",
-      "score": 13,
-      "event_key": "bethesda-tes6-sentinel-no-nov-11-announcements",
-      "title_ru": "Bethesda охладила надежды фанатов на новости о The Elder Scrolls VI: Sentinel",
-      "threads_teaser_ru": "Bethesda разочаровала фанатов, ожидавших свежих новостей о The Elder Scrolls VI: Sentinel 11 ноября в годовщину релиза Skyrim. Разработчики официально заявили, что пока не готовят крупных анонсов.",
-      "telegram_message_id": "2544",
-      "telegram_url": "https://t.me/gamepulse_newss/2544",
-      "telegram_published_at": "2026-11-11T17:32:21.135690+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/03/theelderscrolls6-sentinel-blogroll-1793718530021.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-11T17:32:22.496228+00:00"
-    },
-    {
       "fingerprint": "fa57c2fa63bf9496c708bcce",
       "title": "The European Commission's new Digital Fairness Act could change monetisation in games forever - and not just in Europe",
       "url": "https://eurogamer.net/eu-digital-fairness-act-what-is-it-video-games",
@@ -20502,7 +20485,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/bandit-battle_chloe-andriuzzi.png?w=1600&h=900&fit=crop",
       "threads_published_at": "2026-12-06T13:02:56.588710+00:00"
+    },
+    {
+      "fingerprint": "4139ddb89fb217cb876202d0",
+      "title": "All 8 Dungeon Crawler Carl Books Ranked (by Their Goodreads Score)",
+      "url": "https://polygon.com/dungeon-crawler-carl-best-books-ranked-by-their-goodreads-score",
+      "source": "Polygon",
+      "published_at_source": "2026-12-06T13:08:18+00:00",
+      "score": 8,
+      "event_key": "Dungeon Crawler Carl books ranking Goodreads score analysis",
+      "title_ru": "Все 8 книг Dungeon Crawler Carl: рейтинг на основе оценок Goodreads",
+      "threads_teaser_ru": "Серия книг Dungeon Crawler Carl от Matt Dinniman завоевала популярность благодаря уникальному смешению жанров. Все восемь выпущенных частей имеют высокий рейтинг на Goodreads, а фанаты уже готовятся к девятому тому, который станет началом финала цикла.",
+      "telegram_message_id": "3747",
+      "telegram_url": "https://t.me/gamepulse_newss/3747",
+      "telegram_published_at": "2026-12-06T13:16:54.026896+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/dungeon-crawler-carl.jpg?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-12-06T13:02:56.588801+00:00"
+  "updated_at": "2026-12-06T13:16:54.026979+00:00"
 }
