@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "fd5fece98011e84aef9af7a9",
-      "title": "\"Some of the best games of the last decade came from teams of fifty\": Destroy All Humans! remake devs Black Forest Games split from THQ Nordic to launch new indie studio group",
-      "url": "https://rockpapershotgun.com/some-of-the-best-games-of-the-last-decade-came-from-teams-of-fifty-destroy-all-humans-remake-devs-black-forest-games-split-from-thq-nordic-to-launch-new-indie-studio-group",
-      "source": "Rock Paper Shotgun",
-      "published_at_source": "2026-11-11T15:19:30+00:00",
-      "score": 11,
-      "event_key": "Black Forest Games leaves THQ Nordic to form Third Signal",
-      "title_ru": "Разработчики Destroy All Humans! покинули THQ Nordic и основали новую группу студий",
-      "threads_teaser_ru": "Авторы ремейков Destroy All Humans! из Black Forest Games ушли из THQ Nordic. Они запустили новую независимую группу Third Signal, чтобы дать разработчикам больше творческой свободы. В планах — работать над проектами небольшими, эффективными командами.",
-      "telegram_message_id": "2539",
-      "telegram_url": "https://t.me/gamepulse_newss/2539",
-      "telegram_published_at": "2026-11-11T15:32:44.494591+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/destroy-all-humans-remake-devs-spin-out-thq-nordic-01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-11T15:32:46.255325+00:00"
-    },
-    {
       "fingerprint": "90facbc1009900c8553bff5d",
       "title": "Hell Let Loose's original developers' Napoleonic-era extraction game, Hunger, gets December early access release, and an open beta this month",
       "url": "https://eurogamer.net/hunger-extraction-napoleonic-era-early-access-date",
@@ -20502,7 +20485,24 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/06/mortal-kombat-reboot-1796536993563.png?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-06T07:02:49.155063+00:00"
+    },
+    {
+      "fingerprint": "03ab30a9070f4e593de187c5",
+      "title": "11 Classic 'Calvin and Hobbes' Christmas Comics That Still Capture the Magic of the Holidays",
+      "url": "https://polygon.com/calvin-and-hobbes-best-christmas-comics",
+      "source": "Polygon",
+      "published_at_source": "2026-12-06T10:00:17+00:00",
+      "score": 6,
+      "event_key": "Bill Watterson Calvin and Hobbes Christmas comic strip collection",
+      "title_ru": "Подборка рождественских комиксов Calvin and Hobbes",
+      "threads_teaser_ru": "Polygon собрал все 11 рождественских выпусков комикса Calvin and Hobbes, выходивших с 1985 по 1995 год. Из-за принципиальной позиции Билла Уоттерсона по поводу мерчандайзинга эти стрипы остаются главной «праздничной» частью наследия автора, не имеющего своих ТВ-спешлов.",
+      "telegram_message_id": "3742",
+      "telegram_url": "https://t.me/gamepulse_newss/3742",
+      "telegram_published_at": "2026-12-06T10:17:10.961064+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screen-shot-2026-12-02-at-1-13-53-pm.jpg?w=1200&h=675&fit=crop",
+      "video_url": "https://video.polygonimages.com/2026/08/how-are-comics-made-and-who-makes-them-1787662417.mp4"
     }
   ],
-  "updated_at": "2026-12-06T07:02:49.155153+00:00"
+  "updated_at": "2026-12-06T10:17:10.961164+00:00"
 }
