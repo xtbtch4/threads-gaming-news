@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "0ef5213eb7539478002cb903",
-      "title": "Head out for adventure with these RPGs - News - Nintendo Official Site",
-      "url": "https://nintendo.com/us/whatsnew/ready-up-for-an-rpg-the-world-needs-you",
-      "source": "Nintendo",
-      "published_at_source": "2026-11-11T17:00:00+00:00",
-      "score": 13,
-      "event_key": "nintendo-switch-rpgs-collection-2026",
-      "title_ru": "Подборка ролевых игр для Nintendo Switch и Nintendo Switch 2",
-      "threads_teaser_ru": "Nintendo представила подборку ролевых игр для Nintendo Switch и Nintendo Switch 2, в которую вошли проекты последних двух лет.",
-      "telegram_message_id": "2549",
-      "telegram_url": "https://t.me/gamepulse_newss/2549",
-      "telegram_published_at": "2026-11-11T19:16:30.623043+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets.nintendo.com/image/upload/v1643742733/ncom/global/social-share.jpg",
-      "threads_published_at": "2026-11-11T19:16:32.089637+00:00"
-    },
-    {
       "fingerprint": "b2347b3262983fadd3c6054e",
       "title": "Roblox Horror Hit Dandy's World Is Finally Leaving Alpha With a Massive 1.0 Update, New Game Mode, and More",
       "url": "https://ign.com/articles/dandys-world-1-0-update",
@@ -20503,7 +20486,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/crusader-kings-3-silk-and-silver.jpg?w=1600&h=900&fit=crop",
       "threads_published_at": "2026-12-06T15:47:21.276341+00:00"
+    },
+    {
+      "fingerprint": "33c9ef86514cc516a8b3a9b6",
+      "title": "Road House 2 Release Date Set for March 2027 With Shirtless Jake Gyllenhaal Poster Ahead of First Trailer",
+      "url": "https://ign.com/articles/road-house-2-release-date-set-for-march-2027-with-shirtless-jake-gyllenhaal-poster-ahead-of-first-trailer",
+      "source": "IGN",
+      "published_at_source": "2026-12-06T00:31:59+00:00",
+      "score": 13,
+      "event_key": "road-house-2-release-date-prime-video-ccxp",
+      "title_ru": "Prime Video анонсировала дату релиза Road House 2 и показала первый постер",
+      "threads_teaser_ru": "Prime Video назвала дату выхода Road House 2 с Джейком Джилленхолом и показала постер. Сиквел выйдет 31 марта 2027 года, а его режиссером выступил Илья Найшуллер.",
+      "telegram_message_id": "3752",
+      "telegram_url": "https://t.me/gamepulse_newss/3752",
+      "telegram_published_at": "2026-12-06T16:16:55.420031+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/06/road-house-2-release-date-1796516510589.png?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-06T15:47:21.276424+00:00"
+  "updated_at": "2026-12-06T16:16:55.420098+00:00"
 }
