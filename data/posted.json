@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "4d475fc80c09301f7802b807",
-      "title": "Tekken Legend Katsuhiro Harada Says He Wishes 'Hardware Like the Xbox Series S Wouldn't Be Released'",
-      "url": "https://ign.com/articles/tekken-legend-katsuhiro-harada-says-he-wishes-hardware-like-the-xbox-series-s-wouldnt-be-released",
-      "source": "IGN",
-      "published_at_source": "2026-11-11T15:14:21+00:00",
-      "score": 11,
-      "event_key": "Katsuhiro Harada criticizes Xbox Series S hardware",
-      "title_ru": "Katsuhiro Harada раскритиковал Xbox Series S",
-      "threads_teaser_ru": "Katsuhiro Harada из команды Tekken откровенно высказался об Xbox Series S. Он назвал консоль «более слабым ребенком» и признался, что хотел бы, чтобы подобные устройства не выпускались, так как они усложняют процесс разработки игр.",
-      "telegram_message_id": "2542",
-      "telegram_url": "https://t.me/gamepulse_newss/2542",
-      "telegram_published_at": "2026-11-11T16:17:30.138879+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2022/11/30/seriess-1624390081463-1669817083526.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-11T16:17:31.631677+00:00"
-    },
-    {
       "fingerprint": "e0a9f5a24b7fd1933c5f318a",
       "title": "Bethesda Officially Shuts Down Elder Scrolls 6 Fan Theory on Skyrim Anniversary",
       "url": "https://polygon.com/elder-scrolls-6-sentinel-bethesda-skyrim-anniversary-announcement",
@@ -20503,7 +20486,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/star-trek-capatain-picard.jpg?w=1200&h=675&fit=crop",
       "threads_published_at": "2026-12-06T11:17:06.603450+00:00"
+    },
+    {
+      "fingerprint": "c4b2ba8727764424de34ee76",
+      "title": "Rockstar's past is key to understanding GTA 6's present: its message on America is more clear than ever",
+      "url": "https://eurogamer.net/rockstars-past-gta-6-present-message-on-america",
+      "source": "Eurogamer",
+      "published_at_source": "2026-12-06T12:14:50+00:00",
+      "score": 13,
+      "event_key": "rockstar past history message on america gta 6",
+      "title_ru": "Как прошлое Rockstar помогает понять послание GTA 6 об Америке",
+      "threads_teaser_ru": "Разбор того, как история Rockstar Games и их прошлые проекты, включая Red Dead Redemption 2, помогают понять актуальное послание GTA 6 об американской культуре, мечте и современных проблемах.",
+      "telegram_message_id": "3745",
+      "telegram_url": "https://t.me/gamepulse_newss/3745",
+      "telegram_published_at": "2026-12-06T12:46:52.179400+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/rockstar-history-1.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-06T11:17:06.603535+00:00"
+  "updated_at": "2026-12-06T12:46:52.179480+00:00"
 }
