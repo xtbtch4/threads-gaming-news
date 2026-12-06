@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "64d1dd653f170edd212a86d5",
-      "title": "New 'GTA 6' Gameplay Leaves Fans Stunned",
-      "url": "https://polygon.com/gta-6-new-gameplay-onlyindade-ai-real-fake-rockstar-instagram",
-      "source": "Polygon",
-      "published_at_source": "2026-11-11T22:39:52+00:00",
-      "score": 12,
-      "event_key": "Rockstar Games shares realistic GTA 6 gameplay clip",
-      "title_ru": "Новый геймплейный ролик GTA 6 озадачил фанатов реалистичностью",
-      "threads_teaser_ru": "Новый 15-секундный геймплейный ролик GTA 6, опубликованный Rockstar Games, вызвал споры среди фанатов. Пользователи гадают, настоящая ли это игра или ИИ-генерация, из-за пугающего сходства с реальной видеозаписью из Майами-Дейд.",
-      "telegram_message_id": "2556",
-      "telegram_url": "https://t.me/gamepulse_newss/2556",
-      "telegram_published_at": "2026-11-11T22:47:03.852877+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/jason_lucia_rooftop_landscape.jpg?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-11T22:47:05.068282+00:00"
-    },
-    {
       "fingerprint": "4b41aaae753f6f413eaef7e7",
       "title": "A Death Metal Guitarist Is So Into WoW Forever, He Took it Onstage With a Steam Deck",
       "url": "https://ign.com/articles/a-death-metal-guitarist-is-so-into-wow-forever-he-took-it-onstage-with-a-steam-deck",
@@ -20504,7 +20487,23 @@
       "threads_id": "disabled",
       "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/4144885-marathon3.webp?w=300",
       "threads_published_at": "2026-12-06T18:32:30.139453+00:00"
+    },
+    {
+      "fingerprint": "0e2fb680eaf12d4b3bf79fee",
+      "title": "David Corenswet Breaks Silence Amid Uncertainty Surrounding His Future as Superman in the DCU",
+      "url": "https://ign.com/articles/david-corenswet-breaks-silence-amid-uncertainty-surrounding-his-future-as-superman-in-the-dcu",
+      "source": "IGN",
+      "published_at_source": "2026-12-06T18:36:04+00:00",
+      "score": 9,
+      "event_key": "David Corenswet discusses future as Superman in DCU",
+      "title_ru": "David Corenswet высказался о будущем в роли Superman в DCU",
+      "threads_teaser_ru": "Дэвид Коренсвет нарушил молчание по поводу своего будущего в роли Superman. Актер признался, что не знает, что ждет персонажа после перестановок в руководстве DC Studios, но готов вернуться к роли, если это будет нужно студии и фанатам.",
+      "telegram_message_id": "3759",
+      "telegram_url": "https://t.me/gamepulse_newss/3759",
+      "telegram_published_at": "2026-12-06T19:02:48.006886+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2025/05/15/superman-blinks-thumb-1747349142457.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-06T18:32:30.139560+00:00"
+  "updated_at": "2026-12-06T19:02:48.006972+00:00"
 }
