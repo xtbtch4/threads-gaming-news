@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "fa57c2fa63bf9496c708bcce",
-      "title": "The European Commission's new Digital Fairness Act could change monetisation in games forever - and not just in Europe",
-      "url": "https://eurogamer.net/eu-digital-fairness-act-what-is-it-video-games",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-11T17:25:50+00:00",
-      "score": 9,
-      "event_key": "European Commission proposed Digital Fairness Act video games regulation",
-      "title_ru": "Европейская комиссия представила проект Digital Fairness Act: как он изменит монетизацию игр",
-      "threads_teaser_ru": "Еврокомиссия представила законопроект Digital Fairness Act, который может радикально изменить правила игры для лутбоксов и внутриигровых валют. В центре внимания — защита несовершеннолетних и прозрачность механик, что затронет крупных издателей вроде EA и Xbox по всему миру.",
-      "telegram_message_id": "2545",
-      "telegram_url": "https://t.me/gamepulse_newss/2545",
-      "telegram_published_at": "2026-11-11T17:47:14.383455+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/mei-overwatch-loot-box-cs-go.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-11T17:47:15.751549+00:00"
-    },
-    {
       "fingerprint": "0121add4bc318d3719b65388",
       "title": "How About a GTA Set Outside the United States? 'Never Say Never,' Rockstar Boss Teases, but Don't Hold Your Breath",
       "url": "https://ign.com/articles/how-about-a-gta-set-outside-the-united-states-never-say-never-rockstar-boss-teases-but-dont-hold-your-breath",
@@ -20502,7 +20485,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/dungeon-crawler-carl.jpg?w=1600&h=900&fit=crop",
       "threads_published_at": "2026-12-06T13:16:56.054502+00:00"
+    },
+    {
+      "fingerprint": "78544de72627919ed1da7c5b",
+      "title": "Dispatch Season 2 officially confirmed, and yes, your choices from the first game will affect what happens in the new story",
+      "url": "https://eurogamer.net/dispatch-season-2-announced-aaron-paul-adhoc",
+      "source": "Eurogamer",
+      "published_at_source": "2026-12-04T02:14:00+00:00",
+      "score": 9,
+      "event_key": "AdHoc officially announces Dispatch Season 2",
+      "title_ru": "Анонсирован второй сезон Dispatch",
+      "threads_teaser_ru": "Студия AdHoc официально анонсировала второй сезон Dispatch. Исполнитель главной роли Aaron Paul вернется к образу Robert Robertson. Авторы пообещали, что все решения из первой части повлияют на события сиквела, сделав его прямым продолжением истории игрока.",
+      "telegram_message_id": "3748",
+      "telegram_url": "https://t.me/gamepulse_newss/3748",
+      "telegram_published_at": "2026-12-06T13:32:34.935264+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/disaptch-season-2.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-06T13:16:56.054589+00:00"
+  "updated_at": "2026-12-06T13:32:34.935353+00:00"
 }
