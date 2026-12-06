@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "b2347b3262983fadd3c6054e",
-      "title": "Roblox Horror Hit Dandy's World Is Finally Leaving Alpha With a Massive 1.0 Update, New Game Mode, and More",
-      "url": "https://ign.com/articles/dandys-world-1-0-update",
-      "source": "IGN",
-      "published_at_source": "2026-11-11T20:00:00+00:00",
-      "score": 11,
-      "event_key": "Dandy's World leaving alpha with 1.0 update",
-      "title_ru": "Dandy's World покидает стадию «альфы» с обновлением 1.0",
-      "threads_teaser_ru": "Хоррор Dandy's World в Roblox выходит из стадии «альфы» 20 ноября. Обновление 1.0 добавит новый режим, более 10 этажей, систему карт и серьезное расширение лора игры.",
-      "telegram_message_id": "2550",
-      "telegram_url": "https://t.me/gamepulse_newss/2550",
-      "telegram_published_at": "2026-11-11T20:03:15.438984+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/11/screenshot-2026-11-06-at-11-28-06-am-1794413972304.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-11T20:03:16.827744+00:00"
-    },
-    {
       "fingerprint": "3577e0b331ac339f12754d41",
       "title": "GTA 6 Fans Think a Beloved Legacy Character from a Previous Game Is Hiding in the Latest Trailer",
       "url": "https://ign.com/articles/gta-6-fans-think-a-beloved-legacy-character-from-a-previous-game-is-hiding-in-the-latest-trailer",
@@ -20503,7 +20486,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/06/road-house-2-release-date-1796516510589.png?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-06T16:16:56.981110+00:00"
+    },
+    {
+      "fingerprint": "bcb5204d76ba91e137ace7f5",
+      "title": "Map Updates: Blackwell Fields and New Sobek City",
+      "url": "https://ea.com/games/battlefield/battlefield-6/news/map-updates-blackwell-fields-new-sobek-city",
+      "source": "Battlefield Studios / DICE",
+      "published_at_source": "2026-12-06T16:00:00+00:00",
+      "score": 11,
+      "event_key": "battlefield 6 blackwell fields new sobek city map updates",
+      "title_ru": "Обновления карт Blackwell Fields и New Sobek City в Battlefield 6",
+      "threads_teaser_ru": "Разработчики Battlefield 6 выпустили масштабные обновления для карт Blackwell Fields и New Sobek City, улучшающие перемещение и боевой поток на основе отзывов игроков.",
+      "telegram_message_id": "3753",
+      "telegram_url": "https://t.me/gamepulse_newss/3753",
+      "telegram_published_at": "2026-12-06T16:31:48.335108+00:00",
+      "threads_id": null,
+      "image_url": "https://drop-assets.ea.com/images/6KocV5ujc6D7pVHf50pd8C/f3c81a036721e41d2ac41a7e24e37112/BF6_S5B3_Vista_BlackwellFields_1920x1080_nologo.jpg?im=AspectCrop=(16,9),xPosition=0.5,yPosition=0.5"
     }
   ],
-  "updated_at": "2026-12-06T16:16:56.981215+00:00"
+  "updated_at": "2026-12-06T16:31:48.335195+00:00"
 }
