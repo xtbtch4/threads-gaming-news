@@ -20498,10 +20498,11 @@
       "telegram_message_id": "3740",
       "telegram_url": "https://t.me/gamepulse_newss/3740",
       "telegram_published_at": "2026-12-06T05:02:51.289623+00:00",
-      "threads_id": null,
+      "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/mcdnost_ec049.jpg?w=1600&h=900&fit=crop",
-      "video_url": "https://video.polygonimages.com/2024/08/non-stop-official-trailer-1-2014-liam-neeson-thriller-hd-1722558015.mp4"
+      "video_url": "https://video.polygonimages.com/2024/08/non-stop-official-trailer-1-2014-liam-neeson-thriller-hd-1722558015.mp4",
+      "threads_published_at": "2026-12-06T05:02:52.890870+00:00"
     }
   ],
-  "updated_at": "2026-12-06T05:02:51.289726+00:00"
+  "updated_at": "2026-12-06T05:02:52.890991+00:00"
 }
