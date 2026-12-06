@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "3a3c7849381708b3c97f2000",
-      "title": "Nvidia board considering ousting CEO Jensen Huang, report claims, as news of a second affair comes to light",
-      "url": "https://eurogamer.net/nvidia-ceo-jensen-huang-affair-share-price",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-12T11:37:30+00:00",
-      "score": 11,
-      "event_key": "Nvidia board considers removing CEO Jensen Huang",
-      "title_ru": "Совет директоров Nvidia обсуждает возможную отставку CEO Дженсена Хуанга",
-      "threads_teaser_ru": "Совет директоров Nvidia обсуждает возможное увольнение Дженсена Хуанга на фоне новостей о его второй внебрачной связи. Компания сейчас переживает непростой период из-за скандалов и вопросов о соблюдении торговых ограничений с Китаем.",
-      "telegram_message_id": "2562",
-      "telegram_url": "https://t.me/gamepulse_newss/2562",
-      "telegram_published_at": "2026-11-12T11:47:16.700216+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/NVIDIA-CEO-Jensen-Huang-Keynote-at-CES-2025-20-19-screenshot.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-12T11:47:17.964224+00:00"
-    },
-    {
       "fingerprint": "865ea3ee63471d545d1156c9",
       "title": "Marvel Star Xochitl Gomez Says She Struggled to Find Work After Joining the MCU as Everyone Assumed She'd Be Too Busy — Even Though Her Character Has Never Returned",
       "url": "https://ign.com/articles/marvel-star-xochitl-gomez-says-she-struggled-to-find-work-after-joining-the-mcu-as-everyone-assumed-shed-be-too-busy-even-though-her-character-has-never-returned",
@@ -20503,7 +20486,24 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/whos-aller.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-06T21:32:39.320940+00:00"
+    },
+    {
+      "fingerprint": "1135c155dca52ef3091ac1e5",
+      "title": "EA's Football Future Looks a Lot like GTA Sports",
+      "url": "https://polygon.com/can-fc-27-grounds-be-gta-online-for-football-fans",
+      "source": "Polygon",
+      "published_at_source": "2026-12-06T22:56:36+00:00",
+      "score": 12,
+      "event_key": "fc-27-the-grounds-open-world-multiplayer",
+      "title_ru": "EA Sports обсуждает развитие виртуальной песочницы в FC 27",
+      "threads_teaser_ru": "Линейный продюсер FC 27 рассказал о создании социального режима The Grounds, который переносит идеи виртуальных песочниц в футбольный симулятор EA Sports.",
+      "telegram_message_id": "3765",
+      "telegram_url": "https://t.me/gamepulse_newss/3765",
+      "telegram_published_at": "2026-12-06T23:02:32.727203+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/fc-27-bucketball.jpg?w=1600&h=900&fit=crop",
+      "video_url": "https://video.polygonimages.com/2026/08/ea-fc-27-gameplay-trailer-nintendo-switch-2-1787560549.mp4"
     }
   ],
-  "updated_at": "2026-12-06T21:32:39.321026+00:00"
+  "updated_at": "2026-12-06T23:02:32.727317+00:00"
 }
