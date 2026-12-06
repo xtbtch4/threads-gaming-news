@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "14d45773c3184be26d90c3c5",
-      "title": "Lanterns Producer Officially Responds to Show Cancellation Rumors",
-      "url": "https://polygon.com/lanterns-season-2-canceled-james-gunn-hbo-max",
-      "source": "Polygon",
-      "published_at_source": "2026-11-11T14:33:48+00:00",
-      "score": 10,
-      "event_key": "Lanterns producer addresses show cancellation rumors",
-      "title_ru": "Продюсер Lanterns прокомментировал слухи об отмене сериала",
-      "threads_teaser_ru": "Сериал Lanterns, вокруг которого ходили слухи об отмене, официально еще не закрыт. Продюсеры называют шансы на второй сезон «50 на 50», а работа сценаристов продолжается. Судьба шоу остается неопределенной на фоне недавних кадровых перестановок в руководстве DC Studios.",
-      "telegram_message_id": "2537",
-      "telegram_url": "https://t.me/gamepulse_newss/2537",
-      "telegram_published_at": "2026-11-11T14:47:13.090209+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/john-stewart-aaron-pierre-looks-down-at-the-green-lantern-ring-he-is-wearing-in-lanterns.jpg?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-11T14:47:14.526798+00:00"
-    },
-    {
       "fingerprint": "a9805d965edd52d898694e86",
       "title": "Before GTA Online, GTA 4 Free Mode Was The Best Playground",
       "url": "https://gamespot.com/articles/before-gta-online-gta-4-free-mode-was-the-best-playground",
@@ -20501,7 +20484,24 @@
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/overwatch-hudson-1.jpg?w=1600&h=900&fit=crop",
       "video_url": "https://video.polygonimages.com/2026/12/shot-in-the-dark-hudson-hero-trailer-overwatch-1920x1080-avc1-mp4a-1796414713.mp4",
       "threads_published_at": "2026-12-06T04:32:38.703097+00:00"
+    },
+    {
+      "fingerprint": "9473926ecf00a1e66b17b9d3",
+      "title": "Liam Neeson’s Tense Airplane Thriller Is Now Free to Watch on YouTube",
+      "url": "https://polygon.com/non-stop-free-youtube",
+      "source": "Polygon",
+      "published_at_source": "2026-12-06T05:00:18+00:00",
+      "score": 8,
+      "event_key": "Non-Stop film free on YouTube",
+      "title_ru": "Фильм Non-Stop с Лиамом Нисоном стал доступен бесплатно на YouTube",
+      "threads_teaser_ru": "Триллер Non-Stop с Лиамом Нисоном теперь можно посмотреть бесплатно на YouTube. Фильм рассказывает о воздушном маршале, который пытается вычислить шантажиста на борту самолета, пока количество жертв не начало расти. А какая роль у Джулианны Мур — узнаете в материале.",
+      "telegram_message_id": "3740",
+      "telegram_url": "https://t.me/gamepulse_newss/3740",
+      "telegram_published_at": "2026-12-06T05:02:51.289623+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/mcdnost_ec049.jpg?w=1600&h=900&fit=crop",
+      "video_url": "https://video.polygonimages.com/2024/08/non-stop-official-trailer-1-2014-liam-neeson-thriller-hd-1722558015.mp4"
     }
   ],
-  "updated_at": "2026-12-06T04:32:38.703193+00:00"
+  "updated_at": "2026-12-06T05:02:51.289726+00:00"
 }
