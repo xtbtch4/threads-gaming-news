@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "67f0a9600bb6f035188f2fb5",
-      "title": "This Game is Stealing All My Free Time",
-      "url": "https://gamespot.com/videos/this-game-is-stealing-all-my-free-time",
-      "source": "GameSpot",
-      "published_at_source": "2026-11-11T14:00:00+00:00",
-      "score": 13,
-      "event_key": "Frostpunk Nintendo Switch version positive review GameSpot",
-      "title_ru": "Версия Frostpunk для Nintendo Switch получила положительный отзыв",
-      "threads_teaser_ru": "Версия Frostpunk для Nintendo Switch удостоилась положительной оценки от редакции GameSpot. В коротком обзоре отмечается, что игра отлично чувствует себя на портативной консоли, однако деталей реализации порта в материале почти нет.",
-      "telegram_message_id": "2536",
-      "telegram_url": "https://t.me/gamepulse_newss/2536",
-      "telegram_published_at": "2026-11-11T14:32:39.525160+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/11/KurtYesOrNo_FrostpunkSwitch_V3.jpg?w=300",
-      "threads_published_at": "2026-11-11T14:32:41.279554+00:00"
-    },
-    {
       "fingerprint": "14d45773c3184be26d90c3c5",
       "title": "Lanterns Producer Officially Responds to Show Cancellation Rumors",
       "url": "https://polygon.com/lanterns-season-2-canceled-james-gunn-hbo-max",
@@ -20500,7 +20483,24 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/24632833/james_gunn_talks_about_the_importance_of_rocket_raccoon_in_gaurdains_of_the_galaxy_vol_3.jpeg?w=1600&h=900&fit=crop",
       "threads_published_at": "2026-12-06T02:17:19.866301+00:00"
+    },
+    {
+      "fingerprint": "0382758659eed15a13c73a98",
+      "title": "Overwatch's Daddy Detective Hudson Might Be Its Most Stylish Hero Yet",
+      "url": "https://polygon.com/overwatch-hudson-preview",
+      "source": "Polygon",
+      "published_at_source": "2026-12-06T04:30:17+00:00",
+      "score": 10,
+      "event_key": "new hero Hudson announced for Overwatch",
+      "title_ru": "Blizzard анонсировали нового героя Overwatch — детектива Hudson",
+      "threads_teaser_ru": "В Overwatch появится новый герой — нуарный детектив-омник Hudson. Он использует необычный пистолет-дробовик, дымовые шашки для ограничения обзора врагов и зонт в качестве щита. Дебют персонажа состоится 8 декабря.",
+      "telegram_message_id": "3739",
+      "telegram_url": "https://t.me/gamepulse_newss/3739",
+      "telegram_published_at": "2026-12-06T04:32:37.132105+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/overwatch-hudson-1.jpg?w=1600&h=900&fit=crop",
+      "video_url": "https://video.polygonimages.com/2026/12/shot-in-the-dark-hudson-hero-trailer-overwatch-1920x1080-avc1-mp4a-1796414713.mp4"
     }
   ],
-  "updated_at": "2026-12-06T02:17:19.866403+00:00"
+  "updated_at": "2026-12-06T04:32:37.132179+00:00"
 }
