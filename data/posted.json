@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "ab47387131acb9ed82c15710",
-      "title": "As The Elder Scrolls 5 turns 15, massive mod Beyond Skyrim: Bruma gets a 2.0 update delivering a new quest, extra dungeons and an \"expanded worldspace\"",
-      "url": "https://rockpapershotgun.com/as-the-elder-scrolls-5-turns-15-massive-mod-beyond-skyrim-bruma-gets-a-20-update-delivering-a-new-quest-extra-dungeons-and-an-expanded-worldspace",
-      "source": "Rock Paper Shotgun",
-      "published_at_source": "2026-11-11T11:00:00+00:00",
-      "score": 9,
-      "event_key": "Beyond Skyrim: Bruma 2.0 update released",
-      "title_ru": "Мод Beyond Skyrim: Bruma получил обновление 2.0",
-      "threads_teaser_ru": "Мод Beyond Skyrim: Bruma для Skyrim обновился до версии 2.0. Команда добавила вырезанный квест, новые подземелья, оружие и врагов, а также оптимизировала игру. Техническое обновление связано с унификацией сборки для работы над всей провинцией Cyrodiil.",
-      "telegram_message_id": "2533",
-      "telegram_url": "https://t.me/gamepulse_newss/2533",
-      "telegram_published_at": "2026-11-11T13:17:12.189249+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/beyond-skyrim-bruma-mod-update-minotaur-01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-11T13:17:13.686226+00:00"
-    },
-    {
       "fingerprint": "43ed937a5b0962fb587c1952",
       "title": "Lootboxes, pay-to-win, virtual currencies and other blights unto gaming face heavy regulation as the EU tables new Digital Fairness Act",
       "url": "https://rockpapershotgun.com/lootboxes-pay-to-win-virtual-currencies-and-other-blights-unto-gaming-face-heavy-regulation-as-the-eu-tables-new-digital-fairness-act",
@@ -20501,7 +20484,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/05/vought-rising-release-date-1796509440978.png?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-05T23:47:03.663198+00:00"
+    },
+    {
+      "fingerprint": "0407fae73f3d956bc2d5e111",
+      "title": "GTA 6’s Soundtrack Falls Short in One Major Way",
+      "url": "https://polygon.com/gta-6-soundtrack-falls-short-one-major-way",
+      "source": "Polygon",
+      "published_at_source": "2026-12-05T23:01:18+00:00",
+      "score": 10,
+      "event_key": "gta 6 soundtrack lacks modern heavy music",
+      "title_ru": "Саундтрек GTA 6 критикуют за нехватку современной тяжелой музыки",
+      "threads_teaser_ru": "Саундтрек GTA 6 хвалят за масштабы, но ругают за отсутствие современной тяжелой музыки и актуального инди-рока. Большинство рок-станций опираются на классику прошлых десятилетий.",
+      "telegram_message_id": "3736",
+      "telegram_url": "https://t.me/gamepulse_newss/3736",
+      "telegram_published_at": "2026-12-06T00:02:23.377431+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-soundtrack-falls-short-header.jpg?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-12-05T23:47:03.663284+00:00"
+  "updated_at": "2026-12-06T00:02:23.377515+00:00"
 }
