@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "a9805d965edd52d898694e86",
-      "title": "Before GTA Online, GTA 4 Free Mode Was The Best Playground",
-      "url": "https://gamespot.com/articles/before-gta-online-gta-4-free-mode-was-the-best-playground",
-      "source": "GameSpot",
-      "published_at_source": "2026-11-11T14:00:00+00:00",
-      "score": 9,
-      "event_key": "nostalgia for free mode in grand theft auto 4",
-      "title_ru": "Воспоминания об особенностях Free Mode в Grand Theft Auto IV",
-      "threads_teaser_ru": "Автор GameSpot вспоминает, почему режим Free Mode в Grand Theft Auto IV был уникальной «песочницей» до эпохи GTA Online. Никаких целей, полная свобода действий в Liberty City на 16 человек и простая, но хаотичная механика взаимодействия — в чем была главная магия тех сессий.",
-      "telegram_message_id": "2538",
-      "telegram_url": "https://t.me/gamepulse_newss/2538",
-      "telegram_published_at": "2026-11-11T15:17:08.680061+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/11/0000006374.1920x1080.jpg?w=300",
-      "threads_published_at": "2026-11-11T15:17:10.215461+00:00"
-    },
-    {
       "fingerprint": "fd5fece98011e84aef9af7a9",
       "title": "\"Some of the best games of the last decade came from teams of fifty\": Destroy All Humans! remake devs Black Forest Games split from THQ Nordic to launch new indie studio group",
       "url": "https://rockpapershotgun.com/some-of-the-best-games-of-the-last-decade-came-from-teams-of-fifty-destroy-all-humans-remake-devs-black-forest-games-split-from-thq-nordic-to-launch-new-indie-studio-group",
@@ -20502,7 +20485,23 @@
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/mcdnost_ec049.jpg?w=1600&h=900&fit=crop",
       "video_url": "https://video.polygonimages.com/2024/08/non-stop-official-trailer-1-2014-liam-neeson-thriller-hd-1722558015.mp4",
       "threads_published_at": "2026-12-06T05:02:52.890870+00:00"
+    },
+    {
+      "fingerprint": "a1d2c57898d7c1552f9fb09d",
+      "title": "Ed Boon Shuts Down Mortal Kombat Reboot Rumors",
+      "url": "https://ign.com/articles/ed-boon-shuts-down-mortal-kombat-reboot-rumors",
+      "source": "IGN",
+      "published_at_source": "2026-12-06T06:06:25+00:00",
+      "score": 9,
+      "event_key": "Ed Boon denies rumors of next Mortal Kombat reboot",
+      "title_ru": "Ed Boon опроверг слухи о новом перезапуске Mortal Kombat",
+      "threads_teaser_ru": "Ed Boon официально успокоил фанатов Mortal Kombat: следующая игра в серии не будет очередным перезапуском. Разработчик подтвердил, что проект станет продолжением истории.",
+      "telegram_message_id": "3741",
+      "telegram_url": "https://t.me/gamepulse_newss/3741",
+      "telegram_published_at": "2026-12-06T07:02:47.693847+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/06/mortal-kombat-reboot-1796536993563.png?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-06T05:02:52.890991+00:00"
+  "updated_at": "2026-12-06T07:02:47.693933+00:00"
 }
