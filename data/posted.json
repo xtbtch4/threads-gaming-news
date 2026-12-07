@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "cb7e009aa60fef92fe96dbce",
-      "title": "Nintendo announces Black Friday offers to help spread joy this holiday season - News - Nintendo Official Site",
-      "url": "https://nintendo.com/us/whatsnew/nintendo-announces-black-friday-offers-to-help-spread-joy-this-holiday-season",
-      "source": "Nintendo",
-      "published_at_source": "2026-11-12T17:00:00+00:00",
-      "score": 15,
-      "event_key": "nintendo announces black friday offers and bundles",
-      "title_ru": "Nintendo анонсировала праздничные предложения и скидки на Black Friday",
-      "threads_teaser_ru": "Nintendo раскрыла детали праздничных скидок и бандлов на Black Friday. С 22 ноября в продажу поступят комплекты с Nintendo Switch 2, а на избранные игры для консолей будут действовать скидки.",
-      "telegram_message_id": "2572",
-      "telegram_url": "https://t.me/gamepulse_newss/2572",
-      "telegram_published_at": "2026-11-12T15:16:53.830936+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets.nintendo.com/image/upload/v1643742733/ncom/global/social-share.jpg",
-      "threads_published_at": "2026-11-12T15:16:55.337731+00:00"
-    },
-    {
       "fingerprint": "e97e27c283ec6ab63eb3d530",
       "title": "The Witcher 3 uses gen-AI to enhance Geralt's Polish voice following actor's stroke - \"I do think this is one of those ways where you can use AI ethically\"",
       "url": "https://eurogamer.net/cd-projekt-red-geralt-gen-ai-voice-polish-jacek-rozenek",
@@ -20504,7 +20487,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/sonic-shadow-generations.jpg?w=1600&h=900&fit=crop",
       "threads_published_at": "2026-12-07T04:32:09.192705+00:00"
+    },
+    {
+      "fingerprint": "35cdfe86b0bd8c7c540b127c",
+      "title": "GTA 6 already has snow, modders discover, sparking even more speculation there's a festive holiday event waiting to happen",
+      "url": "https://eurogamer.net/grand-theft-auto-6-snow-weather-tech-modder",
+      "source": "Eurogamer",
+      "published_at_source": "2026-12-07T09:21:20+00:00",
+      "score": 13,
+      "event_key": "modders discover snow weather files in grand theft auto 6",
+      "title_ru": "В файлах Grand Theft Auto 6 обнаружили снег",
+      "threads_teaser_ru": "Моддеры обнаружили в файлах Grand Theft Auto 6 поддержку снега, запустив зимнюю погоду на взломанных консолях PlayStation 5 с помощью специального меню.",
+      "telegram_message_id": "3775",
+      "telegram_url": "https://t.me/gamepulse_newss/3775",
+      "telegram_published_at": "2026-12-07T09:32:06.783837+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/gta-6-headline-launch-gallery-10.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-07T04:32:09.192792+00:00"
+  "updated_at": "2026-12-07T09:32:06.783925+00:00"
 }
