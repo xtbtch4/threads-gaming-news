@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "806a7636480f67794aaafde0",
-      "title": "Wolfenstein 3 Confirmed to Be in Development at MachineGames",
-      "url": "https://ign.com/articles/wolfenstein-3-confirmed-to-be-in-development-at-machinegames",
-      "source": "IGN",
-      "published_at_source": "2026-11-13T00:01:13+00:00",
-      "score": 11,
-      "event_key": "machinegames-confirmed-wolfenstein-3-in-development",
-      "title_ru": "MachineGames подтвердила разработку Wolfenstein 3",
-      "threads_teaser_ru": "Студия MachineGames официально подтвердила разработку Wolfenstein 3. К своим ролям вернутся актеры Брайан Блум и Дебра Уилсон, а сама франшиза также получит адаптацию в виде сериала от Amazon.",
-      "telegram_message_id": "2607",
-      "telegram_url": "https://t.me/gamepulse_newss/2607",
-      "telegram_published_at": "2026-11-13T01:32:05.936042+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/10/image-2-1794348771186.png?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-13T01:32:07.136964+00:00"
-    },
-    {
       "fingerprint": "06b60641e4030900377ac414",
       "title": "Pikmin 4 – Nintendo Switch 2 Edition + Dandori Academy is available now!",
       "url": "https://nintendo.com/us/whatsnew/see-whats-sprouting-in-pikmin-4-nintendo-switch-2-edition-dandori-academy-available-now",
@@ -20505,7 +20488,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/07/asustuft700-1796679176502.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-07T23:02:40.221164+00:00"
+    },
+    {
+      "fingerprint": "a232ccf976a69dce746ead00",
+      "title": "Pragmata Star David Menkin Literally Fell Off His Chair Hearing Grace Saif's Diana Voice for the First Time",
+      "url": "https://ign.com/articles/pragmata-star-david-menkin-literally-fell-off-his-chair-hearing-grace-saifs-diana-voice-for-the-first-time",
+      "source": "IGN",
+      "published_at_source": "2026-12-07T22:43:12+00:00",
+      "score": 9,
+      "event_key": "david_menkin_grace_saif_pragmata_voice_acting",
+      "title_ru": "Актер Pragmata рассказал о реакции на работу коллеги",
+      "threads_teaser_ru": "Актер Дэвид Менкин рассказал, как буквально выпал из кресла от удивления во время первой читки сценария Pragmata с Грейс Сайф, озвучившей андроида Диану.",
+      "telegram_message_id": "3810",
+      "telegram_url": "https://t.me/gamepulse_newss/3810",
+      "telegram_published_at": "2026-12-07T23:17:16.193851+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/05/07/ss-9699288b90d0aad320e998f107b59edd27e9ea61-1920x1080-1778147420246.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-07T23:02:40.221294+00:00"
+  "updated_at": "2026-12-07T23:17:16.193938+00:00"
 }
