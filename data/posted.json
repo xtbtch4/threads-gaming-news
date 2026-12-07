@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "50d02b2b39245927137990f0",
-      "title": "Intergalactic: The Heretic Prophet Has Some Unexpected Anime Influences",
-      "url": "https://gamespot.com/articles/intergalactic-the-heretic-prophet-has-some-unexpected-anime-influences",
-      "source": "GameSpot",
-      "published_at_source": "2026-11-12T13:55:00+00:00",
-      "score": 13,
-      "event_key": "neil-druckmann-intergalactic-the-heretic-prophet-anime-influences",
-      "title_ru": "Аниме-влияние на Intergalactic: The Heretic Prophet",
-      "threads_teaser_ru": "Режиссер Нил Дракманн рассказал, что на создание научно-фантастической игры Intergalactic: The Heretic Prophet студию Naughty Dog вдохновили культовые аниме, включая Akira и Cowboy Bebop.",
-      "telegram_message_id": "2568",
-      "telegram_url": "https://t.me/gamepulse_newss/2568",
-      "telegram_published_at": "2026-11-12T14:02:35.661766+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/11/Intergalactic-Akira.jpg?w=300",
-      "threads_published_at": "2026-11-12T14:02:37.050256+00:00"
-    },
-    {
       "fingerprint": "897fabff4d4f22953f9dbee2",
       "title": "Ocarina of Time Fans Should Check Out This Zelda-Inspired TTRPG That Just Hit Stores",
       "url": "https://polygon.com/twilight-sword-rpg-zelda-stores-launch-backerkit",
@@ -20503,7 +20486,24 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/08/bioshock-infinite-17-0-0.jpg?w=1200&h=675&fit=crop",
       "threads_published_at": "2026-12-07T02:46:46.883531+00:00"
+    },
+    {
+      "fingerprint": "bac5db208d4427ce989cbe8f",
+      "title": "5 Most Unwatchable Episodes of 'The X-Files'",
+      "url": "https://polygon.com/x-files-worst-episodes-ever",
+      "source": "Polygon",
+      "published_at_source": "2026-12-07T03:00:27+00:00",
+      "score": 6,
+      "event_key": "polygon_five_worst_episodes_of_the_x_files",
+      "title_ru": "Polygon назвал 5 худших эпизодов сериала The X-Files",
+      "threads_teaser_ru": "Издание Polygon выбрало пять худших эпизодов в истории The X-Files. В список попали серии с неудачными спецэффектами, странными сюжетными поворотами и спорными решениями сценаристов.",
+      "telegram_message_id": "3771",
+      "telegram_url": "https://t.me/gamepulse_newss/3771",
+      "telegram_published_at": "2026-12-07T03:02:25.654760+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/x-files-first-person-shooter.jpg?w=1600&h=900&fit=crop",
+      "video_url": "https://video.polygonimages.com/2026/08/chriscartercutdown-1787753602.mp4"
     }
   ],
-  "updated_at": "2026-12-07T02:46:46.883625+00:00"
+  "updated_at": "2026-12-07T03:02:25.654861+00:00"
 }
