@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "3161a23c74931bb25dc75ab9",
-      "title": "GTA 6 Was Almost Refused a Rating in South Korea Due to 'Genital Nudity'",
-      "url": "https://ign.com/articles/gta-6-was-almost-refused-rating-in-south-korea",
-      "source": "IGN",
-      "published_at_source": "2026-11-12T12:44:19+00:00",
-      "score": 11,
-      "event_key": "gta-6-south-korea-rating-dispute",
-      "title_ru": "GTA 6 чуть не осталась без возрастного рейтинга в Южной Корее",
-      "threads_teaser_ru": "Южнокорейская комиссия GCRB едва не отказала GTA 6 в возрастном рейтинге из-за вопросов к внутриигровой наготе. После долгих споров и изучения сборки игры проект всё же получил категорию для взрослых.",
-      "telegram_message_id": "2566",
-      "telegram_url": "https://t.me/gamepulse_newss/2566",
-      "telegram_published_at": "2026-11-12T13:32:17.920935+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/12/vintage-vice-city-pack-exclusive-looks-01-1794487245980.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-12T13:32:19.942571+00:00"
-    },
-    {
       "fingerprint": "3ebc8a3f2b9e73493e6890c5",
       "title": "Paradox boss Frederik Wester stepping down after several tumultuous years for the Cities Skylines and Stellaris publisher",
       "url": "https://eurogamer.net/paradox-ceo-frederik-wester-stepping-down",
@@ -20503,7 +20486,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-gt-6-cal-and-jaosn-playing-games-2.jpeg?w=1600&h=900&fit=crop",
       "threads_published_at": "2026-12-07T02:16:56.927734+00:00"
+    },
+    {
+      "fingerprint": "f9dff96623574280e1839ba9",
+      "title": "Pokémon TCG Explores Uncharted Territory with First Official Valentine's Day Set",
+      "url": "https://polygon.com/pokemon-tcg-valentines-day-set-2027-cards",
+      "source": "Polygon",
+      "published_at_source": "2026-12-07T02:15:17+00:00",
+      "score": 6,
+      "event_key": "pokemon tcg valentines day set 2027",
+      "title_ru": "Анонсирован первый набор Pokémon TCG ко Дню святого Валентина",
+      "threads_teaser_ru": "Компания The Pokémon Company готовится выпустить первый в истории официальный набор Pokémon TCG ко Дню святого Валентина. Релиз ожидается в начале 2027 года.",
+      "telegram_message_id": "3769",
+      "telegram_url": "https://t.me/gamepulse_newss/3769",
+      "telegram_published_at": "2026-12-07T02:32:04.323196+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/02/55-sylveon.jpg?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-12-07T02:16:56.927827+00:00"
+  "updated_at": "2026-12-07T02:32:04.323284+00:00"
 }
