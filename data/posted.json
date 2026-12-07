@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "eebfdf72cf6b07f9a1cbce1e",
-      "title": "Fable – New Quest Gameplay for XBOX’s 25th Anniversary",
-      "url": "https://news.xbox.com/en-us/2026/11/12/fable-new-quest-gameplay-for-xboxs-25th-anniversary",
-      "source": "Xbox Wire",
-      "published_at_source": "2026-11-12T19:00:00+00:00",
-      "score": 12,
-      "event_key": "fable new quest gameplay xbox 25th anniversary",
-      "title_ru": "Новый геймплей Fable в честь 25-летия Xbox",
-      "threads_teaser_ru": "К 25-летию Xbox создатели Fable представили свежий геймплей и показали прохождение одного из новых квестов. Что еще известно о долгожданном проекте?",
-      "telegram_message_id": "2584",
-      "telegram_url": "https://t.me/gamepulse_newss/2584",
-      "telegram_published_at": "2026-11-12T19:17:08.889433+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/11/FABLE_Quest_Gameplay_Thumbnail-4c1fa52ad9c7121409ed.jpg",
-      "threads_published_at": "2026-11-12T19:17:10.307756+00:00"
-    },
-    {
       "fingerprint": "20a06fdbd8010816c3e8874f",
       "title": "This Happy Ending For Two Games With Identical Names Was A Headache For Nintendo",
       "url": "https://gamespot.com/articles/this-happy-ending-for-two-games-with-identical-names-was-a-headache-for-nintendo",
@@ -20505,7 +20488,24 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/venomverse.jpg?w=1600&h=900&fit=crop",
       "threads_published_at": "2026-12-07T15:02:37.018194+00:00"
+    },
+    {
+      "fingerprint": "a12f012e0f080f27a44916c1",
+      "title": "Persona 1 and 2 Remakes Are Officially on the Table, Atlus Says",
+      "url": "https://polygon.com/persona-1-2-remakes-being-discussed-atlus-rpg",
+      "source": "Polygon",
+      "published_at_source": "2026-12-07T15:13:24+00:00",
+      "score": 10,
+      "event_key": "atlus_discussing_persona_1_and_2_remakes",
+      "title_ru": "Atlus обсуждает возможность ремейков Persona 1 и Persona 2",
+      "threads_teaser_ru": "Atlus обсуждает создание ремейков Persona 1 и Persona 2. Продюсер Кадхиса Вада рассказал о внутренних обсуждениях проекта и главных трудностях студии.",
+      "telegram_message_id": "3787",
+      "telegram_url": "https://t.me/gamepulse_newss/3787",
+      "telegram_published_at": "2026-12-07T15:17:27.680912+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/screenshot-2026-09-16-at-4-00-48-pm.jpg?w=1600&h=900&fit=crop",
+      "video_url": "https://video.polygonimages.com/2026/07/persona-4-revival-animation-reveal-mappa-anime-expo-2026-1783194532.mp4"
     }
   ],
-  "updated_at": "2026-12-07T15:02:37.018290+00:00"
+  "updated_at": "2026-12-07T15:17:27.681003+00:00"
 }
