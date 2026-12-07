@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "265fad2360ba75457f988789",
-      "title": "Slaughter Mode Arrives to DOOM: The Dark Ages | Revelations on November 16",
-      "url": "https://news.xbox.com/en-us/2026/11/12/slaughter-mode-arrives-to-doom-the-dark-ages-revelations-on-november-16",
-      "source": "Xbox Wire",
-      "published_at_source": "2026-11-12T20:00:00+00:00",
-      "score": 12,
-      "event_key": "slaughter mode doom the dark ages revelations nov 16",
-      "title_ru": "Режим Slaughter Mode появится в DOOM: The Dark Ages | Revelations 16 ноября",
-      "threads_teaser_ru": "Стало известно о выходе нового режима Slaughter Mode для DOOM: The Dark Ages | Revelations. Обновление станет доступно игрокам уже 16 ноября.",
-      "telegram_message_id": "2588",
-      "telegram_url": "https://t.me/gamepulse_newss/2588",
-      "telegram_published_at": "2026-11-12T20:17:09.545082+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/11/Slaughtermode_Red_Band-6dd39a71103b0e785277.jpg",
-      "threads_published_at": "2026-11-12T20:17:11.018330+00:00"
-    },
-    {
       "fingerprint": "0d1725859ce21adc21a2f50e",
       "title": "Disney Plus Is Officially the New Streaming Home of the Game Awards",
       "url": "https://polygon.com/game-awards-2026-disney-plus-streaming-announced-geoff-keighley-goty",
@@ -20506,7 +20489,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/07/legoclocktower-1796660236689.png?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-07T17:02:24.848599+00:00"
+    },
+    {
+      "fingerprint": "26c3fa4b732a4326d32f9844",
+      "title": "Carly Rae Jepsen Drives Hilariously Badly In GTA 6 To Her Own Song, And I Love It",
+      "url": "https://gamespot.com/articles/carly-rae-jepsen-drives-hilariously-badly-in-gta-6-to-her-own-song-and-i-love-it",
+      "source": "GameSpot",
+      "published_at_source": "2026-12-07T16:18:36+00:00",
+      "score": 13,
+      "event_key": "carly rae jepsen plays gta 6",
+      "title_ru": "Кадры с Carly Rae Jepsen в GTA 6",
+      "threads_teaser_ru": "Канадская певица Carly Rae Jepsen опубликовала видео, на котором она играет в GTA 6 под свой хит «Run Away with Me» 2015 года. Артистка каталась на гидроциклах и устраивала гонки, сопровождая прохождение веселыми комментариями.",
+      "telegram_message_id": "3791",
+      "telegram_url": "https://t.me/gamepulse_newss/3791",
+      "telegram_published_at": "2026-12-07T17:17:13.758201+00:00",
+      "threads_id": null,
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/CarlyRaeJepsen.jpg?w=300"
     }
   ],
-  "updated_at": "2026-12-07T17:02:24.848691+00:00"
+  "updated_at": "2026-12-07T17:17:13.758307+00:00"
 }
