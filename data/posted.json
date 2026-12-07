@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "4bb895f031ca3f0bfe035194",
-      "title": "Ex-Overwatch 2 Lead: Blizzard Execs Pushing Overwatch 2’s Reveal Were ‘Fucking Idiots’",
-      "url": "https://polygon.com/overwatch-jeff-kaplan-announcement-blizzcon-2019-diablo-4-development",
-      "source": "Polygon",
-      "published_at_source": "2026-11-12T18:36:44+00:00",
-      "score": 14,
-      "event_key": "jeff-kaplan-criticizes-overwatch-2-announcement-blizzard",
-      "title_ru": "Джефф Каплан раскритиковал анонс Overwatch 2 в 2019 году",
-      "threads_teaser_ru": "Бывший геймдиректор Overwatch Джефф Каплан рассказал о закулисных конфликтах с руководством Blizzard накануне анонса Overwatch 2 в 2019 году и причинах своего ухода из компании.",
-      "telegram_message_id": "2582",
-      "telegram_url": "https://t.me/gamepulse_newss/2582",
-      "telegram_published_at": "2026-11-12T18:47:32.311160+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/04/overwatch-season-2-mercy-changes.jpg?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-12T18:47:33.752431+00:00"
-    },
-    {
       "fingerprint": "8bff8cae7e941eda43e7af21",
       "title": "Xbox Has Spent 25 Years Tracking Your Gaming Habits; Now You Can See The Damage",
       "url": "https://gamespot.com/articles/xbox-has-spent-25-years-tracking-your-gaming-habits-now-you-can-see-the-damage",
@@ -20505,7 +20488,23 @@
       "threads_id": "disabled",
       "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/fortnite-Large.jpeg?w=300",
       "threads_published_at": "2026-12-07T14:17:01.839236+00:00"
+    },
+    {
+      "fingerprint": "cfdfffb37b52329b070d11a5",
+      "title": "WoW: Forever’s First Big Balancing Pass Hugely Nerfs One Class and Buffs Another",
+      "url": "https://polygon.com/wow-forever-balance-changes-hunter-nerf-rogue-buff",
+      "source": "Polygon",
+      "published_at_source": "2026-12-07T14:40:27+00:00",
+      "score": 8,
+      "event_key": "world_of_warcraft_forever_class_balance_patch",
+      "title_ru": "Первый крупный патч баланса в World of Warcraft: Forever ослабляет Hunters и усиливает Rogues",
+      "threads_teaser_ru": "Blizzard выпустила первое крупное обновление баланса для World of Warcraft: Forever перед стартом рейдов. Урон класса Hunters заметно снизили, а Rogues, наоборот, получили серьезные усиления навыков.",
+      "telegram_message_id": "3785",
+      "telegram_url": "https://t.me/gamepulse_newss/3785",
+      "telegram_published_at": "2026-12-07T14:46:58.561798+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/wow_forever_skyborne_launchart.png?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-12-07T14:17:01.839313+00:00"
+  "updated_at": "2026-12-07T14:46:58.561882+00:00"
 }
