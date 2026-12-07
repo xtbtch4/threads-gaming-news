@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "9658ae53c6a0cb11bc70482a",
-      "title": "Xbox boss seemingly champions gen-AI development as she celebrates 25 years of Xbox: \"A small team will be able to build worlds that today demand hundreds of developers\"",
-      "url": "https://eurogamer.net/microsoft-xbox-gen-ai-asha-sharma-memo",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-12T17:32:20+00:00",
-      "score": 10,
-      "event_key": "Asha Sharma discusses generative AI potential in Xbox memo",
-      "title_ru": "Руководитель Xbox Asha Sharma намекнула на использование генеративного ИИ в разработке игр",
-      "threads_teaser_ru": "Глава Xbox Asha Sharma опубликовала записку к 25-летию бренда, где намекнула на революционные изменения в разработке. По её словам, скоро малые команды смогут создавать масштабные проекты, требующие сегодня сотен разработчиков. Что именно стоит за этими словами?",
-      "telegram_message_id": "2604",
-      "telegram_url": "https://t.me/gamepulse_newss/2604",
-      "telegram_published_at": "2026-11-13T00:47:35.442689+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/asha-sharma-xbox-showcase-2026.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-13T00:47:36.763581+00:00"
-    },
-    {
       "fingerprint": "8962bb3f0e81557f05e702fe",
       "title": "GTA 6's Burger Shot Restaurant Is Expanding Across Florida With Real Meals Inspired by the Game",
       "url": "https://ign.com/articles/gta-6s-burger-shot-restaurant-is-expanding-across-florida-with-real-meals-inspired-by-the-game",
@@ -20505,7 +20488,23 @@
       "threads_id": "disabled",
       "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/gta-6-drain-reservoir-secret-loot-dawson-dam-.jpg?w=300",
       "threads_published_at": "2026-12-07T22:17:13.692937+00:00"
+    },
+    {
+      "fingerprint": "fddc6c60e01e1144d9a26dbb",
+      "title": "Faster, Simpler Ways to Sign In with XBOX",
+      "url": "https://news.xbox.com/en-us/2026/12/07/xbox-sign-in-faster-simpler-apple-google",
+      "source": "Xbox Wire",
+      "published_at_source": "2026-12-07T16:00:00+00:00",
+      "score": 11,
+      "event_key": "xbox faster simpler sign in apple google accounts",
+      "title_ru": "Упрощенный вход в XBOX с помощью аккаунтов Apple и Google",
+      "threads_teaser_ru": "Создание аккаунта в XBOX стало в два раза быстрее благодаря поддержке учетных записей Apple и Google на консолях, ПК, мобильных устройствах и в веб-версии.",
+      "telegram_message_id": "3807",
+      "telegram_url": "https://t.me/gamepulse_newss/3807",
+      "telegram_published_at": "2026-12-07T22:32:34.064859+00:00",
+      "threads_id": null,
+      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/2f8837f9-009d-45e1-9cdf-32dcc12beda1-654feff3d524e39703e7.jpg"
     }
   ],
-  "updated_at": "2026-12-07T22:17:13.693035+00:00"
+  "updated_at": "2026-12-07T22:32:34.064940+00:00"
 }
