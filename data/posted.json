@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "06b60641e4030900377ac414",
-      "title": "Pikmin 4 – Nintendo Switch 2 Edition + Dandori Academy is available now!",
-      "url": "https://nintendo.com/us/whatsnew/see-whats-sprouting-in-pikmin-4-nintendo-switch-2-edition-dandori-academy-available-now",
-      "source": "Nintendo",
-      "published_at_source": "2026-11-12T17:00:00+00:00",
-      "score": 10,
-      "event_key": "release of Pikmin 4 Nintendo Switch 2 Edition Dandori Academy",
-      "title_ru": "Релиз Pikmin 4 – Nintendo Switch 2 Edition + Dandori Academy",
-      "threads_teaser_ru": "На Nintendo Switch 2 вышла игра Pikmin 4 – Nintendo Switch 2 Edition + Dandori Academy. Издание включает обновленную графику, голосовое управление для Oatchi и режим академии с десятками испытаний. Доступна поддержка совместной игры через GameShare и GameChat.",
-      "telegram_message_id": "2608",
-      "telegram_url": "https://t.me/gamepulse_newss/2608",
-      "telegram_published_at": "2026-11-13T01:47:17.377812+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets.nintendo.com/image/upload/v1643742733/ncom/global/social-share.jpg",
-      "threads_published_at": "2026-11-13T01:47:19.042217+00:00"
-    },
-    {
       "fingerprint": "4a9c0da4025a42c3989f2e72",
       "title": "Cartoon-styled \"lite-vania\" Lola's Familiars: Prison of Argnoh will have you springing yourself, and your summoned pals, from magic jail",
       "url": "https://rockpapershotgun.com/cartoon-styled-lite-vania-lolas-familiars-prison-of-argnoh-will-have-you-springing-yourself-and-your-summoned-pals-from-magic-jail",
@@ -20505,7 +20488,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/05/07/ss-9699288b90d0aad320e998f107b59edd27e9ea61-1920x1080-1778147420246.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-07T23:17:17.763259+00:00"
+    },
+    {
+      "fingerprint": "b0532a322dbc1413c53ec821",
+      "title": "Marvel Releases Full Clip Showing Steve Rogers and Thor Reuniting in Avengers: Doomsday",
+      "url": "https://ign.com/articles/marvel-releases-full-clip-showing-steve-rogers-and-thor-reuniting-in-avengers-doomsday",
+      "source": "IGN",
+      "published_at_source": "2026-12-07T22:29:13+00:00",
+      "score": 9,
+      "event_key": "marvel-releases-steve-rogers-thor-reunion-clip-avengers-doomsday",
+      "title_ru": "Marvel выпустила новый ролик фильма Avengers: Doomsday с воссоединением Стива Роджерса и Тора",
+      "threads_teaser_ru": "Marvel Studios показала новый отрывок из Avengers: Doomsday с долгожданным воссоединением Стива Роджерса и Тора. Премьера фильма состоится 18 декабря 2026 года.",
+      "telegram_message_id": "3811",
+      "telegram_url": "https://t.me/gamepulse_newss/3811",
+      "telegram_published_at": "2026-12-07T23:32:45.685550+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/07/avengers-doomsday-steve-rogers-and-thor-1796682130375.png?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-07T23:17:17.763343+00:00"
+  "updated_at": "2026-12-07T23:32:45.685673+00:00"
 }
