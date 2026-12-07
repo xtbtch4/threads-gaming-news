@@ -1,24 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "897fabff4d4f22953f9dbee2",
-      "title": "Ocarina of Time Fans Should Check Out This Zelda-Inspired TTRPG That Just Hit Stores",
-      "url": "https://polygon.com/twilight-sword-rpg-zelda-stores-launch-backerkit",
-      "source": "Polygon",
-      "published_at_source": "2026-11-12T13:46:16+00:00",
-      "score": 10,
-      "event_key": "twilight_sword_ttrpg_retail_launch",
-      "title_ru": "Настольная ролевая игра Twilight Sword поступила в розничную продажу",
-      "threads_teaser_ru": "Настольная игра Twilight Sword, вдохновленная сериями The Legend of Zelda, поступила в розничные магазины после успешного сбора средств на BackerKit. Авторы уже запустили кампанию для первого дополнения.",
-      "telegram_message_id": "2569",
-      "telegram_url": "https://t.me/gamepulse_newss/2569",
-      "telegram_published_at": "2026-11-12T14:17:10.160716+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/11/tlm_ts_pmax_1200x628_boy.png?w=1200&h=675&fit=crop",
-      "video_url": "https://video.polygonimages.com/2026/10/cm-1792159929.mp4",
-      "threads_published_at": "2026-11-12T14:17:11.481853+00:00"
-    },
-    {
       "fingerprint": "a5378a11ce322faedc6cadf3",
       "title": "After two weeks of multiplayer downtime, Dark Souls 2 & 3's mysterious server \"issue\" has been fixed, so it no longer feels so lonely online",
       "url": "https://eurogamer.net/dark-souls-2-3-servers-back-online",
@@ -20504,7 +20486,23 @@
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/x-files-first-person-shooter.jpg?w=1600&h=900&fit=crop",
       "video_url": "https://video.polygonimages.com/2026/08/chriscartercutdown-1787753602.mp4",
       "threads_published_at": "2026-12-07T03:02:27.368462+00:00"
+    },
+    {
+      "fingerprint": "3f3dbf885e658f7417d5477b",
+      "title": "Halo Co-Creator Marcus Lehto Says He's Open to Helping Methodical Games With the Franchise's Next Chapter",
+      "url": "https://ign.com/articles/halo-co-creator-marcus-lehto-says-hes-open-to-helping-methodical-games-with-the-franchises-next-chapter",
+      "source": "IGN",
+      "published_at_source": "2026-12-07T03:51:13+00:00",
+      "score": 13,
+      "event_key": "halo_co_creator_marcus_lehto_offers_help_to_methodical_games",
+      "title_ru": "Соавтор Halo Маркус Лейто готов помочь Methodical Games с новой частью",
+      "threads_teaser_ru": "Соавтор франшизы Halo Маркус Лейто заявил, что готов помочь разработчикам из Methodical Games с новой частью серии, если им потребуется его опыт и консультация.",
+      "telegram_message_id": "3772",
+      "telegram_url": "https://t.me/gamepulse_newss/3772",
+      "telegram_published_at": "2026-12-07T04:02:10.940305+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/09/29/assets-2026-06-1780857686-3b-hce-energy-sword-no-logo-3840x2180-1790710842204.png?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-07T03:02:27.368568+00:00"
+  "updated_at": "2026-12-07T04:02:10.940370+00:00"
 }
