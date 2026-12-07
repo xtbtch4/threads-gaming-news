@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "681c501a513924b28fa30ed5",
-      "title": "LEGO Star Wars: Darth Vader Wall Art and More Sets Announced for January 2027",
-      "url": "https://ign.com/articles/lego-star-wars-sets-announced-for-january-2027",
-      "source": "IGN",
-      "published_at_source": "2026-11-12T15:19:14+00:00",
-      "score": 13,
-      "event_key": "lego star wars sets announced january 2027",
-      "title_ru": "Анонсированы новые наборы LEGO Star Wars на январь 2027 года",
-      "threads_teaser_ru": "Компания LEGO анонсировала семь новых наборов LEGO Star Wars, которые выйдут в январе 2027 года. Среди них — настенный арт с Darth Vader «2-в-1», увеличенная фигурка Luke Skywalker и набор по мотивам постера A New Hope.",
-      "telegram_message_id": "2574",
-      "telegram_url": "https://t.me/gamepulse_newss/2574",
-      "telegram_published_at": "2026-11-12T16:02:42.290308+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/12/lego-star-wars-january-2027-blogroll-1794496360798.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-12T16:02:43.806537+00:00"
-    },
-    {
       "fingerprint": "3e7b56d773e9bc9531f1a523",
       "title": "As low-effort AI slop continues to flood Steam, yet more developers announce game delays caused by Valve's growing approval backlog",
       "url": "https://eurogamer.net/steam-game-submission-review-backlog-ai-slop-approval-delays",
@@ -20505,7 +20488,23 @@
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/miles-morales-flees-from-many-other-version-of-spider-man-in-beyond-the-spider-verse.jpg?w=1600&h=900&fit=crop",
       "video_url": "https://video.polygonimages.com/2026/12/spider-man-beyond-the-spider-verse-official-trailer-1796635125.mp4",
       "threads_published_at": "2026-12-07T10:32:20.955945+00:00"
+    },
+    {
+      "fingerprint": "053b577925e2e0e26534842d",
+      "title": "Star Wars Galactic Racer's first major update, Speed Legends, adds two new podracers Sebulba merked in episode one and private multiplayer lobbies",
+      "url": "https://rockpapershotgun.com/star-wars-galactic-racers-first-major-update-speed-legends-adds-two-new-podracers-sebulba-merked-in-episode-one-and-private-multiplayer-lobbies",
+      "source": "Rock Paper Shotgun",
+      "published_at_source": "2026-12-07T02:08:00+00:00",
+      "score": 7,
+      "event_key": "Star Wars Galactic Racer Speed Legends update release",
+      "title_ru": "Первое крупное обновление Speed Legends для Star Wars: Galactic Racer",
+      "threads_teaser_ru": "В Star Wars: Galactic Racer вышло обновление Speed Legends: два новых гонщика, приватные лобби для мультиплеера на шесть человек и новые испытания. Также стали доступны платные наборы транспорта, включая технику из Solo: A Star Wars Story и The Mandalorian.",
+      "telegram_message_id": "3777",
+      "telegram_url": "https://t.me/gamepulse_newss/3777",
+      "telegram_published_at": "2026-12-07T10:47:18.654134+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/star-wars-galactic-racer-review-05.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-07T10:32:20.956062+00:00"
+  "updated_at": "2026-12-07T10:47:18.654219+00:00"
 }
