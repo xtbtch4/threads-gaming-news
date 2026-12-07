@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "d8d420db01c55d18539028c7",
-      "title": "My Trip Down Xbox Memory Lane Should Be Celebratory, But Instead It’s Just Depressing",
-      "url": "https://gamespot.com/articles/my-trip-down-xbox-memory-lane-should-be-celebratory-but-instead-its-just-depressing",
-      "source": "GameSpot",
-      "published_at_source": "2026-11-12T20:53:34+00:00",
-      "score": 15,
-      "event_key": "xbox_playback_archive_25_anniversary_recap",
-      "title_ru": "Xbox Playback Archive и ностальгия по бренду",
-      "threads_teaser_ru": "Xbox выпустила масштабный отчет Playback Archive к 25-летию бренда, но вместо праздника он вызвал у игроков грусть на фоне увольнений, закрытия студий и курса на ИИ в 2026 году.",
-      "telegram_message_id": "2592",
-      "telegram_url": "https://t.me/gamepulse_newss/2592",
-      "telegram_published_at": "2026-11-12T21:16:56.688032+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/11/chatpad.webp?w=300",
-      "threads_published_at": "2026-11-12T21:16:58.085285+00:00"
-    },
-    {
       "fingerprint": "34ce942a5805b350d29922cb",
       "title": "New Doom Game Seemingly Announced In The Weirdest Way After Half The Studio Was Laid Off",
       "url": "https://gamespot.com/articles/new-doom-game-seemingly-announced-in-the-weirdest-way-after-half-the-studio-was-laid-off",
@@ -20506,7 +20489,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/09/12/blizzcon2026-blogroll-1789240267075.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-07T18:17:02.666350+00:00"
+    },
+    {
+      "fingerprint": "674d9fff28f9ffe1740584b5",
+      "title": "Blizzard Announces BlizzCon 2028",
+      "url": "https://news.xbox.com/en-us/2026/12/07/blizzard-announces-blizzcon-2028",
+      "source": "Xbox Wire",
+      "published_at_source": "2026-12-07T18:30:00+00:00",
+      "score": 16,
+      "event_key": "blizzard announces blizzcon 2028 event",
+      "title_ru": "Blizzard анонсировала проведение BlizzCon 2028",
+      "threads_teaser_ru": "Компания Blizzard официально объявила о планах по проведению масштабного мероприятия BlizzCon 2028. Детали и программа станут известны позже.",
+      "telegram_message_id": "3795",
+      "telegram_url": "https://t.me/gamepulse_newss/3795",
+      "telegram_published_at": "2026-12-07T18:32:30.831343+00:00",
+      "threads_id": null,
+      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/2026_EOY_XboxWire_Hero_1920x1080-34deeacf9f45bf85a69e.jpg"
     }
   ],
-  "updated_at": "2026-12-07T18:17:02.666450+00:00"
+  "updated_at": "2026-12-07T18:32:30.831444+00:00"
 }
