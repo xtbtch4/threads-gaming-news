@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "e828ac1024bf149f95a1030f",
-      "title": "AI Usage Up, PS6 and Xbox Helix Development Still Low in Newest GDC Dev Survey",
-      "url": "https://ign.com/articles/ai-usage-up-ps6-and-xbox-helix-development-still-low-in-newest-gdc-dev-survey",
-      "source": "IGN",
-      "published_at_source": "2026-11-12T19:37:48+00:00",
-      "score": 13,
-      "event_key": "GDC 15th annual game developer survey results report",
-      "title_ru": "Опубликованы результаты 15-го ежегодного опроса разработчиков от GDC",
-      "threads_teaser_ru": "Опубликован свежий отчет GDC: 40% разработчиков используют ИИ, но большинство считает его влияние на индустрию негативным. Также стало известно, сколько специалистов сейчас заняты созданием игр для PS6, Xbox Project Helix и Switch 2, и какова реальная ситуация с увольнениями и профсоюзами.",
-      "telegram_message_id": "2587",
-      "telegram_url": "https://t.me/gamepulse_newss/2587",
-      "telegram_published_at": "2026-11-12T20:02:58.207920+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/03/untitled-design-1793738170553.png?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-12T20:02:59.872391+00:00"
-    },
-    {
       "fingerprint": "265fad2360ba75457f988789",
       "title": "Slaughter Mode Arrives to DOOM: The Dark Ages | Revelations on November 16",
       "url": "https://news.xbox.com/en-us/2026/11/12/slaughter-mode-arrives-to-doom-the-dark-ages-revelations-on-november-16",
@@ -20506,7 +20489,23 @@
       "threads_id": "disabled",
       "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-Has-The-Best-Public-Transit-In-Video-Game-History-0-59-screenshot.png?w=300",
       "threads_published_at": "2026-12-07T16:47:02.517861+00:00"
+    },
+    {
+      "fingerprint": "686806d26a08a445d1c01fc8",
+      "title": "LEGO Reveals New Modular Clock Tower Set Featuring a 3D-Printed Timepiece",
+      "url": "https://ign.com/articles/lego-clock-tower-set-announcement-modular-collection-anniversary",
+      "source": "IGN",
+      "published_at_source": "2026-12-07T16:32:27+00:00",
+      "score": 13,
+      "event_key": "lego-reveals-modular-clock-tower-set",
+      "title_ru": "LEGO анонсировала набор Clock Tower с 3D-печатными часами",
+      "threads_teaser_ru": "LEGO отметит 20-летие серии Modular Building релизом огромного набора Clock Tower на 3264 детали. Главной особенностью конструкции стали работающие 3D-печатные механические часы.",
+      "telegram_message_id": "3790",
+      "telegram_url": "https://t.me/gamepulse_newss/3790",
+      "telegram_published_at": "2026-12-07T17:02:23.128335+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/07/legoclocktower-1796660236689.png?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-07T16:47:02.517954+00:00"
+  "updated_at": "2026-12-07T17:02:23.128423+00:00"
 }
