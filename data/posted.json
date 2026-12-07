@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "440fd2423953964674378043",
-      "title": "‘Maybe We’ve Gone a Step Too Far’ — Ocarina of Time Remake Producer Reveals the Game's ReDeads Were Originally Supposed to Be Even Scarier",
-      "url": "https://ign.com/articles/maybe-weve-gone-a-step-too-far-ocarina-of-time-remake-producer-reveals-the-games-redeads-were-originally-supposed-to-be-even-scarier",
-      "source": "IGN",
-      "published_at_source": "2026-11-12T20:02:51+00:00",
-      "score": 11,
-      "event_key": "ocarina of time remake redeads originally scarier",
-      "title_ru": "Продюсер Ocarina of Time Remake рассказал об изначальном дизайне ReDeads",
-      "threads_teaser_ru": "Продюсер Ocarina of Time Remake объяснил, почему разработчикам пришлось сделать врагов ReDeads менее страшными. Обновленная графика и новые анимации сделали монстров чересчур пугающими.",
-      "telegram_message_id": "2595",
-      "telegram_url": "https://t.me/gamepulse_newss/2595",
-      "telegram_published_at": "2026-11-12T22:02:36.973738+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/12/oot-remake-redeads-were-supposed-to-be-scarier-1794513289206.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-12T22:02:38.342456+00:00"
-    },
-    {
       "fingerprint": "344367b43f6ce0a61a8ebdf3",
       "title": "Candy Crush Is Celebrating Xbox’s 25th Anniversary With Halo, Fallout, And Doom Crossovers, Including Remixed Music",
       "url": "https://gamespot.com/articles/candy-crush-is-celebrating-xboxs-25th-anniversary-with-halo-fallout-and-doom-crossovers-including-remixed-music",
@@ -20506,7 +20489,23 @@
       "threads_id": "disabled",
       "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/Xboxreset.png?w=300",
       "threads_published_at": "2026-12-07T19:46:35.657369+00:00"
+    },
+    {
+      "fingerprint": "b4f0ce3d0d9f05ce125f53ac",
+      "title": "Halo co-creator and 'Father of Master Chief' Marcus Lehto is interested in talking to Activision's new studio",
+      "url": "https://eurogamer.net/halo-creator-master-chief-activision-new-studio",
+      "source": "Eurogamer",
+      "published_at_source": "2026-12-07T19:31:30+00:00",
+      "score": 13,
+      "event_key": "marcus lehto interested in new halo studio activision methodical games",
+      "title_ru": "Создатель Halo Маркус Лехто выразил интерес к сотрудничеству с новой студией серии",
+      "threads_teaser_ru": "Один из создателей Halo и дизайнер Master Chief Маркус Лехто заявил о готовности пообщаться с новой командой разработчиков серии из студии Methodical Games.",
+      "telegram_message_id": "3798",
+      "telegram_url": "https://t.me/gamepulse_newss/3798",
+      "telegram_published_at": "2026-12-07T20:16:58.740071+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/digitalfoundry-2021-halo-combat-evolved-season-7-master-chief-collection-1622735120728.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-07T19:46:35.657464+00:00"
+  "updated_at": "2026-12-07T20:16:58.740160+00:00"
 }
