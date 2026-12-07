@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "a5378a11ce322faedc6cadf3",
-      "title": "After two weeks of multiplayer downtime, Dark Souls 2 & 3's mysterious server \"issue\" has been fixed, so it no longer feels so lonely online",
-      "url": "https://eurogamer.net/dark-souls-2-3-servers-back-online",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-12T14:24:50+00:00",
-      "score": 13,
-      "event_key": "FromSoftware restored Dark Souls 2 and 3 servers",
-      "title_ru": "Серверы Dark Souls 2 и Dark Souls 3 вернулись в работу после двухнедельного перерыва",
-      "threads_teaser_ru": "Мультиплеер в Dark Souls 2 и Dark Souls 3 снова доступен: FromSoftware исправили неполадки, из-за которых серверы были отключены почти две недели. Подробности инцидента компания не раскрывает.",
-      "telegram_message_id": "2570",
-      "telegram_url": "https://t.me/gamepulse_newss/2570",
-      "telegram_published_at": "2026-11-12T14:32:43.879283+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/DS2-Scholar_main.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-12T14:32:45.515231+00:00"
-    },
-    {
       "fingerprint": "2f62f00c997b9ca7f2f1ee10",
       "title": "Sankan, a Co-op Horror Game Set at a Japanese Gas Station in 1999, Announced for PC",
       "url": "https://ign.com/articles/sankan-a-co-op-horror-game-set-at-a-japanese-gas-station-in-1999-announced-for-pc",
@@ -20503,7 +20486,24 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/09/29/assets-2026-06-1780857686-3b-hce-energy-sword-no-logo-3840x2180-1790710842204.png?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-07T04:02:12.610568+00:00"
+    },
+    {
+      "fingerprint": "39ffd65825f096a2e89cc8f1",
+      "title": "Final Fantasy Officially Returns to Midgar in New 2027 Release",
+      "url": "https://polygon.com/final-fantasy-7-revelation-midgar-2027",
+      "source": "Polygon",
+      "published_at_source": "2026-12-07T04:00:18+00:00",
+      "score": 8,
+      "event_key": "final fantasy 7 revelation returns to midgar in 2027",
+      "title_ru": "Final Fantasy 7 Revelation возвращает игроков в Midgar в 2027 году",
+      "threads_teaser_ru": "Заключительная часть трилогии Final Fantasy 7 Revelation выйдет в 2027 году и вернет игроков в пострадавший от катастроф Midgar.",
+      "telegram_message_id": "3773",
+      "telegram_url": "https://t.me/gamepulse_newss/3773",
+      "telegram_published_at": "2026-12-07T04:16:53.917108+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/midgar-final-fantasy-7.jpg?w=1600&h=900&fit=crop",
+      "video_url": "https://video.polygonimages.com/2026/12/sq_frank-alvarez_short-2-1796404329.mp4"
     }
   ],
-  "updated_at": "2026-12-07T04:02:12.610658+00:00"
+  "updated_at": "2026-12-07T04:16:53.917215+00:00"
 }
