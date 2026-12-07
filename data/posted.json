@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "399fcf6e0de495dd48773439",
-      "title": "It's almost the final lap! Join us for the Mario Kart World Open Nov. 2026 event! - News - Nintendo Official Site",
-      "url": "https://nintendo.com/us/whatsnew/competitive-play-its-almost-the-final-lap-join-us-for-the-mario-kart-world-open-nov-2026-event",
-      "source": "Nintendo",
-      "published_at_source": "2026-11-12T17:00:00+00:00",
-      "score": 13,
-      "event_key": "Mario Kart World Open November 2026 tournament announced",
-      "title_ru": "Анонсирован турнир Mario Kart World Open November 2026",
-      "threads_teaser_ru": "Nintendo анонсировала квалификационное событие Mario Kart World Open November 2026. Игроки на Nintendo Switch 2 смогут побороться за место в Mario Kart World Fall Cup 2026 и получить платиновые очки My Nintendo. Рассказываем, когда пройдет турнир и что нужно для участия.",
-      "telegram_message_id": "2579",
-      "telegram_url": "https://t.me/gamepulse_newss/2579",
-      "telegram_published_at": "2026-11-12T17:32:47.615914+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets.nintendo.com/image/upload/v1643742733/ncom/global/social-share.jpg",
-      "threads_published_at": "2026-11-12T17:32:49.001389+00:00"
-    },
-    {
       "fingerprint": "89771ccbf952dc73710094e6",
       "title": "GTA 4’s Three Leaf Clover Heist Showed How Not to Rob a Bank – Art of the Level",
       "url": "https://ign.com/articles/gta-4-michael-mann-heat-heist",
@@ -20505,7 +20488,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/mtg-kamigawa-titanbreach-promotional-art.jpg?w=1200&h=675&fit=crop",
       "threads_published_at": "2026-12-07T12:02:29.242858+00:00"
+    },
+    {
+      "fingerprint": "51436fb11d45953fad51f5da",
+      "title": "Mortal Kombat’s Next Game Could Go In Four Very Different Directions",
+      "url": "https://gamespot.com/articles/mortal-kombat-next-game-could-go-in-four-very-different-directions",
+      "source": "GameSpot",
+      "published_at_source": "2026-12-07T11:56:13+00:00",
+      "score": 15,
+      "event_key": "Ed Boon teases potential directions for next Mortal Kombat game",
+      "title_ru": "Ed Boon поделился планами на следующую часть Mortal Kombat",
+      "threads_teaser_ru": "Следующая игра в серии Mortal Kombat не будет очередным перезапуском, но вариантов развития сюжета по-прежнему много. Ed Boon перечислил четыре возможных пути для франшизы, включая возвращение к старым историям или полноценные ремейки классических частей.",
+      "telegram_message_id": "3782",
+      "telegram_url": "https://t.me/gamepulse_newss/3782",
+      "telegram_published_at": "2026-12-07T12:17:00.149591+00:00",
+      "threads_id": null,
+      "image_url": "https://www.gamespot.com/wp-content/uploads/original/1823/18237460/4194675-review_mk1_site.jpg?w=300"
     }
   ],
-  "updated_at": "2026-12-07T12:02:29.242957+00:00"
+  "updated_at": "2026-12-07T12:17:00.149712+00:00"
 }
