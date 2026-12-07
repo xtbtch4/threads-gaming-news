@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "6479c7789530cf5fd8c3a00e",
-      "title": "Halo: Campaign Evolved Players Can Jump Into Firefight for Free This Winter",
-      "url": "https://news.xbox.com/en-us/2026/11/12/halo-campaign-evolved-firefight-free-update-this-winter",
-      "source": "Xbox Wire",
-      "published_at_source": "2026-11-12T17:00:00+00:00",
-      "score": 16,
-      "event_key": "halo campaign evolved firefight free update winter",
-      "title_ru": "Режим Firefight появится в Halo: Campaign Evolved этой зимой",
-      "threads_teaser_ru": "Этой зимой в Halo: Campaign Evolved появится бесплатный режим Firefight для четырёх игроков. Первые подробности и демонстрация пройдут на XBOX FanFest и Halo Fest.",
-      "telegram_message_id": "2577",
-      "telegram_url": "https://t.me/gamepulse_newss/2577",
-      "telegram_published_at": "2026-11-12T17:02:15.506715+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/11/HCE_FF_XBFF-1-2273ec7fc27a458ce012.jpg",
-      "threads_published_at": "2026-11-12T17:02:17.058241+00:00"
-    },
-    {
       "fingerprint": "2f9c15485868e7fdcc61e56c",
       "title": "Xbox CEO’s 25th Anniversary Message Is About AI, Even If She Won’t Say It",
       "url": "https://gamespot.com/articles/xbox-ceos-25th-anniversary-message-is-about-ai-even-if-she-wont-say-it",
@@ -20505,7 +20488,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/FE-FW-Anna.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-07T11:32:25.643806+00:00"
+    },
+    {
+      "fingerprint": "258d6536d2000d48e1b2e619",
+      "title": "PlayStation 5 console stock is seemingly so low that Sony is currently taking pre-orders on refurbished consoles",
+      "url": "https://eurogamer.net/playstation-5-refurbished-pre-orders-sony-direct-store",
+      "source": "Eurogamer",
+      "published_at_source": "2026-12-07T11:38:50+00:00",
+      "score": 13,
+      "event_key": "sony_refurbished_playstation_5_pre_orders_shortage",
+      "title_ru": "Sony открыла предзаказы на восстановленные PlayStation 5 на фоне дефицита новых консолей",
+      "threads_teaser_ru": "В официальном магазине Sony закончились новые PlayStation 5, поэтому компания открыла предзаказы на восстановленные консоли с гарантией. Дефицит железа вызван нехваткой памяти из-за ИИ-компаний.",
+      "telegram_message_id": "3780",
+      "telegram_url": "https://t.me/gamepulse_newss/3780",
+      "telegram_published_at": "2026-12-07T11:46:51.602828+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/refurb-ps5.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-07T11:32:25.643892+00:00"
+  "updated_at": "2026-12-07T11:46:51.602918+00:00"
 }
