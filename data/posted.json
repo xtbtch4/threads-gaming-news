@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "8bff8cae7e941eda43e7af21",
-      "title": "Xbox Has Spent 25 Years Tracking Your Gaming Habits; Now You Can See The Damage",
-      "url": "https://gamespot.com/articles/xbox-has-spent-25-years-tracking-your-gaming-habits-now-you-can-see-the-damage",
-      "source": "GameSpot",
-      "published_at_source": "2026-11-12T18:34:06+00:00",
-      "score": 13,
-      "event_key": "Xbox Playback service launch 25th anniversary",
-      "title_ru": "Xbox запустила сервис для просмотра личной игровой статистики за 25 лет",
-      "threads_teaser_ru": "Xbox празднует 25-летие и запустила сервис Xbox Playback. Теперь можно узнать всю историю своих достижений, первую запущенную игру и общее количество часов, потраченных на платформе за два с половиной десятилетия. Данные доступны после авторизации.",
-      "telegram_message_id": "2583",
-      "telegram_url": "https://t.me/gamepulse_newss/2583",
-      "telegram_published_at": "2026-11-12T19:02:37.647308+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/11/Xbox-Playback.jpg?w=300",
-      "threads_published_at": "2026-11-12T19:02:38.872677+00:00"
-    },
-    {
       "fingerprint": "eebfdf72cf6b07f9a1cbce1e",
       "title": "Fable – New Quest Gameplay for XBOX’s 25th Anniversary",
       "url": "https://news.xbox.com/en-us/2026/11/12/fable-new-quest-gameplay-for-xboxs-25th-anniversary",
@@ -20505,7 +20488,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/wow_forever_skyborne_launchart.png?w=1600&h=900&fit=crop",
       "threads_published_at": "2026-12-07T14:47:00.332305+00:00"
+    },
+    {
+      "fingerprint": "33ad106216eda20954cf79d4",
+      "title": "Spider-Verse inspired Sony’s next big Marvel movie, and it's ‘mind-blowing’",
+      "url": "https://polygon.com/venom-animated-movie-update-matt-tolmach",
+      "source": "Polygon",
+      "published_at_source": "2026-12-07T15:01:00+00:00",
+      "score": 8,
+      "event_key": "sony_animated_venom_movie_production_update",
+      "title_ru": "Sony официально работает над анимационным фильмом про Venom",
+      "threads_teaser_ru": "Продюсер Мэтт Толмач рассказал о находящемся в производстве анимационном фильме про Venom от Sony. Создатели вдохновляются успехом франшизы Spider-Verse, а режиссерами выступают Зак Липовски и Адам Б. Стейн.",
+      "telegram_message_id": "3786",
+      "telegram_url": "https://t.me/gamepulse_newss/3786",
+      "telegram_published_at": "2026-12-07T15:02:35.155617+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/venomverse.jpg?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-12-07T14:47:00.332388+00:00"
+  "updated_at": "2026-12-07T15:02:35.155707+00:00"
 }
