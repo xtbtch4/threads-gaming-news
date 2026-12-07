@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "c020910e6c498214ccaa452d",
-      "title": "Available for XBOX Insiders: More Ways to Personalize Your Home, Library, and Guide",
-      "url": "https://news.xbox.com/en-us/2026/11/12/xbox-insiders-january-2027-console-features-1",
-      "source": "Xbox Wire",
-      "published_at_source": "2026-11-12T23:00:01+00:00",
-      "score": 11,
-      "event_key": "Xbox Insiders update console UI customization features",
-      "title_ru": "Xbox Insiders тестируют новые функции кастомизации интерфейса",
-      "threads_teaser_ru": "Участники Xbox Insiders теперь могут переместить меню Guide на правую часть экрана, автоматически менять динамические фоны по расписанию и настроить отображение игр, полученных по цифровым лицензиям с дисков. Нововведения уже тестируются.",
-      "telegram_message_id": "2599",
-      "telegram_url": "https://t.me/gamepulse_newss/2599",
-      "telegram_published_at": "2026-11-12T23:17:36.192567+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/11/0.-Hero-261112-DiabloIV-4c1565a32512dee56997-1024x576.png",
-      "threads_published_at": "2026-11-12T23:17:37.700272+00:00"
-    },
-    {
       "fingerprint": "e29182c8cdc46889dac5cacb",
       "title": "XBOX Playback is Here: Look Back at Your XBOX Story",
       "url": "https://news.xbox.com/en-us/2026/11/12/xbox-playback-25th-anniversary-review",
@@ -20505,7 +20488,23 @@
       "threads_id": "disabled",
       "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/HaloChair-Large.jpeg?w=300",
       "threads_published_at": "2026-12-07T21:02:29.081104+00:00"
+    },
+    {
+      "fingerprint": "673cd81e2dd61fe383258bc1",
+      "title": "Overwatch Teases Official Fallout Crossover",
+      "url": "https://polygon.com/overwatch-fallout-crossover-teaser",
+      "source": "Polygon",
+      "published_at_source": "2026-12-07T19:38:29+00:00",
+      "score": 12,
+      "event_key": "overwatch fallout crossover announced by blizzard",
+      "title_ru": "Blizzard анонсировала кроссовер Overwatch с Fallout",
+      "threads_teaser_ru": "Blizzard и Bethesda готовят официальный кроссовер между Overwatch и Fallout. Тизер грядущего события появился в трейлере шестого сезона игры Chasing Shadows.",
+      "telegram_message_id": "3802",
+      "telegram_url": "https://t.me/gamepulse_newss/3802",
+      "telegram_published_at": "2026-12-07T21:17:01.165160+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/23627198/fallout_3.jpg?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-12-07T21:02:29.081189+00:00"
+  "updated_at": "2026-12-07T21:17:01.165249+00:00"
 }
