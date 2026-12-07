@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "2f9c15485868e7fdcc61e56c",
-      "title": "Xbox CEO’s 25th Anniversary Message Is About AI, Even If She Won’t Say It",
-      "url": "https://gamespot.com/articles/xbox-ceos-25th-anniversary-message-is-about-ai-even-if-she-wont-say-it",
-      "source": "GameSpot",
-      "published_at_source": "2026-11-12T17:11:42+00:00",
-      "score": 15,
-      "event_key": "Xbox CEO Asha Sharma vision for future gaming and AI",
-      "title_ru": "Глава Xbox о будущем индустрии: акцент на ИИ",
-      "threads_teaser_ru": "Глава Xbox Asha Sharma представила взгляд на следующие 25 лет развития индустрии. По её словам, будущее за инструментами, позволяющими небольшим командам создавать масштабные проекты. При этом компания обещает не «заполнять экосистему бездушным ИИ-мусором».",
-      "telegram_message_id": "2578",
-      "telegram_url": "https://t.me/gamepulse_newss/2578",
-      "telegram_published_at": "2026-11-12T17:17:19.408880+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/11/Xboxreset-1.png?w=300",
-      "threads_published_at": "2026-11-12T17:17:21.286707+00:00"
-    },
-    {
       "fingerprint": "399fcf6e0de495dd48773439",
       "title": "It's almost the final lap! Join us for the Mario Kart World Open Nov. 2026 event! - News - Nintendo Official Site",
       "url": "https://nintendo.com/us/whatsnew/competitive-play-its-almost-the-final-lap-join-us-for-the-mario-kart-world-open-nov-2026-event",
@@ -20505,7 +20488,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/refurb-ps5.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-07T11:46:53.553011+00:00"
+    },
+    {
+      "fingerprint": "66388ac62b2099a3e05c53e6",
+      "title": "Magic’s First Kamigawa: Titanbreach Leak Hints at a Wild New Mechanic",
+      "url": "https://polygon.com/magic-mtg-kamigawa-titanbreach-leak-terraform-new-mechanic",
+      "source": "Polygon",
+      "published_at_source": "2026-12-07T11:22:37+00:00",
+      "score": 10,
+      "event_key": "kamigawa titanbreach leak terraform mechanic magic",
+      "title_ru": "Утечка Kamigawa: Titanbreach намекает на новую механику Terraform",
+      "threads_teaser_ru": "Неподтвержденная утечка по набору Kamigawa: Titanbreach раскрывает новую механику Terraform для Magic: The Gathering, которая позволяет игрокам превращать карты из руки в земли.",
+      "telegram_message_id": "3781",
+      "telegram_url": "https://t.me/gamepulse_newss/3781",
+      "telegram_published_at": "2026-12-07T12:02:27.495707+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/mtg-kamigawa-titanbreach-promotional-art.jpg?w=1200&h=675&fit=crop"
     }
   ],
-  "updated_at": "2026-12-07T11:46:53.553097+00:00"
+  "updated_at": "2026-12-07T12:02:27.495799+00:00"
 }
