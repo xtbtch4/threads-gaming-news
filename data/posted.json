@@ -20502,9 +20502,10 @@
       "telegram_message_id": "3812",
       "telegram_url": "https://t.me/gamepulse_newss/3812",
       "telegram_published_at": "2026-12-07T23:46:57.817335+00:00",
-      "threads_id": null,
-      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/poe2_etk_site.jpg?w=300"
+      "threads_id": "disabled",
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/poe2_etk_site.jpg?w=300",
+      "threads_published_at": "2026-12-07T23:46:59.745319+00:00"
     }
   ],
-  "updated_at": "2026-12-07T23:46:57.817436+00:00"
+  "updated_at": "2026-12-07T23:46:59.745418+00:00"
 }
