@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "3e7b56d773e9bc9531f1a523",
-      "title": "As low-effort AI slop continues to flood Steam, yet more developers announce game delays caused by Valve's growing approval backlog",
-      "url": "https://eurogamer.net/steam-game-submission-review-backlog-ai-slop-approval-delays",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-12T16:06:20+00:00",
-      "score": 15,
-      "event_key": "Steam game submission review backlog AI slop delays",
-      "title_ru": "Разработчики инди-игр массово переносят релизы из-за задержек на Steam",
-      "threads_teaser_ru": "Valve ужесточает правила подачи игр на Steam, но ситуация не улучшается: инди-разработчики вынуждены переносить даты выхода своих проектов из-за затянувшегося ожидания проверки. Среди пострадавших игр — Australia Did It: End-of-the-World Railway Defense Business и Amazing Slot Survivor.",
-      "telegram_message_id": "2575",
-      "telegram_url": "https://t.me/gamepulse_newss/2575",
-      "telegram_published_at": "2026-11-12T16:32:33.876301+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/australia-did-it-keyart-1.jpeg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-12T16:32:35.298153+00:00"
-    },
-    {
       "fingerprint": "53759cd1bc9050a4c1d42ac8",
       "title": "Free Play Days – Sumerian Six, Hypnospace Outlaw, Sunderfolk and STUFFED",
       "url": "https://news.xbox.com/en-us/2026/11/12/free-play-days-11-12-2026",
@@ -20505,7 +20488,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/star-wars-galactic-racer-review-05.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-07T10:47:20.536651+00:00"
+    },
+    {
+      "fingerprint": "cc843a1a1b2e5e31b71ee603",
+      "title": "Switch 2 Consoles Down to $459 at Woot, But the Deal Ends Today",
+      "url": "https://ign.com/articles/switch-2-consoles-down-to-459-at-woot-but-the-deal-ends-today",
+      "source": "IGN",
+      "published_at_source": "2026-12-07T10:42:00+00:00",
+      "score": 5,
+      "event_key": "nintendo switch 2 console limited time discount woot aliexpress",
+      "title_ru": "Скидки на Nintendo Switch 2 в ритейлерах Woot и AliExpress",
+      "threads_teaser_ru": "Магазин Woot снизил цену на Nintendo Switch 2 до 459 долларов по промокоду MONDAY — акция действует до конца дня 7 декабря. Также консоль можно приобрести на AliExpress за 413 долларов. Скидки коснулись и ряда игр: от Cyberpunk 2077 до Final Fantasy 7 Rebirth.",
+      "telegram_message_id": "3778",
+      "telegram_url": "https://t.me/gamepulse_newss/3778",
+      "telegram_published_at": "2026-12-07T11:02:19.714001+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/07/21/best-switch-2-deal-before-september-price-hike-ign-2026-1778239120054-1784625798675.png?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-07T10:47:20.536741+00:00"
+  "updated_at": "2026-12-07T11:02:19.714106+00:00"
 }
