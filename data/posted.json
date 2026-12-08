@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "135fce1b1b33fdd74e93914c",
-      "title": "QSSR arrives in Marvel’s Spider-Man 2, Control Resonant, The Finals, ARC Raiders, and Hell Let Loose: Vietnam",
-      "url": "https://blog.playstation.com/2026/11/13/qssr-arrives-in-marvels-spider-man-2-control-resonant-the-finals-arc-raiders-and-hell-let-loose-vietnam",
-      "source": "PlayStation Blog",
-      "published_at_source": "2026-11-13T14:00:16+00:00",
-      "score": 13,
-      "event_key": "QSSR upscaling support coming to PlayStation 5 games",
-      "title_ru": "QSSR станет доступна в Marvel’s Spider-Man 2, Control Resonant и других играх на PS5",
-      "threads_teaser_ru": "Технология апскейлинга QSSR от Sony расширяет список поддерживаемых игр для PlayStation 5. Улучшения качества изображения и стабильности получат Marvel’s Spider-Man 2, Control Resonant, The Finals, ARC Raiders, No Man’s Sky и Hell Let Loose: Vietnam.",
-      "telegram_message_id": "2634",
-      "telegram_url": "https://t.me/gamepulse_newss/2634",
-      "telegram_published_at": "2026-11-13T16:02:43.768735+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://blog.playstation.com/tachyon/2026/11/84a6eb5f0831acb87ad7b548df366dcf10547aaf-scaled.jpg",
-      "threads_published_at": "2026-11-13T16:02:45.615730+00:00"
-    },
-    {
       "fingerprint": "5fb425c958d8b316256d82ba",
       "title": "Crusader Kings publishers Paradox announce CEO swap, say they're \"in a strong position at a time when much of the industry is facing major challenges\"",
       "url": "https://rockpapershotgun.com/crusader-kings-publishers-paradox-announce-ceo-swap-say-theyre-in-a-strong-position-at-a-time-when-much-of-the-industry-is-facing-major-challenges",
@@ -20500,7 +20483,23 @@
       "threads_id": "disabled",
       "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/Ananta.jpg?w=300",
       "threads_published_at": "2026-12-08T13:02:28.117538+00:00"
+    },
+    {
+      "fingerprint": "d9e99439c15eb29c7a738e91",
+      "title": "Why is Persona 4 Revival's nearly \"impossible\" Switch 2 version shipping three months late? Because of \"a lot of Unreal Engine features\", apparently",
+      "url": "https://eurogamer.net/persona-4-revival-switch-2-late-port-unreal",
+      "source": "Eurogamer",
+      "published_at_source": "2026-12-08T13:04:40+00:00",
+      "score": 15,
+      "event_key": "persona 4 revival switch 2 delayed unreal engine optimization",
+      "title_ru": "Задержка версии Persona 4 Revival для Nintendo Switch 2 связана с оптимизацией Unreal Engine",
+      "threads_teaser_ru": "Версия Persona 4 Revival для Nintendo Switch 2 задержится до 20 мая из-за трудностей с аппаратной оптимизацией и сложными эффектами тумана на движке Unreal Engine.",
+      "telegram_message_id": "3837",
+      "telegram_url": "https://t.me/gamepulse_newss/3837",
+      "telegram_published_at": "2026-12-08T13:17:14.569609+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/p4r-rise-header.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-08T13:02:28.117625+00:00"
+  "updated_at": "2026-12-08T13:17:14.569694+00:00"
 }
