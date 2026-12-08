@@ -1,24 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "e2d0060a38df0c08990f6a29",
-      "title": "Magic Just Revealed 19 New Cards From 2027’s First Set — Including a $30 Reprint With Stunning Art",
-      "url": "https://polygon.com/mtg-nauctis-the-sunken-realm-magiccon-reveals-spoilers",
-      "source": "Polygon",
-      "published_at_source": "2026-11-13T19:00:18+00:00",
-      "score": 12,
-      "event_key": "wizards-reveals-nauctis-the-sunken-realm-cards-at-magiccon-atlanta",
-      "title_ru": "Wizards of the Coast представила новые карты из сета Nauctis: The Sunken Realm для Magic: The Gathering",
-      "threads_teaser_ru": "Wizards of the Coast показала 19 карт из подводного сета Nauctis: The Sunken Realm для Magic: The Gathering. Релиз запланирован на 5 февраля 2027 года и откроет новую сюжетную арку.",
-      "telegram_message_id": "2645",
-      "telegram_url": "https://t.me/gamepulse_newss/2645",
-      "telegram_published_at": "2026-11-13T19:02:34.122677+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/2h0cqitn2c.jpg?w=1600&h=900&fit=crop",
-      "video_url": "https://video.polygonimages.com/2026/10/rev3-sqshorts2-david-dastmalchian-demands-a-street-fighter-magic-deck-1792421934.mp4",
-      "threads_published_at": "2026-11-13T19:02:35.517621+00:00"
-    },
-    {
       "fingerprint": "f6d3ac438672988481caf108",
       "title": "The Game Awards 2026 Nominees Announcement Confirmed for Nov. 17",
       "url": "https://polygon.com/the-game-awards-2026-nominees-announcement-date",
@@ -20502,7 +20484,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/F35.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-08T17:17:51.210322+00:00"
+    },
+    {
+      "fingerprint": "b3f6dacf0d6679aca4baae66",
+      "title": "Here’s Why Grand Theft Auto 6 Is GameSpot’s Game Of The Year 2026",
+      "url": "https://gamespot.com/videos/heres-why-grand-theft-auto-6-is-gamespots-game-of-the-year-2026",
+      "source": "GameSpot",
+      "published_at_source": "2026-12-08T17:00:00+00:00",
+      "score": 13,
+      "event_key": "GameSpot names Grand Theft Auto 6 game of the year 2026",
+      "title_ru": "Grand Theft Auto 6 признана игрой года по версии GameSpot",
+      "threads_teaser_ru": "GameSpot подвел итоги 2026 года и назвал свою «игру года». Выбор редакции пал на Grand Theft Auto 6, которую издание охарактеризовало как «поколенческий шедевр», оправдавший все возложенные на него ожидания.",
+      "telegram_message_id": "3848",
+      "telegram_url": "https://t.me/gamepulse_newss/3848",
+      "telegram_published_at": "2026-12-08T17:47:14.305536+00:00",
+      "threads_id": null,
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/BOTY26_GameofTheYear.jpg?w=300"
     }
   ],
-  "updated_at": "2026-12-08T17:17:51.210416+00:00"
+  "updated_at": "2026-12-08T17:47:14.305618+00:00"
 }
