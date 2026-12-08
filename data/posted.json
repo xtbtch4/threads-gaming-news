@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "0de4c22cf50fbbed5088d92f",
-      "title": "After Giving Away Thousands of Dollars in Cosmetics, Fortnite is Teasing a Big Reveal For Captain X, Its Mysterious Masked Treasure Man — With Fan Guesses Ranging From Mr Beast to Obama",
-      "url": "https://ign.com/articles/after-giving-away-thousands-of-dollars-in-cosmetics-fortnite-is-teasing-a-big-reveal-for-captain-x-its-mysterious-masked-treasure-man-with-fan-guesses-ranging-from-mr-beast-to-obama",
-      "source": "IGN",
-      "published_at_source": "2026-11-13T11:06:11+00:00",
-      "score": 11,
-      "event_key": "fortnite_captain_x_reveal_december_5",
-      "title_ru": "Fortnite тизерит раскрытие личности таинственного персонажа Captain X",
-      "threads_teaser_ru": "В Fortnite интригуют игроков грядущим раскрытием личности таинственного персонажа Captain X. Масштабное живое событие пройдет 5 декабря, а фанаты уже гадают, кто скрывается под маской — от MrBeast до Barack Obama.",
-      "telegram_message_id": "2625",
-      "telegram_url": "https://t.me/gamepulse_newss/2625",
-      "telegram_published_at": "2026-11-13T12:02:10.001914+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/13/images-1-1794566948475.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-13T12:02:11.326065+00:00"
-    },
-    {
       "fingerprint": "f7339f93b2b78bb7fdd225b3",
       "title": "Deadpool Star Ryan Reynolds Responds After Avengers: Doomsday Writing Credit Reportedly Revealed",
       "url": "https://ign.com/articles/deadpool-star-ryan-reynolds-responds-after-avengers-doomsday-writing-credit-reportedly-revealed",
@@ -20502,7 +20485,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/mortal-kombat-1-trailer-crop.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-08T07:32:19.475197+00:00"
+    },
+    {
+      "fingerprint": "0b3a2a363cc5cf58e8472d63",
+      "title": "Portal 2 co-op has been disabled in new update, and people seem to think it's because of a dangerous new hack",
+      "url": "https://eurogamer.net/portal-2-co-op-disabled-source-engine-hacking-rce-exploit",
+      "source": "Eurogamer",
+      "published_at_source": "2026-12-08T09:20:40+00:00",
+      "score": 13,
+      "event_key": "valve disabled portal 2 online co op source engine rce exploit",
+      "title_ru": "Valve отключила кооперативный режим в Portal 2",
+      "threads_teaser_ru": "Valve неожиданно отключила онлайн-кооператив в Portal 2. Игроки и сообщество связывают это с угрозой опасных RCE-эксплойтов на движке Source.",
+      "telegram_message_id": "3828",
+      "telegram_url": "https://t.me/gamepulse_newss/3828",
+      "telegram_published_at": "2026-12-08T09:32:13.617638+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/portal-2-header_CfZGr99.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-08T07:32:19.475284+00:00"
+  "updated_at": "2026-12-08T09:32:13.617729+00:00"
 }
