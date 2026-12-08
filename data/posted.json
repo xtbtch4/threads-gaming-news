@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "164a98c00e83b78df25615a0",
-      "title": "Pokémon Legends: Z-A's new season will put your free shiny legendary to good use",
-      "url": "https://polygon.com/pokemon-legends-z-a-season-x-details-banned-pokemon",
-      "source": "Polygon",
-      "published_at_source": "2026-11-13T08:50:00+00:00",
-      "score": 8,
-      "event_key": "Pokemon Legends Z-A Season X Ranked Battles start",
-      "title_ru": "В Pokémon Legends: Z-A стартовал 20-й сезон с ограничениями в Ranked Battles",
-      "threads_teaser_ru": "В Pokémon Legends: Z-A стартовал 20-й сезон с жесткими ограничениями: запрещены почти все легендарные покемоны, кроме Mewtwo и Xerneas, а доступ к мега-эволюциям ограничен тремя конкретными камнями. Сезон продлится до 11 декабря.",
-      "telegram_message_id": "2661",
-      "telegram_url": "https://t.me/gamepulse_newss/2661",
-      "telegram_published_at": "2026-11-14T01:33:02.560099+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/12/pokemon-legends-z-a-alpha-mega-charizard.png?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-14T01:33:04.036976+00:00"
-    },
-    {
       "fingerprint": "b765422e474e2ff4f40d63a0",
       "title": "'He Needs a Second Chance' – Some Nvidia Employees Really Want Former CEO Jensen Huang Back",
       "url": "https://ign.com/articles/he-needs-a-second-chance-some-nvidia-employees-really-want-former-ceo-jensen-huang-back",
@@ -20502,7 +20485,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/11/playstation-5.jpg?w=1600&h=900&fit=crop",
       "threads_published_at": "2026-12-08T22:03:27.368181+00:00"
+    },
+    {
+      "fingerprint": "bcb8712e2d02e0de208a2956",
+      "title": "South Of Midnight TV Show Announced, Obamas Producing Via Higher Ground",
+      "url": "https://gamespot.com/articles/south-of-midnight-tv-show-announced-obamas-producing-via-higher-ground",
+      "source": "GameSpot",
+      "published_at_source": "2026-12-08T21:01:55+00:00",
+      "score": 9,
+      "event_key": "South of Midnight TV show production deal announced",
+      "title_ru": "Анонсирован сериал по игре South of Midnight",
+      "threads_teaser_ru": "По игре South of Midnight планируют снять сериал. За производство отвечают компании Undisputed Cinema и Higher Ground, основанная Бараком и Мишель Обамой. Среди продюсеров — создатели «Старой гвардии» и «Любовь и баскетбол».",
+      "telegram_message_id": "3864",
+      "telegram_url": "https://t.me/gamepulse_newss/3864",
+      "telegram_published_at": "2026-12-08T22:17:34.878523+00:00",
+      "threads_id": null,
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/South.jpg?w=300"
     }
   ],
-  "updated_at": "2026-12-08T22:03:27.368281+00:00"
+  "updated_at": "2026-12-08T22:17:34.878635+00:00"
 }
