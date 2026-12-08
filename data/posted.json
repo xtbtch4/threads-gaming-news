@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "d125da87119bd0487f6253f3",
-      "title": "Crazy Taxi: World Tour Final Map Revealed",
-      "url": "https://ign.com/articles/crazy-taxi-world-tour-final-map-revealed",
-      "source": "IGN",
-      "published_at_source": "2026-11-13T18:00:00+00:00",
-      "score": 13,
-      "event_key": "crazy taxi world tour final map India revealed",
-      "title_ru": "Раскрыта финальная карта Crazy Taxi: World Tour",
-      "threads_teaser_ru": "Стала известна последняя карта аркадной гоночной игры Crazy Taxi: World Tour — ею оказалась Индия с тремя разнообразными зонами и отсылками к Болливуду. Проект выйдет в начале 2027 года.",
-      "telegram_message_id": "2641",
-      "telegram_url": "https://t.me/gamepulse_newss/2641",
-      "telegram_published_at": "2026-11-13T18:02:24.053909+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/10/crazy-taxi-india-map-revealed-1794350622082.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-13T18:02:25.701919+00:00"
-    },
-    {
       "fingerprint": "ace7db6dcd8a2308edbc11b2",
       "title": "GTA 6's Official First Update Is Great News For Fans",
       "url": "https://polygon.com/gta-6-nov-13-patch-102-what-is-download-size-ps5-xbox",
@@ -20501,7 +20484,23 @@
       "threads_id": "disabled",
       "image_url": "https://blog.playstation.com/tachyon/2026/12/8968eac52c7cf38ffc2dec99954cadd958af4761.jpg",
       "threads_published_at": "2026-12-08T16:02:47.748744+00:00"
+    },
+    {
+      "fingerprint": "c79ffd02bf1b764ffc261104",
+      "title": "How Long Is The New Fable? Dev Clarifies Comments About Length",
+      "url": "https://gamespot.com/articles/how-long-is-the-new-fable-dev-clarifies-comments-about-length",
+      "source": "GameSpot",
+      "published_at_source": "2026-12-08T15:34:38+00:00",
+      "score": 15,
+      "event_key": "playground_clarifies_fable_game_length_and_details",
+      "title_ru": "Разработчики уточнили продолжительность Fable",
+      "threads_teaser_ru": "Авторы Fable рассказали, сколько времени уйдет на прохождение сюжета и побочных активностей. Релиз игры состоится в феврале 2027 года на Xbox Series X|S, PS5 и PC.",
+      "telegram_message_id": "3844",
+      "telegram_url": "https://t.me/gamepulse_newss/3844",
+      "telegram_published_at": "2026-12-08T16:17:10.924167+00:00",
+      "threads_id": null,
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/fable-Large.jpeg?w=300"
     }
   ],
-  "updated_at": "2026-12-08T16:02:47.748831+00:00"
+  "updated_at": "2026-12-08T16:17:10.924257+00:00"
 }
