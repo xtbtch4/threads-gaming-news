@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "59f56f1df8475545f02a5434",
-      "title": "Rockstar details Grand Theft Auto 6 PS5 Pro enhancements, but it'll still only run at 30FPS",
-      "url": "https://eurogamer.net/gta-6-30-fps-platforms-absolute-limit",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-10T07:01:00+00:00",
-      "score": 9,
-      "event_key": "Grand Theft Auto 6 PS5 Pro enhancements and 30fps cap",
-      "title_ru": "Rockstar подтвердила, что Grand Theft Auto 6 будет работать в 30 FPS на всех консолях",
-      "threads_teaser_ru": "Rockstar Games опубликовала детали технического состояния Grand Theft Auto 6 перед выходом 19 ноября. Стало известно, что на консолях игра будет работать в 30 FPS, но на PS5 Pro проект получит визуальные улучшения, такие как поддержка PSSR и трассировка теней.",
-      "telegram_message_id": "2611",
-      "telegram_url": "https://t.me/gamepulse_newss/2611",
-      "telegram_published_at": "2026-11-13T03:03:01.336315+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/GTA-frame-rate.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-13T03:03:02.821431+00:00"
-    },
-    {
       "fingerprint": "45c41fbe2f5f75b0515749ef",
       "title": "Steam Makes Popular World War II Strategy Game Free to Play This Weekend",
       "url": "https://polygon.com/company-of-heroes-3-free-steam-weekend-sale-november-2026",
@@ -20505,7 +20488,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/07/gta-6-jason-field-1796683395829.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-08T00:02:23.546978+00:00"
+    },
+    {
+      "fingerprint": "fbbb1f796bfdf316d96c8231",
+      "title": "GTA 6: Everything You Should Do Before Finishing Chapter 4",
+      "url": "https://gamespot.com/articles/gta-6-everything-you-should-do-before-finishing-chapter-4",
+      "source": "GameSpot",
+      "published_at_source": "2026-12-07T08:16:00+00:00",
+      "score": 9,
+      "event_key": "gta 6 making gains mission lucia steroids choice",
+      "title_ru": "Важные действия перед завершением главы 4 в GTA 6",
+      "threads_teaser_ru": "В GTA 6 во время миссии Making Gains героиня Lucia получает предложение принять стероиды для прокачки силы. Можно выбрать обычные тренировки или согласиться на препарат.",
+      "telegram_message_id": "3814",
+      "telegram_url": "https://t.me/gamepulse_newss/3814",
+      "telegram_published_at": "2026-12-08T00:17:02.385114+00:00",
+      "threads_id": null,
+      "image_url": ""
     }
   ],
-  "updated_at": "2026-12-08T00:02:23.547066+00:00"
+  "updated_at": "2026-12-08T00:17:02.385207+00:00"
 }
