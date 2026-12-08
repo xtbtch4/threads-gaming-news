@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "770d91afd0fdbbbb656cf3fe",
-      "title": "Games Will Have A Physical Footprint Forever, Take-Two Boss Says, But It’ll Be “Very Small”",
-      "url": "https://gamespot.com/articles/games-will-have-a-physical-footprint-forever-take-two-boss-says-but-itll-be-very-small",
-      "source": "GameSpot",
-      "published_at_source": "2026-11-12T20:12:18+00:00",
-      "score": 13,
-      "event_key": "Take-Two CEO views on future of physical video games",
-      "title_ru": "Глава Take-Two: физические копии игр останутся, но станут нишевым рынком",
-      "threads_teaser_ru": "Рынок физических копий игр не исчезнет, но станет нишевым, как виниловые пластинки — так считает глава Take-Two Strauss Zelnick. Пока издатель переходит на полностью цифровую модель, новые релизы, включая GTA 6, обходятся без дисков в комплекте.",
-      "telegram_message_id": "2627",
-      "telegram_url": "https://t.me/gamepulse_newss/2627",
-      "telegram_published_at": "2026-11-13T13:16:52.953148+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/11/Jason_and_Lucia_17.jpg?w=300",
-      "threads_published_at": "2026-11-13T13:16:54.554668+00:00"
-    },
-    {
       "fingerprint": "f7484cf76eb34c2ce030a205",
       "title": "Guild Saga: Vanished Worlds brings tactical adventure to PS5 in May 2027",
       "url": "https://blog.playstation.com/2026/11/13/guild-saga-vanished-worlds-brings-tactical-adventure-to-ps5-in-may-2027",
@@ -20502,7 +20485,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/onimusha-sales.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-08T10:02:44.086366+00:00"
+    },
+    {
+      "fingerprint": "24f42235f6ffc411c96dc90d",
+      "title": "Magic's Biggest Commander Podcast Just Cut Ties With Jimmy Wong",
+      "url": "https://polygon.com/jimmy-wong-magic-command-zone-cut-racist-statements",
+      "source": "Polygon",
+      "published_at_source": "2026-12-08T10:25:28+00:00",
+      "score": 6,
+      "event_key": "the-command-zone-cuts-ties-with-jimmy-wong",
+      "title_ru": "The Command Zone прекратила сотрудничество с Джимми Вонгом",
+      "threads_teaser_ru": "Шоу The Command Zone официально разорвало отношения со своим сооснователем Джимми Вонгом после серии его резонансных публикаций в соцсетях. Известный подкаст по Magic: The Gathering остался без одного из главных лиц проекта.",
+      "telegram_message_id": "3830",
+      "telegram_url": "https://t.me/gamepulse_newss/3830",
+      "telegram_published_at": "2026-12-08T10:32:14.313881+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/jimmy-wong-playing-on-game-knights.png?w=1200&h=675&fit=crop"
     }
   ],
-  "updated_at": "2026-12-08T10:02:44.086449+00:00"
+  "updated_at": "2026-12-08T10:32:14.313976+00:00"
 }
