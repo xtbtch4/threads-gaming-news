@@ -1,24 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "45c41fbe2f5f75b0515749ef",
-      "title": "Steam Makes Popular World War II Strategy Game Free to Play This Weekend",
-      "url": "https://polygon.com/company-of-heroes-3-free-steam-weekend-sale-november-2026",
-      "source": "Polygon",
-      "published_at_source": "2026-11-12T22:33:32+00:00",
-      "score": 8,
-      "event_key": "Company of Heroes 3 free steam weekend november 2026",
-      "title_ru": "Company of Heroes 3 временно стала бесплатной в Steam",
-      "threads_teaser_ru": "В Steam стартовали бесплатные выходные для стратегии Company of Heroes 3. Опробовать игру можно до 16 ноября, а для желающих остаться в проекте действует скидка 67%. Акция проходит вскоре после выхода масштабного обновления 3.0.",
-      "telegram_message_id": "2612",
-      "telegram_url": "https://t.me/gamepulse_newss/2612",
-      "telegram_published_at": "2026-11-13T03:17:19.520899+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/24446280/COH3_NorthAfrica_Gazala_Trenches.jpg?w=1600&h=900&fit=crop",
-      "video_url": "https://video.polygonimages.com/2026/11/company-of-heroes-3-official-gameplay-trailer-1794520870.mp4",
-      "threads_published_at": "2026-11-13T03:17:20.666534+00:00"
-    },
-    {
       "fingerprint": "b17c0764f005ac80b5c12b12",
       "title": "Valheim Is Getting a Comic Book Series, and It Looks Badass",
       "url": "https://ign.com/articles/valheim-is-getting-a-comic-book-series-and-it-looks-badass",
@@ -20505,7 +20487,23 @@
       "threads_id": "disabled",
       "image_url": "",
       "threads_published_at": "2026-12-08T00:17:03.917403+00:00"
+    },
+    {
+      "fingerprint": "314b5f2c74917cdfe052b447",
+      "title": "GTA 6’s Capri Is a Perfect Parody of Snooty Boomer Enclaves",
+      "url": "https://polygon.com/gta-6-capri-rich-boomers",
+      "source": "Polygon",
+      "published_at_source": "2026-12-08T00:30:17+00:00",
+      "score": 8,
+      "event_key": "exploring capri location in grand theft auto 6",
+      "title_ru": "GTA 6: Городок Capri как пародия на богатые районы пенсионеров",
+      "threads_teaser_ru": "В Grand Theft Auto 6 можно посетить элитный городок Capri на западном побережье Leonida. Игроки попадают туда по сюжету в третьей главе, исследуя атмосферу богатого анклава пенсионеров с придирчивой полицией и дорогими магазинами.",
+      "telegram_message_id": "3815",
+      "telegram_url": "https://t.me/gamepulse_newss/3815",
+      "telegram_published_at": "2026-12-08T00:32:15.671578+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/5737a600-a42c-4ebf-9a2f-e3b4a9ab4d61.png?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-12-08T00:17:03.917499+00:00"
+  "updated_at": "2026-12-08T00:32:15.671665+00:00"
 }
