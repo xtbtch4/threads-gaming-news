@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "dc6555da9da963cdc20d7732",
-      "title": "6 Most-Anticipated Steam Games You Should Add to Your Wishlist Right Now",
-      "url": "https://polygon.com/wishlister-nov-13",
-      "source": "Polygon",
-      "published_at_source": "2026-11-13T21:30:26+00:00",
-      "score": 6,
-      "event_key": "Polygon wishlist recommendations of upcoming Steam games",
-      "title_ru": "Polygon назвали шесть ожидаемых игр для списка желаемого в Steam",
-      "threads_teaser_ru": "Polygon составили список из шести любопытных новинок, на которые стоит обратить внимание в Steam. В подборке нашлось место всему: от личных историй о преодолении болезни до необычных аркад и RPG с открытым миром.",
-      "telegram_message_id": "2664",
-      "telegram_url": "https://t.me/gamepulse_newss/2664",
-      "telegram_published_at": "2026-11-14T02:17:31.170408+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/sharedimages/2026/11/floor-plan-slap-out-of-it-press-image-6.jpg?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-14T02:17:32.565105+00:00"
-    },
-    {
       "fingerprint": "c0db8872e16de27476eb84e3",
       "title": "20 Years Later, A Classic Nintendo DS Puzzle Game Officially Returns",
       "url": "https://polygon.com/professor-layton-nintendo-ds-remake-release-date-2027",
@@ -20502,7 +20485,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/Dandy.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-08T22:49:13.053957+00:00"
+    },
+    {
+      "fingerprint": "e49f68b4be4813ac1711afc3",
+      "title": "Teardown takes a hard right away from being a heist sim with its new Rally mode update that adds in appropriately destructible racing",
+      "url": "https://rockpapershotgun.com/teardown-takes-a-hard-right-away-from-being-a-heist-sim-with-its-new-rally-mode-update-that-adds-in-appropriately-destructible-racing",
+      "source": "Rock Paper Shotgun",
+      "published_at_source": "2026-12-08T22:55:00+00:00",
+      "score": 10,
+      "event_key": "Teardown game receives Rally mode update with racing",
+      "title_ru": "В Teardown добавили гоночный режим Rally",
+      "threads_teaser_ru": "В симулятор разрушений Teardown добавили режим Rally. Теперь в игре можно не только грабить, но и участвовать в гонках до 12 человек, где разрешено саботировать соперников, покидать машину ради кувалды или таранить оппонентов на погрузчиках.",
+      "telegram_message_id": "3867",
+      "telegram_url": "https://t.me/gamepulse_newss/3867",
+      "telegram_published_at": "2026-12-08T23:03:08.207960+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/teardown-rally.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-08T22:49:13.054045+00:00"
+  "updated_at": "2026-12-08T23:03:08.208041+00:00"
 }
