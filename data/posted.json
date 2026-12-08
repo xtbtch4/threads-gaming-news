@@ -20497,9 +20497,10 @@
       "telegram_message_id": "3841",
       "telegram_url": "https://t.me/gamepulse_newss/3841",
       "telegram_published_at": "2026-12-08T15:17:04.504584+00:00",
-      "threads_id": null,
-      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/Arkheron.png?w=300"
+      "threads_id": "disabled",
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/Arkheron.png?w=300",
+      "threads_published_at": "2026-12-08T15:17:06.178419+00:00"
     }
   ],
-  "updated_at": "2026-12-08T15:17:04.504668+00:00"
+  "updated_at": "2026-12-08T15:17:06.178507+00:00"
 }
