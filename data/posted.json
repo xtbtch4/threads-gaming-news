@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "50be051df83afecb5a94dfea",
-      "title": "Blade Runner 2099 Executive Producers Confirm Franchise Owners Are In Talks for \"AAA\" Video Game Adaptation",
-      "url": "https://ign.com/articles/blade-runner-2099-executive-producers-confirm-franchise-owners-are-in-talks-for-aaa-video-game-adaptation",
-      "source": "IGN",
-      "published_at_source": "2026-11-13T23:49:32+00:00",
-      "score": 9,
-      "event_key": "Blade Runner franchise owners in talks for AAA video game",
-      "title_ru": "Владельцы франшизы Blade Runner ведут переговоры о создании AAA-игры",
-      "threads_teaser_ru": "Похоже, вселенная Blade Runner может получить новую крупную игру. Продюсеры франшизы подтвердили, что ведут переговоры о разработке проекта уровня AAA, где игроки смогут по-настоящему погрузиться в этот культовый киберпанк-мир.",
-      "telegram_message_id": "2657",
-      "telegram_url": "https://t.me/gamepulse_newss/2657",
-      "telegram_published_at": "2026-11-14T00:32:45.739330+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2022/09/15/blade-runner-2099-1663254300147.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-14T00:32:47.241662+00:00"
-    },
-    {
       "fingerprint": "6362cedd58eb5166cf624e62",
       "title": "Official Zelda Website Raises Eyebrows By Labeling 3DS Game As Playable On Switch",
       "url": "https://gamespot.com/articles/official-zelda-website-raises-eyebrows-by-labeling-3ds-game-as-playable-on-switch",
@@ -20502,7 +20485,23 @@
       "image_url": "https://blog.playstation.com/tachyon/2026/12/051228f273ea69ef9413fa8049c4324919952850.png",
       "video_url": "https://stream.mux.com/3NDXNkaoCRbLwCSIrRD142XYfkICTwSH7nt02BIS3ERk/capped-1080p.mp4?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJzdWIiOiIzTkRYTmthb0NSYkx3Q1NJclJEMTQyWFlma0lDVHdTSDdudDAyQklTM0VSayIsImF1ZCI6InYiLCJleHAiOjE3OTY4MDU5NDYsImtpZCI6IjRMNXlPY2pyVjFOVXFWemNVdkpCbjF3VG00ZVRHRzlNaDAyMDFZazVqdTlOQSJ9.LqCioxh8ZKpVx8e65u1ZMkDwg-7aPWrb8Ld_pCuJLF4EnxdqKDgwJ3F8NeCNyFVgcAsl-UDrB7HXpwuNXwo_qpceCKrBRM_ctKcei_vR00VCahwEype-0b2Ncrbns_x4zfoaisfynDTex9P0KdkQ83r8n7_F_Z4Kp_Y8QtAsvee9VU-tJXL4aB9yRBFetDj4hEm1bC2OZ_njNAX6EAT37ewZQE5hnyN3q4DTAH1M7MnXkYdsUT65bY9NdgHvmisbt073ri-nTiCr3P5ddie1q81pn-LFVBhfDiPePWip9MS3YD8B8dVzTSemy8CeieHEqdZjxJzbLQf2KtIdbKN1yQ",
       "threads_published_at": "2026-12-08T20:47:25.112702+00:00"
+    },
+    {
+      "fingerprint": "2bbe52428f57b31f31bcbe46",
+      "title": "Dyson Spheres and Magnetism in The Planet Crafter: Magnetaris DLC – Out Today",
+      "url": "https://news.xbox.com/en-us/2026/12/08/dyson-spheres-and-magnetism-in-the-planet-crafter-magnetaris",
+      "source": "Xbox Wire",
+      "published_at_source": "2026-12-08T21:00:00+00:00",
+      "score": 16,
+      "event_key": "the planet crafter magnetaris dlc release xbox windows",
+      "title_ru": "Релиз DLC The Planet Crafter: Magnetaris",
+      "threads_teaser_ru": "Для The Planet Crafter вышло третье дополнение Magnetaris, предлагающее игрокам обустроить нестабильную магнитную планету и построить уникальную Dyson sphere.",
+      "telegram_message_id": "3860",
+      "telegram_url": "https://t.me/gamepulse_newss/3860",
+      "telegram_published_at": "2026-12-08T21:02:40.731471+00:00",
+      "threads_id": null,
+      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/16_9-Super-hero-art-–-3840x2160-1-fef5243c2a2cd972b78c-scaled.jpg"
     }
   ],
-  "updated_at": "2026-12-08T20:47:25.112835+00:00"
+  "updated_at": "2026-12-08T21:02:40.731559+00:00"
 }
