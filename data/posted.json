@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "82ececa3ee98fd77c3e6b0a1",
-      "title": "Microsoft Struggling to Fix Global System Outage Impacting Email Systems and More, Admits Initial Repairs 'Not Taking as Expected'",
-      "url": "https://ign.com/articles/microsoft-struggling-to-fix-global-system-outage-impacting-email-systems-and-more-admits-initial-repairs-not-taking-as-expected",
-      "source": "IGN",
-      "published_at_source": "2026-11-13T10:13:46+00:00",
-      "score": 9,
-      "event_key": "Microsoft global system outage affecting Outlook Teams and OneDrive",
-      "title_ru": "Microsoft столкнулась с проблемами при устранении глобального сбоя сервисов",
-      "threads_teaser_ru": "Microsoft устраняет глобальный сбой, затронувший Outlook, Teams и OneDrive. Первичные меры по исправлению проблемы оказались неэффективными, и компания перешла к перезагрузке серверов. Причиной называют технические неполадки, а не хакерскую атаку.",
-      "telegram_message_id": "2624",
-      "telegram_url": "https://t.me/gamepulse_newss/2624",
-      "telegram_published_at": "2026-11-13T11:17:16.602453+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/13/outlook-1794564801846.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-13T11:17:18.075258+00:00"
-    },
-    {
       "fingerprint": "0de4c22cf50fbbed5088d92f",
       "title": "After Giving Away Thousands of Dollars in Cosmetics, Fortnite is Teasing a Big Reveal For Captain X, Its Mysterious Masked Treasure Man — With Fan Guesses Ranging From Mr Beast to Obama",
       "url": "https://ign.com/articles/after-giving-away-thousands-of-dollars-in-cosmetics-fortnite-is-teasing-a-big-reveal-for-captain-x-its-mysterious-masked-treasure-man-with-fan-guesses-ranging-from-mr-beast-to-obama",
@@ -20502,7 +20485,23 @@
       "threads_id": "disabled",
       "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/1a25236a96447-screenshotUrl.jpg?w=300",
       "threads_published_at": "2026-12-08T03:17:19.752981+00:00"
+    },
+    {
+      "fingerprint": "d27a2b76c10a5da82a9dfb5c",
+      "title": "No, the next Mortal Kombat game isn't another reboot, confirms NetherRealm boss Ed Boon",
+      "url": "https://eurogamer.net/next-mortal-kombat-game-netherrealm-ed-boon-not-a-reboot",
+      "source": "Eurogamer",
+      "published_at_source": "2026-12-07T11:23:30+00:00",
+      "score": 7,
+      "event_key": "ed boon confirms next mortal kombat not a reboot",
+      "title_ru": "Ed Boon подтвердил, что следующая часть Mortal Kombat не будет очередным перезапуском",
+      "threads_teaser_ru": "Руководитель NetherRealm Ed Boon подтвердил, что следующая игра в серии Mortal Kombat не станет очередным перезапуском. Узнайте, какие варианты развития франшизы сейчас рассматриваются.",
+      "telegram_message_id": "3827",
+      "telegram_url": "https://t.me/gamepulse_newss/3827",
+      "telegram_published_at": "2026-12-08T07:32:17.842670+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/mortal-kombat-1-trailer-crop.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-08T03:17:19.753068+00:00"
+  "updated_at": "2026-12-08T07:32:17.842761+00:00"
 }
