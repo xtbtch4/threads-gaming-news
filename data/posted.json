@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "93c33743cebb70e3e9d00152",
-      "title": "Steam’s Angriest New Game Is the Perfect Place to Channel Your AI Hate",
-      "url": "https://polygon.com/virtue-and-a-sledgehammer-review",
-      "source": "Polygon",
-      "published_at_source": "2026-11-13T13:00:18+00:00",
-      "score": 10,
-      "event_key": "Virtue and a Sledgehammer game release and themes",
-      "title_ru": "Virtue and a Sledgehammer: борьба против ИИ и принятие утраты",
-      "threads_teaser_ru": "В новой игре Virtue and a Sledgehammer героиня берется за кувалду, чтобы уничтожить город, ставший «роботизированным раем». Это не просто экшен против ИИ, а философская история о том, почему человеческая смертность и несовершенство — это то, что делает нас людьми.",
-      "telegram_message_id": "2633",
-      "telegram_url": "https://t.me/gamepulse_newss/2633",
-      "telegram_published_at": "2026-11-13T15:17:15.895957+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/virtue-and-a-sledgehammer-robots.jpg?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-13T15:17:17.315584+00:00"
-    },
-    {
       "fingerprint": "135fce1b1b33fdd74e93914c",
       "title": "QSSR arrives in Marvel’s Spider-Man 2, Control Resonant, The Finals, ARC Raiders, and Hell Let Loose: Vietnam",
       "url": "https://blog.playstation.com/2026/11/13/qssr-arrives-in-marvels-spider-man-2-control-resonant-the-finals-arc-raiders-and-hell-let-loose-vietnam",
@@ -20500,7 +20483,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/kotor-remake-trailer-revan.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-08T12:48:01.550448+00:00"
+    },
+    {
+      "fingerprint": "d16597f4ee0859d43ec6cd7d",
+      "title": "Ananta’s New Trailer Is Full Of Kung Fu, Bunny Girls, And Questionable Career Choices",
+      "url": "https://gamespot.com/articles/ananta-new-trailer-is-full-of-kung-fu-bunny-girls-and-questionable-career-choices",
+      "source": "GameSpot",
+      "published_at_source": "2026-12-08T12:05:54+00:00",
+      "score": 15,
+      "event_key": "gameplay trailer release for Ananta open world action",
+      "title_ru": "Вышел геймплейный трейлер экшена Ananta",
+      "threads_teaser_ru": "Вышел новый трейлер free-to-play экшена Ananta. Игрокам предстоит развивать карьеру капитана Anti-Chaos Directorate в Nova City, используя виральную популярность в соцсетях для найма союзников и сражаясь в стиле классических кунг-фу боевиков.",
+      "telegram_message_id": "3836",
+      "telegram_url": "https://t.me/gamepulse_newss/3836",
+      "telegram_published_at": "2026-12-08T13:02:26.241938+00:00",
+      "threads_id": null,
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/Ananta.jpg?w=300"
     }
   ],
-  "updated_at": "2026-12-08T12:48:01.550544+00:00"
+  "updated_at": "2026-12-08T13:02:26.242026+00:00"
 }
