@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "f6d3ac438672988481caf108",
-      "title": "The Game Awards 2026 Nominees Announcement Confirmed for Nov. 17",
-      "url": "https://polygon.com/the-game-awards-2026-nominees-announcement-date",
-      "source": "Polygon",
-      "published_at_source": "2026-11-13T20:23:24+00:00",
-      "score": 12,
-      "event_key": "the game awards 2026 nominees announcement date",
-      "title_ru": "Объявление номинантов The Game Awards 2026 состоится 17 ноября",
-      "threads_teaser_ru": "Стала известна дата объявления номинантов премии The Game Awards 2026. Список претендентов, включая категорию Game of the Year, огласят 17 ноября.",
-      "telegram_message_id": "2646",
-      "telegram_url": "https://t.me/gamepulse_newss/2646",
-      "telegram_published_at": "2026-11-13T20:32:34.641571+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/11/tga_key_art_side.jpg?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-13T20:32:36.142070+00:00"
-    },
-    {
       "fingerprint": "bec108cc98b67c0bbcf4b6c4",
       "title": "Blood of Dawnwalker Finally Gets Its Most Requested Feature Next Week",
       "url": "https://polygon.com/blood-of-dawnwalker-update-new-game-plus-announced",
@@ -20501,7 +20484,23 @@
       "threads_id": "disabled",
       "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/BOTY26_GameofTheYear.jpg?w=300",
       "threads_published_at": "2026-12-08T17:47:16.899630+00:00"
+    },
+    {
+      "fingerprint": "779f8cf86f961ce5c6d3a168",
+      "title": "Play Grand Theft Auto VI on Your Samsung Smart TV – No Console Required",
+      "url": "https://news.xbox.com/en-us/2026/12/08/grand-theft-auto-6-xbox-cloud-samsung-tvs-gta",
+      "source": "Xbox Wire",
+      "published_at_source": "2026-12-08T18:00:00+00:00",
+      "score": 16,
+      "event_key": "grand theft auto vi on samsung smart tv xbox cloud gaming",
+      "title_ru": "Grand Theft Auto VI появилась на Samsung Smart TV через XBOX Cloud Gaming",
+      "threads_teaser_ru": "Grand Theft Auto VI теперь можно запустить на Samsung Smart TV без консоли через XBOX Cloud Gaming. Владельцам игры не нужно покупать её повторно.",
+      "telegram_message_id": "3849",
+      "telegram_url": "https://t.me/gamepulse_newss/3849",
+      "telegram_published_at": "2026-12-08T18:02:38.160036+00:00",
+      "threads_id": null,
+      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/06/GTA-6-Official_Cover_Art_landscape-c3e36df9ed6c80b13d50.jpg"
     }
   ],
-  "updated_at": "2026-12-08T17:47:16.899717+00:00"
+  "updated_at": "2026-12-08T18:02:38.160115+00:00"
 }
