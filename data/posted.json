@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "9df6aded548543ce283b64f7",
-      "title": "25 Years Ago, Kojima Made the Perfect Metal Gear Solid for the 2020s",
-      "url": "https://ign.com/articles/25-years-ago-kojima-made-the-perfect-metal-gear-solid-for-the-2020s",
-      "source": "IGN",
-      "published_at_source": "2026-11-13T17:00:00+00:00",
-      "score": 13,
-      "event_key": "25th anniversary of Metal Gear Solid 2",
-      "title_ru": "Metal Gear Solid 2 отмечает 25-летие: взгляд на пророческое наследие игры",
-      "threads_teaser_ru": "Вышедшая 25 лет назад Metal Gear Solid 2: Sons of Liberty сегодня кажется удивительно пророческой. Хидео Кодзима предсказал мир глубоких дипфейков, цифровой дезинформации и контроля через ИИ еще в 2001 году.",
-      "telegram_message_id": "2638",
-      "telegram_url": "https://t.me/gamepulse_newss/2638",
-      "telegram_published_at": "2026-11-13T17:02:33.800858+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/13/mgs2-retrospective-1794582279618.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-13T17:02:35.588017+00:00"
-    },
-    {
       "fingerprint": "3e021ebddd26e08121f35192",
       "title": "God of War Sons of Sparta Coming to PS4 Next Week With New Content",
       "url": "https://ign.com/articles/god-of-war-sons-of-sparta-coming-to-ps4-next-week-with-new-content",
@@ -20500,7 +20483,23 @@
       "threads_id": "disabled",
       "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/HaloInfinite_CampaignKeyArt_CLEAN_1920x1080.jpg?w=300",
       "threads_published_at": "2026-12-08T14:02:31.085960+00:00"
+    },
+    {
+      "fingerprint": "99f2c2bc5f6e65a531f2676a",
+      "title": "Former Blizzard Executive’s New Game Arkheron Is Shutting Down After Just 35 Days",
+      "url": "https://gamespot.com/articles/former-blizzard-executives-new-game-arkheron-is-shutting-down-after-just-35-days",
+      "source": "GameSpot",
+      "published_at_source": "2026-12-08T14:03:24+00:00",
+      "score": 12,
+      "event_key": "arkheron-shuts-down-after-35-days",
+      "title_ru": "Arkheron закроется через 35 дней после релиза",
+      "threads_teaser_ru": "Игра Arkheron от бывших разработчиков из Blizzard закрывается всего через 35 дней после релиза в раннем доступе. Студия Bonfire Studios также прекращает работу из-за нехватки средств и низкой популярности проекта.",
+      "telegram_message_id": "3841",
+      "telegram_url": "https://t.me/gamepulse_newss/3841",
+      "telegram_published_at": "2026-12-08T15:17:04.504584+00:00",
+      "threads_id": null,
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/Arkheron.png?w=300"
     }
   ],
-  "updated_at": "2026-12-08T14:02:31.086046+00:00"
+  "updated_at": "2026-12-08T15:17:04.504668+00:00"
 }
