@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "7a19fc81f5ce91cda7eb7144",
-      "title": "Horu is a sci-fi 4X RTS inspired by Star Wars: Empire at War in which spaceships are spellcasters who can summon black holes",
-      "url": "https://rockpapershotgun.com/horu-is-a-sci-fi-4x-rts-inspired-by-star-wars-empire-at-war-in-which-spaceships-are-spellcasters-who-can-summon-black-holes",
-      "source": "Rock Paper Shotgun",
-      "published_at_source": "2026-11-13T11:00:00+00:00",
-      "score": 10,
-      "event_key": "horu-sci-fi-4x-rts-announced-steam",
-      "title_ru": "Анонсирована Horu — масштабная научно-фантастическая 4X RTS",
-      "threads_teaser_ru": "В Steam появилась страница Horu — масштабной 4X RTS, вдохновленной Star Wars: Empire at War. Игра предлагает огромные космические и наземные сражения, магию и элементы глобальной стратегии.",
-      "telegram_message_id": "2623",
-      "telegram_url": "https://t.me/gamepulse_newss/2623",
-      "telegram_published_at": "2026-11-13T11:01:57.619417+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/horu.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-13T11:01:58.884231+00:00"
-    },
-    {
       "fingerprint": "82ececa3ee98fd77c3e6b0a1",
       "title": "Microsoft Struggling to Fix Global System Outage Impacting Email Systems and More, Admits Initial Repairs 'Not Taking as Expected'",
       "url": "https://ign.com/articles/microsoft-struggling-to-fix-global-system-outage-impacting-email-systems-and-more-admits-initial-repairs-not-taking-as-expected",
@@ -20502,7 +20485,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/gta-6-jason-and-lucia-swamp-love-01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-08T03:02:18.943419+00:00"
+    },
+    {
+      "fingerprint": "66e7acdfa37aaa5a34a5ad75",
+      "title": "You Can Only Own A Few Vehicles In GTA 6, So Get These Ones And Solve Any Problem",
+      "url": "https://gamespot.com/articles/you-can-only-own-a-few-vehicles-in-gta-6-so-get-these-ones-and-solve-any-problem",
+      "source": "GameSpot",
+      "published_at_source": "2026-12-08T00:26:49+00:00",
+      "score": 7,
+      "event_key": "best_vehicles_to_own_in_gta_6",
+      "title_ru": "Лучшие автомобили и мотоциклы для покупки в GTA 6",
+      "threads_teaser_ru": "В Grand Theft Auto 6 игроков ждет лимит на личный транспорт — максимум 18 слотов к концу игры. Рассказываем о подборке лучших машин и мотоциклов под разные задачи, которые стоит добавить в свою коллекцию.",
+      "telegram_message_id": "3826",
+      "telegram_url": "https://t.me/gamepulse_newss/3826",
+      "telegram_published_at": "2026-12-08T03:17:18.216180+00:00",
+      "threads_id": null,
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/1a25236a96447-screenshotUrl.jpg?w=300"
     }
   ],
-  "updated_at": "2026-12-08T03:02:18.943509+00:00"
+  "updated_at": "2026-12-08T03:17:18.216269+00:00"
 }
