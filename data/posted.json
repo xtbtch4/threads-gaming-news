@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "236ff5e5d3275a1a5ca46e82",
-      "title": "6 Nintendo Switch Special Editions With the Best Designs, Ranked",
-      "url": "https://polygon.com/best-nintendo-switch-special-edition-designs",
-      "source": "Polygon",
-      "published_at_source": "2026-11-13T10:00:17+00:00",
-      "score": 7,
-      "event_key": "polygon ranks best looking special edition nintendo switch consoles",
-      "title_ru": "Polygon составил рейтинг самых красивых лимитированных версий Nintendo Switch",
-      "threads_teaser_ru": "Издание Polygon выбрало шесть самых стильных лимитированных версий Nintendo Switch. В подборке нашлось место как классике вроде Animal Crossing и Splatoon 3, так и первому специальному изданию для новейшей Switch 2, оформленному в стиле The Legend of Zelda: Ocarina of Time.",
-      "telegram_message_id": "2620",
-      "telegram_url": "https://t.me/gamepulse_newss/2620",
-      "telegram_published_at": "2026-11-13T10:16:57.217980+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/02/switch-2-third-party-partner-games-february-direct.jpg?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-13T10:16:58.548421+00:00"
-    },
-    {
       "fingerprint": "3e7e494f83bd8ef51ea1638e",
       "title": "Leaked Dune Magic Secret Lair Has Amazing Value Reprints and 9 New Cards",
       "url": "https://polygon.com/mtg-dune-magic-secret-lair-drop-leaks",
@@ -20503,7 +20486,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets.nintendo.com/image/upload/v1643742733/ncom/global/social-share.jpg",
       "threads_published_at": "2026-12-08T02:16:58.110380+00:00"
+    },
+    {
+      "fingerprint": "ab824126231c6fb761d7a8b8",
+      "title": "GTA 6 Is Bigger Than Christmas (Music)",
+      "url": "https://gamespot.com/articles/gta-6-is-bigger-than-christmas-music",
+      "source": "GameSpot",
+      "published_at_source": "2026-12-07T17:59:30+00:00",
+      "score": 8,
+      "event_key": "gta-6-album-number-one-billboard-200",
+      "title_ru": "Альбом Grand Theft Auto 6 удерживает первое место в Billboard 200",
+      "threads_teaser_ru": "Официальный альбом Grand Theft Auto 6 вторую неделю удерживает первое место в чарте Billboard 200, обогнав праздничные альбомы и релиз Olivia Rodrigo. Саундтрек включает 34 трека от известных исполнителей.",
+      "telegram_message_id": "3823",
+      "telegram_url": "https://t.me/gamepulse_newss/3823",
+      "telegram_published_at": "2026-12-08T02:32:26.465704+00:00",
+      "threads_id": null,
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/Jason_and_Lucia_09.jpg?w=300"
     }
   ],
-  "updated_at": "2026-12-08T02:16:58.110471+00:00"
+  "updated_at": "2026-12-08T02:32:26.465790+00:00"
 }
