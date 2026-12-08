@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "fc1da7c544b2083d59515dd2",
-      "title": "Cyberpunk trading sim Probably Stolen is getting three big updates with new starting scenarios - organ trading, junk empires and fine dining",
-      "url": "https://rockpapershotgun.com/cyberpunk-trading-sim-probably-stolen-is-getting-three-big-updates-with-new-starting-scenarios-organ-trading-junk-empires-and-fine-dining",
-      "source": "Rock Paper Shotgun",
-      "published_at_source": "2026-11-13T17:30:00+00:00",
-      "score": 12,
-      "event_key": "probably stolen cyberpunk shopkeeper sim gets three major updates",
-      "title_ru": "Probably Stolen – Cyberpunk Shopkeeper Sim получит три крупных обновления",
-      "threads_teaser_ru": "Студия Questing Goose анонсировала дорожную карту для симулятора Probably Stolen – Cyberpunk Shopkeeper Sim. В ближайший год в игру добавят три крупных сценария: торговлю ломом, нелегальный бизнес по продаже органов и развитие кулинарного дела.",
-      "telegram_message_id": "2640",
-      "telegram_url": "https://t.me/gamepulse_newss/2640",
-      "telegram_published_at": "2026-11-13T17:32:34.482205+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/probably-stolen-grapes.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-13T17:32:36.222998+00:00"
-    },
-    {
       "fingerprint": "d125da87119bd0487f6253f3",
       "title": "Crazy Taxi: World Tour Final Map Revealed",
       "url": "https://ign.com/articles/crazy-taxi-world-tour-final-map-revealed",
@@ -20501,7 +20484,23 @@
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/11/fortnite-daft-punk.jpg?w=1600&h=900&fit=crop",
       "video_url": "https://video.polygonimages.com/2026/06/rayman-legends-retold-reveal-trailer-ps5-games-1780435190.mp4",
       "threads_published_at": "2026-12-08T15:47:20.934583+00:00"
+    },
+    {
+      "fingerprint": "0766d0d9ecfd149710135ffd",
+      "title": "Relive your year of gaming with PlayStation Wrap-Up 2026, available starting this week",
+      "url": "https://blog.playstation.com/2026/12/08/relive-your-year-of-gaming-with-playstation-wrap-up-2026-available-starting-this-week",
+      "source": "PlayStation Blog",
+      "published_at_source": "2026-12-08T16:00:04+00:00",
+      "score": 16,
+      "event_key": "playstation_wrap_up_2026_announced",
+      "title_ru": "Sony анонсировала запуски PlayStation Wrap-Up 2026",
+      "threads_teaser_ru": "Sony запускает PlayStation 2026 Wrap-Up для владельцев PS4 и PS5. Игроки смогут изучить свою игровую статистику, часы в любимых проектах и достижения, а также получить уникальный аватар.",
+      "telegram_message_id": "3843",
+      "telegram_url": "https://t.me/gamepulse_newss/3843",
+      "telegram_published_at": "2026-12-08T16:02:46.163814+00:00",
+      "threads_id": null,
+      "image_url": "https://blog.playstation.com/tachyon/2026/12/8968eac52c7cf38ffc2dec99954cadd958af4761.jpg"
     }
   ],
-  "updated_at": "2026-12-08T15:47:20.934722+00:00"
+  "updated_at": "2026-12-08T16:02:46.163879+00:00"
 }
