@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "97555979e83b7ebb6f3d01ba",
-      "title": "PS5 QSSR Updates Revealed for Marvel's Spider-Man 2, Arc Raiders, and More",
-      "url": "https://ign.com/articles/ps5-qssr-updates-revealed-for-marvels-spider-man-2-arc-raiders-and-more",
-      "source": "IGN",
-      "published_at_source": "2026-11-13T23:48:37+00:00",
-      "score": 15,
-      "event_key": "ps5 qssr updates announced for multiple games",
-      "title_ru": "Sony анонсировала поддержку QSSR для Marvel's Spider-Man 2, Arc Raiders и других игр на PS5",
-      "threads_teaser_ru": "Sony назвала игры для PS5, которые получат поддержку технологии апскейлинга QSSR. В список вошли Marvel's Spider-Man 2, Arc Raiders, Control Resonant, The Finals, No Man's Sky и Hell Let Loose: Vietnam.",
-      "telegram_message_id": "2655",
-      "telegram_url": "https://t.me/gamepulse_newss/2655",
-      "telegram_published_at": "2026-11-14T00:02:18.816515+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2025/01/30/pc-first-mins-br-1738277933414.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-14T00:02:20.382271+00:00"
-    },
-    {
       "fingerprint": "b712267407e18c592c6d8cbf",
       "title": "Fallout 5 and Fallout Remasters Officially Announced",
       "url": "https://polygon.com/fallout-5-fo3-remaster-new-games-bethesda-softworks",
@@ -20502,7 +20485,23 @@
       "threads_id": "disabled",
       "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Resonance_ka_16x9-086a6c59ce13e2feaf3d.jpg",
       "threads_published_at": "2026-12-08T20:17:30.661630+00:00"
+    },
+    {
+      "fingerprint": "26e15e3d633a101d75cb63a5",
+      "title": "Cairn Is Coming to XBOX – Learn More About This Unique, Beautiful ‘Survival-Climber’ Adventure",
+      "url": "https://news.xbox.com/en-us/2026/12/08/cairn-is-coming-to-xbox-beautiful-survival-climber-adventure",
+      "source": "Xbox Wire",
+      "published_at_source": "2026-12-08T20:00:00+00:00",
+      "score": 12,
+      "event_key": "Cairn coming to Xbox Series X|S and PC Spring 2027",
+      "title_ru": "Симулятор скалолазания Cairn выйдет на Xbox",
+      "threads_teaser_ru": "Реалистичный «Survival-Climber» Cairn от студии The Game Bakers доберется до Xbox Series X|S и PC весной 2027 года. Игрокам предстоит покорять гору Mount Kami, где каждый выступ требует точного управления, а вместо монстров — опасные скалы.",
+      "telegram_message_id": "3858",
+      "telegram_url": "https://t.me/gamepulse_newss/3858",
+      "telegram_published_at": "2026-12-08T20:32:54.561464+00:00",
+      "threads_id": null,
+      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Cairn_XBOX_HeroImage-bcefd3eabc00d65353d9.jpg"
     }
   ],
-  "updated_at": "2026-12-08T20:17:30.661713+00:00"
+  "updated_at": "2026-12-08T20:32:54.561515+00:00"
 }
