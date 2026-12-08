@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "d10c59e608e65cb326b14f49",
-      "title": "Darth Vader's Actual Lightsaber Just Sold for $4.875 Million, Breaking Star Wars Auction Records",
-      "url": "https://ign.com/articles/darth-vaders-actual-lightsaber-just-sold-for-4875-million-breaking-star-wars-auction-records",
-      "source": "IGN",
-      "published_at_source": "2026-11-13T19:41:20+00:00",
-      "score": 8,
-      "event_key": "Darth Vader lightsaber sold for record auction price",
-      "title_ru": "Реквизит со световым мечом Дарта Вейдера продан за рекордные $4,875 млн",
-      "threads_teaser_ru": "На аукционе Heritage Auctions установлен новый рекорд для реквизита из вселенной Star Wars. Световой меч Дарта Вейдера из оригинальной трилогии продан за $4,875 миллиона, обойдя по стоимости предыдущие лоты, включая меч Люка Скайуокера.",
-      "telegram_message_id": "2653",
-      "telegram_url": "https://t.me/gamepulse_newss/2653",
-      "telegram_published_at": "2026-11-13T23:32:38.108827+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/13/darth-1794598127264.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-13T23:32:39.429797+00:00"
-    },
-    {
       "fingerprint": "b381d58c1c87cb9e01f19685",
       "title": "Magic: The Gathering’s Nauctis: The Sunken Realm Preorders Are Now Live at Amazon",
       "url": "https://ign.com/articles/magic-the-gathering-nauctis-sunken-realm-where-to-buy",
@@ -20502,7 +20485,23 @@
       "threads_id": "disabled",
       "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/Cyberpunk_eeab80.jpeg?w=300",
       "threads_published_at": "2026-12-08T19:47:52.464742+00:00"
+    },
+    {
+      "fingerprint": "f30ac9460897c17a65a75b6d",
+      "title": "Star Wars Is Magic: The Gathering’s Next Universes Beyond Expansion",
+      "url": "https://gamespot.com/articles/star-wars-is-magic-the-gatherings-next-universes-beyond-expansion",
+      "source": "GameSpot",
+      "published_at_source": "2026-12-08T19:33:02+00:00",
+      "score": 15,
+      "event_key": "star wars universes beyond expansion magic the gathering 2027",
+      "title_ru": "Star Wars станет частью линейки Universes Beyond в Magic: The Gathering",
+      "threads_teaser_ru": "Wizards of the Coast анонсировала появление Star Wars в Magic: The Gathering. Дополнение выйдет в 2027 году к 50-летнему юбилею оригинальной картины и станет началом многолетнего сотрудничества.",
+      "telegram_message_id": "3856",
+      "telegram_url": "https://t.me/gamepulse_newss/3856",
+      "telegram_published_at": "2026-12-08T20:02:30.869650+00:00",
+      "threads_id": null,
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/mtg-star-wars.jpg?w=300"
     }
   ],
-  "updated_at": "2026-12-08T19:47:52.464840+00:00"
+  "updated_at": "2026-12-08T20:02:30.869740+00:00"
 }
