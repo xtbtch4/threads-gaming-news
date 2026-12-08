@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "b765422e474e2ff4f40d63a0",
-      "title": "'He Needs a Second Chance' – Some Nvidia Employees Really Want Former CEO Jensen Huang Back",
-      "url": "https://ign.com/articles/he-needs-a-second-chance-some-nvidia-employees-really-want-former-ceo-jensen-huang-back",
-      "source": "IGN",
-      "published_at_source": "2026-11-13T07:46:00+00:00",
-      "score": 7,
-      "event_key": "Nvidia employees support Jensen Huang after his resignation",
-      "title_ru": "Сотрудники Nvidia выступили за возвращение ушедшего в отставку CEO Jensen Huang",
-      "threads_teaser_ru": "Сотрудники Nvidia активно поддерживают ушедшего в отставку Jensen Huang после недавнего скандала. Согласно опросам, 88% работников компании выступают за его возвращение, а публично его защищают даже известные фигуры индустрии.",
-      "telegram_message_id": "2662",
-      "telegram_url": "https://t.me/gamepulse_newss/2662",
-      "telegram_published_at": "2026-11-14T01:46:51.602300+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/13/gettyimages-2299644955-1794584479663.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-14T01:46:52.922275+00:00"
-    },
-    {
       "fingerprint": "fa16c09f22a9f23b632895ea",
       "title": "Kevin Feige Didn't Want Wanda in VisionQuest Because He Was Worried She Would 'Distract' From the Core Show",
       "url": "https://ign.com/articles/kevin-feige-didnt-want-wanda-in-visionquest-because-he-was-worried-she-would-distract-from-the-core-show",
@@ -20502,7 +20485,23 @@
       "threads_id": "disabled",
       "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/South.jpg?w=300",
       "threads_published_at": "2026-12-08T22:17:36.563761+00:00"
+    },
+    {
+      "fingerprint": "9626fdf3aa582ec3f1e1689a",
+      "title": "Where to find bulletproof cars in GTA 6",
+      "url": "https://polygon.com/gta-6-bulletproof-cars-how-to-get",
+      "source": "Polygon",
+      "published_at_source": "2026-12-08T22:16:32+00:00",
+      "score": 10,
+      "event_key": "where to find bulletproof cars in GTA 6",
+      "title_ru": "Где найти пуленепробиваемые автомобили в GTA 6",
+      "threads_teaser_ru": "В GTA 6 можно найти автомобили с повышенной пулестойкостью, которые помогают выжить в перестрелках. В игре нет прямого индикатора брони, а некоторые модели выглядят как обычные машины. Делимся списком транспорта, который лучше держит удар, и подсказками, где их искать.",
+      "telegram_message_id": "3865",
+      "telegram_url": "https://t.me/gamepulse_newss/3865",
+      "telegram_published_at": "2026-12-08T22:32:37.902674+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-bulletproof-cars.jpg?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-12-08T22:17:36.563848+00:00"
+  "updated_at": "2026-12-08T22:32:37.902759+00:00"
 }
