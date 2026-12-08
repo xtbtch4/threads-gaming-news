@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "98c0336b6a3d8079673bf36f",
-      "title": "James Gunn Shuts Down Rumors That Skydance Is Meddling With Man of Tomorrow",
-      "url": "https://ign.com/articles/james-gunn-shuts-down-rumors-that-skydance-is-meddling-with-man-of-tomorrow",
-      "source": "IGN",
-      "published_at_source": "2026-11-14T02:36:04+00:00",
-      "score": 7,
-      "event_key": "James Gunn refutes Skydance meddling rumors Man of Tomorrow",
-      "title_ru": "Джеймс Ганн опроверг слухи о вмешательстве Skydance в фильм Man of Tomorrow",
-      "threads_teaser_ru": "Джеймс Ганн ответил на слухи о том, что студия Skydance уже вносит изменения в его фильм Man of Tomorrow. Режиссер утверждает, что никто из новых руководителей даже не видел ленту. Разбираемся, что происходит с будущим DCU.",
-      "telegram_message_id": "2667",
-      "telegram_url": "https://t.me/gamepulse_newss/2667",
-      "telegram_published_at": "2026-11-14T03:02:48.658634+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/14/james-gunn-rumors-1794623291199.png?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-14T03:02:50.075450+00:00"
-    },
-    {
       "fingerprint": "01c55e689252c286facf890d",
       "title": "Save Over 50% Off the Logitech G29 Racing Wheel, Pedals, and Driving Shifter Bundle for PS5 and PC",
       "url": "https://ign.com/articles/logitech-g29-racing-wheel-deal-november-2026",
@@ -20501,7 +20484,23 @@
       "threads_id": "disabled",
       "image_url": "https://res.cloudinary.com/dewzjk72j/image/authenticated/s--xZHZEp_I--/c_lfill,w_1200,h_630/f_auto:image,q_auto/v1/cms/FLSH_S1_KeyArt.jpg-040377cf4637eb12672432845ac827e9",
       "threads_published_at": "2026-12-08T23:31:58.201583+00:00"
+    },
+    {
+      "fingerprint": "34185701eb431f1a86a937c0",
+      "title": "Thief: The Dark Project Remastered Faithfully Restores One Of The Stealth Genre’s Progenitors",
+      "url": "https://gamespot.com/reviews/thief-the-dark-project-remastered-faithfully-restores-one-of-the-stealth-genres-progenitors",
+      "source": "GameSpot",
+      "published_at_source": "2026-12-08T14:49:00+00:00",
+      "score": 8,
+      "event_key": "Thief The Dark Project Remastered review published Gamespot",
+      "title_ru": "Рецензия на Thief: The Dark Project Remastered",
+      "threads_teaser_ru": "Вышел обзор Thief: The Dark Project Remastered. Игра бережно восстанавливает одну из важнейших классических стелс-игр, а ее знаменитый сюрреалистический уровень The Sword сравнивают с Clockwork Mansion из Dishonored 2.",
+      "telegram_message_id": "3870",
+      "telegram_url": "https://t.me/gamepulse_newss/3870",
+      "telegram_published_at": "2026-12-08T23:46:58.406758+00:00",
+      "threads_id": null,
+      "image_url": ""
     }
   ],
-  "updated_at": "2026-12-08T23:31:58.201657+00:00"
+  "updated_at": "2026-12-08T23:46:58.406844+00:00"
 }
