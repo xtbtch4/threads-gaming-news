@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "055b83f161520181c2277967",
-      "title": "GTA 6 Animated Series Gets First Official Trailer",
-      "url": "https://polygon.com/gta-6-rockstar-macca-and-friends-animated-trailer",
-      "source": "Polygon",
-      "published_at_source": "2026-11-13T16:43:43+00:00",
-      "score": 14,
-      "event_key": "gta-6-macca-and-friends-animated-series-trailer",
-      "title_ru": "Вышел первый трейлер анимационного сериала Macca & Friends из GTA 6",
-      "threads_teaser_ru": "Rockstar Games показала первый трейлер внутриигрового мультсериала Macca & Friends для Grand Theft Auto 6 про розового аллигатора и его друзей в Леониде. Игра выходит 19 ноября на PlayStation 5 и Xbox Series X.",
-      "telegram_message_id": "2637",
-      "telegram_url": "https://t.me/gamepulse_newss/2637",
-      "telegram_published_at": "2026-11-13T16:47:06.957455+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/05/cal_hampton_landscape.jpg?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-13T16:47:08.657378+00:00"
-    },
-    {
       "fingerprint": "9df6aded548543ce283b64f7",
       "title": "25 Years Ago, Kojima Made the Perfect Metal Gear Solid for the 2020s",
       "url": "https://ign.com/articles/25-years-ago-kojima-made-the-perfect-metal-gear-solid-for-the-2020s",
@@ -20500,7 +20483,23 @@
       "threads_id": "disabled",
       "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/en_US_HD2_LWB_Sting_Xbox_1920x1080-7b13352fadb1c855615b.jpg",
       "threads_published_at": "2026-12-08T13:47:17.922345+00:00"
+    },
+    {
+      "fingerprint": "d669fdc42daed27d4545b227",
+      "title": "5 Years Later, Halo Infinite’s Unfulfilled Potential Is Even Sadder",
+      "url": "https://gamespot.com/articles/5-years-later-halo-infinites-unfulfilled-potential-is-even-sadder",
+      "source": "GameSpot",
+      "published_at_source": "2026-12-08T13:00:00+00:00",
+      "score": 12,
+      "event_key": "halo-infinite-5-year-anniversary-and-xbox-legacy",
+      "title_ru": "Пятилетие Halo Infinite: как нереализованный потенциал игры отразил проблемы Xbox",
+      "threads_teaser_ru": "Пять лет назад Halo Infinite вышла на Xbox Series X|S, став символом как ярких моментов, так и системных проблем современного поколения консолей Microsoft.",
+      "telegram_message_id": "3840",
+      "telegram_url": "https://t.me/gamepulse_newss/3840",
+      "telegram_published_at": "2026-12-08T14:02:29.503494+00:00",
+      "threads_id": null,
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/HaloInfinite_CampaignKeyArt_CLEAN_1920x1080.jpg?w=300"
     }
   ],
-  "updated_at": "2026-12-08T13:47:17.922435+00:00"
+  "updated_at": "2026-12-08T14:02:29.503584+00:00"
 }
