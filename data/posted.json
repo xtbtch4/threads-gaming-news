@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "46e548ee531fe02fabca6859",
-      "title": "Save $500 Off the 42\" LG C6 4K OLED TV for Black Friday, Doubles as a Gaming Monitor, Plus Get an Xbox Controller",
-      "url": "https://ign.com/articles/lg-evo-c6-4k-oled-tv-pc-monitor-deal-free-xbox-controller-november-2026",
-      "source": "IGN",
-      "published_at_source": "2026-11-13T21:45:00+00:00",
-      "score": 9,
-      "event_key": "LG Evo C6 4K OLED Black Friday sale",
-      "title_ru": "LG C6 4K OLED TV продается со скидкой и бонусом в виде геймпада",
-      "threads_teaser_ru": "LG запустила акцию на 42-дюймовый 4K OLED-телевизор LG Evo C6: скидка 500 долларов и бесплатный геймпад Xbox в подарок. Модель 2026 года предлагает частоту обновления до 165 Гц и процессор Alpha 11 Gen 3, что делает устройство популярным выбором не только для консолей, но и как монитор для ПК.",
-      "telegram_message_id": "2648",
-      "telegram_url": "https://t.me/gamepulse_newss/2648",
-      "telegram_published_at": "2026-11-13T22:17:20.116844+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/13/lgc6xbox-1794599052581.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-13T22:17:21.483494+00:00"
-    },
-    {
       "fingerprint": "d15a7124ac59910d0685d9da",
       "title": "GTA 6 Owner Take-Two Is Not Interested In Selling Itself After EA Goes Private For $55 Billion",
       "url": "https://gamespot.com/articles/gta-6-owner-take-two-is-not-interested-in-selling-itself-after-ea-goes-private-for-55-billion",
@@ -20501,7 +20484,24 @@
       "threads_id": "disabled",
       "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/witcher4-Large.jpeg?w=300",
       "threads_published_at": "2026-12-08T18:17:54.930393+00:00"
+    },
+    {
+      "fingerprint": "5332a79be89ec5818ad44d9a",
+      "title": "Dungeons & Dragons Meets Stardew Valley In Brand-New Fantasy RPG",
+      "url": "https://polygon.com/dungeons-dragons-long-rest-tavern-impressions",
+      "source": "Polygon",
+      "published_at_source": "2026-12-08T18:30:18+00:00",
+      "score": 10,
+      "event_key": "Dungeons & Dragons: Long Rest Tavern management sim release date",
+      "title_ru": "Анонсирован симулятор управления таверной Dungeons & Dragons: Long Rest Tavern",
+      "threads_teaser_ru": "Dotemu и Homo Ludens анонсировали Dungeons & Dragons: Long Rest Tavern — уютный менеджмент-симулятор, где нужно управлять таверной, обслуживать искателей приключений и отправлять их на задания за ингредиентами. Релиз для PC состоится 21 января 2027 года.",
+      "telegram_message_id": "3851",
+      "telegram_url": "https://t.me/gamepulse_newss/3851",
+      "telegram_published_at": "2026-12-08T18:33:00.788573+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/d-d-long-rest-tavern-featured-image-header.jpg?w=1600&h=900&fit=crop",
+      "video_url": "https://video.polygonimages.com/2026/12/dungeons-dragons-long-rest-tavern-coming-jan-21-demo-available-now-1796750211.mp4"
     }
   ],
-  "updated_at": "2026-12-08T18:17:54.930488+00:00"
+  "updated_at": "2026-12-08T18:33:00.788670+00:00"
 }
