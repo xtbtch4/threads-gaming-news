@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "855a0470aaa7c1321a3ac57d",
-      "title": "WoW Forever Has a Weekly Quest That Can Reward Up to 100 Gold, and Players Don't Love It",
-      "url": "https://ign.com/articles/wow-forever-has-a-weekly-quest-that-can-reward-up-to-100-gold-and-players-dont-love-it",
-      "source": "IGN",
-      "published_at_source": "2026-11-13T16:56:54+00:00",
-      "score": 11,
-      "event_key": "Blizzard adds weekly gold quest to WoW Forever",
-      "title_ru": "В WoW Forever добавили еженедельный квест с наградами в золоте, что вызвало недовольство игроков",
-      "threads_teaser_ru": "В WoW Forever появилась еженедельная активность с рандомной наградой в золоте. Игроки недовольны: многие считают, что система напоминает современные версии игры и противоречит духу классики, хотя есть предположения, что это попытка Blizzard усложнить жизнь ботам.",
-      "telegram_message_id": "2644",
-      "telegram_url": "https://t.me/gamepulse_newss/2644",
-      "telegram_published_at": "2026-11-13T18:46:55.177856+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/09/19/forever-1789805930640.png?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-13T18:46:56.724719+00:00"
-    },
-    {
       "fingerprint": "e2d0060a38df0c08990f6a29",
       "title": "Magic Just Revealed 19 New Cards From 2027’s First Set — Including a $30 Reprint With Stunning Art",
       "url": "https://polygon.com/mtg-nauctis-the-sunken-realm-magiccon-reveals-spoilers",
@@ -20502,7 +20485,23 @@
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/pain-gain-tanning.jpg?w=1200&h=675&fit=crop",
       "video_url": "https://video.polygonimages.com/2024/08/pain-gain-official-movie-trailer-1722558659.mp4",
       "threads_published_at": "2026-12-08T17:03:00.903230+00:00"
+    },
+    {
+      "fingerprint": "eff42c2f37505c7f094b3ebb",
+      "title": "The War Thunder forums are soon to close, which I'm sure will definitely stop classified military documents being posted on the new Discord instead",
+      "url": "https://rockpapershotgun.com/the-war-thunder-forums-are-soon-to-close-which-im-sure-will-definitely-stop-classified-military-documents-being-posted-on-the-new-discord-instead",
+      "source": "Rock Paper Shotgun",
+      "published_at_source": "2026-12-08T15:49:50+00:00",
+      "score": 12,
+      "event_key": "war thunder forums closing and moving to discord",
+      "title_ru": "Официальные форумы War Thunder закроют из-за утечек секретных документов",
+      "threads_teaser_ru": "Официальные форумы War Thunder скоро закроют, а всю историю обсуждений удалят. Gaijin Entertainment переносит все общение в Discord, хотя площадка годами славилась скандалами с утечками секретных военных документов.",
+      "telegram_message_id": "3847",
+      "telegram_url": "https://t.me/gamepulse_newss/3847",
+      "telegram_published_at": "2026-12-08T17:17:49.382672+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/F35.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-08T17:03:00.903318+00:00"
+  "updated_at": "2026-12-08T17:17:49.382807+00:00"
 }
