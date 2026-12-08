@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "f7339f93b2b78bb7fdd225b3",
-      "title": "Deadpool Star Ryan Reynolds Responds After Avengers: Doomsday Writing Credit Reportedly Revealed",
-      "url": "https://ign.com/articles/deadpool-star-ryan-reynolds-responds-after-avengers-doomsday-writing-credit-reportedly-revealed",
-      "source": "IGN",
-      "published_at_source": "2026-11-13T12:56:24+00:00",
-      "score": 13,
-      "event_key": "ryan reynolds writing credit for avengers doomsday",
-      "title_ru": "Ryan Reynolds прокомментировал сообщения о его участии в написании сценария Avengers: Doomsday",
-      "threads_teaser_ru": "Ryan Reynolds и Hugh Jackman числятся в списке сценаристов предстоящего блокбастера Avengers: Doomsday. Актер отреагировал на новости ироничным видео, а фанаты теперь гадают, увидят ли они любимых персонажей на экране в декабре.",
-      "telegram_message_id": "2626",
-      "telegram_url": "https://t.me/gamepulse_newss/2626",
-      "telegram_published_at": "2026-11-13T13:02:51.226766+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2024/08/20/deadpool-and-wolverine-wolverinepool-variant-1724166282353.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-13T13:02:52.821328+00:00"
-    },
-    {
       "fingerprint": "770d91afd0fdbbbb656cf3fe",
       "title": "Games Will Have A Physical Footprint Forever, Take-Two Boss Says, But It’ll Be “Very Small”",
       "url": "https://gamespot.com/articles/games-will-have-a-physical-footprint-forever-take-two-boss-says-but-itll-be-very-small",
@@ -20502,7 +20485,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/portal-2-header_CfZGr99.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-08T09:32:15.448049+00:00"
+    },
+    {
+      "fingerprint": "a7b93293de010690102cfa5b",
+      "title": "Despite being mostly overlooked at The Game Awards, Capcom has just announced Onimusha: Way of the Sword has passed 2 million sales",
+      "url": "https://eurogamer.net/despite-being-mostly-overlooked-at-the-game-awards-capcom-has-just-announced-onimusha-way-of-the-sword-has-passed-2-million-sales",
+      "source": "Eurogamer",
+      "published_at_source": "2026-12-08T09:51:30+00:00",
+      "score": 10,
+      "event_key": "Onimusha: Way of the Sword passes 2 million sales",
+      "title_ru": "Продажи Onimusha: Way of the Sword превысили 2 миллиона копий",
+      "threads_teaser_ru": "Capcom отчиталась о продажах Onimusha: Way of the Sword: игра преодолела рубеж в 2 миллиона проданных копий спустя несколько месяцев после сентябрьского релиза. Проект стал первой частью серии за два десятилетия и укрепил планы компании по возвращению старых франшиз.",
+      "telegram_message_id": "3829",
+      "telegram_url": "https://t.me/gamepulse_newss/3829",
+      "telegram_published_at": "2026-12-08T10:02:42.237780+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/onimusha-sales.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-08T09:32:15.448142+00:00"
+  "updated_at": "2026-12-08T10:02:42.237871+00:00"
 }
