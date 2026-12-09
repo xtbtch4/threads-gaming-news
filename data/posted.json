@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "4669c5194f9441875312dabd",
-      "title": "GTA 6 Is Like The Olympics – “A Rare Cultural Moment” With Massive Ripple Effects",
-      "url": "https://gamespot.com/articles/gta-6-is-like-the-olympics-a-rare-cultural-moment-with-massive-ripple-effects",
-      "source": "GameSpot",
-      "published_at_source": "2026-11-15T03:00:00+00:00",
-      "score": 15,
-      "event_key": "gta-6-release-cultural-and-economic-impact-pwc",
-      "title_ru": "Экономисты и эксперты оценили масштабный запуск Grand Theft Auto 6",
-      "threads_teaser_ru": "Эксперты сравнили релиз Grand Theft Auto 6 с Олимпийскими играми из-за его колоссального влияния на игровую индустрию и всю сферу развлечений.",
-      "telegram_message_id": "2707",
-      "telegram_url": "https://t.me/gamepulse_newss/2707",
-      "telegram_published_at": "2026-11-15T03:16:30.101936+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/11/Jason_and_Lucia_17_338c4e.jpg?w=300",
-      "threads_published_at": "2026-11-15T03:16:31.309138+00:00"
-    },
-    {
       "fingerprint": "feef0f1cfa1499d17b69d441",
       "title": "Forget Ganon, Zelda: Ocarina of Time’s Most Overlooked Boss Finally Gets Its Due",
       "url": "https://polygon.com/zelda-ocarina-of-time-remake-twinrova",
@@ -20497,7 +20480,23 @@
       "threads_id": "disabled",
       "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/0.-Hero-261209-f139614ff5eec314d197-1024x576.png",
       "threads_published_at": "2026-12-09T17:47:53.037042+00:00"
+    },
+    {
+      "fingerprint": "1f288c80c9a44c2258d79575",
+      "title": "Twin Peaks: The Game Is A Damn Fine Retro-Horror Announcement",
+      "url": "https://gamespot.com/articles/twin-peaks-the-game-is-a-damn-fine-retro-horror-announcement",
+      "source": "GameSpot",
+      "published_at_source": "2026-12-09T17:18:19+00:00",
+      "score": 15,
+      "event_key": "twin-peaks-the-game-announced-day-of-the-devs",
+      "title_ru": "Анонсирована игра по мотивам Twin Peaks",
+      "threads_teaser_ru": "Анонсирована Twin Peaks: The Game от Observer Interactive и PM Studios. События развернутся между вторым и третьим сезонами сериала, а игрокам предстоит управлять Дейлом Купером в изометрическом ретро-хорроре.",
+      "telegram_message_id": "3910",
+      "telegram_url": "https://t.me/gamepulse_newss/3910",
+      "telegram_published_at": "2026-12-09T18:03:13.916891+00:00",
+      "threads_id": null,
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/Key-Art.png?w=300"
     }
   ],
-  "updated_at": "2026-12-09T17:47:53.037160+00:00"
+  "updated_at": "2026-12-09T18:03:13.916984+00:00"
 }
