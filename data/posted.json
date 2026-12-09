@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "6d5f5e7c8041f1b5c163c876",
-      "title": "Interest in The Legend of Zelda was \"getting smaller and smaller\" before Breath of the Wild, according to former Nintendo marketing leads",
-      "url": "https://eurogamer.net/legend-of-zelda-smaller-before-breath-of-the-wild",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-13T19:52:50+00:00",
-      "score": 9,
-      "event_key": "The Legend of Zelda popularity decline before Breath of the Wild",
-      "title_ru": "The Legend of Zelda теряла популярность перед выходом Breath of the Wild",
-      "threads_teaser_ru": "Перед выходом The Legend of Zelda: Breath of the Wild франшиза переживала не лучшие времена. Бывшие маркетологи Nintendo отмечают, что популярность серии падала, а продажи новых игр разочаровывали. Рассказываем, почему компании пришлось пойти на радикальные перемены.",
-      "telegram_message_id": "2673",
-      "telegram_url": "https://t.me/gamepulse_newss/2673",
-      "telegram_published_at": "2026-11-14T09:47:23.509864+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/Close-up-of-Princess-Zelda-in-Breath-of-the-Wild.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-14T09:47:25.014661+00:00"
-    },
-    {
       "fingerprint": "f376a554f14fbd296248037b",
       "title": "Vice City was the GTA that established Rockstar's killer formula - and 24 years on, it's still one of the best games ever made",
       "url": "https://eurogamer.net/gta-vice-city-retrospective",
@@ -20501,7 +20484,23 @@
       "threads_id": "disabled",
       "image_url": "",
       "threads_published_at": "2026-12-09T01:02:24.303664+00:00"
+    },
+    {
+      "fingerprint": "cc30a5b244a9cd604a295d43",
+      "title": "GTA 6’s Fashion Is Where I Spend All My Money After Robberies",
+      "url": "https://gamespot.com/articles/gta-6s-fashion-is-where-i-spend-all-my-money-after-robberies",
+      "source": "GameSpot",
+      "published_at_source": "2026-12-08T20:40:05+00:00",
+      "score": 6,
+      "event_key": "gta-6-fashion-and-clothing-stores",
+      "title_ru": "Мода и шопинг в GTA 6",
+      "threads_teaser_ru": "В GTA 6 можно тратить все деньги от грабежей на шопинг. В игре доступно около 90 магазинов с огромным выбором одежды для персонажей.",
+      "telegram_message_id": "3876",
+      "telegram_url": "https://t.me/gamepulse_newss/3876",
+      "telegram_published_at": "2026-12-09T01:17:08.505960+00:00",
+      "threads_id": null,
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/gta6-image-2.jpg?w=300"
     }
   ],
-  "updated_at": "2026-12-09T01:02:24.303755+00:00"
+  "updated_at": "2026-12-09T01:17:08.506047+00:00"
 }
