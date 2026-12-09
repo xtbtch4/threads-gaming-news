@@ -1,24 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "7f80160ec6c480f8469085f6",
-      "title": "Stephen King’s Underrated 1980 Horror Thriller Gets New Prime Video Adaptation",
-      "url": "https://polygon.com/stephen-king-prime-video-crouch-end-tv-show",
-      "source": "Polygon",
-      "published_at_source": "2026-11-15T01:36:17+00:00",
-      "score": 6,
-      "event_key": "Prime Video developing Stephen King Crouch End limited series",
-      "title_ru": "Prime Video разрабатывает сериал по рассказу Стивена Кинга Crouch End",
-      "threads_teaser_ru": "Prime Video анонсировал работу над шестисерийной адаптацией рассказа Стивена Кинга «Crouch End». Это будет лавкрафтовский хоррор-детектив о странном исчезновении в Лондоне. Проект возглавят Пол Томалин и Том Шанкленд.",
-      "telegram_message_id": "2705",
-      "telegram_url": "https://t.me/gamepulse_newss/2705",
-      "telegram_published_at": "2026-11-15T01:47:06.735422+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/img_1600.jpeg?w=1600&h=900&fit=crop",
-      "video_url": "https://video.polygonimages.com/2025/06/sr_nightmares-dreamscapes-from-the-stories-of-stephen-king_trailer-1750282550.mp4",
-      "threads_published_at": "2026-11-15T01:47:08.164934+00:00"
-    },
-    {
       "fingerprint": "aa67af52749649ffceaa7b70",
       "title": "9 Giant-Sized Changes Marvel Made to Ant-Man After Edgar Wright Left",
       "url": "https://polygon.com/edgar-wright-ant-man-script-differences",
@@ -20499,7 +20481,23 @@
       "threads_id": "disabled",
       "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/ss_f6b3789fd83723233aea1564b971208ecdea8b29.1920x1080.jpg?w=300",
       "threads_published_at": "2026-12-09T17:16:53.056266+00:00"
+    },
+    {
+      "fingerprint": "1cf657cb0153d8451a093b39",
+      "title": "Monument Valley Studio’s Next Game Is Literally A Hoot",
+      "url": "https://gamespot.com/articles/monument-valley-studios-next-game-is-literally-a-hoot",
+      "source": "GameSpot",
+      "published_at_source": "2026-12-09T17:06:24+00:00",
+      "score": 15,
+      "event_key": "ustwo games announces new owl game hoot",
+      "title_ru": "Анонсирована игра Hoot от создателей Monument Valley",
+      "threads_teaser_ru": "Создатели Monument Valley анонсировали новый проект Hoot, в котором игрокам предстоит управлять совой и устраивать хаос во Франции. Игра разрабатывается для PC и консолей.",
+      "telegram_message_id": "3908",
+      "telegram_url": "https://t.me/gamepulse_newss/3908",
+      "telegram_published_at": "2026-12-09T17:32:44.855187+00:00",
+      "threads_id": null,
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/HOOT-1232x706-1.png?w=300"
     }
   ],
-  "updated_at": "2026-12-09T17:16:53.056358+00:00"
+  "updated_at": "2026-12-09T17:32:44.855294+00:00"
 }
