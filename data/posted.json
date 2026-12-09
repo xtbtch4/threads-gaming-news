@@ -1,24 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "aa67af52749649ffceaa7b70",
-      "title": "9 Giant-Sized Changes Marvel Made to Ant-Man After Edgar Wright Left",
-      "url": "https://polygon.com/edgar-wright-ant-man-script-differences",
-      "source": "Polygon",
-      "published_at_source": "2026-11-15T02:00:17+00:00",
-      "score": 6,
-      "event_key": "differences between Edgar Wright Ant-Man draft and final film",
-      "title_ru": "9 отличий оригинального видения Edgar Wright для фильма Ant-Man",
-      "threads_teaser_ru": "Эдгар Райт планировал снять Ant-Man как полностью самостоятельное кино без связи с другими героями Marvel. Фильм мог сильно отличаться от того, что мы увидели в итоге: от состава команды грабителей до отсутствия Quantum Realm.",
-      "telegram_message_id": "2706",
-      "telegram_url": "https://t.me/gamepulse_newss/2706",
-      "telegram_published_at": "2026-11-15T02:02:56.928217+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/24465365/AntManWaspAnts.jpeg?w=1600&h=900&fit=crop",
-      "video_url": "https://video.polygonimages.com/2026/11/sq-mcelroys-3draft-1794512609.mp4",
-      "threads_published_at": "2026-11-15T02:02:58.186749+00:00"
-    },
-    {
       "fingerprint": "4669c5194f9441875312dabd",
       "title": "GTA 6 Is Like The Olympics – “A Rare Cultural Moment” With Massive Ripple Effects",
       "url": "https://gamespot.com/articles/gta-6-is-like-the-olympics-a-rare-cultural-moment-with-massive-ripple-effects",
@@ -20498,7 +20480,23 @@
       "threads_id": "disabled",
       "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/HOOT-1232x706-1.png?w=300",
       "threads_published_at": "2026-12-09T17:32:46.609402+00:00"
+    },
+    {
+      "fingerprint": "6db015fe230e5e64ae2404c3",
+      "title": "Available for XBOX Insiders: Close Out the Year with Custom Dynamic Backgrounds, New Badges, and More",
+      "url": "https://news.xbox.com/en-us/2026/12/09/xbox-insiders-february-2027-console-features-2",
+      "source": "Xbox Wire",
+      "published_at_source": "2026-12-09T17:30:02+00:00",
+      "score": 14,
+      "event_key": "xbox-insiders-new-features-dynamic-backgrounds-badges",
+      "title_ru": "Новые функции для XBOX Insiders: динамические фоны, значки и многое другое",
+      "threads_teaser_ru": "Участникам XBOX Insiders стали доступны кастомные динамические фоны, созданные на ПК, обновленный интерфейс What’s New, а также новые значки достижений и наград для профиля.",
+      "telegram_message_id": "3909",
+      "telegram_url": "https://t.me/gamepulse_newss/3909",
+      "telegram_published_at": "2026-12-09T17:47:51.246593+00:00",
+      "threads_id": null,
+      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/0.-Hero-261209-f139614ff5eec314d197-1024x576.png"
     }
   ],
-  "updated_at": "2026-12-09T17:32:46.609491+00:00"
+  "updated_at": "2026-12-09T17:47:51.246727+00:00"
 }
