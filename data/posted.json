@@ -20497,10 +20497,11 @@
       "telegram_message_id": "3879",
       "telegram_url": "https://t.me/gamepulse_newss/3879",
       "telegram_published_at": "2026-12-09T09:02:11.081727+00:00",
-      "threads_id": null,
+      "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/violet-patty-shermy-the-snoopy-show.avif?w=1600&h=900&fit=crop",
-      "video_url": "https://video.polygonimages.com/2026/08/how-are-comics-made-and-who-makes-them-1787662417.mp4"
+      "video_url": "https://video.polygonimages.com/2026/08/how-are-comics-made-and-who-makes-them-1787662417.mp4",
+      "threads_published_at": "2026-12-09T09:02:12.958376+00:00"
     }
   ],
-  "updated_at": "2026-12-09T09:02:11.081853+00:00"
+  "updated_at": "2026-12-09T09:02:12.958474+00:00"
 }
