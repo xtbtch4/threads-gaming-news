@@ -1,24 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "5c076e1addad0c027c922f01",
-      "title": "Zelda Fans Who Loved Ocarina of Time Need to Play This Game Next",
-      "url": "https://polygon.com/zelda-link-past-retrospective-35-years",
-      "source": "Polygon",
-      "published_at_source": "2026-11-14T09:00:17+00:00",
-      "score": 8,
-      "event_key": "retrospective of The Legend of Zelda A Link to the Past",
-      "title_ru": "Почему стоит сыграть в The Legend of Zelda: A Link to the Past после Ocarina of Time",
-      "threads_teaser_ru": "Закончили прохождение ремейка The Legend of Zelda: Ocarina of Time и не знаете, что запустить дальше? Автор Polygon советует обратить внимание на игру, которая заложила основы для многих механик серии — классическую The Legend of Zelda: A Link to the Past.",
-      "telegram_message_id": "2672",
-      "telegram_url": "https://t.me/gamepulse_newss/2672",
-      "telegram_published_at": "2026-11-14T09:18:29.947232+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/24100929/Link.jpg?w=1600&h=900&fit=crop",
-      "video_url": "https://video.polygonimages.com/2026/09/the-legend-of-zelda-ocarina-of-time-the-legend-of-zelda-40th-anniversary-direct-9-8-2026-1788885700.mp4",
-      "threads_published_at": "2026-11-14T09:18:31.235892+00:00"
-    },
-    {
       "fingerprint": "6d5f5e7c8041f1b5c163c876",
       "title": "Interest in The Legend of Zelda was \"getting smaller and smaller\" before Breath of the Wild, according to former Nintendo marketing leads",
       "url": "https://eurogamer.net/legend-of-zelda-smaller-before-breath-of-the-wild",
@@ -20502,7 +20484,23 @@
       "threads_id": "disabled",
       "image_url": "https://blog.playstation.com/tachyon/2026/12/06b1526b2cd6b3aa803953c3d924a52d824206a7-scaled.png",
       "threads_published_at": "2026-12-09T00:47:08.703155+00:00"
+    },
+    {
+      "fingerprint": "733c3e8d1cda9a2c08c0db47",
+      "title": "GTA 6 Has a Massive Conspiracy That Is Sending Fans All Over the Map Trying to Connect the Dots",
+      "url": "https://ign.com/articles/gta-6-gliding-man-conspiracy-easter-egg-firewatch-towers",
+      "source": "IGN",
+      "published_at_source": "2026-12-08T11:42:00+00:00",
+      "score": 7,
+      "event_key": "gta 6 massive conspiracy leonida clues",
+      "title_ru": "Фанаты GTA 6 ищут следы загадочного заговора на карте игры",
+      "threads_teaser_ru": "Игроки в GTA 6 массово исследуют карту Леониды в попытках разгадать масштабную теорию заговора и соединить все загадочные подсказки воедино.",
+      "telegram_message_id": "3875",
+      "telegram_url": "https://t.me/gamepulse_newss/3875",
+      "telegram_published_at": "2026-12-09T01:02:22.580109+00:00",
+      "threads_id": null,
+      "image_url": ""
     }
   ],
-  "updated_at": "2026-12-09T00:47:08.703252+00:00"
+  "updated_at": "2026-12-09T01:02:22.580221+00:00"
 }
