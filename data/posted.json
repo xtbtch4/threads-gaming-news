@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "7ccdd2bf648633c32dc538fd",
-      "title": "When GTA 5 Took On Zuckerberg and Hit Peak Satire - IGN",
-      "url": "https://ign.com/articles/when-gta-5-took-on-zuckerberg-and-hit-peak-satire",
-      "source": "IGN",
-      "published_at_source": "2026-11-14T08:30:00+00:00",
-      "score": 12,
-      "event_key": "grand_theft_auto_v_friend_request_mission_satire",
-      "title_ru": "Когда Grand Theft Auto V высмеяла Кремниевую долину",
-      "threads_teaser_ru": "В материале IGN вспоминают миссию Friend Request из Grand Theft Auto V, где разработчики высмеяли Кремниевую долину, стартапы и главу LifeInvader Джея Норриса.",
-      "telegram_message_id": "2685",
-      "telegram_url": "https://t.me/gamepulse_newss/2685",
-      "telegram_published_at": "2026-11-14T16:47:06.300975+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/10/gta-5-aotl-blog-1794325834932.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-14T16:47:07.708553+00:00"
-    },
-    {
       "fingerprint": "7774c122fe2c75543237780a",
       "title": "The Zelda: Ocarina of Time Remake Is an Event Even if You’re Not Playing It",
       "url": "https://polygon.com/switchboard-zelda-ocarina-of-time-reception",
@@ -20500,7 +20483,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/runescape-dragonwilds-luminance.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-09T11:47:24.030764+00:00"
+    },
+    {
+      "fingerprint": "4ba79df6be3d3d8f6fc65be5",
+      "title": "Frank Miller, The Comic Book Legend Who Redefined Batman And Daredevil, Has Died",
+      "url": "https://gamespot.com/articles/frank-miller-the-comic-book-legend-who-redefined-batman-and-daredevil-has-died",
+      "source": "GameSpot",
+      "published_at_source": "2026-12-08T17:18:16+00:00",
+      "score": 6,
+      "event_key": "frank-miller-legendary-comic-book-creator-has-died",
+      "title_ru": "Умер легендарный автор комиксов Frank Miller",
+      "threads_teaser_ru": "В возрасте 69 лет скончался легендарный автор комиксов Frank Miller, переосмысливший Batman и Daredevil. Его работы и стиль оказали огромное влияние не только на литературу, но и на видеоигры, включая серию Batman: Arkham.",
+      "telegram_message_id": "3888",
+      "telegram_url": "https://t.me/gamepulse_newss/3888",
+      "telegram_published_at": "2026-12-09T12:02:16.298199+00:00",
+      "threads_id": null,
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/frank-miller.jpg?w=300"
     }
   ],
-  "updated_at": "2026-12-09T11:47:24.030856+00:00"
+  "updated_at": "2026-12-09T12:02:16.298296+00:00"
 }
