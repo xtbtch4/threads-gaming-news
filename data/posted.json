@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "e0b649ac355f43d235585cf4",
-      "title": "Nintendo Officially Reveals New Kirby Game for Switch 2",
-      "url": "https://polygon.com/kirby-world-beyond-nintendo-switch-2-2027",
-      "source": "Polygon",
-      "published_at_source": "2026-11-15T00:19:17+00:00",
-      "score": 12,
-      "event_key": "kirby and the world beyond nintendo switch 2 2027",
-      "title_ru": "Nintendo анонсировала Kirby and the World Beyond для Nintendo Switch 2",
-      "threads_teaser_ru": "Nintendo анонсировала масштабное трехмерное приключение Kirby and the World Beyond для консоли Nintendo Switch 2. Релиз игры запланирован на весну 2027 года в честь 35-летия франшизы.",
-      "telegram_message_id": "2703",
-      "telegram_url": "https://t.me/gamepulse_newss/2703",
-      "telegram_published_at": "2026-11-15T00:32:10.990954+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/ns2_kirbyandtheworldbeyond_scrn_19.jpeg?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-15T00:32:12.252900+00:00"
-    },
-    {
       "fingerprint": "b03b29b034e0a60aa24bf9bc",
       "title": "10 Must-Play Co-Op Games for People With Real-Life Schedules",
       "url": "https://polygon.com/co-op-games-real-life-schedules",
@@ -20500,7 +20483,23 @@
       "threads_id": "disabled",
       "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/2.jpg?w=300",
       "threads_published_at": "2026-12-09T16:48:27.141061+00:00"
+    },
+    {
+      "fingerprint": "6cd5fbfd1841f41db836f55a",
+      "title": "2026 Creations Spotlight",
+      "url": "https://bethesda.net/en-US/news/2026-creations-spotlight-fallout-skyrim-starfield",
+      "source": "Bethesda",
+      "published_at_source": "2026-12-09T00:00:00+00:00",
+      "score": 15,
+      "event_key": "bethesda 2026 creations spotlight fallout skyrim starfield",
+      "title_ru": "Подборка модификаций Creations 2026 года для Fallout 4, Skyrim и Starfield",
+      "threads_teaser_ru": "Bethesda опубликовала подборку лучших модификаций Creations для Fallout 4, Skyrim и Starfield на Xbox, PlayStation и PC, добавив новые квесты, компаньонов и масштабные дополнения.",
+      "telegram_message_id": "3906",
+      "telegram_url": "https://t.me/gamepulse_newss/3906",
+      "telegram_published_at": "2026-12-09T17:03:24.221748+00:00",
+      "threads_id": null,
+      "image_url": "https://res.cloudinary.com/dewzjk72j/image/authenticated/s--foIxQPe7--/c_lfill,w_1200,h_630/f_auto:image,q_auto/v1/cms/Fever-Dreams_BoxArt--2-.png-87585e2d24923f320c792e3576dd4565"
     }
   ],
-  "updated_at": "2026-12-09T16:48:27.141144+00:00"
+  "updated_at": "2026-12-09T17:03:24.221834+00:00"
 }
