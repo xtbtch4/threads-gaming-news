@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "05828535fd1f37f1cb6ea4ee",
-      "title": "Chris Pratt Says He 'Would Love' James Gunn to Return for Guardians of the Galaxy Vol. 4 After Leaving DC",
-      "url": "https://ign.com/articles/chris-pratt-says-he-would-love-james-gunn-to-return-for-guardians-of-the-galaxy-vol-4-after-leaving-dc",
-      "source": "IGN",
-      "published_at_source": "2026-11-14T18:27:44+00:00",
-      "score": 15,
-      "event_key": "chris pratt wants james gunn for guardians of the galaxy vol 4",
-      "title_ru": "Chris Pratt хочет снова поработать с James Gunn над Guardians of the Galaxy Vol. 4",
-      "threads_teaser_ru": "Chris Pratt заявил, что хотел бы вновь поработать с James Gunn над фильмом Guardians of the Galaxy Vol. 4 после ухода режиссёра из DC Studios.",
-      "telegram_message_id": "2691",
-      "telegram_url": "https://t.me/gamepulse_newss/2691",
-      "telegram_published_at": "2026-11-14T19:02:19.871116+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2023/04/17/guardiansofthegalaxy3-1681725232159.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-14T19:02:21.205078+00:00"
-    },
-    {
       "fingerprint": "1a1f9b93c1bb6e71d9d7feb6",
       "title": "Congratulations to people who feel mean shooting random NPCs, because GTA 6 tries \"to provide mechanisms that encourage\" empathy",
       "url": "https://rockpapershotgun.com/congratulations-to-people-who-feel-mean-shooting-random-npcs-because-gta-6-tries-to-provide-mechanisms-that-encourage-empathy",
@@ -20500,7 +20483,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/tom-holland-peter-parker-shocked-spider-man-far-from-home.jpg?w=1600&h=900&fit=crop",
       "threads_published_at": "2026-12-09T13:17:10.727448+00:00"
+    },
+    {
+      "fingerprint": "141ce28656ab8aab8379b188",
+      "title": "'You Already Have a Card Game': Star Wars Unlimited Players Push Back on Magic Crossover",
+      "url": "https://polygon.com/magic-the-gathering-star-wars-unlimited-reaction",
+      "source": "Polygon",
+      "published_at_source": "2026-12-09T13:24:43+00:00",
+      "score": 10,
+      "event_key": "magic the gathering star wars crossover concerns unlimited players",
+      "title_ru": "Анонс кроссовера Magic: The Gathering и Star Wars вызвал тревогу у фанатов Star Wars: Unlimited",
+      "threads_teaser_ru": "Анонс кроссовера Magic: The Gathering и Star Wars встревожил сообщество настольной игры Star Wars: Unlimited. Игроки опасаются за будущее своего проекта.",
+      "telegram_message_id": "3894",
+      "telegram_url": "https://t.me/gamepulse_newss/3894",
+      "telegram_published_at": "2026-12-09T13:47:01.431029+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screenshot-2026-12-08-at-18-39-14.png?w=1200&h=675&fit=crop"
     }
   ],
-  "updated_at": "2026-12-09T13:17:10.727527+00:00"
+  "updated_at": "2026-12-09T13:47:01.431139+00:00"
 }
