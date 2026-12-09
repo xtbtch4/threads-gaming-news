@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "2d3998c35624a6fa65cfea4a",
-      "title": "GTA 6 Will Do Something the Franchise Has Never Done Before: Encourage Empathy",
-      "url": "https://ign.com/articles/gta-6-will-do-something-the-franchise-has-never-done-before-encourage-empathy",
-      "source": "IGN",
-      "published_at_source": "2026-11-14T17:19:13+00:00",
-      "score": 13,
-      "event_key": "gta-6-will-feature-mechanisms-that-encourage-empathy",
-      "title_ru": "GTA 6 предложит игрокам механизмы для проявления эмпатии",
-      "threads_teaser_ru": "Rockstar подтвердила, что в GTA 6 появятся новые механики, которые впервые в истории франшизы будут поощрять эмпатию. Главные герои Jason и Lucia позволят игрокам быть не только преступниками.",
-      "telegram_message_id": "2687",
-      "telegram_url": "https://t.me/gamepulse_newss/2687",
-      "telegram_published_at": "2026-11-14T18:02:29.672999+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/05/jason-and-lucia-14-1793891731334.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-14T18:02:32.193894+00:00"
-    },
-    {
       "fingerprint": "48f792fc993222eab7d5ba10",
       "title": "From 2D to 3D and back to 2D again, the original platforming classic Super Meat Boy returns with a slick remaster complete with new levels and too many old saws",
       "url": "https://rockpapershotgun.com/from-2d-to-3d-and-back-to-2d-again-the-original-platforming-classic-super-meat-boy-returns-with-a-slick-remaster-complete-with-new-levels-and-too-many-old-saws",
@@ -20500,7 +20483,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/Grand-Theft-Auto-VI_20261209104111_-cropped.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-09T12:16:59.892001+00:00"
+    },
+    {
+      "fingerprint": "0e9f8f13f121a28bd5baa24b",
+      "title": "After half a decade in the making, the antitrust lawsuit against Valve over their alleged Steam monopoly is getting put to trial next year",
+      "url": "https://rockpapershotgun.com/after-half-a-decade-in-the-making-the-antitrust-lawsuit-against-valve-over-their-alleged-steam-monopoly-is-getting-put-to-trial-next-year",
+      "source": "Rock Paper Shotgun",
+      "published_at_source": "2026-12-09T12:30:00+00:00",
+      "score": 12,
+      "event_key": "valve antitrust lawsuit steam trial date",
+      "title_ru": "Антимонопольный иск против Valve дошел до даты судебного разбирательства",
+      "threads_teaser_ru": "Антимонопольный иск против Valve по поводу предполагаемой монополии Steam наконец получил дату судебного разбирательства. Сам процесс должен начаться в мае 2027 года.",
+      "telegram_message_id": "3890",
+      "telegram_url": "https://t.me/gamepulse_newss/3890",
+      "telegram_published_at": "2026-12-09T12:32:29.882599+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/steam_ROoZJs3.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-09T12:16:59.892086+00:00"
+  "updated_at": "2026-12-09T12:32:29.882730+00:00"
 }
