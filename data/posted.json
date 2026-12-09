@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "ad688ae29c5cfd4cff348652",
-      "title": "No One Injured After Gunman Opens Fire On Xbox Studio",
-      "url": "https://polygon.com/inxile-entertainment-shooting-xbox",
-      "source": "Polygon",
-      "published_at_source": "2026-11-15T14:49:51+00:00",
-      "score": 8,
-      "event_key": "inxile entertainment office shooting no injuries",
-      "title_ru": "Стрельба у офиса inXile Entertainment обошлась без пострадавших",
-      "threads_teaser_ru": "В офис студии inXile Entertainment в Калифорнии стрелял злоумышленник, но никто из разработчиков не пострадал. Подозреваемый задержан, а на планах по разработке Clockwork Revolution инцидент не отразился.",
-      "telegram_message_id": "2718",
-      "telegram_url": "https://t.me/gamepulse_newss/2718",
-      "telegram_published_at": "2026-11-15T15:31:58.132774+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/ss_6f5cdefeaa1a4bb9644314b522c11bc8de325832-1920x1080.jpg?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-15T15:31:59.447491+00:00"
-    },
-    {
       "fingerprint": "31e1d1cfeeb5a93abd27147d",
       "title": "Xbox at 25: My Memories From Across Xbox’s Entire (and Quite Incredible) History",
       "url": "https://ign.com/articles/xbox-at-25-my-memories-from-across-xboxs-entire-and-quite-incredible-history",
@@ -20494,7 +20477,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/GTA-6-Lucia_bnyTxLW.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-09T20:47:39.653247+00:00"
+    },
+    {
+      "fingerprint": "95146d55b3de49ff5b0aabed",
+      "title": "Twin Peaks Game Officially Announced With First Look at Gameplay and How It Connects to the Original Series",
+      "url": "https://ign.com/articles/twin-peaks-game-announcement",
+      "source": "IGN",
+      "published_at_source": "2026-12-09T11:29:00+00:00",
+      "score": 12,
+      "event_key": "official announcement of new Twin Peaks video game",
+      "title_ru": "Анонсирована видеоигра по вселенной Twin Peaks",
+      "threads_teaser_ru": "Видеоигра по культовому сериалу Twin Peaks официально анонсирована. Авторы проекта показали первые кадры геймплея и подтвердили, что история будет напрямую связана с оригинальным шоу Дэвида Линча. Подробности о платформе и дате релиза пока не раскрыты.",
+      "telegram_message_id": "3921",
+      "telegram_url": "https://t.me/gamepulse_newss/3921",
+      "telegram_published_at": "2026-12-09T21:02:40.285276+00:00",
+      "threads_id": null,
+      "image_url": ""
     }
   ],
-  "updated_at": "2026-12-09T20:47:39.653332+00:00"
+  "updated_at": "2026-12-09T21:02:40.285364+00:00"
 }
