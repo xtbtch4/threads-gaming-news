@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "e32f073a4343025cf84c931e",
-      "title": "The 2026 GOTY Race Could Be a Disaster for Indie Games",
-      "url": "https://polygon.com/goty-2026-game-awards-indie-big-walk-ai",
-      "source": "Polygon",
-      "published_at_source": "2026-11-15T17:00:19+00:00",
-      "score": 6,
-      "event_key": "big walk ai controversy 2026 game awards",
-      "title_ru": "Инди-игры могут столкнуться с трудностями в гонке за GOTY в 2026 году",
-      "threads_teaser_ru": "Успех инди-игр на The Game Awards в 2025 году может не повториться в 2026-м. Главный претендент в лице Big Walk столкнулся с серьезным скандалом из-за использования генеративного ИИ при написании кода.",
-      "telegram_message_id": "2721",
-      "telegram_url": "https://t.me/gamepulse_newss/2721",
-      "telegram_published_at": "2026-11-15T17:16:58.232446+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/07/big_walk_ho2uyexilo.jpg?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-15T17:16:59.575091+00:00"
-    },
-    {
       "fingerprint": "daae082270a514a02f38ca60",
       "title": "Cyberpunk 2077 mod Torrent adds 3D rain, lightning storms, and tyre spray to Night City",
       "url": "https://eurogamer.net/cyberpunk-2077-torrent-rain-weather-mod",
@@ -20494,7 +20477,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/04/screenshot-2026-04-09-at-11-26-46-am-1.jpg?w=1600&h=900&fit=crop",
       "threads_published_at": "2026-12-09T21:32:26.938974+00:00"
+    },
+    {
+      "fingerprint": "4c8f6e87881443e410ff75bc",
+      "title": "What time does the Silksong Sea of Sorrow DLC release in your time zone?",
+      "url": "https://polygon.com/silksong-sea-of-sorrow-dlc-release-time-est-pst",
+      "source": "Polygon",
+      "published_at_source": "2026-12-09T20:21:23+00:00",
+      "score": 10,
+      "event_key": "Silksong Sea of Sorrow DLC potential release time",
+      "title_ru": "Вероятное время выхода дополнения Sea of Sorrow для Silksong",
+      "threads_teaser_ru": "Team Cherry готовится к релизу бесплатного дополнения Sea of Sorrow для Silksong. Судя по прошлым графикам студии, выход расширения ожидается 11 декабря в 10:00 ET. Игроков ждут новые враги, морские локации и механики, включая рыбалку.",
+      "telegram_message_id": "3924",
+      "telegram_url": "https://t.me/gamepulse_newss/3924",
+      "telegram_published_at": "2026-12-09T21:47:34.362581+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/10/silksong-1.jpg?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-12-09T21:32:26.939080+00:00"
+  "updated_at": "2026-12-09T21:47:34.362680+00:00"
 }
