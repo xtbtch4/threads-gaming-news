@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "f04d52ca8057904c77bb5e3b",
-      "title": "Calvin and Hobbes’ 5 Greatest Spaceman Spiff Comic Strips",
-      "url": "https://polygon.com/calvin-hobbes-best-spaceman-spiff-comics",
-      "source": "Polygon",
-      "published_at_source": "2026-11-15T00:00:17+00:00",
-      "score": 5,
-      "event_key": "Polygon lists best Spaceman Spiff comics from Calvin and Hobbes",
-      "title_ru": "Polygon представил подборку лучших комиксов про Spaceman Spiff из Calvin and Hobbes",
-      "threads_teaser_ru": "Polygon составил список лучших выпусков Calvin and Hobbes, посвященных фантазиям главного героя о космических путешествиях. Рассказываем, как Билл Уоттерсон придумал альтер-эго Spaceman Spiff и почему эти комиксы стали одними из самых визуально выразительных.",
-      "telegram_message_id": "2702",
-      "telegram_url": "https://t.me/gamepulse_newss/2702",
-      "telegram_published_at": "2026-11-15T00:17:17.813980+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/calvin-hobbes-spaceman.avif?w=1200&h=675&fit=crop",
-      "threads_published_at": "2026-11-15T00:17:19.131101+00:00"
-    },
-    {
       "fingerprint": "e0b649ac355f43d235585cf4",
       "title": "Nintendo Officially Reveals New Kirby Game for Switch 2",
       "url": "https://polygon.com/kirby-world-beyond-nintendo-switch-2-2027",
@@ -20500,7 +20483,23 @@
       "threads_id": "disabled",
       "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/1.jpg?w=300",
       "threads_published_at": "2026-12-09T16:32:54.159105+00:00"
+    },
+    {
+      "fingerprint": "feff551325886e6281189239",
+      "title": "Fallout Pets Announcement Video",
+      "url": "https://gamespot.com/videos/fallout-pets-announcement-video",
+      "source": "GameSpot",
+      "published_at_source": "2026-12-09T16:00:00+00:00",
+      "score": 15,
+      "event_key": "bethesda fallout pets announcement with dallas pets alive devcats",
+      "title_ru": "Bethesda анонсировала кроссовер Fallout с котами",
+      "threads_teaser_ru": "Bethesda объединила усилия с Dallas Pets Alive и Devcats, чтобы добавить кошачьи мотивы из Fallout сразу в несколько видеоигр. Что именно ждет игроков, пока держится в секрете.",
+      "telegram_message_id": "3905",
+      "telegram_url": "https://t.me/gamepulse_newss/3905",
+      "telegram_published_at": "2026-12-09T16:48:25.512308+00:00",
+      "threads_id": null,
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/2.jpg?w=300"
     }
   ],
-  "updated_at": "2026-12-09T16:32:54.159191+00:00"
+  "updated_at": "2026-12-09T16:48:25.512414+00:00"
 }
