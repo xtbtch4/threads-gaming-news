@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "afcddae5655a27e7f681c5ca",
-      "title": "Rasen, out in early access now, is a PvP focused take on Dark Souls that borrows one of fighting games' best techy tricks",
-      "url": "https://rockpapershotgun.com/rasen-out-in-early-access-now-is-a-pvp-focused-take-on-dark-souls-that-borrows-one-of-fighting-games-best-techy-tricks",
-      "source": "Rock Paper Shotgun",
-      "published_at_source": "2026-11-14T21:31:00+00:00",
-      "score": 9,
-      "event_key": "Rasen early access launch",
-      "title_ru": "Rasen вышла в ранний доступ",
-      "threads_teaser_ru": "PvP-ориентированная игра Rasen вышла в ранний доступ в Steam. Проект делает ставку на динамичные бои на холодном оружии и, что необычно для 3D-арен, использует технологию rollback netcode для снижения задержек. Доступна демоверсия.",
-      "telegram_message_id": "2698",
-      "telegram_url": "https://t.me/gamepulse_newss/2698",
-      "telegram_published_at": "2026-11-14T21:32:57.338653+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/rasen.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-14T21:32:58.622854+00:00"
-    },
-    {
       "fingerprint": "728d77c0d8d80e5a11d199db",
       "title": "Resident Evil Requiem Star Hopes Grace Ashcroft Has 'a Long Way to Go' Even if She Won't 'Ever Be a Leon Character'",
       "url": "https://ign.com/articles/resident-evil-requiem-star-hopes-grace-ashcroft-has-a-long-way-to-go-even-if-she-wont-ever-be-a-leon-character",
@@ -20499,7 +20482,24 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta6-should-you-save-kyle-1.jpg?w=1600&h=900&fit=crop",
       "threads_published_at": "2026-12-09T15:32:48.756483+00:00"
+    },
+    {
+      "fingerprint": "e942032e52d777511b49013a",
+      "title": "Magic's Biggest Pauper Event Keeps Breaking Records",
+      "url": "https://polygon.com/magic-mtg-pauper-paupergeddon-eternal-edition-weekend-decks-results",
+      "source": "Polygon",
+      "published_at_source": "2026-12-09T15:00:18+00:00",
+      "score": 8,
+      "event_key": "paupergeddon tournament breaks attendance records at eternal weekend",
+      "title_ru": "Турнир Paupergeddon установил новый рекорд посещаемости",
+      "threads_teaser_ru": "Турнир Paupergeddon по Magic: The Gathering в Италии собрал рекордные 1,269 участников, обогнав чемпионат по Legacy. Формат привлекает игроков доступной стоимостью и глубокой стратегией.",
+      "telegram_message_id": "3901",
+      "telegram_url": "https://t.me/gamepulse_newss/3901",
+      "telegram_published_at": "2026-12-09T15:47:50.589093+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/tolarian-terror-art-series-dominaria-united-art-series-18-cdbcee29-3800-475f-870a-bbe6dd690375-16x9.png?w=1200&h=675&fit=crop",
+      "video_url": "https://video.polygonimages.com/2026/12/magic-the-gathering-x-star-wars-tm-official-announcement-1796751610.mp4"
     }
   ],
-  "updated_at": "2026-12-09T15:32:48.756575+00:00"
+  "updated_at": "2026-12-09T15:47:50.589192+00:00"
 }
