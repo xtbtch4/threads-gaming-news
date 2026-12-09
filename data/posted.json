@@ -1,24 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "b03b29b034e0a60aa24bf9bc",
-      "title": "10 Must-Play Co-Op Games for People With Real-Life Schedules",
-      "url": "https://polygon.com/co-op-games-real-life-schedules",
-      "source": "Polygon",
-      "published_at_source": "2026-11-15T01:00:17+00:00",
-      "score": 8,
-      "event_key": "co-op games for busy schedules list by polygon",
-      "title_ru": "Подборка кооперативных игр для тех, у кого мало свободного времени",
-      "threads_teaser_ru": "Мало времени на игры? Polygon составили список из 10 кооперативных проектов, в которые комфортно играть при плотном графике: от сессионных развлечений до кампаний с Friend’s Pass для игры вдвоем с одной копии.",
-      "telegram_message_id": "2704",
-      "telegram_url": "https://t.me/gamepulse_newss/2704",
-      "telegram_published_at": "2026-11-15T01:03:00.154875+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22389863/snow__2_.png?w=1600&h=900&fit=crop",
-      "video_url": "https://video.polygonimages.com/2026/11/sq-mcelroys-3draft-1794512609.mp4",
-      "threads_published_at": "2026-11-15T01:03:01.518762+00:00"
-    },
-    {
       "fingerprint": "7f80160ec6c480f8469085f6",
       "title": "Stephen King’s Underrated 1980 Horror Thriller Gets New Prime Video Adaptation",
       "url": "https://polygon.com/stephen-king-prime-video-crouch-end-tv-show",
@@ -20500,7 +20482,23 @@
       "threads_id": "disabled",
       "image_url": "https://res.cloudinary.com/dewzjk72j/image/authenticated/s--foIxQPe7--/c_lfill,w_1200,h_630/f_auto:image,q_auto/v1/cms/Fever-Dreams_BoxArt--2-.png-87585e2d24923f320c792e3576dd4565",
       "threads_published_at": "2026-12-09T17:03:25.928667+00:00"
+    },
+    {
+      "fingerprint": "a44d014ee3267c5f2931bb35",
+      "title": "This Arcade Snowboarder Is Like The Lost Lovechild Child Of SSX And Jet Set Radio",
+      "url": "https://gamespot.com/articles/this-arcade-snowboarder-is-like-the-lost-lovechild-child-of-ssx-and-jet-set-radio",
+      "source": "GameSpot",
+      "published_at_source": "2026-12-09T17:06:39+00:00",
+      "score": 15,
+      "event_key": "hyperyuki snowboard syndicate announcement and release window",
+      "title_ru": "Анонсирована аркадная игра Hyperyuki: Snowboard Syndicate",
+      "threads_teaser_ru": "Аркадный сноубординг Hyperyuki: Snowboard Syndicate объединяет черты SSX и Jet Set Radio. Игра предложит яркий стиль, кастомизацию райдеров и локальный мультипликатор, а релиз намечен на начало 2027 года.",
+      "telegram_message_id": "3907",
+      "telegram_url": "https://t.me/gamepulse_newss/3907",
+      "telegram_published_at": "2026-12-09T17:16:51.437233+00:00",
+      "threads_id": null,
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/ss_f6b3789fd83723233aea1564b971208ecdea8b29.1920x1080.jpg?w=300"
     }
   ],
-  "updated_at": "2026-12-09T17:03:25.928761+00:00"
+  "updated_at": "2026-12-09T17:16:51.437308+00:00"
 }
