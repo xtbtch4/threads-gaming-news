@@ -20496,10 +20496,11 @@
       "telegram_message_id": "3901",
       "telegram_url": "https://t.me/gamepulse_newss/3901",
       "telegram_published_at": "2026-12-09T15:47:50.589093+00:00",
-      "threads_id": null,
+      "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/tolarian-terror-art-series-dominaria-united-art-series-18-cdbcee29-3800-475f-870a-bbe6dd690375-16x9.png?w=1200&h=675&fit=crop",
-      "video_url": "https://video.polygonimages.com/2026/12/magic-the-gathering-x-star-wars-tm-official-announcement-1796751610.mp4"
+      "video_url": "https://video.polygonimages.com/2026/12/magic-the-gathering-x-star-wars-tm-official-announcement-1796751610.mp4",
+      "threads_published_at": "2026-12-09T15:47:52.550213+00:00"
     }
   ],
-  "updated_at": "2026-12-09T15:47:50.589192+00:00"
+  "updated_at": "2026-12-09T15:47:52.550337+00:00"
 }
