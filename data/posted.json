@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "f8edc8bdfab46d0930890d70",
-      "title": "What we've been playing - \"Whether he means to or not, he serves sass all over town\"",
-      "url": "https://eurogamer.net/what-weve-been-playing-sass-all-over-town-link-ocarina",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-14T08:00:00+00:00",
-      "score": 9,
-      "event_key": "eurogamer staff shares what they have been playing this week",
-      "title_ru": "Во что играют сотрудники Eurogamer: от Ocarina of Time до World of Warcraft",
-      "threads_teaser_ru": "Редакция Eurogamer рассказала о своих текущих игровых сессиях. Кто-то впервые проходит классическую Ocarina of Time, другие полностью погрузились в World of Warcraft или изучают стратегии в Fire Emblem.",
-      "telegram_message_id": "2671",
-      "telegram_url": "https://t.me/gamepulse_newss/2671",
-      "telegram_published_at": "2026-11-14T08:02:34.098906+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/link-ocarina-remake-adult.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-14T08:02:35.642928+00:00"
-    },
-    {
       "fingerprint": "5c076e1addad0c027c922f01",
       "title": "Zelda Fans Who Loved Ocarina of Time Need to Play This Game Next",
       "url": "https://polygon.com/zelda-link-past-retrospective-35-years",
@@ -20502,7 +20485,23 @@
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/23545250/nso_wolf_trap_1600_x_900_star_wars_empire_strikes_back.jpg?w=1200&h=675&fit=crop",
       "video_url": "https://video.polygonimages.com/2026/12/ep15-v2-1796310344.mp4",
       "threads_published_at": "2026-12-09T00:32:23.561657+00:00"
+    },
+    {
+      "fingerprint": "7d5843b599e9228c8c933400",
+      "title": "Announcing Nickelodeon Cozy Adventures, coming to PS5 Spring 2027",
+      "url": "https://blog.playstation.com/2026/12/08/announcing-nickelodeon-cozy-adventures-coming-to-ps5-spring-2027",
+      "source": "PlayStation Blog",
+      "published_at_source": "2026-12-08T13:30:15+00:00",
+      "score": 7,
+      "event_key": "nickelodeon-cozy-adventures-announced-for-ps5",
+      "title_ru": "Анонсирована Nickelodeon Cozy Adventures для PS5",
+      "threads_teaser_ru": "Анонсирована Nickelodeon Cozy Adventures для PS5, релиз которой состоится весной 2027 года. Игроков ждет уютное приключение в лагере вместе с персонажами SpongeBob, TMNT, Garfield и Avatar the Last Airbender.",
+      "telegram_message_id": "3874",
+      "telegram_url": "https://t.me/gamepulse_newss/3874",
+      "telegram_published_at": "2026-12-09T00:47:06.893962+00:00",
+      "threads_id": null,
+      "image_url": "https://blog.playstation.com/tachyon/2026/12/06b1526b2cd6b3aa803953c3d924a52d824206a7-scaled.png"
     }
   ],
-  "updated_at": "2026-12-09T00:32:23.561813+00:00"
+  "updated_at": "2026-12-09T00:47:06.894047+00:00"
 }
