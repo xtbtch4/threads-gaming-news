@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "81a66a35a108424fa037f51f",
-      "title": "I Loved My Xbox 360s–All Four Of Them",
-      "url": "https://gamespot.com/articles/i-loved-my-xbox-360s-all-four-of-them",
-      "source": "GameSpot",
-      "published_at_source": "2026-11-15T06:00:00+00:00",
-      "score": 10,
-      "event_key": "xbox celebrates 25 year anniversary and xbox 360",
-      "title_ru": "Xbox отмечает 25-летний юбилей",
-      "threads_teaser_ru": "Платформа Xbox празднует 25-летний юбилей, в честь которого авторы вспомнили культовую, но проблемную консоль Xbox 360 от Microsoft.",
-      "telegram_message_id": "2715",
-      "telegram_url": "https://t.me/gamepulse_newss/2715",
-      "telegram_published_at": "2026-11-15T14:32:01.053957+00:00",
-      "threads_id": "disabled",
-      "image_url": "",
-      "threads_published_at": "2026-11-15T14:32:02.518461+00:00"
-    },
-    {
       "fingerprint": "c8a567bb7092f57e1f300539",
       "title": "Blade Runner 2099 bosses hint at a possible \"triple-A\" Blade Runner game in the future - just don't expect it any time soon",
       "url": "https://eurogamer.net/blade-runner-2099-triple-a-talks",
@@ -20494,7 +20477,23 @@
       "threads_id": "disabled",
       "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/image-115-24c3bb6ade4cc6b84720.jpg",
       "threads_published_at": "2026-12-09T20:02:16.105457+00:00"
+    },
+    {
+      "fingerprint": "005bf7d0a14e311c7e97775b",
+      "title": "Salt and Sacrilege announced, coming to PS5 next year",
+      "url": "https://blog.playstation.com/2026/12/09/salt-and-sacrilege-announced-coming-to-ps5-next-year",
+      "source": "PlayStation Blog",
+      "published_at_source": "2026-12-09T20:00:32+00:00",
+      "score": 14,
+      "event_key": "salt and sacrilege announced for ps5",
+      "title_ru": "Анонсирован Salt and Sacrilege для PS5",
+      "threads_teaser_ru": "Анонсирован Salt and Sacrilege — мрачный 2D Soulslike с упором на парирования и открытым миром. Игра станет третьей частью серии Salt and Sanctuary и выйдет на PS5 в следующем году.",
+      "telegram_message_id": "3918",
+      "telegram_url": "https://t.me/gamepulse_newss/3918",
+      "telegram_published_at": "2026-12-09T20:17:18.980721+00:00",
+      "threads_id": null,
+      "image_url": "https://blog.playstation.com/tachyon/2048/12/257e87c7f63a4e3a1d6bf82488e5f919ba3bdad3.jpg"
     }
   ],
-  "updated_at": "2026-12-09T20:02:16.105546+00:00"
+  "updated_at": "2026-12-09T20:17:18.980813+00:00"
 }
