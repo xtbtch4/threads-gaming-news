@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "9a576df8e7836798dbf1a37c",
-      "title": "GTA 6 Release Day: Everything To Know To Be Ready On Day One",
-      "url": "https://polygon.com/gta-6-when-does-it-come-out-ps5-pro-crossplay-countdown-preorder-preload",
-      "source": "Polygon",
-      "published_at_source": "2026-11-14T11:30:17+00:00",
-      "score": 14,
-      "event_key": "gta-6-release-details-november-2026",
-      "title_ru": "Что нужно знать о релизе GTA 6",
-      "threads_teaser_ru": "GTA 6 выходит 19 ноября 2026 года на PS5 и Xbox Series X. Для установки понадобится 212 ГБ памяти. Игра предложит одиночную историю Джейсона и Люции и ограничение в 30 FPS.",
-      "telegram_message_id": "2678",
-      "telegram_url": "https://t.me/gamepulse_newss/2678",
-      "telegram_published_at": "2026-11-14T11:32:10.319906+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/jason_and_lucia_20-1.jpg?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-14T11:32:11.616157+00:00"
-    },
-    {
       "fingerprint": "342926eefdebf4487984fdf9",
       "title": "20 Years Ago, the Best Sci-Fi Show of the Century Delivered the Most Epic Space Battle in TV History",
       "url": "https://polygon.com/battlestar-galactica-season-3-exodus-20-year-anniversary-adama-maneuver",
@@ -20501,7 +20484,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/sony-ps5-discs.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-09T09:32:29.796189+00:00"
+    },
+    {
+      "fingerprint": "601c4e8dda9723967ead2248",
+      "title": "Collectibles Now Make Up More Than Half Of GameStop’s Retail Sales",
+      "url": "https://gamespot.com/articles/collectibles-now-make-up-more-than-half-of-gamestop-retail-sales",
+      "source": "GameSpot",
+      "published_at_source": "2026-12-09T09:49:11+00:00",
+      "score": 6,
+      "event_key": "gamestop_third_quarter_earnings_collectibles_sales",
+      "title_ru": "Коллекционные товары принесли GameStop больше половины розничных продаж",
+      "threads_teaser_ru": "Коллекционные товары впервые составили более половины розничных продаж GameStop благодаря росту на 47%. Основную роль сыграли карточные игры, такие как Pokémon. При этом инвестиции компании в eBay принесли больше дохода, чем вся розница.",
+      "telegram_message_id": "3881",
+      "telegram_url": "https://t.me/gamepulse_newss/3881",
+      "telegram_published_at": "2026-12-09T10:02:28.857229+00:00",
+      "threads_id": null,
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/3757478-gamestop-2545014737.jpg?w=300"
     }
   ],
-  "updated_at": "2026-12-09T09:32:29.796278+00:00"
+  "updated_at": "2026-12-09T10:02:28.857348+00:00"
 }
