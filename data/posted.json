@@ -1,24 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "2334340772aac1cc276fc075",
-      "title": "Magic Is Bringing Back Its Most Controversial Creature Type",
-      "url": "https://polygon.com/magic-the-gathering-new-sliver-cards-tease",
-      "source": "Polygon",
-      "published_at_source": "2026-11-14T18:03:43+00:00",
-      "score": 8,
-      "event_key": "Aaron Forsythe confirms return of Slivers to Magic: The Gathering",
-      "title_ru": "Wizards of the Coast подтвердили возвращение типа существ Slivers в Magic: The Gathering",
-      "threads_teaser_ru": "В Magic: The Gathering скоро вернутся Slivers. Вице-президент по дизайну Aaron Forsythe подтвердил, что у команды есть план по возвращению этих противоречивых существ в игру, но сроки пока держатся в секрете.",
-      "telegram_message_id": "2689",
-      "telegram_url": "https://t.me/gamepulse_newss/2689",
-      "telegram_published_at": "2026-11-14T18:32:45.727513+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/07/the-first-sliver-mtg-art.jpg?w=1600&h=900&fit=crop",
-      "video_url": "https://video.polygonimages.com/2026/11/planeswalker-sneak-peek-netflix-1794597130.mp4",
-      "threads_published_at": "2026-11-14T18:32:47.123257+00:00"
-    },
-    {
       "fingerprint": "e7e7832a03cf4dda98033235",
       "title": "35 Years Later, Tim Burton’s Greatest Love Story Is Officially on Streaming",
       "url": "https://polygon.com/tim-burton-edward-scissorhands-love-story",
@@ -20501,7 +20483,23 @@
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/25173857/MCDDAKN_EC008.jpg?w=1600&h=900&fit=crop",
       "video_url": "https://video.polygonimages.com/trailers/movies/5183.mp4",
       "threads_published_at": "2026-12-09T12:46:53.557639+00:00"
+    },
+    {
+      "fingerprint": "e548d1a00a973fec2ac3a669",
+      "title": "Forza Horizon 6 gets some competition, as Assetto Corsa Evo finally debuts its free roam mode that'll let you blast through sleepy German villages",
+      "url": "https://rockpapershotgun.com/forza-horizon-6-gets-some-competition-as-assetto-corsa-evo-finally-debuts-its-free-roam-mode-thatll-let-you-blast-through-sleepy-german-villages",
+      "source": "Rock Paper Shotgun",
+      "published_at_source": "2026-12-09T13:00:00+00:00",
+      "score": 12,
+      "event_key": "Assetto Corsa Evo free roam mode update",
+      "title_ru": "Assetto Corsa Evo получила режим свободной езды по дорогам Германии",
+      "threads_teaser_ru": "В раннем доступе Assetto Corsa Evo появился режим свободной езды. Обновление 0.10 открывает воссозданные дороги немецкого региона Айфель вокруг Nürburgring Nordschleife.",
+      "telegram_message_id": "3892",
+      "telegram_url": "https://t.me/gamepulse_newss/3892",
+      "telegram_published_at": "2026-12-09T13:02:38.895599+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/assetto-corsa-evo-free-roam-mode-debut-01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-09T12:46:53.557744+00:00"
+  "updated_at": "2026-12-09T13:02:38.895689+00:00"
 }
