@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "31e1d1cfeeb5a93abd27147d",
-      "title": "Xbox at 25: My Memories From Across Xbox’s Entire (and Quite Incredible) History",
-      "url": "https://ign.com/articles/xbox-at-25-my-memories-from-across-xboxs-entire-and-quite-incredible-history",
-      "source": "IGN",
-      "published_at_source": "2026-11-15T15:15:00+00:00",
-      "score": 11,
-      "event_key": "xbox 25 history retrospective and early memories",
-      "title_ru": "Воспоминания об истории консоли Xbox",
-      "threads_teaser_ru": "К 25-летию бренда Xbox вспоминаем главные вехи в истории консоли: от запуска Halo и появления революционного сервиса Xbox Live до культовых игр вроде Star Wars: Knights of the Old Republic и Tom Clancy’s Rainbow Six 3.",
-      "telegram_message_id": "2719",
-      "telegram_url": "https://t.me/gamepulse_newss/2719",
-      "telegram_published_at": "2026-11-15T16:16:45.833737+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/12/xbox-25-blogroll-1794443667177.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-15T16:16:47.329904+00:00"
-    },
-    {
       "fingerprint": "6982369cb2d459fd6a94fe5e",
       "title": "XBOX 25th Anniversary Magazine: Explore 25 Years of Games, Stories, and Memories",
       "url": "https://news.xbox.com/en-us/2026/11/15/xbox-25th-anniversary-the-magazine",
@@ -20494,7 +20477,23 @@
       "threads_id": "disabled",
       "image_url": "",
       "threads_published_at": "2026-12-09T21:02:41.913125+00:00"
+    },
+    {
+      "fingerprint": "e6ad2b79d04ad0fa417e0fc6",
+      "title": "From Children’s Book to Horror Game: The Story of Don’t Fret",
+      "url": "https://news.xbox.com/en-us/2026/12/09/dont-fret-childrens-story-to-horror",
+      "source": "Xbox Wire",
+      "published_at_source": "2026-12-09T17:00:00+00:00",
+      "score": 11,
+      "event_key": "release of psychological horror game Don’t Fret on Xbox",
+      "title_ru": "Состоялся релиз хоррора Don’t Fret",
+      "threads_teaser_ru": "На Xbox Series X|S вышел необычный психологический хоррор Don’t Fret. Игрокам предстоит примерить на себя роль гитары, запертой в жуткой музыкальной школе. В создании саундтрека участвовали десятки популярных Nerdcore-музыкантов.",
+      "telegram_message_id": "3922",
+      "telegram_url": "https://t.me/gamepulse_newss/3922",
+      "telegram_published_at": "2026-12-09T21:17:39.780331+00:00",
+      "threads_id": null,
+      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/DF_KeyArtPSD-ef802cf2f0f1f217f3ee.jpg"
     }
   ],
-  "updated_at": "2026-12-09T21:02:41.913217+00:00"
+  "updated_at": "2026-12-09T21:17:39.780395+00:00"
 }
