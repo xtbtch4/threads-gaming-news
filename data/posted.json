@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "5191864b477ae20a148f2e99",
-      "title": "Forage and fight for ingredients in a magical 1960s Italy and whip up some tasty meals Cooking Mama style in The Snackbar at the End of the World",
-      "url": "https://rockpapershotgun.com/forage-and-fight-for-ingredients-in-a-magical-1960s-italy-and-whip-up-some-tasty-meals-cooking-mama-style-in-the-snackbar-at-the-end-of-the-world",
-      "source": "Rock Paper Shotgun",
-      "published_at_source": "2026-11-14T22:53:00+00:00",
-      "score": 12,
-      "event_key": "the snackbar at the end of the world announced",
-      "title_ru": "Анонсирована The Snackbar at the End of the World",
-      "threads_teaser_ru": "Анонсирована The Snackbar at the End of the World — приключенческая игра в сеттинге магической Италии 1960-х годов, где нужно собирать ингредиенты, сражаться с монстрами и готовить блюда.",
-      "telegram_message_id": "2701",
-      "telegram_url": "https://t.me/gamepulse_newss/2701",
-      "telegram_published_at": "2026-11-14T23:02:48.832188+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/the-snackbar-at-the-end-of-the-world.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-14T23:02:50.461049+00:00"
-    },
-    {
       "fingerprint": "f04d52ca8057904c77bb5e3b",
       "title": "Calvin and Hobbes’ 5 Greatest Spaceman Spiff Comic Strips",
       "url": "https://polygon.com/calvin-hobbes-best-spaceman-spiff-comics",
@@ -20500,7 +20483,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/7091807/Screen_Shot_2016-09-13_at_9.47.53_AM.0.png?w=1200&h=675&fit=crop",
       "threads_published_at": "2026-12-09T16:17:20.472796+00:00"
+    },
+    {
+      "fingerprint": "df731a6332cfc5a249394ee0",
+      "title": "Fallout: A Wasteland Full of Cats – Official Launch Trailer",
+      "url": "https://gamespot.com/videos/fallout-a-wasteland-full-of-cats-official-launch-trailer",
+      "source": "GameSpot",
+      "published_at_source": "2026-12-09T16:00:00+00:00",
+      "score": 13,
+      "event_key": "release of Fallout A Wasteland Full of Cats game",
+      "title_ru": "Состоялся релиз Fallout: A Wasteland Full of Cats",
+      "threads_teaser_ru": "Bethesda и Devcats выпустили Fallout: A Wasteland Full of Cats. Это необычный «поиск предметов» в стилистике знаменитой постапокалиптической серии, где главными героями локаций стали коты. Игру уже можно опробовать.",
+      "telegram_message_id": "3904",
+      "telegram_url": "https://t.me/gamepulse_newss/3904",
+      "telegram_published_at": "2026-12-09T16:32:52.395697+00:00",
+      "threads_id": null,
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/1.jpg?w=300"
     }
   ],
-  "updated_at": "2026-12-09T16:17:20.472893+00:00"
+  "updated_at": "2026-12-09T16:32:52.395776+00:00"
 }
