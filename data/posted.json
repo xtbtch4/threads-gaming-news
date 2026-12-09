@@ -20498,9 +20498,10 @@
       "telegram_message_id": "3876",
       "telegram_url": "https://t.me/gamepulse_newss/3876",
       "telegram_published_at": "2026-12-09T01:17:08.505960+00:00",
-      "threads_id": null,
-      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/gta6-image-2.jpg?w=300"
+      "threads_id": "disabled",
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/gta6-image-2.jpg?w=300",
+      "threads_published_at": "2026-12-09T01:17:10.529905+00:00"
     }
   ],
-  "updated_at": "2026-12-09T01:17:08.506047+00:00"
+  "updated_at": "2026-12-09T01:17:10.530019+00:00"
 }
