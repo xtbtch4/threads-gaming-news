@@ -20497,9 +20497,10 @@
       "telegram_message_id": "3887",
       "telegram_url": "https://t.me/gamepulse_newss/3887",
       "telegram_published_at": "2026-12-09T11:47:22.330949+00:00",
-      "threads_id": null,
-      "image_url": "https://assetsio.gnwcdn.com/runescape-dragonwilds-luminance.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+      "threads_id": "disabled",
+      "image_url": "https://assetsio.gnwcdn.com/runescape-dragonwilds-luminance.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "threads_published_at": "2026-12-09T11:47:24.030764+00:00"
     }
   ],
-  "updated_at": "2026-12-09T11:47:22.331035+00:00"
+  "updated_at": "2026-12-09T11:47:24.030856+00:00"
 }
