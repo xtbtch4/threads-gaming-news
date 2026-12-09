@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "0b7e59dc38f513958cfd9ac8",
-      "title": "Casualties: Unknown Is A Brutal 97%-Rated Survival Game That Will Make You Realize Your Mortality, And At A Cheap Price, Too",
-      "url": "https://gamespot.com/articles/casualties-unknown-is-a-brutal-97-rated-survival-game-that-will-make-you-realize-your-mortality-and-at-a-cheap-price-too",
-      "source": "GameSpot",
-      "published_at_source": "2026-11-14T16:05:24+00:00",
-      "score": 6,
-      "event_key": "Casualties: Unknown Steam launch positive user reception",
-      "title_ru": "Survival-игра Casualties: Unknown получила высокие оценки пользователей",
-      "threads_teaser_ru": "Survival-игра Casualties: Unknown стартовала с рейтингом 97% в Steam. Проект выделяется крайне высокой сложностью, системой симуляции травм и необходимостью выживать в суровых условиях инопланетной планеты. Рассказываем, что делает этот «инди-бриллиант» особенным.",
-      "telegram_message_id": "2696",
-      "telegram_url": "https://t.me/gamepulse_newss/2696",
-      "telegram_published_at": "2026-11-14T20:46:46.069340+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/11/fanatical-casualties-unknown-deal.jpg?w=300",
-      "threads_published_at": "2026-11-14T20:46:47.396456+00:00"
-    },
-    {
       "fingerprint": "0478ad0e61d3cd4dc53a11f5",
       "title": "The Game Awards 2026 are Coming to Disney+",
       "url": "https://in.ign.com/news/276885/the-game-awards-2026-are-coming-to-disney",
@@ -20499,7 +20482,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22214961/k9ws4qvdqtxp6ssmoeow.jpg?w=1600&h=900&fit=crop",
       "threads_published_at": "2026-12-09T15:03:35.632730+00:00"
+    },
+    {
+      "fingerprint": "1343cef924d26efac4e0e1aa",
+      "title": "$55bn later, Saudi Arabia's sovereign Public Investment Fund reportedly is closing on a deal to merge EA with its Savvy Games Group",
+      "url": "https://eurogamer.net/saudi-arabia-pif-savvy-games-group-ea-merger-report",
+      "source": "Eurogamer",
+      "published_at_source": "2026-12-09T13:15:30+00:00",
+      "score": 10,
+      "event_key": "saudi arabia pif savvy games group ea merger",
+      "title_ru": "Государственный фонд Саудовской Аравии планирует объединить EA и Savvy Games Group",
+      "threads_teaser_ru": "Государственный фонд Саудовской Аравии готовится объединить EA и Savvy Games Group в рамках одной компании под руководством генерального директора EA Andrew Wilson. Сделка может быть объявлена в ближайшие недели.",
+      "telegram_message_id": "3899",
+      "telegram_url": "https://t.me/gamepulse_newss/3899",
+      "telegram_published_at": "2026-12-09T15:17:20.811538+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/hrw.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-09T15:03:35.632814+00:00"
+  "updated_at": "2026-12-09T15:17:20.811623+00:00"
 }
