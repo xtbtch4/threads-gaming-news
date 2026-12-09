@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "3b41cae91b56a419e5a3b039",
-      "title": "Stardew Valley Meets Night in the Woods in One of 2026's Scariest New Games",
-      "url": "https://polygon.com/village-in-the-shade-new-farm-sim-horror-game",
-      "source": "Polygon",
-      "published_at_source": "2026-11-15T12:00:17+00:00",
-      "score": 6,
-      "event_key": "polygon-preview-village-in-the-shade-horror-farm-sim",
-      "title_ru": "Обзор Village in the Shade",
-      "threads_teaser_ru": "Village in the Shade от Nippon Ichi Software объединяет уютный симулятор фермы с мрачным хоррором о жутких традициях закрытой общины. Игроков ждет суровое выживание и глубокая экономика.",
-      "telegram_message_id": "2712",
-      "telegram_url": "https://t.me/gamepulse_newss/2712",
-      "telegram_published_at": "2026-11-15T12:31:59.014867+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/village-in-the-shade-preview-4.jpg?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-15T12:32:00.275578+00:00"
-    },
-    {
       "fingerprint": "6c9eec07949375591f98fecf",
       "title": "7 Best Things About the Original Xbox That Aren't Halo, Ranked",
       "url": "https://polygon.com/xbox-retrospective-best-things-besides-halo",
@@ -20495,7 +20478,23 @@
       "threads_id": "disabled",
       "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/MEShow.png?w=300",
       "threads_published_at": "2026-12-09T19:02:43.982371+00:00"
+    },
+    {
+      "fingerprint": "d0394153d47c12af4c8f708c",
+      "title": "Marathon Officially Resurges on Steam as Fans Rave About New Update",
+      "url": "https://polygon.com/marathon-50k-players-symbiosis-update",
+      "source": "Polygon",
+      "published_at_source": "2026-12-09T19:23:35+00:00",
+      "score": 14,
+      "event_key": "marathon-50k-players-symbiosis-update-steam",
+      "title_ru": "Marathon превысила отметку в 50 000 игроков в Steam после выхода обновления Symbiosis",
+      "threads_teaser_ru": "Шутер Marathon привлек более 50 тысяч одновременных игроков в Steam благодаря крупному обновлению Symbiosis и бесплатной неделе. Патч принес режим 3v3 PvP, постоянный PvE-режим и новый контент.",
+      "telegram_message_id": "3915",
+      "telegram_url": "https://t.me/gamepulse_newss/3915",
+      "telegram_published_at": "2026-12-09T19:32:24.206636+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/05/marathon-season-2-start-time-header.jpg?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-12-09T19:02:43.982447+00:00"
+  "updated_at": "2026-12-09T19:32:24.206723+00:00"
 }
