@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "7774c122fe2c75543237780a",
-      "title": "The Zelda: Ocarina of Time Remake Is an Event Even if You’re Not Playing It",
-      "url": "https://polygon.com/switchboard-zelda-ocarina-of-time-reception",
-      "source": "Polygon",
-      "published_at_source": "2026-11-14T17:00:19+00:00",
-      "score": 10,
-      "event_key": "zelda ocarina of time switch 2 release reception polygon",
-      "title_ru": "Реакция на релиз The Legend of Zelda: Ocarina of Time для Switch 2",
-      "threads_teaser_ru": "Выход ремейка The Legend of Zelda: Ocarina of Time на Switch 2 стал главным игровым событием недели, объединив новичков и фанатов серии.",
-      "telegram_message_id": "2686",
-      "telegram_url": "https://t.me/gamepulse_newss/2686",
-      "telegram_published_at": "2026-11-14T17:02:39.984358+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/zelda-ocarina-of-time-owl.jpg?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-14T17:02:41.337141+00:00"
-    },
-    {
       "fingerprint": "2d3998c35624a6fa65cfea4a",
       "title": "GTA 6 Will Do Something the Franchise Has Never Done Before: Encourage Empathy",
       "url": "https://ign.com/articles/gta-6-will-do-something-the-franchise-has-never-done-before-encourage-empathy",
@@ -20500,7 +20483,23 @@
       "threads_id": "disabled",
       "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/frank-miller.jpg?w=300",
       "threads_published_at": "2026-12-09T12:02:17.906558+00:00"
+    },
+    {
+      "fingerprint": "e9a79c35c15004fe6ec670f4",
+      "title": "The big GTA 6 interview: how Rockstar Games made a modern classic",
+      "url": "https://eurogamer.net/big-gta-6-interview-rockstar-games-rob-nelson",
+      "source": "Eurogamer",
+      "published_at_source": "2026-12-09T12:02:10+00:00",
+      "score": 13,
+      "event_key": "rob nelson discusses gta 6 development process",
+      "title_ru": "Интервью с главой разработки GTA 6 Робем Нельсоном",
+      "threads_teaser_ru": "Глава разработки GTA 6 Роб Нельсон рассказал о создании игры, выборе локаций и подходе Rockstar Games к деталям.",
+      "telegram_message_id": "3889",
+      "telegram_url": "https://t.me/gamepulse_newss/3889",
+      "telegram_published_at": "2026-12-09T12:16:58.161309+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/Grand-Theft-Auto-VI_20261209104111_-cropped.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-09T12:02:17.906644+00:00"
+  "updated_at": "2026-12-09T12:16:58.161402+00:00"
 }
