@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "1a1f9b93c1bb6e71d9d7feb6",
-      "title": "Congratulations to people who feel mean shooting random NPCs, because GTA 6 tries \"to provide mechanisms that encourage\" empathy",
-      "url": "https://rockpapershotgun.com/congratulations-to-people-who-feel-mean-shooting-random-npcs-because-gta-6-tries-to-provide-mechanisms-that-encourage-empathy",
-      "source": "Rock Paper Shotgun",
-      "published_at_source": "2026-11-14T19:00:00+00:00",
-      "score": 10,
-      "event_key": "Rob Nelson discusses empathy mechanics in GTA 6",
-      "title_ru": "В GTA 6 появятся механики, поощряющие эмпатию у игроков",
-      "threads_teaser_ru": "Совладеющий руководитель студии Rob Nelson рассказал, что в GTA 6 появятся специальные механизмы, поощряющие эмпатию игроков. Но как именно это будет работать на практике?",
-      "telegram_message_id": "2692",
-      "telegram_url": "https://t.me/gamepulse_newss/2692",
-      "telegram_published_at": "2026-11-14T19:32:13.485563+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/grand-theft-auto-6-trailer-1-cap-o.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-14T19:32:14.952330+00:00"
-    },
-    {
       "fingerprint": "21e2be8ac963ef452c037e0e",
       "title": "Blade Runner Is Officially Getting The AAA Game Treatment",
       "url": "https://polygon.com/blade-runner-is-officially-getting-the-aaa-game-treatment",
@@ -20500,7 +20483,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screenshot-2026-12-08-at-18-39-14.png?w=1200&h=675&fit=crop",
       "threads_published_at": "2026-12-09T13:47:03.221823+00:00"
+    },
+    {
+      "fingerprint": "29761287aa0226bd45cfcb23",
+      "title": "The Status of Every 2025 Game Awards Reveal, One Year Later",
+      "url": "https://polygon.com/game-awards-2025-every-announcement-one-year-later",
+      "source": "Polygon",
+      "published_at_source": "2026-12-09T14:00:17+00:00",
+      "score": 10,
+      "event_key": "status of games announced at the game awards 2025",
+      "title_ru": "Что стало с анонсами с The Game Awards 2025",
+      "threads_teaser_ru": "Журналисты подвели итоги судьбы игр, анонсированных на The Game Awards 2025. Часть проектов получила переносы, другие продолжают разработку, а судьба некоторых оказалась под вопросом.",
+      "telegram_message_id": "3895",
+      "telegram_url": "https://t.me/gamepulse_newss/3895",
+      "telegram_published_at": "2026-12-09T14:02:47.582178+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/07/lara-croft-in-tomb-raider-catalyst-teaser.jpg?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-12-09T13:47:03.221923+00:00"
+  "updated_at": "2026-12-09T14:02:47.582273+00:00"
 }
