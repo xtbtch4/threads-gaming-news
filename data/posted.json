@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "01c55e689252c286facf890d",
-      "title": "Save Over 50% Off the Logitech G29 Racing Wheel, Pedals, and Driving Shifter Bundle for PS5 and PC",
-      "url": "https://ign.com/articles/logitech-g29-racing-wheel-deal-november-2026",
-      "source": "IGN",
-      "published_at_source": "2026-11-13T20:55:00+00:00",
-      "score": 6,
-      "event_key": "Logitech G29 racing wheel bundle discount Woot",
-      "title_ru": "Logitech G29 Racing Wheel со скидкой 50% в рамках подготовки к «Черной пятницы»",
-      "threads_teaser_ru": "Магазин Woot! предложил комплект Logitech G29 Racing Wheel вместе с педалями и рычагом переключения передач за $179,99. Это «open box» товар, продаваемый с дополнительной скидкой по коду перед началом «Черной пятницы».",
-      "telegram_message_id": "2668",
-      "telegram_url": "https://t.me/gamepulse_newss/2668",
-      "telegram_published_at": "2026-11-14T03:17:15.039205+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/13/logitechg29-1794598396252.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-14T03:17:16.591559+00:00"
-    },
-    {
       "fingerprint": "024c8b43b0a450208c9f0398",
       "title": "Microsoft suffer system outage affecting Outlook, Teams and Copilot, exec says there's \"no indication this is the result of malicious or cyber activity\"",
       "url": "https://rockpapershotgun.com/microsoft-suffer-system-outage-affecting-outlook-teams-and-copilot-exec-says-theres-no-indication-this-is-the-result-of-malicious-or-cyber-activity",
@@ -20501,7 +20484,23 @@
       "threads_id": "disabled",
       "image_url": "",
       "threads_published_at": "2026-12-08T23:46:59.969328+00:00"
+    },
+    {
+      "fingerprint": "e6679bbaecaef9c9826ba450",
+      "title": "Following Crusader King 3's AI controversy, devs of several other Paradox games like Stellaris, Victoria 3 and Afterworld detail how and why they're using it",
+      "url": "https://rockpapershotgun.com/following-crusader-king-3s-ai-controversy-devs-of-several-other-paradox-games-like-stellaris-victoria-3-and-afterworld-detail-how-and-why-theyre-using-it",
+      "source": "Rock Paper Shotgun",
+      "published_at_source": "2026-12-08T19:11:30+00:00",
+      "score": 11,
+      "event_key": "paradox_devs_detail_ai_usage_stellaris_victoria_3",
+      "title_ru": "Разработчики Stellaris, Victoria 3 и других игр Paradox рассказали об использовании ИИ",
+      "threads_teaser_ru": "После скандала с Crusader Kings 3 создатели Stellaris, Victoria 3 и Europa Universalis 5 подробно рассказали об использовании ИИ в разработке. Где именно применяется технология и от чего разработчики пока отказываются?",
+      "telegram_message_id": "3871",
+      "telegram_url": "https://t.me/gamepulse_newss/3871",
+      "telegram_published_at": "2026-12-09T00:02:46.715901+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/afterworld-cult.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-08T23:46:59.969420+00:00"
+  "updated_at": "2026-12-09T00:02:46.716000+00:00"
 }
