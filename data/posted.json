@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "48f792fc993222eab7d5ba10",
-      "title": "From 2D to 3D and back to 2D again, the original platforming classic Super Meat Boy returns with a slick remaster complete with new levels and too many old saws",
-      "url": "https://rockpapershotgun.com/from-2d-to-3d-and-back-to-2d-again-the-original-platforming-classic-super-meat-boy-returns-with-a-slick-remaster-complete-with-new-levels-and-too-many-old-saws",
-      "source": "Rock Paper Shotgun",
-      "published_at_source": "2026-11-14T17:59:00+00:00",
-      "score": 10,
-      "event_key": "super meat boy again plus remaster announced",
-      "title_ru": "Анонсирован ремастер Super Meat Boy Again+",
-      "threads_teaser_ru": "Классический платформер получает новую жизнь в ремастере Super Meat Boy Again+. Игра предложит обновленную графику, свежие уровни, музыку и секреты без точной даты релиза.",
-      "telegram_message_id": "2688",
-      "telegram_url": "https://t.me/gamepulse_newss/2688",
-      "telegram_published_at": "2026-11-14T18:16:33.013266+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/super-meat-boy-again-plus.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-14T18:16:34.497887+00:00"
-    },
-    {
       "fingerprint": "2334340772aac1cc276fc075",
       "title": "Magic Is Bringing Back Its Most Controversial Creature Type",
       "url": "https://polygon.com/magic-the-gathering-new-sliver-cards-tease",
@@ -20500,7 +20483,24 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/steam_ROoZJs3.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-09T12:32:31.664424+00:00"
+    },
+    {
+      "fingerprint": "91bb55057685743843314273",
+      "title": "21 Years Later, Christian Bale’s Best Batman Line Is Still the Greatest Quote in Superhero History",
+      "url": "https://polygon.com/christian-bale-best-batman-line-the-greatest-quote-in-superhero-history",
+      "source": "Polygon",
+      "published_at_source": "2026-12-09T11:00:18+00:00",
+      "score": 5,
+      "event_key": "polygon looks back at christian bale batman quote",
+      "title_ru": "Polygon отметил лучшую цитату Christian Bale в Batman Begins",
+      "threads_teaser_ru": "Издание Polygon оценило роль Christian Bale в фильме Batman Begins и вспомнило ключевую цитату, которая определяет сущность супергероя в трилогии Christopher Nolan.",
+      "telegram_message_id": "3891",
+      "telegram_url": "https://t.me/gamepulse_newss/3891",
+      "telegram_published_at": "2026-12-09T12:46:51.954709+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/25173857/MCDDAKN_EC008.jpg?w=1600&h=900&fit=crop",
+      "video_url": "https://video.polygonimages.com/trailers/movies/5183.mp4"
     }
   ],
-  "updated_at": "2026-12-09T12:32:31.664571+00:00"
+  "updated_at": "2026-12-09T12:46:51.954801+00:00"
 }
