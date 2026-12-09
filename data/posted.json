@@ -20497,9 +20497,10 @@
       "telegram_message_id": "3892",
       "telegram_url": "https://t.me/gamepulse_newss/3892",
       "telegram_published_at": "2026-12-09T13:02:38.895599+00:00",
-      "threads_id": null,
-      "image_url": "https://assetsio.gnwcdn.com/assetto-corsa-evo-free-roam-mode-debut-01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+      "threads_id": "disabled",
+      "image_url": "https://assetsio.gnwcdn.com/assetto-corsa-evo-free-roam-mode-debut-01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "threads_published_at": "2026-12-09T13:02:41.167617+00:00"
     }
   ],
-  "updated_at": "2026-12-09T13:02:38.895689+00:00"
+  "updated_at": "2026-12-09T13:02:41.167710+00:00"
 }
