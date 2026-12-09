@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "daae082270a514a02f38ca60",
-      "title": "Cyberpunk 2077 mod Torrent adds 3D rain, lightning storms, and tyre spray to Night City",
-      "url": "https://eurogamer.net/cyberpunk-2077-torrent-rain-weather-mod",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-15T17:39:20+00:00",
-      "score": 9,
-      "event_key": "cyberpunk 2077 torrent rain weather mod released",
-      "title_ru": "Мод Torrent улучшает дождь и погоду в Cyberpunk 2077",
-      "threads_teaser_ru": "Для Cyberpunk 2077 выпустили мод Torrent, который заменяет плоский дождь на трехмерные капли, реагирующие на движение и свет, а также добавляет грозы с настраиваемыми молниями.",
-      "telegram_message_id": "2722",
-      "telegram_url": "https://t.me/gamepulse_newss/2722",
-      "telegram_published_at": "2026-11-15T17:46:54.171301+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/37031-1794263579-549918053.webp?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-15T17:46:56.102092+00:00"
-    },
-    {
       "fingerprint": "5fa99a72e3859fa16d880975",
       "title": "EA Adds 'Don't Delete' Message to Madden NFL 27 in Bid to Keep Players From Making Room Ahead of GTA 6",
       "url": "https://ign.com/articles/ea-adds-dont-delete-message-to-madden-nfl-27-in-bid-to-keep-players-from-making-room-ahead-of-gta-6",
@@ -20494,7 +20477,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/10/silksong-1.jpg?w=1600&h=900&fit=crop",
       "threads_published_at": "2026-12-09T21:47:36.012117+00:00"
+    },
+    {
+      "fingerprint": "e8880ece728ad978902819da",
+      "title": "Steam Officially Makes 9/10 Wild West Shooter Free to Keep Forever",
+      "url": "https://polygon.com/call-of-juarez-gunslinger-free-steam-december-2026",
+      "source": "Polygon",
+      "published_at_source": "2026-12-09T21:16:04+00:00",
+      "score": 9,
+      "event_key": "Call of Juarez: Gunslinger free giveaway on Steam",
+      "title_ru": "В Steam бесплатно раздают шутер Call of Juarez: Gunslinger",
+      "threads_teaser_ru": "В Steam проходит раздача шутера Call of Juarez: Gunslinger. До 11 декабря проект можно забрать в свою библиотеку навсегда. Игра, вышедшая в 2013 году, известна своей необычной механикой повествования, где рассказчик прямо влияет на изменения уровней в реальном времени.",
+      "telegram_message_id": "3925",
+      "telegram_url": "https://t.me/gamepulse_newss/3925",
+      "telegram_published_at": "2026-12-09T22:02:45.773515+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/call-of-juarez-gunslinger-1.jpg?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-12-09T21:47:36.012211+00:00"
+  "updated_at": "2026-12-09T22:02:45.773606+00:00"
 }
