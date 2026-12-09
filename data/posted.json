@@ -1,24 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "0eb32552acc5644c49d00f78",
-      "title": "I Can't Wait to Ignore the Main Story of GTA 6",
-      "url": "https://polygon.com/gta-6-main-story-side-activities",
-      "source": "Polygon",
-      "published_at_source": "2026-11-15T08:00:17+00:00",
-      "score": 10,
-      "event_key": "grand theft auto 6 side activities and world exploration",
-      "title_ru": "Ожидание побочных активностей в Grand Theft Auto 6",
-      "threads_teaser_ru": "До релиза Grand Theft Auto 6 осталось меньше недели. Пока все ждут историю Джейсона и Люсии, многие игроки предвкушают десятки побочных активностей вроде мини-гольфа, дайвинга и рыбалки.",
-      "telegram_message_id": "2710",
-      "telegram_url": "https://t.me/gamepulse_newss/2710",
-      "telegram_published_at": "2026-11-15T08:02:30.698181+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/05/screenshot-2026-05-18-at-10-16-01-am.jpg?w=1600&h=900&fit=crop",
-      "video_url": "https://video.polygonimages.com/2026/11/sq-mcelroys-3draft-1794512609.mp4",
-      "threads_published_at": "2026-11-15T08:02:32.284864+00:00"
-    },
-    {
       "fingerprint": "958bf812e9f9afac676b25c7",
       "title": "15 Years Later, Jamie Lannister’s Best Game of Thrones Quote Is an All-Time Fantasy Hit",
       "url": "https://polygon.com/jamie-lannisters-best-game-of-thrones-quote-is-an-all-time-fantasy-hit",
@@ -20496,7 +20478,24 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/wartales_4qS26XO.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-09T18:32:07.733935+00:00"
+    },
+    {
+      "fingerprint": "b8cc7e3c034ef6d31c7b0375",
+      "title": "PlayStation Plus Officially Adds 2024's Game of the Year in December",
+      "url": "https://polygon.com/ps-plus-game-catalog-december-2026-update",
+      "source": "Polygon",
+      "published_at_source": "2026-12-09T16:49:50+00:00",
+      "score": 14,
+      "event_key": "playstation-plus-game-catalog-december-2026-update",
+      "title_ru": "Sony объявила декабрьское пополнение каталога PlayStation Plus",
+      "threads_teaser_ru": "Компания Sony назвала игры, которые пополнят каталог PlayStation Plus в декабре 2026 года для подписчиков уровней Extra и Premium. Главным сюрпризом станет появление звездного платформера.",
+      "telegram_message_id": "3913",
+      "telegram_url": "https://t.me/gamepulse_newss/3913",
+      "telegram_published_at": "2026-12-09T18:47:03.093078+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/23592187/playstation_plus_stock.jpg?w=1600&h=900&fit=crop",
+      "video_url": "https://video.polygonimages.com/2026/12/ep15-v2-1796310344.mp4"
     }
   ],
-  "updated_at": "2026-12-09T18:32:07.734023+00:00"
+  "updated_at": "2026-12-09T18:47:03.093192+00:00"
 }
