@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "6982369cb2d459fd6a94fe5e",
-      "title": "XBOX 25th Anniversary Magazine: Explore 25 Years of Games, Stories, and Memories",
-      "url": "https://news.xbox.com/en-us/2026/11/15/xbox-25th-anniversary-the-magazine",
-      "source": "Xbox Wire",
-      "published_at_source": "2026-11-15T17:01:00+00:00",
-      "score": 12,
-      "event_key": "xbox 25th anniversary magazine released",
-      "title_ru": "Анонсирован выпуск специального печатного издания XBOX – The 25th Anniversary Magazine",
-      "threads_teaser_ru": "К 25-летию бренда выпущен специальный журнал XBOX – The 25th Anniversary Magazine, рассказывающий об истории игр, железа и планах на будущее. Цифровая версия уже доступна всем желающим, а на страницах издания можно найти даже новые детали о Fable.",
-      "telegram_message_id": "2720",
-      "telegram_url": "https://t.me/gamepulse_newss/2720",
-      "telegram_published_at": "2026-11-15T17:02:15.425847+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/11/XBOX_Magazine_mockup_perspective-37cf15975daed19bb5dd.png",
-      "threads_published_at": "2026-11-15T17:02:16.661574+00:00"
-    },
-    {
       "fingerprint": "e32f073a4343025cf84c931e",
       "title": "The 2026 GOTY Race Could Be a Disaster for Indie Games",
       "url": "https://polygon.com/goty-2026-game-awards-indie-big-walk-ai",
@@ -20494,7 +20477,23 @@
       "threads_id": "disabled",
       "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/DF_KeyArtPSD-ef802cf2f0f1f217f3ee.jpg",
       "threads_published_at": "2026-12-09T21:17:41.638263+00:00"
+    },
+    {
+      "fingerprint": "af8a66278dff1cef18635738",
+      "title": "3 Reasons Final Fantasy 17 Won't Show Up at The Game Awards 2026",
+      "url": "https://polygon.com/final-fantasy-17-game-awards-tga-2026",
+      "source": "Polygon",
+      "published_at_source": "2026-12-09T21:00:18+00:00",
+      "score": 10,
+      "event_key": "Final Fantasy 17 reveal rumors at The Game Awards 2026",
+      "title_ru": "Final Fantasy 17 вряд ли покажут на The Game Awards 2026",
+      "threads_teaser_ru": "Появились слухи о возможном анонсе Final Fantasy 17 на The Game Awards 2026. Разбираемся, почему этой информации вряд ли стоит доверять: от предстоящего 40-летия франшизы до графика релизов Square Enix и сомнительного происхождения сетевых «утечек».",
+      "telegram_message_id": "3923",
+      "telegram_url": "https://t.me/gamepulse_newss/3923",
+      "telegram_published_at": "2026-12-09T21:32:25.145551+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/04/screenshot-2026-04-09-at-11-26-46-am-1.jpg?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-12-09T21:17:41.638357+00:00"
+  "updated_at": "2026-12-09T21:32:25.145639+00:00"
 }
