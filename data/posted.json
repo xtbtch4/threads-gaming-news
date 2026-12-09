@@ -20498,9 +20498,10 @@
       "telegram_message_id": "3880",
       "telegram_url": "https://t.me/gamepulse_newss/3880",
       "telegram_published_at": "2026-12-09T09:32:28.295121+00:00",
-      "threads_id": null,
-      "image_url": "https://assetsio.gnwcdn.com/sony-ps5-discs.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+      "threads_id": "disabled",
+      "image_url": "https://assetsio.gnwcdn.com/sony-ps5-discs.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "threads_published_at": "2026-12-09T09:32:29.796189+00:00"
     }
   ],
-  "updated_at": "2026-12-09T09:32:28.295203+00:00"
+  "updated_at": "2026-12-09T09:32:29.796278+00:00"
 }
