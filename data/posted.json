@@ -1,24 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "f28445faa80bfdfa141ee527",
-      "title": "Rings of Power Just Changed the Nazgul in 1 Terrifying Way: ‘They Still Have a Human Side’",
-      "url": "https://polygon.com/rings-of-power-season-3-nazgnagol-vs-nazgul-explained",
-      "source": "Polygon",
-      "published_at_source": "2026-11-14T12:00:18+00:00",
-      "score": 8,
-      "event_key": "rings of power season 3 nazgul transformation and human side",
-      "title_ru": "The Lord of the Rings: The Rings of Power раскрывает предысторию Nazgûl в третьем сезоне",
-      "threads_teaser_ru": "Третий сезон The Lord of the Rings: The Rings of Power показывает создание Nazgûl. Шоураннеры объяснили, почему новые слуги колец сохраняют человечность и автономию.",
-      "telegram_message_id": "2680",
-      "telegram_url": "https://t.me/gamepulse_newss/2680",
-      "telegram_published_at": "2026-11-14T12:02:26.296612+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/fellowship-nazgul.avif?w=1200&h=675&fit=crop",
-      "video_url": "https://video.polygonimages.com/2026/10/the-rings-of-power-season-3-official-trailer-1792600670.mp4",
-      "threads_published_at": "2026-11-14T12:02:27.599164+00:00"
-    },
-    {
       "fingerprint": "aa260edbb0d6a13354eefbba",
       "title": "Popeyes Is Riding the GTA 6 Hype With a New 'Spice City' Chicken Sandwich",
       "url": "https://ign.com/articles/popeyes-is-riding-the-gta-6-hype-with-a-new-spice-city-chicken-sandwich",
@@ -20501,7 +20483,23 @@
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/the-witcher-4-ciri.jpg?w=1600&h=900&fit=crop",
       "video_url": "https://video.polygonimages.com/2026/06/the-witcher-4-cinematic-reveal-trailer-the-game-awards-2024-1781884273.mp4",
       "threads_published_at": "2026-12-09T10:32:08.304301+00:00"
+    },
+    {
+      "fingerprint": "30f83564cc8b8f54a9490e7d",
+      "title": "Ardenfall, with its Morrowind-like world full of judgy NPCs and clever baddies, makes its way into early access in January 2027",
+      "url": "https://rockpapershotgun.com/ardenfall-with-its-morrowind-like-world-full-of-judgy-npcs-and-clever-baddies-makes-its-way-into-early-access-in-january-2027",
+      "source": "Rock Paper Shotgun",
+      "published_at_source": "2026-12-09T10:30:10+00:00",
+      "score": 12,
+      "event_key": "ardenfall_early_access_release_january_2027",
+      "title_ru": "Релиз Ardenfall в раннем доступе состоится в январе 2027 года",
+      "threads_teaser_ru": "Стала известна дата выхода ролевой игры Ardenfall в раннем доступе на Steam — проект появится в продаже 25 января 2027 года. Игра вдохновлена классическими частями The Elder Scrolls и предлагает открытый мир с умными врагами и NPC.",
+      "telegram_message_id": "3883",
+      "telegram_url": "https://t.me/gamepulse_newss/3883",
+      "telegram_published_at": "2026-12-09T10:47:21.998932+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/ardenfall.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-09T10:32:08.304411+00:00"
+  "updated_at": "2026-12-09T10:47:21.999020+00:00"
 }
