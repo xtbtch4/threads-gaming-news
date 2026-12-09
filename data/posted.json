@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "62e077204a3e69c9b441f5e8",
-      "title": "Treyarch lays off lead Call of Duty writer and Zombies veteran after \"approximately 20 years\" of service",
-      "url": "https://eurogamer.net/craig-houston-layoff-treyarch-call-of-duty-layoffs",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-15T15:14:10+00:00",
-      "score": 9,
-      "event_key": "treyarch lays off lead call of duty writer craig houston",
-      "title_ru": "Treyarch уволила ведущего сценариста Call of Duty после почти 20 лет работы",
-      "threads_teaser_ru": "Ведущий сценарист Call of Duty и ветеран Treyarch Крейг Хьюстон покинул студию после почти 20 лет работы из-за недавних сокращений. Детали его вклада в серию — в нашем материале.",
-      "telegram_message_id": "2717",
-      "telegram_url": "https://t.me/gamepulse_newss/2717",
-      "telegram_published_at": "2026-11-15T15:16:58.777470+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/CoD-WoW_header.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-15T15:17:00.043973+00:00"
-    },
-    {
       "fingerprint": "ad688ae29c5cfd4cff348652",
       "title": "No One Injured After Gunman Opens Fire On Xbox Studio",
       "url": "https://polygon.com/inxile-entertainment-shooting-xbox",
@@ -20494,7 +20477,23 @@
       "threads_id": "disabled",
       "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/songsofthepast-Large.jpeg?w=300",
       "threads_published_at": "2026-12-09T20:32:34.246460+00:00"
+    },
+    {
+      "fingerprint": "b334c157495415bf69516188",
+      "title": "GTA 6 Online reportedly won't come until summer 2027 at the earliest, unlike GTA 5 and Red Dead Redemption 2's quick turnarounds",
+      "url": "https://eurogamer.net/gta-6-online-summer-2027",
+      "source": "Eurogamer",
+      "published_at_source": "2026-12-09T20:19:10+00:00",
+      "score": 11,
+      "event_key": "GTA 6 Online release date report summer 2027",
+      "title_ru": "Мультиплеер GTA 6 может выйти не раньше лета 2027 года",
+      "threads_teaser_ru": "Похоже, онлайн-режим для GTA 6 задержится дольше, чем фанаты привыкли ожидать от прошлых игр Rockstar Games. В отличие от быстрых запусков GTA 5 и Red Dead Redemption 2, мультиплеер новинки может появиться не раньше следующего лета.",
+      "telegram_message_id": "3920",
+      "telegram_url": "https://t.me/gamepulse_newss/3920",
+      "telegram_published_at": "2026-12-09T20:47:38.125925+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/GTA-6-Lucia_bnyTxLW.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-09T20:32:34.246550+00:00"
+  "updated_at": "2026-12-09T20:47:38.126014+00:00"
 }
