@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "aa260edbb0d6a13354eefbba",
-      "title": "Popeyes Is Riding the GTA 6 Hype With a New 'Spice City' Chicken Sandwich",
-      "url": "https://ign.com/articles/popeyes-is-riding-the-gta-6-hype-with-a-new-spice-city-chicken-sandwich",
-      "source": "IGN",
-      "published_at_source": "2026-11-12T08:09:00+00:00",
-      "score": 5,
-      "event_key": "Popeyes launches Spice City sandwich to celebrate GTA 6 release",
-      "title_ru": "Popeyes выпустит сэндвич «Spice City» в день выхода GTA 6",
-      "threads_teaser_ru": "Сеть ресторанов Popeyes решила поддержать релиз GTA 6 выпуском тематического сэндвича «Spice City». Новинка появится в меню 19 ноября — в тот же день, что и долгожданная игра от Rockstar. Детали состава и акции для тех, кто планирует провести день за консолью — внутри.",
-      "telegram_message_id": "2681",
-      "telegram_url": "https://t.me/gamepulse_newss/2681",
-      "telegram_published_at": "2026-11-14T12:17:20.210219+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/10/popeyes-sandwich-1794351677687.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-14T12:17:21.751728+00:00"
-    },
-    {
       "fingerprint": "61a726d4b367f1987dfb6161",
       "title": "Every GTA 6 Actor Rumored and Confirmed by Rockstar Ahead of Launch",
       "url": "https://polygon.com/gta-6-cast-rumors-speculation-confirmed-actors",
@@ -20500,7 +20483,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/ardenfall.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-09T10:47:23.517343+00:00"
+    },
+    {
+      "fingerprint": "d345dd61fe71aadddc64f99e",
+      "title": "New report seemingly reveals Nintendo has been using \"NDSR\" on the Switch 2, upscaling tech similar to PlayStation 5's remarkable \"PSSR\"",
+      "url": "https://eurogamer.net/nintendo-switch-2-ndsr-tech-revealed-games-list",
+      "source": "Eurogamer",
+      "published_at_source": "2026-12-09T10:54:00+00:00",
+      "score": 15,
+      "event_key": "Nintendo Switch 2 NDSR upscaling technology revealed",
+      "title_ru": "Nintendo Switch 2 использует технологию апскейлинга NDSR",
+      "threads_teaser_ru": "Nintendo Switch 2 использует собственную технологию апскейлинга под названием NDSR. Датамайнер OatmealDome выяснил, как именно система на базе нейросетей улучшает визуальную составляющую игр в ремейке The Legend of Zelda: Ocarina of Time и других проектах.",
+      "telegram_message_id": "3884",
+      "telegram_url": "https://t.me/gamepulse_newss/3884",
+      "telegram_published_at": "2026-12-09T11:02:41.279752+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/Sheik-ocarina-switch-2.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-09T10:47:23.517432+00:00"
+  "updated_at": "2026-12-09T11:02:41.279852+00:00"
 }
