@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "3cf284a3f8b250943bd6fd53",
-      "title": "Fortnite Player Gets Screwed Out of Extremely Rare Pirate Shop Token",
-      "url": "https://polygon.com/fortnite-player-loses-pirate-shop-access-token-game-crash",
-      "source": "Polygon",
-      "published_at_source": "2026-11-14T19:47:17+00:00",
-      "score": 6,
-      "event_key": "Fortnite player loses rare Pirate Shop Access token after crash",
-      "title_ru": "Игрок потерял редкий предмет в Fortnite из-за ошибки соединения",
-      "threads_teaser_ru": "Игрок в Fortnite лишился редчайшего токена Pirate Shop Access из-за дисконнекта сразу после его получения. Служба поддержки Epic Games отказала в восстановлении предмета, ссылаясь на отсутствие данных в истории аккаунта, несмотря на наличие видеозаписи.",
-      "telegram_message_id": "2695",
-      "telegram_url": "https://t.me/gamepulse_newss/2695",
-      "telegram_published_at": "2026-11-14T20:32:42.573796+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/07/the-simpsons-fortnite-loading-screen.jpg?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-14T20:32:43.930692+00:00"
-    },
-    {
       "fingerprint": "0b7e59dc38f513958cfd9ac8",
       "title": "Casualties: Unknown Is A Brutal 97%-Rated Survival Game That Will Make You Realize Your Mortality, And At A Cheap Price, Too",
       "url": "https://gamespot.com/articles/casualties-unknown-is-a-brutal-97-rated-survival-game-that-will-make-you-realize-your-mortality-and-at-a-cheap-price-too",
@@ -20499,7 +20482,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/10/sonic-face.jpg?w=1600&h=900&fit=crop",
       "threads_published_at": "2026-12-09T14:47:01.371819+00:00"
+    },
+    {
+      "fingerprint": "954f51df8670001a47414887",
+      "title": "Injustice 3 Leak Points to Big Fighting Game Reveal at The Game Awards",
+      "url": "https://polygon.com/injustice-3-leaks-netherrealm-studios-dc-the-game-awards-2026",
+      "source": "Polygon",
+      "published_at_source": "2026-12-09T14:59:56+00:00",
+      "score": 10,
+      "event_key": "Injustice 3 game leak before The Game Awards 2026",
+      "title_ru": "В сеть утекли детали Injustice 3 перед The Game Awards 2026",
+      "threads_teaser_ru": "Перед The Game Awards 2026 в сеть попали изображения и описание Injustice 3. Похоже, NetherRealm Studios возвращается к вселенной DC, чтобы представить «кинематографическую кульминацию» серии с участием Batman и Superman.",
+      "telegram_message_id": "3898",
+      "telegram_url": "https://t.me/gamepulse_newss/3898",
+      "telegram_published_at": "2026-12-09T15:03:33.961044+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22214961/k9ws4qvdqtxp6ssmoeow.jpg?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-12-09T14:47:01.371913+00:00"
+  "updated_at": "2026-12-09T15:03:33.961128+00:00"
 }
