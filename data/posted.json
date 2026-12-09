@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "e7e7832a03cf4dda98033235",
-      "title": "35 Years Later, Tim Burton’s Greatest Love Story Is Officially on Streaming",
-      "url": "https://polygon.com/tim-burton-edward-scissorhands-love-story",
-      "source": "Polygon",
-      "published_at_source": "2026-11-14T18:00:17+00:00",
-      "score": 8,
-      "event_key": "35th anniversary of Tim Burton film Edward Scissorhands",
-      "title_ru": "Фильм Edward Scissorhands празднует 35-летие",
-      "threads_teaser_ru": "Фильму Edward Scissorhands исполнилось 35 лет. История о человеке с ножницами вместо рук стала одной из самых личных работ Тима Бёртона. Вспоминаем, как создавалась эта готическая сказка с Джонни Деппом и Вайноной Райдер, и почему её концепция смутила сценаристку при первой встрече.",
-      "telegram_message_id": "2690",
-      "telegram_url": "https://t.me/gamepulse_newss/2690",
-      "telegram_published_at": "2026-11-14T18:46:49.217470+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/winona.jpg?w=1200&h=675&fit=crop",
-      "threads_published_at": "2026-11-14T18:46:50.673038+00:00"
-    },
-    {
       "fingerprint": "05828535fd1f37f1cb6ea4ee",
       "title": "Chris Pratt Says He 'Would Love' James Gunn to Return for Guardians of the Galaxy Vol. 4 After Leaving DC",
       "url": "https://ign.com/articles/chris-pratt-says-he-would-love-james-gunn-to-return-for-guardians-of-the-galaxy-vol-4-after-leaving-dc",
@@ -20500,7 +20483,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/assetto-corsa-evo-free-roam-mode-debut-01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-09T13:02:41.167617+00:00"
+    },
+    {
+      "fingerprint": "01b572b3271e6fb8ffe26406",
+      "title": "Two Marvel Stars Tease Wolverine and Spider-Man Will Appear in Avengers: Doomsday",
+      "url": "https://polygon.com/avengers-doomsday-spider-man-wolverine-appear-tom-holland-hugh-jackman",
+      "source": "Polygon",
+      "published_at_source": "2026-12-09T12:51:21+00:00",
+      "score": 12,
+      "event_key": "actors tease wolverine spider man avengers doomsday",
+      "title_ru": "Актеры намекнули на появление Wolverine и Spider-Man в Avengers: Doomsday",
+      "threads_teaser_ru": "Актеры Winston Duke и Paul Rudd случайно проговорились о новых участниках блокбастера Avengers: Doomsday. Судя по их словам на фанатском мероприятии, в фильме могут появиться Wolverine и Spider-Man.",
+      "telegram_message_id": "3893",
+      "telegram_url": "https://t.me/gamepulse_newss/3893",
+      "telegram_published_at": "2026-12-09T13:17:09.242269+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/tom-holland-peter-parker-shocked-spider-man-far-from-home.jpg?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-12-09T13:02:41.167710+00:00"
+  "updated_at": "2026-12-09T13:17:09.242352+00:00"
 }
