@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "ae5a6823aff16660bc0189f9",
-      "title": "World of Warcraft: Forever completionists push back as Blizzard gives them a powerful toy and then prepares to take it away",
-      "url": "https://eurogamer.net/world-of-warcraft-forever-toy-pouch-of-violent-dust",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-16T16:43:10+00:00",
-      "score": 12,
-      "event_key": "World of Warcraft: Forever Pouch of Violet Dust controversy",
-      "title_ru": "В World of Warcraft: Forever раскритиковали временный предмет Pouch of Violet Dust",
-      "threads_teaser_ru": "Игроки World of Warcraft: Forever возмущены временным предметом Pouch of Violet Dust. Игрушку можно было получить на Twitch, но в декабре её удалят из игры. Коллекционеры называют это примером неудачных FOMO-механик.",
-      "telegram_message_id": "2767",
-      "telegram_url": "https://t.me/gamepulse_newss/2767",
-      "telegram_published_at": "2026-11-16T22:32:42.408479+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/world-of-warcraft-forever-camp.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-16T22:32:43.692802+00:00"
-    },
-    {
       "fingerprint": "37d14798930662621f36d5a0",
       "title": "The $1,099 ASUS TUF A16 RTX 5060 Gaming Laptop Is More Powerful Than the Steam Machine",
       "url": "https://ign.com/articles/asus-tuf-a16-rtx-5060-gaming-laptop-deal-november-2026",
@@ -20489,7 +20472,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets1.ignimgs.com/2021/02/09/disco-elysium-final-cut-1612872686961.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-10T20:32:55.045379+00:00"
+    },
+    {
+      "fingerprint": "d7723828e482bcf813f221d1",
+      "title": "Save 40% Off the Flashforge Creator 5 Pro Multi-Color 3D Printer With Waste-Efficient FlashSwap System",
+      "url": "https://ign.com/articles/flashforge-creator-5-pro-3d-printer-deal-december-2026",
+      "source": "IGN",
+      "published_at_source": "2026-12-10T18:50:00+00:00",
+      "score": 9,
+      "event_key": "Flashforge Creator 5 Pro 3D printer holiday discount sale",
+      "title_ru": "Flashforge Creator 5 Pro доступен со скидкой 40% на AliExpress",
+      "threads_teaser_ru": "На AliExpress стартовала распродажа: 3D-принтер Flashforge Creator 5 Pro можно приобрести за $536,83. Это флагманская модель с закрытой камерой, поддержкой многоцветной печати и системой FlashSwap для быстрой смены сопел без лишних отходов филамента.",
+      "telegram_message_id": "3970",
+      "telegram_url": "https://t.me/gamepulse_newss/3970",
+      "telegram_published_at": "2026-12-10T20:47:15.827061+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/10/flashforgecreator5pro-1796928285814.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-10T20:32:55.045465+00:00"
+  "updated_at": "2026-12-10T20:47:15.827150+00:00"
 }
