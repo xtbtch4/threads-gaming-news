@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "cf97f3ab68fb9b93b801f030",
-      "title": "EA hires another former Call of Duty boss to take the lead on all Battlefield Studios' projects",
-      "url": "https://eurogamer.net/battlefield-call-of-duty-sam-cooper-byron-beede-live-service",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-16T09:24:00+00:00",
-      "score": 9,
-      "event_key": "ea_appoints_sam_cooper_as_battlefield_boss",
-      "title_ru": "EA назначила нового руководителя франшизы Battlefield",
-      "threads_teaser_ru": "EA назначила Сэма Купера, бывшего директора по продуктам и live-сервису Call of Duty в Activision, новым руководителем франшизы Battlefield.",
-      "telegram_message_id": "2741",
-      "telegram_url": "https://t.me/gamepulse_newss/2741",
-      "telegram_published_at": "2026-11-16T09:32:22.470258+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/battlefield-6-season-4-gameplay-screen-11.jpeg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-16T09:32:24.130624+00:00"
-    },
-    {
       "fingerprint": "a30d3247c2dea217bc0ec11e",
       "title": "\"We've finally reached this milestone\": Cyberpunk 2077 multiplayer mod CyberMP kicks off open beta after around six years preparing for cybermayhem",
       "url": "https://rockpapershotgun.com/weve-finally-reached-this-milestone-cyberpunk-2077-multiplayer-mod-cybermp-kicks-off-open-beta-after-around-six-years-preparing-for-cybermayhem",
@@ -20489,7 +20472,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/09/twinpeaksthumb-1796844690837.png?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-10T13:32:39.736615+00:00"
+    },
+    {
+      "fingerprint": "be66032d6b2d6f230a6a54bc",
+      "title": "Beat 'em up RPG Unrivaled Under The Sun will hone your fighting skills though the pugnacious application of cooking and gardening",
+      "url": "https://rockpapershotgun.com/beat-em-up-rpg-unrivaled-under-the-sun-will-hone-your-fighting-skills-though-the-pugnacious-application-of-cooking-and-gardening",
+      "source": "Rock Paper Shotgun",
+      "published_at_source": "2026-12-10T13:30:00+00:00",
+      "score": 12,
+      "event_key": "unrivaled-under-the-sun-beat-em-up-rpg-announced",
+      "title_ru": "Анонсирован экшен-RPG beat 'em up Unrivaled Under The Sun",
+      "threads_teaser_ru": "Анонсирован beat 'em up с элементами RPG Unrivaled Under The Sun от студии Ragdoll Frog. В нем героиня Laura должна победить в турнире зловещей корпорации, совмещая уличные драки с необычными тренировками вроде садоводства и кулинарии.",
+      "telegram_message_id": "3944",
+      "telegram_url": "https://t.me/gamepulse_newss/3944",
+      "telegram_published_at": "2026-12-10T13:47:13.519001+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/Unrivaled-Under-The-Sun-reveal.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-10T13:32:39.736719+00:00"
+  "updated_at": "2026-12-10T13:47:13.519088+00:00"
 }
