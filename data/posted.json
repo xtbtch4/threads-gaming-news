@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "ff86123989e10f6aa42f82af",
-      "title": "Family Guy: Holiday Special 2026 Exclusive Trailer, Key Art and Hulu Release Date Revealed",
-      "url": "https://ign.com/articles/family-guy-holiday-special-2026-trailer-key-art-release-date-plot",
-      "source": "IGN",
-      "published_at_source": "2026-11-16T17:30:00+00:00",
-      "score": 15,
-      "event_key": "Family Guy The Peter Clause holiday special release",
-      "title_ru": "Анонсирован праздничный спецвыпуск Family Guy: The Peter Clause",
-      "threads_teaser_ru": "Вышел трейлер праздничного спецвыпуска Family Guy: «The Peter Clause». В эпизоде Питер будет бороться за роль официального городского Санты после того, как в Куахоге наступило Рождество. Релиз состоится 30 ноября на Hulu.",
-      "telegram_message_id": "2759",
-      "telegram_url": "https://t.me/gamepulse_newss/2759",
-      "telegram_published_at": "2026-11-16T18:02:39.147952+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/13/familyguy-peterclause-thumb-1794603904005.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-16T18:02:40.462812+00:00"
-    },
-    {
       "fingerprint": "5f9e57f78af21387098f378b",
       "title": "Original GTA 6 leaker pleads guilty to hacking Rockstar Games, years after first revealing Lucia",
       "url": "https://eurogamer.net/gta-6-leaker-pleads-guilty",
@@ -20488,7 +20471,24 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/09/hero-image-1796848452909.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-10T18:32:08.577327+00:00"
+    },
+    {
+      "fingerprint": "ec16097462e41159128091a4",
+      "title": "The Mummy Officially Gets a New Release Before Book of the Dead",
+      "url": "https://polygon.com/mummy-raise-the-dead-announced",
+      "source": "Polygon",
+      "published_at_source": "2026-12-10T18:31:13+00:00",
+      "score": 8,
+      "event_key": "the mummy raise the dead comic announced",
+      "title_ru": "Анонсирована новая комикс-серия The Mummy: Raise the Dead",
+      "threads_teaser_ru": "До выхода фильма The Mummy: Book of the Dead фанаты смогут ознакомиться с новой комикс-серией The Mummy: Raise the Dead, которая расскажет о событиях между первыми двумя частями франшизы.",
+      "telegram_message_id": "3962",
+      "telegram_url": "https://t.me/gamepulse_newss/3962",
+      "telegram_published_at": "2026-12-10T18:47:35.201176+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/the-mummy-brendan-fraser-rachel-weisz.jpg?w=1600&h=900&fit=crop",
+      "video_url": "https://video.polygonimages.com/trailers/20240903/401126.mp4"
     }
   ],
-  "updated_at": "2026-12-10T18:32:08.577439+00:00"
+  "updated_at": "2026-12-10T18:47:35.201274+00:00"
 }
