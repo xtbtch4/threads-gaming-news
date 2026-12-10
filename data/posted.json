@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "62e47e23e537a17ce4ee11b1",
-      "title": "5 Billion Sims and Counting: The Sims FreePlay Celebrates 15 Years",
-      "url": "https://ea.com/news/celebrating-15-years",
-      "source": "Electronic Arts",
-      "published_at_source": "2026-11-16T19:00:00+00:00",
-      "score": 13,
-      "event_key": "The Sims FreePlay 15th anniversary celebration and update",
-      "title_ru": "The Sims FreePlay отмечает 15-летие праздничными мероприятиями",
-      "threads_teaser_ru": "The Sims FreePlay исполняется 15 лет. Студия EA Firemonkeys анонсировала праздничные события, которые продлятся с 24 ноября по 15 декабря. Игроков ждут подарки, ностальгический контент и взгляд в будущее мобильной игры.",
-      "telegram_message_id": "2764",
-      "telegram_url": "https://t.me/gamepulse_newss/2764",
-      "telegram_published_at": "2026-11-16T21:33:01.028838+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://drop-assets.ea.com/images/74nQXyr3dcOccYuXQbPwR7/34c376f65e511bfe31c5b4ee34fef81b/SFP_15th-Birthday_Full-Size.png?im=AspectCrop=(16,9),xPosition=0.49713541666666666,yPosition=0.37800925925925927",
-      "threads_published_at": "2026-11-16T21:33:02.712865+00:00"
-    },
-    {
       "fingerprint": "870af808c67a2a601e92a3bd",
       "title": "The Head Of GTA 6’s Parent Company Helped Make One Of The Best Christmas Movies Of All Time",
       "url": "https://gamespot.com/articles/the-head-of-gta-6s-parent-company-helped-make-one-of-the-best-christmas-movies-of-all-time",
@@ -20489,7 +20472,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/10/xbox-doomsday-1d8ab975d1166085bcac-1796927927821.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-10T19:47:25.697265+00:00"
+    },
+    {
+      "fingerprint": "01160c4acfed6485466976ad",
+      "title": "New LEGO Museum Exhibition Will Feature Never-Before-Seen Archived Materials",
+      "url": "https://ign.com/articles/new-lego-museum-exhibition-will-feature-never-before-seen-archived-materials",
+      "source": "IGN",
+      "published_at_source": "2026-12-10T19:47:34+00:00",
+      "score": 9,
+      "event_key": "The LEGO Exhibition: Building Worlds at Design Museum announcement",
+      "title_ru": "В лондонском Design Museum откроется масштабная выставка LEGO",
+      "threads_teaser_ru": "В Лондоне готовится к открытию крупная выставка, посвященная истории LEGO. В Design Museum обещают показать редкие архивные материалы, которые раньше никогда не выставлялись, а также работы профессиональных дизайнеров и фанатов.",
+      "telegram_message_id": "3967",
+      "telegram_url": "https://t.me/gamepulse_newss/3967",
+      "telegram_published_at": "2026-12-10T20:03:01.428089+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/10/legomuseum-1796929263695.png?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-10T19:47:25.697359+00:00"
+  "updated_at": "2026-12-10T20:03:01.428180+00:00"
 }
