@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "e8680b6021b76c1b6950f6a9",
-      "title": "Shooting Suspect In Custody After Opening Fire Near Xbox Dev’s Studio",
-      "url": "https://gamespot.com/articles/shooting-suspect-in-custody-after-opening-fire-near-xbox-devs-studio",
-      "source": "GameSpot",
-      "published_at_source": "2026-11-16T15:52:19+00:00",
-      "score": 14,
-      "event_key": "suspect arrested after shooting near InXile Entertainment studio",
-      "title_ru": "Полиция задержала подозреваемого в стрельбе рядом с офисом InXile Entertainment",
-      "threads_teaser_ru": "В Калифорнии задержали подозреваемого в стрельбе рядом с офисом разработчиков InXile Entertainment. Инцидент произошел 11 ноября, обошлось без пострадавших. Студия сейчас активно сотрудничает с полицией и продолжает работу над Clockwork Revolution.",
-      "telegram_message_id": "2762",
-      "telegram_url": "https://t.me/gamepulse_newss/2762",
-      "telegram_published_at": "2026-11-16T21:02:47.487539+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/11/cwr-image.jpg?w=300",
-      "threads_published_at": "2026-11-16T21:02:48.876575+00:00"
-    },
-    {
       "fingerprint": "b929d0095f982848d4c6aa8a",
       "title": "Star Wars: Galactic Racer is getting much-requested split-screen multiplayer and new mode in 2027",
       "url": "https://eurogamer.net/star-wars-galactic-racer-split-screen-multiplayer",
@@ -20489,7 +20472,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/10/ss-8d6a734202921fc6ca462c8e63a88a1407243b51-1920x1080-1796927535864.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-10T19:16:55.501419+00:00"
+    },
+    {
+      "fingerprint": "30d0de9ad489efbf64d9a8dc",
+      "title": "GTA 6's Best Chapter Is the One Players Don’t Want to Finish",
+      "url": "https://polygon.com/gta-6-chapter-3-2-im-not-leaving-trend-tiktok-reddit-gameplay-changes",
+      "source": "Polygon",
+      "published_at_source": "2026-12-10T19:00:18+00:00",
+      "score": 9,
+      "event_key": "GTA 6 players refusing to progress past chapter 3",
+      "title_ru": "Фанаты Grand Theft Auto 6 отказываются проходить дальше третьей главы",
+      "threads_teaser_ru": "Игроки в Grand Theft Auto 6 массово задерживаются в третьей главе, не желая продолжать сюжет. Статистика PS5 подтверждает: большинство пользователей предпочитают этот этап другим, а в соцсетях этот феномен стал настоящим трендом с тематическими мемами.",
+      "telegram_message_id": "3965",
+      "telegram_url": "https://t.me/gamepulse_newss/3965",
+      "telegram_published_at": "2026-12-10T19:33:15.594929+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/jason_lucia_lock_and_load_landscape-1.jpg?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-12-10T19:16:55.501513+00:00"
+  "updated_at": "2026-12-10T19:33:15.595022+00:00"
 }
