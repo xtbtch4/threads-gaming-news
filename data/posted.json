@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "39c13a69f28be9eff147bbf9",
-      "title": "New James Bond Actor Has Been Officially Announced: Robert Pattinson is 007",
-      "url": "https://polygon.com/next-james-bond-actor-cast-denis-villeneuve",
-      "source": "Polygon",
-      "published_at_source": "2026-11-16T15:06:04+00:00",
-      "score": 12,
-      "event_key": "robert pattinson cast as next james bond denis villeneuve",
-      "title_ru": "Robert Pattinson стал новым Джеймсом Бондом",
-      "threads_teaser_ru": "Amazon MGM Studios объявила, что новым Джеймсом Бондом официально стал Robert Pattinson. Фильм снимет режиссер Denis Villeneuve, а дата выхода картины пока не названа.",
-      "telegram_message_id": "2755",
-      "telegram_url": "https://t.me/gamepulse_newss/2755",
-      "telegram_published_at": "2026-11-16T15:16:58.217874+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/mcdcosm_ec008.jpg?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-16T15:17:00.459115+00:00"
-    },
-    {
       "fingerprint": "51fcb67f4832c08d84d76f1e",
       "title": "UK Politician Downplays Fears Around GTA 6 Content For Kids, Says She's More Concerned About The Amount of Time They'll Likely Play It",
       "url": "https://ign.com/articles/uk-politician-downplays-fears-around-gta-6-content-for-kids-says-shes-more-concerned-about-the-amount-of-time-theyll-likely-play-it",
@@ -20488,7 +20471,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/10/ultimate-edition-saras-salon-02-1796899091685.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-10T17:32:41.147718+00:00"
+    },
+    {
+      "fingerprint": "929404b0d8691f47f6521b42",
+      "title": "After Multiple Affairs, an Alleged China Spy Scandal, and a Temporary Resignation, Nvidia Cuts Jensen Huang's Salary to $1",
+      "url": "https://ign.com/articles/after-multiple-affairs-an-alleged-china-spy-scandal-and-a-temporary-resignation-nvidia-cuts-jensen-huangs-salary-to-1",
+      "source": "IGN",
+      "published_at_source": "2026-12-10T15:13:59+00:00",
+      "score": 9,
+      "event_key": "nvidia cuts jensen huang salary to one dollar",
+      "title_ru": "Nvidia снизила зарплату CEO до $1 после скандалов",
+      "threads_teaser_ru": "Nvidia перевела своего генерального директора на символическую зарплату в один доллар и лишила его акций на миллионы после серии громких скандалов и временной отставки.",
+      "telegram_message_id": "3958",
+      "telegram_url": "https://t.me/gamepulse_newss/3958",
+      "telegram_published_at": "2026-12-10T17:47:00.608375+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/10/gettyimages-2308121958-1796915433351.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-10T17:32:41.147804+00:00"
+  "updated_at": "2026-12-10T17:47:00.608465+00:00"
 }
