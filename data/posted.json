@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "5f86dc45e0a7d8e26860fa03",
-      "title": "The History of Grand Theft Auto Easter Eggs.",
-      "url": "https://ign.com/articles/the-history-of-grand-theft-auto-easter-eggs",
-      "source": "IGN",
-      "published_at_source": "2026-11-16T16:00:00+00:00",
-      "score": 13,
-      "event_key": "ign_history_of_grand_theft_auto_easter_eggs",
-      "title_ru": "История пасхалок в серии Grand Theft Auto",
-      "threads_teaser_ru": "Издание IGN рассказало об истории пасхалок и секретов в картах серии Grand Theft Auto. От ранних шуток британских разработчиков в играх с видом сверху до культовых тайн вроде гигантского бьющегося сердца в GTA 4.",
-      "telegram_message_id": "2758",
-      "telegram_url": "https://t.me/gamepulse_newss/2758",
-      "telegram_published_at": "2026-11-16T16:16:41.828571+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/16/gta-easter-eggs-blogroll-1794841916182.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-16T16:16:43.362959+00:00"
-    },
-    {
       "fingerprint": "ff86123989e10f6aa42f82af",
       "title": "Family Guy: Holiday Special 2026 Exclusive Trailer, Key Art and Hulu Release Date Revealed",
       "url": "https://ign.com/articles/family-guy-holiday-special-2026-trailer-key-art-release-date-plot",
@@ -20488,7 +20471,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/rizz-dungeon-release-date.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-10T18:17:07.930579+00:00"
+    },
+    {
+      "fingerprint": "662a583595223a244402bdbd",
+      "title": "Girls' Frontline 2's Biggest Update Tells a Dramatic Story of Crisis and All-Out War",
+      "url": "https://ign.com/articles/girls-frontline-2s-biggest-update-tells-a-dramatic-story-of-crisis-and-all-out-war",
+      "source": "IGN",
+      "published_at_source": "2026-12-10T18:00:00+00:00",
+      "score": 9,
+      "event_key": "girls-frontline-2-iliad-update-release",
+      "title_ru": "Крупнейшее обновление Iliad для Girls' Frontline 2: Exilium",
+      "threads_teaser_ru": "В Girls' Frontline 2: Exilium вышло масштабное обновление Iliad, которое переносит сюжет в 2075 год и рассказывает о тотальной войне. Патч возвращает культовых персонажей и AR Team.",
+      "telegram_message_id": "3961",
+      "telegram_url": "https://t.me/gamepulse_newss/3961",
+      "telegram_published_at": "2026-12-10T18:32:06.823068+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/09/hero-image-1796848452909.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-10T18:17:07.930667+00:00"
+  "updated_at": "2026-12-10T18:32:06.823134+00:00"
 }
