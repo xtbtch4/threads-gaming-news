@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "e3adba69ca8a6655d1a96764",
-      "title": "The Shokz OpenRun Pro Sport Headphone for Runners Drops to Just $89.99 for Black Friday",
-      "url": "https://ign.com/articles/shokz-openrun-pro-sport-headphone-deal-november-2026",
-      "source": "IGN",
-      "published_at_source": "2026-11-16T23:30:00+00:00",
-      "score": 9,
-      "event_key": "Shokz OpenRun Pro discount Black Friday Best Buy",
-      "title_ru": "Shokz OpenRun Pro подешевели в рамках распродажи Black Friday",
-      "threads_teaser_ru": "На Best Buy стартовала распродажа в честь Black Friday. Спортивные наушники Shokz OpenRun Pro сейчас можно приобрести с 44% скидкой, но есть важный нюанс относительно цвета устройства.",
-      "telegram_message_id": "2776",
-      "telegram_url": "https://t.me/gamepulse_newss/2776",
-      "telegram_published_at": "2026-11-17T01:32:42.166885+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/16/shokopenrunproblack-1794869831983.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-17T01:32:43.565432+00:00"
-    },
-    {
       "fingerprint": "cbe850e30a698050a2e40496",
       "title": "The Odyssey's Most Disturbing Scene Barely Used Any CGI. Here's How They Pulled It Off.",
       "url": "https://polygon.com/the-odyssey-pig-transformation-practical-effects",
@@ -20489,7 +20472,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/liam-mcintyre-on-doing-what-in-mocap.png?w=1200&h=675&fit=crop",
       "threads_published_at": "2026-12-10T22:47:04.006519+00:00"
+    },
+    {
+      "fingerprint": "8783231e929bfedf6e16c950",
+      "title": "Burger King Is Giving Away 100,000 Snoopy Beanies After Fan Outcry Over Sold Out Peanuts Collectible",
+      "url": "https://ign.com/articles/burger-king-is-giving-away-100000-snoopy-beanies-after-fan-outcry-over-sold-out-peanuts-collectible",
+      "source": "IGN",
+      "published_at_source": "2026-12-10T22:38:15+00:00",
+      "score": 11,
+      "event_key": "burger king gives away snoopy beanies after fan outcry",
+      "title_ru": "Burger King раздаст 100 000 шапок Snoopy после жалоб фанатов",
+      "threads_teaser_ru": "Burger King проведет дополнительную раздачу 100 000 шапок Snoopy после того, как оригинальные запасы коллекционной мерч-продукции по акции The Peanuts мгновенно закончились в ресторанах.",
+      "telegram_message_id": "3979",
+      "telegram_url": "https://t.me/gamepulse_newss/3979",
+      "telegram_published_at": "2026-12-10T23:02:56.099763+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/10/snoopybeanie-1-1796941473372.png?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-10T22:47:04.006621+00:00"
+  "updated_at": "2026-12-10T23:02:56.099848+00:00"
 }
