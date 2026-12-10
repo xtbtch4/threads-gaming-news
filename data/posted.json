@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "71097a387bff89b530268e5b",
-      "title": "GTA 6 Gets New Screenshots Highlighting Leonida's Dynamic Weather",
-      "url": "https://ign.com/articles/gta-6-gets-new-screenshots-highlighting-leonidas-dynamic-weather",
-      "source": "IGN",
-      "published_at_source": "2026-11-16T22:26:10+00:00",
-      "score": 15,
-      "event_key": "gta-6-screenshots-leonida-dynamic-weather-rockstar",
-      "title_ru": "Rockstar показала новые скриншоты GTA 6 с демонстрацией динамической погоды",
-      "threads_teaser_ru": "Rockstar опубликовала новые скриншоты и прогноз погоды от The Weather Channel, демонстрирующие динамическую погоду в GTA 6. Проект предложит проливные дожди, туман и ураганы. Релиз состоится 19 ноября 2026 года.",
-      "telegram_message_id": "2769",
-      "telegram_url": "https://t.me/gamepulse_newss/2769",
-      "telegram_published_at": "2026-11-16T23:02:19.634303+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/16/gta-6-dynamic-weather-1794867806256.png?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-16T23:02:21.032192+00:00"
-    },
-    {
       "fingerprint": "93b487340c38fda20514b98a",
       "title": "UK’s National Health Service Is Urging Gamers to Protect Their Hands Ahead of GTA 6 Launch",
       "url": "https://ign.com/articles/uks-national-health-service-is-urging-gamers-to-protect-their-hands-ahead-of-gta-6-launch",
@@ -20489,7 +20472,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/10/steelseriesaeonpro2-1796934508199.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-10T21:02:42.924371+00:00"
+    },
+    {
+      "fingerprint": "4ca89c008c90a1597656ed56",
+      "title": "CD Projekt Red reportedly developing \"AI-based tools\" to improve efficiency, but everything the player sees \"is created by people for people\"",
+      "url": "https://eurogamer.net/cd-projekt-red-the-witcher-4-cyberpunk-2-gen-ai-made-by-people",
+      "source": "Eurogamer",
+      "published_at_source": "2026-12-10T13:53:10+00:00",
+      "score": 8,
+      "event_key": "CD Projekt Red developing AI tools while increasing staff headcount",
+      "title_ru": "CD Projekt Red разрабатывает ИИ-инструменты для оптимизации работы",
+      "threads_teaser_ru": "CD Projekt Red начала разработку ИИ-инструментов для оптимизации рабочих процессов. Несмотря на это, в компании заверили, что творческая составляющая игр, включая графику и сюжет, останется прерогативой разработчиков. Также студия планирует расширить штат на 20% к 2027 году.",
+      "telegram_message_id": "3972",
+      "telegram_url": "https://t.me/gamepulse_newss/3972",
+      "telegram_published_at": "2026-12-10T21:17:41.978699+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/geralt-witcher-3-remastered.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-10T21:02:42.924463+00:00"
+  "updated_at": "2026-12-10T21:17:41.978786+00:00"
 }
