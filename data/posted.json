@@ -1,24 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "49cd7248fff6dd1a624dd98e",
-      "title": "Prime Video's Near-Perfect Game of Thrones Replacement Officially Arrives in 2 Months",
-      "url": "https://polygon.com/blood-axe-prime-video-episode-1-review",
-      "source": "Polygon",
-      "published_at_source": "2026-11-15T21:25:25+00:00",
-      "score": 8,
-      "event_key": "Prime Video releases Bloodaxe series premiere date",
-      "title_ru": "Премьера сериала Bloodaxe от создателя Vikings состоится 20 января 2027 года",
-      "threads_teaser_ru": "Стала известна дата премьеры нового исторического сериала Bloodaxe от создателя Vikings Майкла Херста. Шоу о борьбе за норвежский престол в X веке выйдет на Prime Video 20 января 2027 года. Сюжет основан на реальных событиях и обещает масштабные политические интриги.",
-      "telegram_message_id": "2730",
-      "telegram_url": "https://t.me/gamepulse_newss/2730",
-      "telegram_published_at": "2026-11-15T21:32:16.032844+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/bldx_s1_ut_250806_walber_00342r_cropc_f_3000-1.jpg?w=1600&h=900&fit=crop",
-      "video_url": "https://video.polygonimages.com/2026/10/ytdown-com_youtube_media_nt8mdw5nkd0_bloodaxe-teaser-trailer-prime-video_001_1080p-1791849404.mp4",
-      "threads_published_at": "2026-11-15T21:32:17.424804+00:00"
-    },
-    {
       "fingerprint": "38e8dc51e65b5b520d3325a4",
       "title": "Xbox Confirms Project Helix Is 'a Console Capable of Playing Games From Your PC'",
       "url": "https://ign.com/articles/xbox-confirms-project-helix-is-a-console-capable-of-playing-games-from-your-pc",
@@ -20493,7 +20475,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/the-moment-mandy-went-viral.png?w=1200&h=675&fit=crop",
       "threads_published_at": "2026-12-10T03:02:48.610968+00:00"
+    },
+    {
+      "fingerprint": "420b86126c07b0d08a34e55c",
+      "title": "The Elder Scrolls 3: Morrowind Joins Several Other Original Xbox Games in Getting Achievements",
+      "url": "https://ign.com/articles/the-elder-scrolls-3-morrowind-joins-several-other-original-xbox-games-in-getting-achievements",
+      "source": "IGN",
+      "published_at_source": "2026-12-09T23:25:06+00:00",
+      "score": 8,
+      "event_key": "The Elder Scrolls 3: Morrowind adds Xbox achievements support",
+      "title_ru": "The Elder Scrolls 3: Morrowind получила поддержку достижений на Xbox",
+      "threads_teaser_ru": "Популярная классика The Elder Scrolls 3: Morrowind обзавелась системой достижений на Xbox. Теперь игроки могут зарабатывать Gamerscore за выполнение заданий и прокачку, следуя по стопам Star Wars: Knights of the Old Republic, где поддержка наград появилась ранее.",
+      "telegram_message_id": "3933",
+      "telegram_url": "https://t.me/gamepulse_newss/3933",
+      "telegram_published_at": "2026-12-10T03:17:16.788168+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/09/elderscrollsmorrowind-1796858398207.webp?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-10T03:02:48.611074+00:00"
+  "updated_at": "2026-12-10T03:17:16.788264+00:00"
 }
