@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "5306ba3ddfd25bdb13879d14",
-      "title": "Extremely Rare Pokémon Game Found 20 Years Later",
-      "url": "https://polygon.com/pokemon-pokepark-fishing-rally-ds-found",
-      "source": "Polygon",
-      "published_at_source": "2026-11-16T00:59:53+00:00",
-      "score": 8,
-      "event_key": "rare pokepark fishing rally ds game found",
-      "title_ru": "Найдена редкая игра PokéPark Fishing Rally DS",
-      "threads_teaser_ru": "Коллекционер обнаружил рабочий картридж с редкой игрой PokéPark Fishing Rally DS, которая считалась утерянной почти 20 лет после закрытия парка развлечений.",
-      "telegram_message_id": "2734",
-      "telegram_url": "https://t.me/gamepulse_newss/2734",
-      "telegram_published_at": "2026-11-16T01:02:45.508940+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/05/pokemon-winds-and-waves-screen-wailord.png?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-16T01:02:47.031817+00:00"
-    },
-    {
       "fingerprint": "961b4feba50abf450c3add5e",
       "title": "10 Most Underrated RPGs of the Past Decade",
       "url": "https://polygon.com/most-underrated-new-rpgs",
@@ -20492,7 +20475,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/11/04/talixpowerbankwhite-1793750581935.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-10T04:17:26.588795+00:00"
+    },
+    {
+      "fingerprint": "a1138f2d5888f7ae2ad09f31",
+      "title": "Marvel Rivals fans are convinced the game's next hero Dracula is an elaborate ruse to hide Doctor Doom's arrival at The Game Awards",
+      "url": "https://eurogamer.net/marvel-rivals-dracula-doom-game-awards",
+      "source": "Eurogamer",
+      "published_at_source": "2026-12-09T19:13:00+00:00",
+      "score": 8,
+      "event_key": "Marvel Rivals players speculate Doctor Doom The Game Awards reveal",
+      "title_ru": "Фанаты Marvel Rivals подозревают, что Dracula — это уловка перед анонсом Doctor Doom",
+      "threads_teaser_ru": "В Marvel Rivals грядет обновление с героем Dracula, но игроки уверены: это обман. Фанаты ждут анонса Doctor Doom на The Game Awards, ссылаясь на странный геймплей Dracula, название сезона «Doomsday» и тизеры с троном злодея.",
+      "telegram_message_id": "3937",
+      "telegram_url": "https://t.me/gamepulse_newss/3937",
+      "telegram_published_at": "2026-12-10T04:47:20.299319+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/Marvel-Rivals-Dracula.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-10T04:17:26.588885+00:00"
+  "updated_at": "2026-12-10T04:47:20.299433+00:00"
 }
