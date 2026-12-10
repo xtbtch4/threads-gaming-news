@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "d333a9b6a819c290f520f303",
-      "title": "There Really Is No Escape From The Duolingo Owl, Who Will Soon Join Pokémon Go",
-      "url": "https://ign.com/articles/there-really-is-no-escape-from-the-duolingo-owl-who-will-soon-join-pokmon-go",
-      "source": "IGN",
-      "published_at_source": "2026-11-17T01:00:00+00:00",
-      "score": 9,
-      "event_key": "Duolingo and Pokémon Go crossover event announcement",
-      "title_ru": "Duo из Duolingo появится в Pokémon Go в рамках коллаборации",
-      "threads_teaser_ru": "В Pokémon Go стартует необычная коллаборация: в игру добавят элементы из Duolingo. Пользователи могут получить уникальных Pokémon и тематические фоны, выполняя языковые уроки. Также в приложении стали доступны виртуальные аксессуары от Crocs.",
-      "telegram_message_id": "2775",
-      "telegram_url": "https://t.me/gamepulse_newss/2775",
-      "telegram_published_at": "2026-11-17T01:17:21.945622+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/16/image-1794833742037.jpeg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-17T01:17:23.693377+00:00"
-    },
-    {
       "fingerprint": "e3adba69ca8a6655d1a96764",
       "title": "The Shokz OpenRun Pro Sport Headphone for Runners Drops to Just $89.99 for Black Friday",
       "url": "https://ign.com/articles/shokz-openrun-pro-sport-headphone-deal-november-2026",
@@ -20489,7 +20472,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-kitty-litter-labs.jpg?w=1600&h=900&fit=crop",
       "threads_published_at": "2026-12-10T22:32:06.543846+00:00"
+    },
+    {
+      "fingerprint": "a7f721d143e6b3d0433e83f2",
+      "title": "Liam McIntyre on doing WHAT in mocap?!",
+      "url": "https://polygon.com/video/liam-mcintyre-on-doing-what-in-mocap",
+      "source": "Polygon",
+      "published_at_source": "2026-12-10T17:52:21+00:00",
+      "score": 7,
+      "event_key": "liam mcintyre mocap details the game awards 2026",
+      "title_ru": "Лиам Макинтайр рассказал о нюансах захвата движения для роли в Marvel's Wolverine",
+      "threads_teaser_ru": "Актёр озвучки Лиам Макинтайр перед началом The Game Awards 2026 поделился закулисными подробностями работы с технологией захвата движения. Он рассказал, как именно создаются интимные сцены для персонажей.",
+      "telegram_message_id": "3978",
+      "telegram_url": "https://t.me/gamepulse_newss/3978",
+      "telegram_published_at": "2026-12-10T22:47:02.519906+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/liam-mcintyre-on-doing-what-in-mocap.png?w=1200&h=675&fit=crop"
     }
   ],
-  "updated_at": "2026-12-10T22:32:06.543930+00:00"
+  "updated_at": "2026-12-10T22:47:02.520018+00:00"
 }
