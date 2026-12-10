@@ -1,24 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "298d0bb8038dabd7f215787a",
-      "title": "Netflix's Award-winning Dark Sci-fi Series is Officially Returning",
-      "url": "https://polygon.com/black-mirror-season-8-update-netflix",
-      "source": "Polygon",
-      "published_at_source": "2026-11-16T04:20:17+00:00",
-      "score": 8,
-      "event_key": "black mirror season eight in production netflix",
-      "title_ru": "Восьмой сезон Black Mirror находится в производстве",
-      "threads_teaser_ru": "Сериал Black Mirror официально вернется на Netflix с восьмым сезоном. Создатель шоу Чарли Брукер снова занят написанием сценария и продюсированием проекта.",
-      "telegram_message_id": "2739",
-      "telegram_url": "https://t.me/gamepulse_newss/2739",
-      "telegram_published_at": "2026-11-16T04:32:02.761373+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/24610033/BM_FirstLook_7.jpg?w=1600&h=900&fit=crop",
-      "video_url": "https://video.polygonimages.com/2026/11/sq-mcelroys-3draft-1794512609.mp4",
-      "threads_published_at": "2026-11-16T04:32:04.054390+00:00"
-    },
-    {
       "fingerprint": "7840f06990c6709073acbc16",
       "title": "PlayStation's Black Friday Sale Expands to Include Physical PS5 Games and DualSense Controllers",
       "url": "https://ign.com/articles/playstation-black-friday-video-game-deals-2026",
@@ -20490,7 +20472,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/the-game-awards-2026-live-report.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-10T13:02:54.558400+00:00"
+    },
+    {
+      "fingerprint": "a536bad80a288dc2713fa348",
+      "title": "Star Wars: Knights of the Old Republic Remake Trailer Leaks, Revealing a Key Detail",
+      "url": "https://polygon.com/kotor-star-wars-knights-of-the-old-republic-remake-trailer-leak",
+      "source": "Polygon",
+      "published_at_source": "2026-12-10T10:26:42+00:00",
+      "score": 14,
+      "event_key": "star wars knights of the old republic remake xbox store leak",
+      "title_ru": "Утечка трейлера Star Wars: Knights of the Old Republic Remake",
+      "threads_teaser_ru": "В Xbox Store случайно опубликовали страницу Star Wars: Knights of the Old Republic Remake с новым трейлером и деталями. Ремейк получит современную графику, озвучку и появится в Game Pass.",
+      "telegram_message_id": "3942",
+      "telegram_url": "https://t.me/gamepulse_newss/3942",
+      "telegram_published_at": "2026-12-10T13:16:58.019318+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/16007894/malak_kotor.png?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-12-10T13:02:54.558515+00:00"
+  "updated_at": "2026-12-10T13:16:58.019411+00:00"
 }
