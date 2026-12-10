@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "a2bb58186bc0899b28633fa8",
-      "title": "Lady Brittany of House Broski heard Link’s call! - News - Nintendo Official Site",
-      "url": "https://nintendo.com/us/whatsnew/lady-brittany-of-house-broski-heard-links-call",
-      "source": "Nintendo",
-      "published_at_source": "2026-11-16T17:00:00+00:00",
-      "score": 12,
-      "event_key": "The Legend of Zelda: Ocarina of Time released Nintendo Switch 2",
-      "title_ru": "The Legend of Zelda: Ocarina of Time вышла на Nintendo Switch 2",
-      "threads_teaser_ru": "На Nintendo Switch 2 состоялся релиз The Legend of Zelda: Ocarina of Time. Классическая игра получила не только обновленную графику, но и оркестровое сопровождение, озвучку, а также современные настройки управления и камеры.",
-      "telegram_message_id": "2766",
-      "telegram_url": "https://t.me/gamepulse_newss/2766",
-      "telegram_published_at": "2026-11-16T22:17:18.198778+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets.nintendo.com/image/upload/v1643742733/ncom/global/social-share.jpg",
-      "threads_published_at": "2026-11-16T22:17:19.574686+00:00"
-    },
-    {
       "fingerprint": "ae5a6823aff16660bc0189f9",
       "title": "World of Warcraft: Forever completionists push back as Blizzard gives them a powerful toy and then prepares to take it away",
       "url": "https://eurogamer.net/world-of-warcraft-forever-toy-pouch-of-violent-dust",
@@ -20489,7 +20472,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/10/cassian-andor-collection-1796912869170.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-10T20:17:18.415128+00:00"
+    },
+    {
+      "fingerprint": "416e099b1d696e6972c56028",
+      "title": "Humble’s Award Nomination Bundle Includes Citizen Sleeper, Disco Elysium, and 6 More Games for $15",
+      "url": "https://ign.com/articles/humble-bundle-award-nomination-bundle-2026",
+      "source": "IGN",
+      "published_at_source": "2026-12-10T19:04:20+00:00",
+      "score": 9,
+      "event_key": "Humble Bundle launches Award Nomination Bundle 2026",
+      "title_ru": "В Humble Bundle стартовала распродажа Award Nomination Bundle 2026",
+      "threads_teaser_ru": "Humble Bundle представил набор Award Nomination Bundle 2026 с восемью играми для PC, включая Disco Elysium – The Final Cut и Citizen Sleeper. Полный комплект обойдется в 15 долларов, но есть и более дешевые опции. Главное — успеть активировать ключи в Steam до 26 июня.",
+      "telegram_message_id": "3969",
+      "telegram_url": "https://t.me/gamepulse_newss/3969",
+      "telegram_published_at": "2026-12-10T20:32:53.555502+00:00",
+      "threads_id": null,
+      "image_url": "https://assets1.ignimgs.com/2021/02/09/disco-elysium-final-cut-1612872686961.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-10T20:17:18.415220+00:00"
+  "updated_at": "2026-12-10T20:32:53.555589+00:00"
 }
