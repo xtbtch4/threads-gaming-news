@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "2e08674610d430eb0b448c24",
-      "title": "Fable Reveals First Look At Bowerstone's New Map, And It's Huge",
-      "url": "https://ign.com/articles/fable-reveals-first-look-at-bowerstones-new-map-and-its-huge",
-      "source": "IGN",
-      "published_at_source": "2026-11-16T12:27:58+00:00",
-      "score": 11,
-      "event_key": "fable bowerstone map revealed xbox digital magazine",
-      "title_ru": "Fable показала карту нового Bowerstone и масштаб столицы",
-      "threads_teaser_ru": "Xbox раскрыла новые подробности и масштаб столицы Bowerstone из грядущей Fable. Карта объединяет элементы из всей трилогии, а город был полностью перестроен разработчиками.",
-      "telegram_message_id": "2753",
-      "telegram_url": "https://t.me/gamepulse_newss/2753",
-      "telegram_published_at": "2026-11-16T13:46:39.012376+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/01/23/fable-thefirstpreview-blogroll-1769205292794.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-16T13:46:40.399916+00:00"
-    },
-    {
       "fingerprint": "bfa85d6b5387dfba84b47d6c",
       "title": "A Message From Dr. XBOX: It’s Time to Take the Day Off and Play XBOX",
       "url": "https://news.xbox.com/en-us/2026/11/16/dr-xbox-its-time-to-take-the-day-off-and-play-xbox",
@@ -20488,7 +20471,23 @@
       "threads_id": "disabled",
       "image_url": "",
       "threads_published_at": "2026-12-10T16:47:27.027938+00:00"
+    },
+    {
+      "fingerprint": "bf3eac3e1d0dc7a51dfbb7e3",
+      "title": "Warhammer 40,000: Dawn of War 4's first major patch makes getting back into multiplayer matches a lot quicker and does away with that pesky input delay problem",
+      "url": "https://rockpapershotgun.com/warhammer-40000-dawn-of-war-4s-first-major-patch-makes-getting-back-into-multiplayer-matches-a-lot-quicker-and-does-away-with-that-pesky-input-delay-problem",
+      "source": "Rock Paper Shotgun",
+      "published_at_source": "2026-12-10T17:06:30+00:00",
+      "score": 12,
+      "event_key": "dawn of war 4 first major patch released",
+      "title_ru": "Вышел первый крупный патч для Warhammer 40,000: Dawn of War 4",
+      "threads_teaser_ru": "Для Warhammer 40,000: Dawn of War 4 вышло первое крупное обновление. Оно ускоряет поиск матчей, устраняет задержку ввода во всех режимах, сохраняет настройки подбора и исправляет ряд технических ошибок.",
+      "telegram_message_id": "3956",
+      "telegram_url": "https://t.me/gamepulse_newss/3956",
+      "telegram_published_at": "2026-12-10T17:17:09.747714+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/dawn-of-war-4-iv-_0006_DOW4_SkullsScreenshot_03-2.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-10T16:47:27.028029+00:00"
+  "updated_at": "2026-12-10T17:17:09.747812+00:00"
 }
