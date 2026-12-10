@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "949d925d7d7b0cc35a5e4df9",
-      "title": "Marvel’s Wolverine Drops to $50 on PS5 for Black Friday in First Sale Since Launch",
-      "url": "https://ign.com/articles/marvels-wolverine-ps5-black-friday-deal",
-      "source": "IGN",
-      "published_at_source": "2026-11-16T10:20:35+00:00",
-      "score": 5,
-      "event_key": "Marvels Wolverine first discount Black Friday sale PS5",
-      "title_ru": "Marvel’s Wolverine получила первую скидку на PS5 в рамках распродажи Black Friday",
-      "threads_teaser_ru": "Игра Marvel’s Wolverine для PS5 получила первую скидку с момента сентябрьского релиза. В рамках распродажи Black Friday ее цена снизилась на 20 долларов и теперь составляет 49,99 долларов.",
-      "telegram_message_id": "2747",
-      "telegram_url": "https://t.me/gamepulse_newss/2747",
-      "telegram_published_at": "2026-11-16T11:46:55.164624+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/10/29/wolverine-on-sale-for-black-friday-ps5-ign-2026-1793280790704.png?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-16T11:46:56.652240+00:00"
-    },
-    {
       "fingerprint": "013c48590603b5db25260c7e",
       "title": "'We Can't Afford Kathryn Hahn': VisionQuest Creator Explains Why Agatha Harkness Didn't Appear",
       "url": "https://ign.com/articles/we-cant-afford-kathryn-hahn-visionquest-creator-explains-why-agatha-harkness-didnt-appear",
@@ -20489,7 +20472,23 @@
       "threads_id": "disabled",
       "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/XDD-hero-bef4e7e09a552aaa2218.jpg",
       "threads_published_at": "2026-12-10T15:02:45.965460+00:00"
+    },
+    {
+      "fingerprint": "3be9c10b1387b6c963cee28d",
+      "title": "10 Game Awards announcement predictions, ranked from least to most likely",
+      "url": "https://polygon.com/game-awards-announcement-predictions",
+      "source": "Polygon",
+      "published_at_source": "2026-12-10T05:01:00+00:00",
+      "score": 11,
+      "event_key": "polygon_game_awards_announcement_predictions_december_2026",
+      "title_ru": "Polygon опубликовал 10 предсказаний анонсов на The Game Awards",
+      "threads_teaser_ru": "Издание Polygon опубликовало подборку возможных анонсов на The Game Awards 10 декабря. В список вошли как долгожданные проекты вроде Persona 6 и Kingdom Hearts 4, так и вероятные трейлеры других крупных студий.",
+      "telegram_message_id": "3950",
+      "telegram_url": "https://t.me/gamepulse_newss/3950",
+      "telegram_published_at": "2026-12-10T15:32:43.205844+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/25100117/game_awards_2023_watch.jpg?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-12-10T15:02:45.965566+00:00"
+  "updated_at": "2026-12-10T15:32:43.205940+00:00"
 }
