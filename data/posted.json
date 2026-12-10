@@ -1,24 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "55cbfc8439e31d28de77ef97",
-      "title": "David Tennant Officially Returns to Doctor Who in 2027",
-      "url": "https://polygon.com/doctor-who-david-tennant-returns-audio-drama-2027",
-      "source": "Polygon",
-      "published_at_source": "2026-11-16T02:01:18+00:00",
-      "score": 6,
-      "event_key": "david tennant returns to doctor who audio drama 2027",
-      "title_ru": "David Tennant вернется к роли в аудиодраме Doctor Who — The Tenth Doctor and Rani в 2027 году",
-      "threads_teaser_ru": "David Tennant снова озвучит Десятого Доктора в новом 12-серийном проекте Doctor Who — The Tenth Doctor and Rani от Big Finish, релиз которого намечен на август 2027 года. К нему присоединится актриса Anjli Mohindra в роли Рани Чандры.",
-      "telegram_message_id": "2737",
-      "telegram_url": "https://t.me/gamepulse_newss/2737",
-      "telegram_published_at": "2026-11-16T02:16:35.018974+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/24138791/Screen_Shot_2022_10_25_at_10.11.48_AM.png?w=1600&h=900&fit=crop",
-      "video_url": "https://video.polygonimages.com/2026/06/sq-samara-weaving-3cut-1781200768.mp4",
-      "threads_published_at": "2026-11-16T02:16:36.548391+00:00"
-    },
-    {
       "fingerprint": "54866bf9b95eff8ef67fd94d",
       "title": "Marvel's Official Avengers: Doomsday Prep Launches on Nov. 18",
       "url": "https://polygon.com/avengers-doomsday-marvel-comics-to-read-incursions-secret-wars",
@@ -20491,7 +20473,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/10/minecraft-movie.jpg?w=1600&h=900&fit=crop",
       "threads_published_at": "2026-12-10T07:32:48.341413+00:00"
+    },
+    {
+      "fingerprint": "049ac36784b3f73eb64997d6",
+      "title": "Substrata is a multiplayer shooter set in an asphyxiating blend of concrete and metal one nonillion years in the future",
+      "url": "https://rockpapershotgun.com/substrata-is-a-multiplayer-shooter-set-in-an-asphyxiating-blend-of-concrete-and-metal-one-nonillion-years-in-the-future",
+      "source": "Rock Paper Shotgun",
+      "published_at_source": "2026-12-09T21:00:00+00:00",
+      "score": 7,
+      "event_key": "announcement of multiplayer shooter Substrata",
+      "title_ru": "Анонсирован многопользовательский шутер Substrata",
+      "threads_teaser_ru": "Анонсирован новый многопользовательский шутер Substrata. Его создают разработчики, работавшие над Tunic и Hyper Demon. Игра перенесет пользователей в очень далекое будущее, где почти погасли все звезды, а игрокам предстоит отправиться в путь «внутрь».",
+      "telegram_message_id": "3940",
+      "telegram_url": "https://t.me/gamepulse_newss/3940",
+      "telegram_published_at": "2026-12-10T08:02:40.171486+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/substrata.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-10T07:32:48.341503+00:00"
+  "updated_at": "2026-12-10T08:02:40.171574+00:00"
 }
