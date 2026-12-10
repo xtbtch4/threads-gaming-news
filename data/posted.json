@@ -20485,9 +20485,10 @@
       "telegram_message_id": "3956",
       "telegram_url": "https://t.me/gamepulse_newss/3956",
       "telegram_published_at": "2026-12-10T17:17:09.747714+00:00",
-      "threads_id": null,
-      "image_url": "https://assetsio.gnwcdn.com/dawn-of-war-4-iv-_0006_DOW4_SkullsScreenshot_03-2.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+      "threads_id": "disabled",
+      "image_url": "https://assetsio.gnwcdn.com/dawn-of-war-4-iv-_0006_DOW4_SkullsScreenshot_03-2.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "threads_published_at": "2026-12-10T17:17:11.268365+00:00"
     }
   ],
-  "updated_at": "2026-12-10T17:17:09.747812+00:00"
+  "updated_at": "2026-12-10T17:17:11.268459+00:00"
 }
