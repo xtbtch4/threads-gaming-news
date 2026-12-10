@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "870af808c67a2a601e92a3bd",
-      "title": "The Head Of GTA 6’s Parent Company Helped Make One Of The Best Christmas Movies Of All Time",
-      "url": "https://gamespot.com/articles/the-head-of-gta-6s-parent-company-helped-make-one-of-the-best-christmas-movies-of-all-time",
-      "source": "GameSpot",
-      "published_at_source": "2026-11-16T19:35:04+00:00",
-      "score": 12,
-      "event_key": "Strauss Zelnick helped produce Home Alone before Take-Two career",
-      "title_ru": "Глава компании-владельца Rockstar Games участвовал в создании «Один дома»",
-      "threads_teaser_ru": "Глава Take-Two Штраус Зельник, ответственный за успех Rockstar Games, в свое время спас производство фильма «Один дома». Рассказываем, как он попал в индустрию видеоигр после работы в кино и почему его переход в игровую сферу стал ключевым для издателя.",
-      "telegram_message_id": "2765",
-      "telegram_url": "https://t.me/gamepulse_newss/2765",
-      "telegram_published_at": "2026-11-16T21:47:23.875108+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/11/homealone-Large.jpeg?w=300",
-      "threads_published_at": "2026-11-16T21:47:25.390569+00:00"
-    },
-    {
       "fingerprint": "a2bb58186bc0899b28633fa8",
       "title": "Lady Brittany of House Broski heard Link’s call! - News - Nintendo Official Site",
       "url": "https://nintendo.com/us/whatsnew/lady-brittany-of-house-broski-heard-links-call",
@@ -20489,7 +20472,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/10/legomuseum-1796929263695.png?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-10T20:03:03.064836+00:00"
+    },
+    {
+      "fingerprint": "706b0c797b6092333dcf55aa",
+      "title": "Columbia Announces the Star Wars Cassian Andor Collection",
+      "url": "https://ign.com/articles/columbia-star-wars-cassian-andor-collection-where-to-buy",
+      "source": "IGN",
+      "published_at_source": "2026-12-10T19:10:42+00:00",
+      "score": 9,
+      "event_key": "Columbia announces Star Wars Cassian Andor apparel collection",
+      "title_ru": "Columbia анонсировала коллекцию одежды по мотивам Star Wars: Andor",
+      "threads_teaser_ru": "Columbia выпускает коллекцию одежды в стиле Кассиана Андора из вселенной Star Wars. В продаже появятся куртки, жилеты, рубашки и кепки. Старт продаж намечен на 16 декабря, а зарегистрированные пользователи получат приоритетный доступ к покупке.",
+      "telegram_message_id": "3968",
+      "telegram_url": "https://t.me/gamepulse_newss/3968",
+      "telegram_published_at": "2026-12-10T20:17:16.894054+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/10/cassian-andor-collection-1796912869170.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-10T20:03:03.064933+00:00"
+  "updated_at": "2026-12-10T20:17:16.894144+00:00"
 }
