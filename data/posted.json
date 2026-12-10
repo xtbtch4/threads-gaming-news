@@ -20486,9 +20486,10 @@
       "telegram_message_id": "3969",
       "telegram_url": "https://t.me/gamepulse_newss/3969",
       "telegram_published_at": "2026-12-10T20:32:53.555502+00:00",
-      "threads_id": null,
-      "image_url": "https://assets1.ignimgs.com/2021/02/09/disco-elysium-final-cut-1612872686961.jpg?width=1280&format=jpg&auto=webp&quality=80"
+      "threads_id": "disabled",
+      "image_url": "https://assets1.ignimgs.com/2021/02/09/disco-elysium-final-cut-1612872686961.jpg?width=1280&format=jpg&auto=webp&quality=80",
+      "threads_published_at": "2026-12-10T20:32:55.045379+00:00"
     }
   ],
-  "updated_at": "2026-12-10T20:32:53.555589+00:00"
+  "updated_at": "2026-12-10T20:32:55.045465+00:00"
 }
