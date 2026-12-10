@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "4dfe6676ade7db1e5abb1a6d",
-      "title": "GTA 6 Trophy Count and Full Completion Time Leaks in New Reports",
-      "url": "https://polygon.com/gta-6-platinum-trophy-mythic-achievement-time-to-get",
-      "source": "Polygon",
-      "published_at_source": "2026-11-15T18:41:30+00:00",
-      "score": 12,
-      "event_key": "gta-6-completion-time-and-trophies-leak",
-      "title_ru": "Утечка деталей о прохождении Grand Theft Auto 6",
-      "threads_teaser_ru": "Инсайдеры поделились информацией о продолжительности Grand Theft Auto 6: сюжет займет около 50 часов, а полное прохождение на 100% потребует от 200 часов из-за сложных достижений и изучения животных.",
-      "telegram_message_id": "2725",
-      "telegram_url": "https://t.me/gamepulse_newss/2725",
-      "telegram_published_at": "2026-11-15T18:46:44.490521+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/jason_and_lucia_04.jpg?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-15T18:46:45.855107+00:00"
-    },
-    {
       "fingerprint": "47329ea539d45731f84bdefa",
       "title": "Nintendo Switch 2 Is Finally Getting Capcom’s Fastest-Selling Game Ever",
       "url": "https://polygon.com/monster-hunter-wilds-nintendo-switch-2-release-date",
@@ -20494,7 +20477,23 @@
       "threads_id": "disabled",
       "image_url": "https://blog.playstation.com/tachyon/2026/12/b14078d23ed34108ec1d9a62f08bf3ece54c334a-scaled.jpg",
       "threads_published_at": "2026-12-10T01:47:11.455958+00:00"
+    },
+    {
+      "fingerprint": "d2fcecaf58e8a258c6fe46b7",
+      "title": "Somehow, Dark Helmet Has Returned in the First Trailer for Spaceballs: The New One",
+      "url": "https://ign.com/articles/somehow-dark-helmet-has-returned-in-the-first-trailer-for-spaceballs-the-new-one",
+      "source": "IGN",
+      "published_at_source": "2026-12-09T19:04:40+00:00",
+      "score": 12,
+      "event_key": "first trailer released for Spaceballs The New One movie",
+      "title_ru": "Вышел первый трейлер Spaceballs: The New One",
+      "threads_teaser_ru": "Рик Моранис вернулся к роли Dark Helmet в первом трейлере комедии Spaceballs: The New One. Сиквел культовой пародии Мела Брукса высмеивает современные кинофраншизы, а премьера фильма назначена на 23 апреля 2027 года.",
+      "telegram_message_id": "3928",
+      "telegram_url": "https://t.me/gamepulse_newss/3928",
+      "telegram_published_at": "2026-12-10T02:02:34.890470+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/09/dh-1796844835086.png?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-10T01:47:11.456047+00:00"
+  "updated_at": "2026-12-10T02:02:34.890564+00:00"
 }
