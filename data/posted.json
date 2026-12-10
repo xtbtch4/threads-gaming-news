@@ -20486,9 +20486,10 @@
       "telegram_message_id": "3981",
       "telegram_url": "https://t.me/gamepulse_newss/3981",
       "telegram_published_at": "2026-12-10T23:32:39.050010+00:00",
-      "threads_id": null,
-      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/lara.png?w=300"
+      "threads_id": "disabled",
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/lara.png?w=300",
+      "threads_published_at": "2026-12-10T23:32:40.572404+00:00"
     }
   ],
-  "updated_at": "2026-12-10T23:32:39.050112+00:00"
+  "updated_at": "2026-12-10T23:32:40.572512+00:00"
 }
