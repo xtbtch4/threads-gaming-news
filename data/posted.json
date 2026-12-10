@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "cbe850e30a698050a2e40496",
-      "title": "The Odyssey's Most Disturbing Scene Barely Used Any CGI. Here's How They Pulled It Off.",
-      "url": "https://polygon.com/the-odyssey-pig-transformation-practical-effects",
-      "source": "Polygon",
-      "published_at_source": "2026-11-16T20:00:24+00:00",
-      "score": 9,
-      "event_key": "The Odyssey transformation practical effects production details",
-      "title_ru": "В фильме The Odyssey сцену превращения людей в свиней сняли почти без CGI",
-      "threads_teaser_ru": "В фильме The Odyssey Кристофера Нолана жуткую сцену превращения людей в свиней сняли без использования компьютерной графики. Вместо CGI команда применила силиконовые формы на магнитах, что позволило актрисе Саманте Мортон самой управлять трансформацией прямо в кадре.",
-      "telegram_message_id": "2777",
-      "telegram_url": "https://t.me/gamepulse_newss/2777",
-      "telegram_published_at": "2026-11-17T02:02:27.708149+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/07/the-odyssey-matt-damon.jpg?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-17T02:02:29.364026+00:00"
-    },
-    {
       "fingerprint": "4bd71be0f9e573a4dc1e1f26",
       "title": "Nintendo Fans Blast New Switch 2 Release as ‘Paid Downgrade’",
       "url": "https://polygon.com/pikmin-4-nintendo-switch-2-release-controversy",
@@ -20489,7 +20472,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/10/snoopybeanie-1-1796941473372.png?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-10T23:02:57.618897+00:00"
+    },
+    {
+      "fingerprint": "7a6d1220122eb8291e881bd2",
+      "title": "Following Timberborn and Whiskerwood, the squirrels are getting in on the animal city-building craze with Nutopia",
+      "url": "https://rockpapershotgun.com/following-timberborn-and-whiskerwood-the-squirrels-are-getting-in-on-the-animal-city-building-craze-with-nutopia",
+      "source": "Rock Paper Shotgun",
+      "published_at_source": "2026-12-10T15:53:50+00:00",
+      "score": 7,
+      "event_key": "Irregular Shapes announces city builder game Nutopia",
+      "title_ru": "Анонсирован градостроительный симулятор Nutopia про белок",
+      "threads_teaser_ru": "В новом градостроительном симуляторе Nutopia ресурсы перемещаются по системе желобов, напоминающих трассы для мраморных шариков. Игрокам предстоит спасать дерево от магической болезни, управляя колонией белок.",
+      "telegram_message_id": "3980",
+      "telegram_url": "https://t.me/gamepulse_newss/3980",
+      "telegram_published_at": "2026-12-10T23:17:16.639734+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/Nutopia.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-10T23:02:57.618984+00:00"
+  "updated_at": "2026-12-10T23:17:16.639822+00:00"
 }
