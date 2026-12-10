@@ -20489,9 +20489,10 @@
       "telegram_message_id": "3937",
       "telegram_url": "https://t.me/gamepulse_newss/3937",
       "telegram_published_at": "2026-12-10T04:47:20.299319+00:00",
-      "threads_id": null,
-      "image_url": "https://assetsio.gnwcdn.com/Marvel-Rivals-Dracula.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+      "threads_id": "disabled",
+      "image_url": "https://assetsio.gnwcdn.com/Marvel-Rivals-Dracula.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "threads_published_at": "2026-12-10T04:47:21.972240+00:00"
     }
   ],
-  "updated_at": "2026-12-10T04:47:20.299433+00:00"
+  "updated_at": "2026-12-10T04:47:21.972343+00:00"
 }
