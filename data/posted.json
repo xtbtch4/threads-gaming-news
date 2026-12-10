@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "becfbb4a833dd6df70ee17db",
-      "title": "This week in PC games: start a new life in Vice City, escape a dying universe before the last black hole evaporates, and avenge your pigeon with a sledgehammer",
-      "url": "https://rockpapershotgun.com/this-week-in-pc-games-start-a-new-life-in-vice-city-escape-a-dying-universe-before-the-last-black-hole-evaporates-and-avenge-your-pigeon-with-a-sledgehammer",
-      "source": "Rock Paper Shotgun",
-      "published_at_source": "2026-11-16T12:54:10+00:00",
-      "score": 14,
-      "event_key": "grand theft auto 6 release and new pc games",
-      "title_ru": "Релиз Grand Theft Auto 6 и новые ПК-игры недели",
-      "threads_teaser_ru": "Приближается релиз Grand Theft Auto 6, но ПК-игроков ждут и другие темы: от материалов о ситуации в Rockstar до подготовки ежегодного топа лучших игр и подготовки к обновлению Subnautica 2.",
-      "telegram_message_id": "2751",
-      "telegram_url": "https://t.me/gamepulse_newss/2751",
-      "telegram_published_at": "2026-11-16T13:16:42.283591+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/vice-magic-city-mayhem-1ufs7.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-16T13:16:44.462017+00:00"
-    },
-    {
       "fingerprint": "e9d925fe05ccf7305f9dc723",
       "title": "Final Fantasy 7 Remake Director Confirms He Doesn’t Let Fans’ Reactions Shape His Games",
       "url": "https://polygon.com/final-fantasy-7-director-naoki-hamaguchi",
@@ -20489,7 +20472,23 @@
       "threads_id": "disabled",
       "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/LOTRGame.png?w=300",
       "threads_published_at": "2026-12-10T16:17:15.138746+00:00"
+    },
+    {
+      "fingerprint": "2bcf0dfe04e4774530f80532",
+      "title": "Arkheron Devs Reveal Last-Ditch Effort to Save the Game From Shutdown",
+      "url": "https://polygon.com/arkheron-shutdown-final-push-bonfire-studios-blizzard",
+      "source": "Polygon",
+      "published_at_source": "2026-12-10T16:17:21+00:00",
+      "score": 14,
+      "event_key": "arkheron developers final effort to save game from shutdown",
+      "title_ru": "Разработчики Arkheron предпринимают последнюю попытку спасти игру от закрытия",
+      "threads_teaser_ru": "Создатели Arkheron из Bonfire Studios борются за спасение игры перед ее возможным закрытием. Разработчики проводят время с сообществом в игре круглосуточно, сделали проект бесплатным и обещают вернуть деньги покупателям.",
+      "telegram_message_id": "3954",
+      "telegram_url": "https://t.me/gamepulse_newss/3954",
+      "telegram_published_at": "2026-12-10T16:32:05.695854+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/arkheron-hed.jpg?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-12-10T16:17:15.138839+00:00"
+  "updated_at": "2026-12-10T16:32:05.695944+00:00"
 }
