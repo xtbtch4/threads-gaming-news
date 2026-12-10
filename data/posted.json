@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "7840f06990c6709073acbc16",
-      "title": "PlayStation's Black Friday Sale Expands to Include Physical PS5 Games and DualSense Controllers",
-      "url": "https://ign.com/articles/playstation-black-friday-video-game-deals-2026",
-      "source": "IGN",
-      "published_at_source": "2026-11-16T08:12:00+00:00",
-      "score": 7,
-      "event_key": "playstation_black_friday_sale_physical_games_dualsense",
-      "title_ru": "Распродажа PlayStation Black Friday расширилась на физические игры и контроллеры",
-      "threads_teaser_ru": "Sony обновила распродажу PlayStation Black Friday 2026, добавив скидки на физические диски для PS5, аксессуары и геймпады DualSense. Консоли пока остаются без официальных скидок, но снижены цены на множество хитов.",
-      "telegram_message_id": "2740",
-      "telegram_url": "https://t.me/gamepulse_newss/2740",
-      "telegram_published_at": "2026-11-16T09:02:40.280542+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/10/29/ps5-games-on-sale-black-friday-ign-2026-1-1793280796940.png?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-16T09:02:41.801477+00:00"
-    },
-    {
       "fingerprint": "cf97f3ab68fb9b93b801f030",
       "title": "EA hires another former Call of Duty boss to take the lead on all Battlefield Studios' projects",
       "url": "https://eurogamer.net/battlefield-call-of-duty-sam-cooper-byron-beede-live-service",
@@ -20489,7 +20472,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/16007894/malak_kotor.png?w=1600&h=900&fit=crop",
       "threads_published_at": "2026-12-10T13:16:59.731954+00:00"
+    },
+    {
+      "fingerprint": "b2e5d1aaf35728bf9ac40600",
+      "title": "Twin Peaks Co-Creator Gives Just-Announced Game His 'Seal of Approval,' but There's a Mixed Response From Fans",
+      "url": "https://ign.com/articles/twin-peaks-the-game-mark-frost-approval-fan-reaction",
+      "source": "IGN",
+      "published_at_source": "2026-12-10T12:46:15+00:00",
+      "score": 13,
+      "event_key": "twin-peaks-video-game-announced-observer-interactive-radical-forge",
+      "title_ru": "Анонсирована видеоигра по мотивам Twin Peaks",
+      "threads_teaser_ru": "Анонсирована видеоигра Twin Peaks: The Game от студий Observer Interactive и Radical Forge. Проект создается в стиле ретро-детектива для PC и консолей.",
+      "telegram_message_id": "3943",
+      "telegram_url": "https://t.me/gamepulse_newss/3943",
+      "telegram_published_at": "2026-12-10T13:32:38.032791+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/09/twinpeaksthumb-1796844690837.png?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-10T13:16:59.732043+00:00"
+  "updated_at": "2026-12-10T13:32:38.032890+00:00"
 }
