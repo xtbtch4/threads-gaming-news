@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "ed303bd1663cc36545c99cc2",
-      "title": "UK Conservative leader Kemi Badenoch is more worried \"about the amount of time\" people will spend on GTA 6 than the game's violent content",
-      "url": "https://eurogamer.net/uk-conservative-kemi-badenoch-gta-6",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-16T17:48:40+00:00",
-      "score": 10,
-      "event_key": "UK Conservative leader comments on GTA 6 release time concerns",
-      "title_ru": "Лидер Консервативной партии Великобритании высказалась о GTA 6",
-      "threads_teaser_ru": "Лидер Консервативной партии Великобритании Кеми Баденок прокомментировала скорый выход GTA 6. Вместо обсуждения жестокости игры, она выразила опасения по поводу того, сколько времени игроки будут проводить за экраном.",
-      "telegram_message_id": "2773",
-      "telegram_url": "https://t.me/gamepulse_newss/2773",
-      "telegram_published_at": "2026-11-17T00:33:15.280078+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/nz-gta.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-17T00:33:16.792737+00:00"
-    },
-    {
       "fingerprint": "ea7c9207f1d149bc76a528b2",
       "title": "Spider-Man: Brand New Day Re-Release With New Footage Sets December Release Date, Tickets on Sale This Week",
       "url": "https://ign.com/articles/spider-man-brand-new-day-re-release-with-new-footage-sets-december-release-date-tickets-on-sale-this-week",
@@ -20489,7 +20472,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/10/steelseriesbundle2-1796923958780.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-10T22:02:38.754692+00:00"
+    },
+    {
+      "fingerprint": "f074d0fd492a2b17d5b9b7d0",
+      "title": "Level-5’s Harsh Professor Layton Content Rules Are Causing Consternation For Fans",
+      "url": "https://gamespot.com/articles/level-5s-harsh-professor-layton-content-rules-are-causing-consternation-for-fans",
+      "source": "GameSpot",
+      "published_at_source": "2026-12-10T22:05:20+00:00",
+      "score": 10,
+      "event_key": "level 5 harsh professor layton content rules consternation fans",
+      "title_ru": "Правила публикации контента по Professor Layton and the New World of Steam вызвали недовольство фанатов",
+      "threads_teaser_ru": "Строгие ограничения Level-5 на публикацию контента по Professor Layton and the New World of Steam вызвали волну недовольства среди фанатов. Игра блокирует создание скриншотов после первой главы, а издатель рассылает DMCA-страйки.",
+      "telegram_message_id": "3976",
+      "telegram_url": "https://t.me/gamepulse_newss/3976",
+      "telegram_published_at": "2026-12-10T22:17:11.459559+00:00",
+      "threads_id": null,
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/ss_88b1d4a8f2b4a62ad7cb405af8cd46eb38227dec.1920x1080.jpg?w=300"
     }
   ],
-  "updated_at": "2026-12-10T22:02:38.754779+00:00"
+  "updated_at": "2026-12-10T22:17:11.459645+00:00"
 }
