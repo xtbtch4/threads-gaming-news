@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "182e017fdfebcf2202a772de",
-      "title": "Christopher Nolan's The Odyssey Comes to Digital With Over 90 Minutes of Bonus Features",
-      "url": "https://ign.com/articles/how-to-watch-the-odyssey-2026-bonus-features",
-      "source": "IGN",
-      "published_at_source": "2026-11-17T05:00:00+00:00",
-      "score": 9,
-      "event_key": "The Odyssey Christopher Nolan digital release",
-      "title_ru": "Фильм The Odyssey Кристофера Нолана вышел в «цифре»",
-      "threads_teaser_ru": "Фильм The Odyssey Кристофера Нолана добрался до «цифры» спустя рекордные четыре месяца после выхода в кинотеатрах. Цифровая версия включает более 90 минут бонусов о съемках, а также специальное соотношение сторон 1.78:1.",
-      "telegram_message_id": "2779",
-      "telegram_url": "https://t.me/gamepulse_newss/2779",
-      "telegram_published_at": "2026-11-17T05:02:49.408391+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/07/02/odysseythumb-1783019960744.png?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-17T05:02:50.907349+00:00"
-    },
-    {
       "fingerprint": "f0ebe13e4619c829f14e4847",
       "title": "The next Xbox, Project Helix, is a console and \"not a PC\" says Microsoft, as it clarifies that computational power isn't sole focus this time",
       "url": "https://eurogamer.net/microsoft-project-helix-interview-details",
@@ -20489,7 +20472,23 @@
       "threads_id": "disabled",
       "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/lara.png?w=300",
       "threads_published_at": "2026-12-10T23:32:40.572404+00:00"
+    },
+    {
+      "fingerprint": "78f02b3ec4de89e023e69ba4",
+      "title": "GameStop’s Big Crypto Bet Goes Belly-Up",
+      "url": "https://gamespot.com/articles/gamestops-big-crypto-bet-goes-belly-up",
+      "source": "GameSpot",
+      "published_at_source": "2026-12-10T05:52:00+00:00",
+      "score": 7,
+      "event_key": "gamestop-sells-all-bitcoin-holdings-quarterly-report",
+      "title_ru": "GameStop продала все свои запасы Bitcoin",
+      "threads_teaser_ru": "Компания GameStop окончательно вышла из криптовалютного рынка. Согласно последнему квартальному отчету, ритейлер продал весь объем Bitcoin, накопленный около полутора лет назад. Детали сделки пока остаются нераскрытыми.",
+      "telegram_message_id": "3982",
+      "telegram_url": "https://t.me/gamepulse_newss/3982",
+      "telegram_published_at": "2026-12-10T23:47:05.884397+00:00",
+      "threads_id": null,
+      "image_url": ""
     }
   ],
-  "updated_at": "2026-12-10T23:32:40.572512+00:00"
+  "updated_at": "2026-12-10T23:47:05.884481+00:00"
 }
