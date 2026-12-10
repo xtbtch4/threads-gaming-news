@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "01f391dc956bbb0b8e0c57e9",
-      "title": "Jensen Huang Reportedly Weighing Return as Nvidia CEO With Allies",
-      "url": "https://ign.com/articles/jensen-huang-reportedly-weighing-return-as-nvidia-ceo-with-allies",
-      "source": "IGN",
-      "published_at_source": "2026-11-15T23:53:35+00:00",
-      "score": 7,
-      "event_key": "jensen huang considering return as nvidia ceo",
-      "title_ru": "Дженсен Хуанг обсуждает возможное возвращение на пост генерального директора Nvidia",
-      "threads_teaser_ru": "Дженсен Хуанг обсуждает с союзниками возможное возвращение на пост главы Nvidia всего через несколько дней после отставки на фоне громких скандалов.",
-      "telegram_message_id": "2733",
-      "telegram_url": "https://t.me/gamepulse_newss/2733",
-      "telegram_published_at": "2026-11-16T00:16:37.217632+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/15/jensen-huang-1794786327545.png?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-16T00:16:38.515384+00:00"
-    },
-    {
       "fingerprint": "5306ba3ddfd25bdb13879d14",
       "title": "Extremely Rare Pokémon Game Found 20 Years Later",
       "url": "https://polygon.com/pokemon-pokepark-fishing-rally-ds-found",
@@ -20492,7 +20475,23 @@
       "threads_id": "disabled",
       "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/Switch2.png?w=300",
       "threads_published_at": "2026-12-10T04:02:37.356337+00:00"
+    },
+    {
+      "fingerprint": "b3e5f303932c66c7b3ccae7c",
+      "title": "The Talix 20,000mAh Power Bank With 190W of Total Power Output Drops to $29.99",
+      "url": "https://ign.com/articles/talix-20000mah-190w-power-bank-deal-december-2026",
+      "source": "IGN",
+      "published_at_source": "2026-12-09T20:40:00+00:00",
+      "score": 8,
+      "event_key": "Talix 20000mAh power bank 190W price drop amazon",
+      "title_ru": "Внешний аккумулятор Talix 20,000mAh со скидкой",
+      "threads_teaser_ru": "На Amazon подешевел мощный повербанк Talix 20,000mAh. Устройство выдает до 190 Вт и подходит для зарядки 2026 Apple MacBook Pro 16\" M5, Asus ROG Xbox Ally X и Lenovo Legion Go S. С промокодом цена снижена до $29,99.",
+      "telegram_message_id": "3936",
+      "telegram_url": "https://t.me/gamepulse_newss/3936",
+      "telegram_published_at": "2026-12-10T04:17:25.224239+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/11/04/talixpowerbankwhite-1793750581935.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-10T04:02:37.356426+00:00"
+  "updated_at": "2026-12-10T04:17:25.224321+00:00"
 }
