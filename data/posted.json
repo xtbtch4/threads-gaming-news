@@ -1,24 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "bede9cc61730f1d97d2c5640",
-      "title": "Halo Defined a Generation of LAN Parties — Then It Killed Them",
-      "url": "https://polygon.com/halo-combat-evolve-lan-party-memories",
-      "source": "Polygon",
-      "published_at_source": "2026-11-16T02:00:17+00:00",
-      "score": 8,
-      "event_key": "haloLANpartieshistoryxbox25thanniversary",
-      "title_ru": "Как Halo: Combat Evolved и Xbox сформировали культуру LAN-вечеринок",
-      "threads_teaser_ru": "Накануне 25-летия Xbox и Halo: Combat Evolved вспоминаем легендарные LAN-вечеринки с кабелями Ethernet по всему дому и до 16 игроков на четырех телевизорах. Но почему выход Halo 2 изменил всё?",
-      "telegram_message_id": "2736",
-      "telegram_url": "https://t.me/gamepulse_newss/2736",
-      "telegram_published_at": "2026-11-16T02:02:35.620203+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/halo-2-map-pack-image.jpg?w=1600&h=900&fit=crop",
-      "video_url": "https://video.polygonimages.com/2026/10/i-read-every-halo-novel-and-became-the-master-chief-of-loneliness-unraveled-1791369525.mp4",
-      "threads_published_at": "2026-11-16T02:02:37.081338+00:00"
-    },
-    {
       "fingerprint": "55cbfc8439e31d28de77ef97",
       "title": "David Tennant Officially Returns to Doctor Who in 2027",
       "url": "https://polygon.com/doctor-who-david-tennant-returns-audio-drama-2027",
@@ -20492,7 +20474,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/dune.jpeg?w=1600&h=900&fit=crop",
       "threads_published_at": "2026-12-10T07:17:07.143266+00:00"
+    },
+    {
+      "fingerprint": "19ce70176770070ae1ce993d",
+      "title": "2025's $960 Million Gaming Blockbuster Is Officially Leaving Peacock",
+      "url": "https://polygon.com/minecraft-movie-streaming-leaving-peacock-december-2026",
+      "source": "Polygon",
+      "published_at_source": "2026-12-09T21:02:40+00:00",
+      "score": 7,
+      "event_key": "A Minecraft Movie leaving Peacock streaming service",
+      "title_ru": "Фильм A Minecraft Movie покидает сервис Peacock",
+      "threads_teaser_ru": "Экранизация A Minecraft Movie прощается с подписчиками Peacock. Фильм с Джеком Блэком и Джейсоном Момоа, собравший почти миллиард долларов, покинет библиотеку сервиса 19 декабря. После этого доступ к картине останется только через покупку или аренду.",
+      "telegram_message_id": "3939",
+      "telegram_url": "https://t.me/gamepulse_newss/3939",
+      "telegram_published_at": "2026-12-10T07:32:46.872845+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/10/minecraft-movie.jpg?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-12-10T07:17:07.143358+00:00"
+  "updated_at": "2026-12-10T07:32:46.872929+00:00"
 }
