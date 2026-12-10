@@ -20486,9 +20486,10 @@
       "telegram_message_id": "3966",
       "telegram_url": "https://t.me/gamepulse_newss/3966",
       "telegram_published_at": "2026-12-10T19:47:23.806022+00:00",
-      "threads_id": null,
-      "image_url": "https://assets-prd.ignimgs.com/2026/12/10/xbox-doomsday-1d8ab975d1166085bcac-1796927927821.jpg?width=1280&format=jpg&auto=webp&quality=80"
+      "threads_id": "disabled",
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/10/xbox-doomsday-1d8ab975d1166085bcac-1796927927821.jpg?width=1280&format=jpg&auto=webp&quality=80",
+      "threads_published_at": "2026-12-10T19:47:25.697265+00:00"
     }
   ],
-  "updated_at": "2026-12-10T19:47:23.806127+00:00"
+  "updated_at": "2026-12-10T19:47:25.697359+00:00"
 }
