@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "4bd71be0f9e573a4dc1e1f26",
-      "title": "Nintendo Fans Blast New Switch 2 Release as ‘Paid Downgrade’",
-      "url": "https://polygon.com/pikmin-4-nintendo-switch-2-release-controversy",
-      "source": "Polygon",
-      "published_at_source": "2026-11-16T19:17:39+00:00",
-      "score": 9,
-      "event_key": "Pikmin 4 Nintendo Switch 2 update controversy",
-      "title_ru": "Игроки критикуют обновление Pikmin 4 для Nintendo Switch 2",
-      "threads_teaser_ru": "Игроки недовольны техническим состоянием Pikmin 4: Nintendo Switch 2 Edition. Обновление, которое продается за 10 долларов, критикуют за долгие загрузки, просадки FPS и вторичный контент, несмотря на улучшенное разрешение.",
-      "telegram_message_id": "2778",
-      "telegram_url": "https://t.me/gamepulse_newss/2778",
-      "telegram_published_at": "2026-11-17T02:17:16.451491+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/pikmin-4-screenshot-16-9.jpg?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-17T02:17:17.824744+00:00"
-    },
-    {
       "fingerprint": "182e017fdfebcf2202a772de",
       "title": "Christopher Nolan's The Odyssey Comes to Digital With Over 90 Minutes of Bonus Features",
       "url": "https://ign.com/articles/how-to-watch-the-odyssey-2026-bonus-features",
@@ -20489,7 +20472,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/Nutopia.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-10T23:17:18.033238+00:00"
+    },
+    {
+      "fingerprint": "89c3371bd15b59eb957c9934",
+      "title": "Tomb Raider TV Show Will Depict Lara “At Her Strongest And Sassiest”",
+      "url": "https://gamespot.com/articles/tomb-raider-tv-show-will-depict-lara-at-her-strongest-and-sassiest",
+      "source": "GameSpot",
+      "published_at_source": "2026-12-10T14:06:17+00:00",
+      "score": 10,
+      "event_key": "tomb-raider-tv-show-details-embracer-prime-video",
+      "title_ru": "Сериал Tomb Raider покажет Лару Крофт «самой сильной и дерзкой»",
+      "threads_teaser_ru": "Стали известны новые подробности сериала Tomb Raider от Prime Video с Софи Тернер в главной роли. Создатели шоу вдохновляются атмосферой 90-х, а Лара Крофт предстанет самой сильной и дерзкой.",
+      "telegram_message_id": "3981",
+      "telegram_url": "https://t.me/gamepulse_newss/3981",
+      "telegram_published_at": "2026-12-10T23:32:39.050010+00:00",
+      "threads_id": null,
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/lara.png?w=300"
     }
   ],
-  "updated_at": "2026-12-10T23:17:18.033326+00:00"
+  "updated_at": "2026-12-10T23:32:39.050112+00:00"
 }
