@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "a9d4d41bc668bec1e4d736e2",
-      "title": "GTA 6 hacker pleads guilty to 2022 Rockstar Games breach which the company claim cost them $5 million",
-      "url": "https://rockpapershotgun.com/gta-6-hacker-pleads-guilty-to-2022-rockstar-games-breach-which-the-company-claim-cost-them-5-million",
-      "source": "Rock Paper Shotgun",
-      "published_at_source": "2026-11-16T15:36:40+00:00",
-      "score": 12,
-      "event_key": "gta 6 hacker arion kurtaj pleads guilty rockstar breach",
-      "title_ru": "Хакер признал вину в кибератаке на Rockstar Games в 2022 году",
-      "threads_teaser_ru": "Х хакер Арион Куртадж признал вину во взломе Rockstar Games в 2022 году, который привел к утечке материалов по GTA 6. Ущерб от инцидента оценили в 5 миллионов долларов.",
-      "telegram_message_id": "2757",
-      "telegram_url": "https://t.me/gamepulse_newss/2757",
-      "telegram_published_at": "2026-11-16T15:46:58.813246+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/gta-6-headline-launch-gallery-9.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-16T15:47:00.317456+00:00"
-    },
-    {
       "fingerprint": "5f86dc45e0a7d8e26860fa03",
       "title": "The History of Grand Theft Auto Easter Eggs.",
       "url": "https://ign.com/articles/the-history-of-grand-theft-auto-easter-eggs",
@@ -20488,7 +20471,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/10/17/drunken-goddess-reflux-1792277336624.png?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-10T18:03:09.203156+00:00"
+    },
+    {
+      "fingerprint": "6e6ecfae1d617850bfb518d0",
+      "title": "Rizz Dungeon: Skeleton Key to My Heart's name still makes my millenial heart cringe, but with its release date now in sight I'm still looking forward to it",
+      "url": "https://rockpapershotgun.com/rizz-dungeon-skeleton-key-to-my-hearts-name-still-makes-my-millenial-heart-cringe-but-with-its-release-date-now-in-sight-im-still-looking-forward-to-it",
+      "source": "Rock Paper Shotgun",
+      "published_at_source": "2026-12-10T18:08:40+00:00",
+      "score": 10,
+      "event_key": "rizz dungeon skeleton key to my heart release date february 9",
+      "title_ru": "Rizz Dungeon: Skeleton Key to My Heart получил дату релиза",
+      "threads_teaser_ru": "Стала известна дата выхода пиксельного dungeon crawler Rizz Dungeon: Skeleton Key to My Heart от студии Snoozy Kazoo. Игра выходит 9 февраля в Steam.",
+      "telegram_message_id": "3960",
+      "telegram_url": "https://t.me/gamepulse_newss/3960",
+      "telegram_published_at": "2026-12-10T18:17:06.406857+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/rizz-dungeon-release-date.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-10T18:03:09.203238+00:00"
+  "updated_at": "2026-12-10T18:17:06.406950+00:00"
 }
