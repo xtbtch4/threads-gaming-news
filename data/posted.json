@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "54866bf9b95eff8ef67fd94d",
-      "title": "Marvel's Official Avengers: Doomsday Prep Launches on Nov. 18",
-      "url": "https://polygon.com/avengers-doomsday-marvel-comics-to-read-incursions-secret-wars",
-      "source": "Polygon",
-      "published_at_source": "2026-11-16T03:09:17+00:00",
-      "score": 10,
-      "event_key": "marvel announces incursions comic series for avengers doomsday",
-      "title_ru": "Marvel анонсировала серию комиксов Incursions в преддверии фильма Avengers: Doomsday",
-      "threads_teaser_ru": "Marvel возвращается к событиям Secret Wars перед премьерой Avengers: Doomsday. Новая серия комиксов Incursions расскажет о катастрофических столкновениях вселенных.",
-      "telegram_message_id": "2738",
-      "telegram_url": "https://t.me/gamepulse_newss/2738",
-      "telegram_published_at": "2026-11-16T03:17:05.292484+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/avengers_-doomsday-_-special-look-_-in-theaters-december-18-1-40-screenshot.jpg?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-16T03:17:06.739505+00:00"
-    },
-    {
       "fingerprint": "298d0bb8038dabd7f215787a",
       "title": "Netflix's Award-winning Dark Sci-fi Series is Officially Returning",
       "url": "https://polygon.com/black-mirror-season-8-update-netflix",
@@ -20490,7 +20473,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/substrata.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-10T08:02:41.635365+00:00"
+    },
+    {
+      "fingerprint": "0ed096cce080ea84eadc94d6",
+      "title": "The Game Awards 2026 live report - all the big game reveals while GTA 6 maybe wins everything",
+      "url": "https://eurogamer.net/the-game-awards-2026-live-report-news-announcements",
+      "source": "Eurogamer",
+      "published_at_source": "2026-12-10T12:55:00+00:00",
+      "score": 15,
+      "event_key": "the game awards 2026 live announcements and show",
+      "title_ru": "Стартовал прямой репортаж с The Game Awards 2026",
+      "threads_teaser_ru": "Сегодня ночью проходит церемония The Game Awards 2026 с масштабными анонсами, показами новых игр и вручением наград, где главным претендентом на победу выступает Grand Theft Auto 6.",
+      "telegram_message_id": "3941",
+      "telegram_url": "https://t.me/gamepulse_newss/3941",
+      "telegram_published_at": "2026-12-10T13:02:52.625096+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/the-game-awards-2026-live-report.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-10T08:02:41.635441+00:00"
+  "updated_at": "2026-12-10T13:02:52.625184+00:00"
 }
