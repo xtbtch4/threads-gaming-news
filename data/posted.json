@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "38e8dc51e65b5b520d3325a4",
-      "title": "Xbox Confirms Project Helix Is 'a Console Capable of Playing Games From Your PC'",
-      "url": "https://ign.com/articles/xbox-confirms-project-helix-is-a-console-capable-of-playing-games-from-your-pc",
-      "source": "IGN",
-      "published_at_source": "2026-11-15T22:18:57+00:00",
-      "score": 9,
-      "event_key": "xbox_confirms_project_helix_pc_games_support",
-      "title_ru": "Xbox подтвердила, что Project Helix сможет запускать игры с PC",
-      "threads_teaser_ru": "Microsoft раскрыла новые детали о Project Helix в специальном праздничном издании журнала. Устройство создается как консоль для запуска игр с PC.",
-      "telegram_message_id": "2731",
-      "telegram_url": "https://t.me/gamepulse_newss/2731",
-      "telegram_published_at": "2026-11-15T23:02:17.523264+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/05/06/screenshot-2026-05-06-162907-1778081413883.png?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-15T23:02:18.909337+00:00"
-    },
-    {
       "fingerprint": "65694fb8a482e59388ac643e",
       "title": "5 Brilliant Books To Read Before Kicking the Bucket",
       "url": "https://polygon.com/brilliant-books-read-before-you-die",
@@ -20492,7 +20475,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/09/elderscrollsmorrowind-1796858398207.webp?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-10T03:17:18.284332+00:00"
+    },
+    {
+      "fingerprint": "1ca41bd1f330a64324ac457e",
+      "title": "Avengers: Doomsday Debuts New Battle Footage in a Real Housewives Crossover",
+      "url": "https://ign.com/articles/avengers-doomsday-debuts-new-battle-footage-in-a-real-housewives-crossover",
+      "source": "IGN",
+      "published_at_source": "2026-12-09T20:50:35+00:00",
+      "score": 8,
+      "event_key": "Avengers: Doomsday crossover with Real Housewives marketing",
+      "title_ru": "Avengers: Doomsday показал новые кадры в кроссовере с Real Housewives",
+      "threads_teaser_ru": "Marvel выпустила неожиданный промо-ролик Avengers: Doomsday, где героини шоу The Real Housewives забредают в особняк Ксавье во время битвы между X-Men и Avengers. В коротком видео показали новые кадры сражений персонажей.",
+      "telegram_message_id": "3934",
+      "telegram_url": "https://t.me/gamepulse_newss/3934",
+      "telegram_published_at": "2026-12-10T03:32:24.033199+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/08/avengers-doomsday-x-men-1796748909553.png?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-10T03:17:18.284426+00:00"
+  "updated_at": "2026-12-10T03:32:24.033320+00:00"
 }
