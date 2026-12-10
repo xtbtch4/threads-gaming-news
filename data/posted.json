@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "961b4feba50abf450c3add5e",
-      "title": "10 Most Underrated RPGs of the Past Decade",
-      "url": "https://polygon.com/most-underrated-new-rpgs",
-      "source": "Polygon",
-      "published_at_source": "2026-11-16T00:50:58+00:00",
-      "score": 8,
-      "event_key": "polygon published list of underrated rpgs",
-      "title_ru": "Polygon назвал 10 недооцененных RPG последнего десятилетия",
-      "threads_teaser_ru": "Издание Polygon составило список из 10 недооцененных ролевых игр за последнее десятилетие. В подборку вошли такие проекты, как Harvestella, The DioField Chronicle, CrossCode и Banishers: Ghosts of New Eden.",
-      "telegram_message_id": "2735",
-      "telegram_url": "https://t.me/gamepulse_newss/2735",
-      "telegram_published_at": "2026-11-16T01:16:58.592340+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/08/trails-in-the-sky-first-chapter-demo.jpg?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-16T01:17:00.126388+00:00"
-    },
-    {
       "fingerprint": "bede9cc61730f1d97d2c5640",
       "title": "Halo Defined a Generation of LAN Parties — Then It Killed Them",
       "url": "https://polygon.com/halo-combat-evolve-lan-party-memories",
@@ -20492,7 +20475,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/Marvel-Rivals-Dracula.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-10T04:47:21.972240+00:00"
+    },
+    {
+      "fingerprint": "83378221bf4a248d6f7285ae",
+      "title": "Goodbye Star Wars, the Greatest Sci-Fi Trilogy of All Time Has Officially Arrived",
+      "url": "https://polygon.com/dune-part-3-review",
+      "source": "Polygon",
+      "published_at_source": "2026-12-09T22:00:18+00:00",
+      "score": 7,
+      "event_key": "Dune: Part Three film release and critical reception",
+      "title_ru": "Рецензия Polygon на фильм Dune: Part Three",
+      "threads_teaser_ru": "Dune: Part Three завершает масштабную трилогию Дени Вильнёва. Рецензенты хвалят визуальный размах, глубокие изменения в сюжете относительно книги «Дюна: Мессия» и игру актеров, называя проект новым эталоном научно-фантастического кино.",
+      "telegram_message_id": "3938",
+      "telegram_url": "https://t.me/gamepulse_newss/3938",
+      "telegram_published_at": "2026-12-10T07:17:05.642866+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/dune.jpeg?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-12-10T04:47:21.972343+00:00"
+  "updated_at": "2026-12-10T07:17:05.642953+00:00"
 }
