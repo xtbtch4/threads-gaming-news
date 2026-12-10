@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "359e56a1406881ba8045d707",
-      "title": "GTA 6 Gets Another Day One Patch, and It's 1GB Bigger on Xbox",
-      "url": "https://ign.com/articles/gta-6-gets-another-day-one-patch-bigger-on-xbox",
-      "source": "IGN",
-      "published_at_source": "2026-11-16T12:26:44+00:00",
-      "score": 15,
-      "event_key": "gta-6-second-day-one-patch-released",
-      "title_ru": "GTA 6 получила второе обновление перед релизом",
-      "threads_teaser_ru": "До релиза GTA 6 остается совсем немного, и разработчики выпустили уже второе обновление перед запуском. Патч на PS5 весит 602 МБ, а на Xbox — на 1 ГБ больше. Официального списка изменений пока нет.",
-      "telegram_message_id": "2750",
-      "telegram_url": "https://t.me/gamepulse_newss/2750",
-      "telegram_published_at": "2026-11-16T13:02:42.567620+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/12/vintage-vice-city-pack-exclusive-looks-01-1794487245980.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-16T13:02:49.467224+00:00"
-    },
-    {
       "fingerprint": "becfbb4a833dd6df70ee17db",
       "title": "This week in PC games: start a new life in Vice City, escape a dying universe before the last black hole evaporates, and avenge your pigeon with a sledgehammer",
       "url": "https://rockpapershotgun.com/this-week-in-pc-games-start-a-new-life-in-vice-city-escape-a-dying-universe-before-the-last-black-hole-evaporates-and-avenge-your-pigeon-with-a-sledgehammer",
@@ -20489,7 +20472,23 @@
       "threads_id": "disabled",
       "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/FY26-Social-FPD_12-10-2026_1920x1080-b7a2714902cfeb7d9aa4.jpg",
       "threads_published_at": "2026-12-10T16:02:45.693388+00:00"
+    },
+    {
+      "fingerprint": "b96737c892722f0f441b1e39",
+      "title": "Embracer Boss On Lord Of The Rings: “We Have To Prove” To Fans That We Are Good Stewards",
+      "url": "https://gamespot.com/articles/embracer-boss-on-lord-of-the-rings-we-have-to-prove-to-fans-that-we-are-good-stewards",
+      "source": "GameSpot",
+      "published_at_source": "2026-12-10T15:42:19+00:00",
+      "score": 12,
+      "event_key": "embracer boss phil rogers lord of the rings stewardship",
+      "title_ru": "Embracer должна доказать фанатам свое бережное отношение к The Lord of the Rings",
+      "threads_teaser_ru": "Глава Embracer Фил Роджерс признал, что компании еще предстоит доказать фанатам свое бережное отношение к франшизе The Lord of the Rings. На это потребуется время, учитывая прошлый период масштабной реструктуризации холдинга.",
+      "telegram_message_id": "3953",
+      "telegram_url": "https://t.me/gamepulse_newss/3953",
+      "telegram_published_at": "2026-12-10T16:17:13.089869+00:00",
+      "threads_id": null,
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/LOTRGame.png?w=300"
     }
   ],
-  "updated_at": "2026-12-10T16:02:45.693476+00:00"
+  "updated_at": "2026-12-10T16:17:13.089970+00:00"
 }
