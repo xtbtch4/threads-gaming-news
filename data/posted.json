@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "7bdf5149e9d60162f811a4b2",
-      "title": "Embracer begin yet another round of layoffs at Crystal Dynamics, while they're still midway through development on two Tomb Raider games",
-      "url": "https://rockpapershotgun.com/embracer-begin-yet-another-round-of-layoffs-at-crystal-dynamics-while-theyre-still-midway-through-development-on-two-tomb-raider-games",
-      "source": "Rock Paper Shotgun",
-      "published_at_source": "2026-11-17T16:03:00+00:00",
-      "score": 12,
-      "event_key": "embracer_layoffs_crystal_dynamics_tomb_raider",
-      "title_ru": "Embracer проводит новые увольнения в Crystal Dynamics",
-      "threads_teaser_ru": "Холдинг Embracer проводит пятую волну увольнений в студии Crystal Dynamics с момента ее покупки в 2022 году. Сокращения затронули разработчиков, пока студия продолжает работу над двумя проектами серии Tomb Raider.",
-      "telegram_message_id": "2805",
-      "telegram_url": "https://t.me/gamepulse_newss/2805",
-      "telegram_published_at": "2026-11-17T16:32:39.613405+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/Tomb-Raider-LoA.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-17T16:32:41.122757+00:00"
-    },
-    {
       "fingerprint": "648a333d5ce1dac51ba19e48",
       "title": "PlayStation defeats £2 billion UK lawsuit that alleged Sony forced consumers into \"excessive and unfair prices\"",
       "url": "https://eurogamer.net/playstation-store-pricing-uk-class-action-lawsuit-result",
@@ -20488,7 +20471,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/06/23/resident-evil-veronica-claire-1782228579671.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-11T12:47:40.405765+00:00"
+    },
+    {
+      "fingerprint": "e7011a9fb024395848193d03",
+      "title": "Spyro: A Realm Beyond is an open world sequel, launches April 2027, includes 'chonky Spyro' skin for anyone that pre-orders",
+      "url": "https://eurogamer.net/spyro-realm-reborn-reveal-game-awards-release-date",
+      "source": "Eurogamer",
+      "published_at_source": "2026-12-11T02:56:10+00:00",
+      "score": 14,
+      "event_key": "Spyro: A Realm Beyond announcement at The Game Awards",
+      "title_ru": "Анонсирован Spyro: A Realm Beyond — полноценный сиквел от Toys For Bob",
+      "threads_teaser_ru": "Toys For Bob представили Spyro: A Realm Beyond — первую новую часть серии за два десятилетия. Релиз состоится 2 апреля 2027 года, а за предзаказ игроки получат особый скин «chonky Spyro».",
+      "telegram_message_id": "4008",
+      "telegram_url": "https://t.me/gamepulse_newss/4008",
+      "telegram_published_at": "2026-12-11T13:32:44.222051+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/Spyro-realm-beyond-header.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-11T12:47:40.405858+00:00"
+  "updated_at": "2026-12-11T13:32:44.222146+00:00"
 }
