@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "a4aa4b50c2f3fc9b0fdcd632",
-      "title": "'I'm Certain No One Noticed This' — Former Rockstar Developer Explains Tiny GTA 5 Detail You Might Have Missed",
-      "url": "https://ign.com/articles/rockstar-developer-explains-tiny-gta-5-detail-you-missed",
-      "source": "IGN",
-      "published_at_source": "2026-11-17T15:09:45+00:00",
-      "score": 13,
-      "event_key": "former rockstar developer explains hidden gta 5 detail",
-      "title_ru": "Бывший разработчик Rockstar рассказал о скрытой детали в GTA 5",
-      "threads_teaser_ru": "Бывший дизайнер Rockstar Мэтт Фридман поделился подробностями о незаметной детали в GTA 5, связанной с одной из мрачных сцен с участием Trevor и персонажа из GTA 4.",
-      "telegram_message_id": "2804",
-      "telegram_url": "https://t.me/gamepulse_newss/2804",
-      "telegram_published_at": "2026-11-17T16:17:21.025273+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/04/02/ss-f2e70b5823510daa062293ff0b03821e1dee2d37-1920x1080-1775136508858.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-17T16:17:22.713337+00:00"
-    },
-    {
       "fingerprint": "7bdf5149e9d60162f811a4b2",
       "title": "Embracer begin yet another round of layoffs at Crystal Dynamics, while they're still midway through development on two Tomb Raider games",
       "url": "https://rockpapershotgun.com/embracer-begin-yet-another-round-of-layoffs-at-crystal-dynamics-while-theyre-still-midway-through-development-on-two-tomb-raider-games",
@@ -20488,7 +20471,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/lotr-legolas-1.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-11T12:33:01.398443+00:00"
+    },
+    {
+      "fingerprint": "9bc1ca7e4bf645cd2cf74112",
+      "title": "Capcom Debuts Resident Evil Veronica Cutscenes and Gameplay",
+      "url": "https://ign.com/articles/capcom-debuts-resident-evil-veronica-cutscenes-and-gameplay",
+      "source": "IGN",
+      "published_at_source": "2026-12-11T03:42:21+00:00",
+      "score": 14,
+      "event_key": "Capcom reveals Resident Evil Veronica gameplay at The Game Awards 2026",
+      "title_ru": "Capcom показала сюжетный трейлер ремейка Resident Evil Veronica",
+      "threads_teaser_ru": "На The Game Awards 2026 показали трейлер ремейка Resident Evil Veronica. Ролик демонстрирует обновленные кат-сцены с Клэр Редфилд и Альфредом Эшфордом, а также короткий отрывок геймплея. Релиз игры состоится осенью 2027 года.",
+      "telegram_message_id": "4007",
+      "telegram_url": "https://t.me/gamepulse_newss/4007",
+      "telegram_published_at": "2026-12-11T12:47:38.815123+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/06/23/resident-evil-veronica-claire-1782228579671.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-11T12:33:01.398532+00:00"
+  "updated_at": "2026-12-11T12:47:38.815207+00:00"
 }
