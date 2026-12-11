@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "ffea2de7559a7944b22ea904",
-      "title": "'GTA 6' Pre-orders Come With An Important Asterisk",
-      "url": "https://polygon.com/gta-6-preorder-bonuses-plus-release-perks-digital-ultimate-edition",
-      "source": "Polygon",
-      "published_at_source": "2026-11-17T13:25:35+00:00",
-      "score": 10,
-      "event_key": "gta-6-digital-preorders-include-free-gta-plus-month",
-      "title_ru": "Важная деталь предзаказов GTA 6",
-      "threads_teaser_ru": "Предзаказ GTA 6 включает бесплатный месяц подписки GTA Plus, но важно вовремя отменить ее после окончания пробного периода, чтобы избежать автопродления.",
-      "telegram_message_id": "2800",
-      "telegram_url": "https://t.me/gamepulse_newss/2800",
-      "telegram_published_at": "2026-11-17T14:47:17.389815+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/vice_city_25.jpg?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-17T14:47:18.739731+00:00"
-    },
-    {
       "fingerprint": "ad08df4b996d2d3fd9291cd8",
       "title": "Play Nintendo Switch 2 and discover gift ideas at the Nintendo Switch 2 Holiday Experience, Starting Nov. 25 - News - Nintendo Official Site",
       "url": "https://nintendo.com/us/whatsnew/play-nintendo-switch-2-and-discover-gift-ideas-at-the-nintendo-switch-2-holiday-experience-starting-nov-25",
@@ -20489,7 +20472,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/dojacat4.JPG?w=1600&h=900&fit=crop",
       "threads_published_at": "2026-12-11T06:47:50.185861+00:00"
+    },
+    {
+      "fingerprint": "784dc7d38ecf9da74430c245",
+      "title": "After 24 years and cancellation worries, The Simpsons: Hit & Run remaster is real and coming from Activision's Crash Team Racing studio",
+      "url": "https://eurogamer.net/simpsons-hit-and-run-remake-activision",
+      "source": "Eurogamer",
+      "published_at_source": "2026-12-11T08:34:40+00:00",
+      "score": 15,
+      "event_key": "Activision announced The Simpsons Hit and Run remaster at The Game Awards",
+      "title_ru": "Анонсирован ремастер The Simpsons: Hit & Run",
+      "threads_teaser_ru": "Компания Activision анонсировала современную версию The Simpsons: Hit & Run от студии Beenox. Игра выйдет летом 2027 года на PC, PS5, Nintendo Switch 2 и Xbox Series X/S.",
+      "telegram_message_id": "4003",
+      "telegram_url": "https://t.me/gamepulse_newss/4003",
+      "telegram_published_at": "2026-12-11T08:47:08.118401+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/Simpsons-hit-and-run-remake.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-11T06:47:50.185968+00:00"
+  "updated_at": "2026-12-11T08:47:08.118486+00:00"
 }
