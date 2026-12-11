@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "474f660e919d8e86e37fd5ec",
-      "title": "EA really doesn't want you to delete Madden NFL 27 to make room for GTA 6",
-      "url": "https://eurogamer.net/ea-madden-nfl-27-dont-delete-gta-6",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-17T09:17:20+00:00",
-      "score": 15,
-      "event_key": "ea-madden-nfl-27-gta-6-storage-warning",
-      "title_ru": "EA просит игроков не удалять Madden NFL 27 ради Grand Theft Auto 6",
-      "threads_teaser_ru": "Electronic Arts выпустила необычное внутриигровое сообщение с просьбой не удалять Madden NFL 27 ради установки грандиозной Grand Theft Auto 6 на консоли.",
-      "telegram_message_id": "2782",
-      "telegram_url": "https://t.me/gamepulse_newss/2782",
-      "telegram_published_at": "2026-11-17T09:32:06.386723+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/ULTIMATE_EDITION_SARAS_SALON_02.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-17T09:32:07.748884+00:00"
-    },
-    {
       "fingerprint": "e82fff2ed2b0fc25d68643a2",
       "title": "\"GTA is going to be a golden ticket for [many] content creators.\"",
       "url": "https://za.ign.com/grand-theft-auto-vi/245652/this-is-akin-to-a-moon-landing-how-gamings-top-content-creators-are-preparing-for-gta-6s-launch-and",
@@ -20489,7 +20472,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/10/andaseatnovis2-1796944215867.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-11T00:17:20.252353+00:00"
+    },
+    {
+      "fingerprint": "ba46e6ba02e97ecc332a5b92",
+      "title": "4 Reasons to Game on Samsung Galaxy Tab S12 Ultra (Australia)",
+      "url": "https://ign.com/articles/4-reasons-to-game-on-samsung-galaxy-tab-s12-ultra-australia",
+      "source": "IGN",
+      "published_at_source": "2026-12-10T16:16:00+00:00",
+      "score": 8,
+      "event_key": "samsung galaxy tab s12 ultra released in australia",
+      "title_ru": "Samsung выпустила планшет Galaxy Tab S12 Ultra в Австралии",
+      "threads_teaser_ru": "В Австралии состоялся релиз нового планшета Samsung Galaxy Tab S12 Ultra. Устройство получило 14,6-дюймовый 120Hz экран и чип MediaTek Dimensity 9500, а также поддержку облачного гейминга и контроллеров.",
+      "telegram_message_id": "3985",
+      "telegram_url": "https://t.me/gamepulse_newss/3985",
+      "telegram_published_at": "2026-12-11T00:47:11.390177+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/11/ign-samsung-galaxy-tab-s12-c-adam-mathew-3-1796947649074.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-11T00:17:20.252452+00:00"
+  "updated_at": "2026-12-11T00:47:11.390264+00:00"
 }
