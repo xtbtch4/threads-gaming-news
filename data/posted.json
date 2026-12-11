@@ -1,24 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "8f5c6cf5116002906ff879a4",
-      "title": "Introducing Hounded: Crafting the dog adventure coming to PS5 in 2027",
-      "url": "https://blog.playstation.com/2026/11/17/introducing-hounded-crafting-the-dog-adventure-coming-to-ps5-in-2027",
-      "source": "PlayStation Blog",
-      "published_at_source": "2026-11-17T15:00:56+00:00",
-      "score": 12,
-      "event_key": "Hounded announced for PS5 release in 2027",
-      "title_ru": "Анонсировано приключение Hounded для PS5",
-      "threads_teaser_ru": "Издательство PlayStation Blog представило приключенческую игру Hounded, где главным героем станет пес по кличке Duke. Релиз проекта на PS5 запланирован на 2027 год.",
-      "telegram_message_id": "2802",
-      "telegram_url": "https://t.me/gamepulse_newss/2802",
-      "telegram_published_at": "2026-11-17T15:17:28.374356+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://blog.playstation.com/tachyon/2048/11/35ee932cfac0044b7c4d4d1d41f95533dd2f3202-scaled.jpg",
-      "video_url": "https://stream.mux.com/w3S7NEANX00YiXha2MznwRJaAg45JmObF4VxwQcQklzE/capped-1080p.mp4?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJzdWIiOiJ3M1M3TkVBTlgwMFlpWGhhMk16bndSSmFBZzQ1Sm1PYkY0Vnh3UWNRa2x6RSIsImF1ZCI6InYiLCJleHAiOjE3OTQ5NzE1OTgsImtpZCI6IjRMNXlPY2pyVjFOVXFWemNVdkpCbjF3VG00ZVRHRzlNaDAyMDFZazVqdTlOQSJ9.Elmixzz1sJeX3Cusj_802L3nFKJZn9lffAHlSp5Um0nmxC5Ws3AIm3CLAMgL1IkmjLh5yT9IsqKu-zPIo77GkSynr1_LTkWuGZkeXRcGtA2h-khqRe-Vl-kHMUw3AQAGnskz5HcEY9W_xQCHhdIdejuK5hmn7KoqdDCy72l8mtx5WdE-NwOcWMAnJfh4wWgYBS-lPx30gCCbJjpk5y6KRtVPi2glHPOhR8xNZEM2PXZ7FhQCwosv6Vx_HXPcjtqA91bJbaReldTK4taANivhxPCiprbP_1WpSoSfU-187CEoSf9oQD9zXxhN7-q_8sCzAV7tFAXu2RWpvE9K3JVIfQ",
-      "threads_published_at": "2026-11-17T15:17:30.037408+00:00"
-    },
-    {
       "fingerprint": "3e4b3be8556d79d66992b818",
       "title": "Exodus Reveals Female Protagonist and Voice Actor, Shown in New Trailer for Upcoming Mass Effect-Like RPG",
       "url": "https://ign.com/articles/exodus-reveals-female-protagonist-and-voice-actor-shown-in-new-trailer-for-upcoming-mass-effect-like-rpg",
@@ -20489,7 +20471,23 @@
       "threads_id": "disabled",
       "image_url": "https://cdn-s-press.cdprojektred.com/og-image/og_image.jpg",
       "threads_published_at": "2026-12-11T10:32:16.777453+00:00"
+    },
+    {
+      "fingerprint": "6846d9bb6d6af2a8ba51864a",
+      "title": "\"We take human rights seriously,\" insist Microsoft, after Big Walk devs call on people to \"cancel your Game Pass\" over Israel war links during Game Awards speech",
+      "url": "https://rockpapershotgun.com/we-take-human-rights-seriously-insist-microsoft-after-big-walk-devs-call-on-people-to-cancel-your-game-pass-over-israel-war-links-during-game-awards-speech",
+      "source": "Rock Paper Shotgun",
+      "published_at_source": "2026-12-11T10:37:10+00:00",
+      "score": 14,
+      "event_key": "Microsoft responds to Game Awards boycott calls",
+      "title_ru": "Microsoft ответила на призывы к бойкоту Xbox во время Game Awards",
+      "threads_teaser_ru": "Во время церемонии Game Awards разработчики Big Walk и Mina the Hollower призвали бойкотировать Xbox из-за связей Microsoft с израильскими военными. Корпорация ответила заявлением о соблюдении прав человека и мерах контроля за использованием своих технологий.",
+      "telegram_message_id": "4005",
+      "telegram_url": "https://t.me/gamepulse_newss/4005",
+      "telegram_published_at": "2026-12-11T12:17:43.861263+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/MSFT-blood-2_TA2utcq.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-11T10:32:16.777541+00:00"
+  "updated_at": "2026-12-11T12:17:43.861348+00:00"
 }
