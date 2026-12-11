@@ -1,24 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "ccde74890be2e84ddd093b44",
-      "title": "First details on MLB The Show 27",
-      "url": "https://blog.playstation.com/2026/11/17/first-details-on-mlb-the-show-27",
-      "source": "PlayStation Blog",
-      "published_at_source": "2026-11-17T14:00:23+00:00",
-      "score": 10,
-      "event_key": "San Diego Studio announces Tech Test return for MLB The Show 27",
-      "title_ru": "Первые детали MLB The Show 27 и возвращение Tech Test",
-      "threads_teaser_ru": "San Diego Studio анонсировала возвращение Tech Test для предстоящей MLB The Show 27. Кроме того, в актуальной MLB The Show 26 снова появились наборы Now & Later, позволяющие получить бонусы на старте следующей части серии.",
-      "telegram_message_id": "2798",
-      "telegram_url": "https://t.me/gamepulse_newss/2798",
-      "telegram_published_at": "2026-11-17T14:17:00.478648+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://blog.playstation.com/tachyon/2048/11/b629a310e4bac8288f76e56b99624cb57b67037e-scaled.jpg",
-      "video_url": "https://stream.mux.com/fFUXyGXK602W00fpkZ2wYEqwizKzLKUXHdCMqSPbB98Dg/capped-1080p.mp4?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJzdWIiOiJmRlVYeUdYSzYwMlcwMGZwa1oyd1lFcXdpekt6TEtVWEhkQ01xU1BiQjk4RGciLCJhdWQiOiJ2IiwiZXhwIjoxNzk0OTY4MTg1LCJraWQiOiI0TDV5T2NqclYxTlVxVnpjVXZKQm4xd1RtNGVUR0c5TWgwMjAxWWs1anU5TkEifQ.mDS0KdofuXQ0X_y0uIsuUgTVxKQdX2w1ZPaNkcVZRGmisZw5JoK8xOpsCXWGKc4ze4IK_3i59DqAHFBMMDbeUm4nJ9U5z7Kh62L62TMEaAslbVcXmHD6r78pFDmkQKbB4QCaTX9lZ4xrYNOpUq0DzgZVrPeWMe3UdAnSbTgfylB8acquaqGSRc6k9X63P13lOjGZpc8IGXi0kLXws6xWlcuFUqtwY8frYNxYy-DAayjXziofatx0bmkRJdxn-OEACDri_yxH-vZBx43A6ycvnTll65JZWI2C_i3WYYM7G26q94uUGrlNQ-eZ-Hu8dgYdlv0YEjTXhlzMRSj7udcHug",
-      "threads_published_at": "2026-11-17T14:17:01.914111+00:00"
-    },
-    {
       "fingerprint": "c32625d041943aa25c38d5f6",
       "title": "Deadlock Has Convinced Me We Should All Be Role-Playing In Competitive Games",
       "url": "https://gamespot.com/articles/deadlock-has-convinced-me-we-should-all-be-role-playing-in-competitive-games",
@@ -20490,7 +20472,23 @@
       "threads_id": "disabled",
       "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/Vindictus.jpg?w=300",
       "threads_published_at": "2026-12-11T04:32:36.863682+00:00"
+    },
+    {
+      "fingerprint": "5dbccc32381c1e7d7300e02e",
+      "title": "Sword & Fairy: The Twin Blades Coming to PlayStation and PC in 2027",
+      "url": "https://ign.com/articles/sword-fairy-the-twin-blades-coming-to-playstation-and-pc-in-2027",
+      "source": "IGN",
+      "published_at_source": "2026-12-11T04:31:00+00:00",
+      "score": 15,
+      "event_key": "Sword & Fairy: The Twin Blades announcement",
+      "title_ru": "Анонсирован ремейк Sword & Fairy 4 под названием Sword & Fairy: The Twin Blades",
+      "threads_teaser_ru": "На The Game Awards 2026 анонсировали Sword & Fairy: The Twin Blades — ремейк Sword & Fairy 4. Игра выходит 28 мая 2027 года на PlayStation и PC. Проект разрабатывается на Unreal Engine 5 и сохраняет пошаговую боевку оригинала.",
+      "telegram_message_id": "4001",
+      "telegram_url": "https://t.me/gamepulse_newss/4001",
+      "telegram_published_at": "2026-12-11T05:17:25.906757+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/10/mengli-closeup1-1796941927122.JPEG?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-11T04:32:36.863770+00:00"
+  "updated_at": "2026-12-11T05:17:25.906867+00:00"
 }
