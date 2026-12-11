@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "e82fff2ed2b0fc25d68643a2",
-      "title": "\"GTA is going to be a golden ticket for [many] content creators.\"",
-      "url": "https://za.ign.com/grand-theft-auto-vi/245652/this-is-akin-to-a-moon-landing-how-gamings-top-content-creators-are-preparing-for-gta-6s-launch-and",
-      "source": "IGN",
-      "published_at_source": "2026-11-16T10:44:00+00:00",
-      "score": 9,
-      "event_key": "GTA 6 release economic and cultural impact",
-      "title_ru": "Влияние релиза GTA 6 на индустрию развлечений",
-      "threads_teaser_ru": "Релиз GTA 6 обещает стать культурным феноменом, способным затмить кинопремьеры и праздники. Экономисты прогнозируют миллиардные убытки из-за снижения производительности труда в первые дни выхода, так как миллионы игроков планируют отгулы ради игры Rockstar.",
-      "telegram_message_id": "2783",
-      "telegram_url": "https://t.me/gamepulse_newss/2783",
-      "telegram_published_at": "2026-11-17T09:46:55.582938+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://sm.ign.com/t/ign_za/news/t/this-is-ak/this-is-akin-to-a-moon-landing-how-gamings-top-content-creat_fwy4.1200.jpg",
-      "threads_published_at": "2026-11-17T09:46:57.109830+00:00"
-    },
-    {
       "fingerprint": "e082c1e797949de98c98866e",
       "title": "Grand Theft Auto: San Andreas is GTA 5 without the finesse - so why is the 2004 classic such a strange delight to return to?",
       "url": "https://eurogamer.net/returning-to-gta-san-andreas-grand-theft-auto-5-6",
@@ -20489,7 +20472,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/11/ign-samsung-galaxy-tab-s12-c-adam-mathew-3-1796947649074.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-11T00:47:13.008685+00:00"
+    },
+    {
+      "fingerprint": "44037d8acf3651cdf9b5c8a3",
+      "title": "I'm enjoying my time as a Darktide Sister Novitiate, whose kit is ideal for smiting heretics and blinding teammates",
+      "url": "https://rockpapershotgun.com/im-enjoying-my-time-as-a-darktide-sister-novitiate-whose-kit-is-ideal-for-smiting-heretics-and-blinding-teammates",
+      "source": "Rock Paper Shotgun",
+      "published_at_source": "2026-12-10T17:38:20+00:00",
+      "score": 6,
+      "event_key": "Warhammer 40,000 Darktide introduces Sisters Novitiate class",
+      "title_ru": "В Warhammer 40,000: Darktide появился класс Sisters Novitiate",
+      "threads_teaser_ru": "В Warhammer 40,000: Darktide добавили класс Sisters Novitiate. Героини специализируются на поддержке команды и установке тотемов для восстановления щитов, однако их яркие эффекты могут серьезно затруднить видимость для союзников в пылу сражения.",
+      "telegram_message_id": "3986",
+      "telegram_url": "https://t.me/gamepulse_newss/3986",
+      "telegram_published_at": "2026-12-11T01:02:40.813460+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/Darktide-Novitiates-Icon-of-Purity-spam.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-11T00:47:13.008769+00:00"
+  "updated_at": "2026-12-11T01:02:40.813558+00:00"
 }
