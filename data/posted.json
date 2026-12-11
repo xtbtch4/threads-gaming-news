@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "7c84fdb808a1f30d29bc34e8",
-      "title": "Only two days out from GTA 6, its publisher Take-Two lay off staff at XCOM and Civilization developer Firaxis",
-      "url": "https://rockpapershotgun.com/only-two-days-out-from-gta-6-its-publisher-take-two-lay-off-staff-at-xcom-and-civilization-developer-firaxis",
-      "source": "Rock Paper Shotgun",
-      "published_at_source": "2026-11-17T17:02:50+00:00",
-      "score": 14,
-      "event_key": "take-two-lay-offs-firaxis-civilization-xcom",
-      "title_ru": "Take-Two проводит сокращения в Firaxis незадолго до релиза GTA 6",
-      "threads_teaser_ru": "Издательство Take-Two сократило около трети сотрудников в студии Firaxis, разрабатывающей Civilization и XCOM. Студию также покидает ее руководительница Хезер Хазен.",
-      "telegram_message_id": "2808",
-      "telegram_url": "https://t.me/gamepulse_newss/2808",
-      "telegram_published_at": "2026-11-17T17:32:37.608151+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/xcom-enemy-unknown-hq.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-17T17:32:39.166415+00:00"
-    },
-    {
       "fingerprint": "ba2b6b0aaee5d79f6847239c",
       "title": "Critical Role's Newest Campaign Officially Gets a Release Date and Cast Announcement",
       "url": "https://polygon.com/critical-role-new-campaign-reign-of-the-weredragon-chris-perkins-release-date",
@@ -20488,7 +20471,23 @@
       "threads_id": "disabled",
       "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Super-Animal-Royale-Overclocked-Key-Art-6a0a5d59510d97084af9.jpg",
       "threads_published_at": "2026-12-11T18:02:23.062555+00:00"
+    },
+    {
+      "fingerprint": "9321e1444dd82a948f80d4d7",
+      "title": "God Bless The Ring, Tifa Is Bringing Ehrgeiz Back In Street Fighter 6",
+      "url": "https://gamespot.com/articles/god-bless-the-ring-tifa-is-bringing-ehrgeiz-back-in-street-fighter-6",
+      "source": "GameSpot",
+      "published_at_source": "2026-12-11T18:09:24+00:00",
+      "score": 15,
+      "event_key": "tifa-street-fighter-6-ehrgeiz-trailer",
+      "title_ru": "Tifa из Final Fantasy 7 появится в Street Fighter 6",
+      "threads_teaser_ru": "Tifa Lockhart из Final Fantasy 7 пополнит список бойцов Street Fighter 6. Ее релиз состоится 26 января. В новом трейлере показали ее уникальные приемы, включая отсылки к классическому файтингу 1998 года Ehrgeiz: God Bless the Ring.",
+      "telegram_message_id": "4011",
+      "telegram_url": "https://t.me/gamepulse_newss/4011",
+      "telegram_published_at": "2026-12-11T18:32:18.234989+00:00",
+      "threads_id": null,
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/Tifa-SF6.jpg?w=300"
     }
   ],
-  "updated_at": "2026-12-11T18:02:23.062673+00:00"
+  "updated_at": "2026-12-11T18:32:18.235076+00:00"
 }
