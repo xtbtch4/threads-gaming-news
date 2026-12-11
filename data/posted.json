@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "f0ebe13e4619c829f14e4847",
-      "title": "The next Xbox, Project Helix, is a console and \"not a PC\" says Microsoft, as it clarifies that computational power isn't sole focus this time",
-      "url": "https://eurogamer.net/microsoft-project-helix-interview-details",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-16T12:08:40+00:00",
-      "score": 9,
-      "event_key": "Microsoft Project Helix console vision and technology",
-      "title_ru": "Microsoft рассказала о концепции консоли Project Helix",
-      "threads_teaser_ru": "В Microsoft прояснили статус Project Helix: это консоль, способная запускать игры с PC, а не наоборот. Вместо погони за «голой мощностью» компания делает ставку на нейронный рендеринг и полную совместимость библиотек прошлых поколений.",
-      "telegram_message_id": "2780",
-      "telegram_url": "https://t.me/gamepulse_newss/2780",
-      "telegram_published_at": "2026-11-17T09:02:56.403953+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/Project-Helix-logo-and-name-written-in-white-on-a-black-background.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-17T09:02:57.916671+00:00"
-    },
-    {
       "fingerprint": "38791f92ae06fb317fa46214",
       "title": "Save 80% Off the Premium Harman Kardon Onyx Studio 8 Portable Speaker for Black Friday",
       "url": "https://ign.com/articles/harman-kardon-onyx-studio-8-portable-speaker-deal-november-2026",
@@ -20489,7 +20472,23 @@
       "threads_id": "disabled",
       "image_url": "",
       "threads_published_at": "2026-12-10T23:47:07.519809+00:00"
+    },
+    {
+      "fingerprint": "ce948cff5078d7af616604f4",
+      "title": "Save Mass Effect Campaign Comes to The Game Awards With a Mobile Billboard Driving Around LA",
+      "url": "https://ign.com/articles/save-mass-effect-campaign-comes-to-the-game-awards-with-a-mobile-billboard-driving-around-la",
+      "source": "IGN",
+      "published_at_source": "2026-12-10T23:30:54+00:00",
+      "score": 7,
+      "event_key": "save-mass-effect-billboard-the-game-awards-2026",
+      "title_ru": "Кампания Save Mass Effect добралась до The Game Awards с передвижным билбордом в Лос-Анджелесе",
+      "threads_teaser_ru": "Фанаты серии вывели передвижной билборд на улицы Лос-Анджелеса к началу The Game Awards в рамках кампании #SaveMassEffect. Акция призывает защитить разработчиков и привлечь внимание к судьбе студий.",
+      "telegram_message_id": "3983",
+      "telegram_url": "https://t.me/gamepulse_newss/3983",
+      "telegram_published_at": "2026-12-11T00:02:40.885063+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/10/save-mass-effect-billboard-1796908772085.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-10T23:47:07.519887+00:00"
+  "updated_at": "2026-12-11T00:02:40.885150+00:00"
 }
