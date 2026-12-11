@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "d2dd0a9359d0d5dd2e9960a3",
-      "title": "Macaulay Culkin Returns as Kevin for the McDonald's Home Alone Meal, Featuring Collectible Socks and a New Pizza Sauce",
-      "url": "https://ign.com/articles/macaulay-culkin-returns-as-kevin-for-the-mcdonalds-home-alone-meal-featuring-collectible-socks-and-a-new-pizza-sauce",
-      "source": "IGN",
-      "published_at_source": "2026-11-17T16:23:12+00:00",
-      "score": 11,
-      "event_key": "mcdonalds home alone collaboration with macaulay culkin",
-      "title_ru": "McDonald's запустит коллаборацию с Home Alone: в рекламе снялся Macaulay Culkin",
-      "threads_teaser_ru": "Macaulay Culkin вернулся к образу Kevin для новой коллаборации McDonald's и Home Alone. В меню появятся пицца-закуски, специальный соус и коллекционные носки, а за покупки будут дарить доступы к Disney+.",
-      "telegram_message_id": "2811",
-      "telegram_url": "https://t.me/gamepulse_newss/2811",
-      "telegram_published_at": "2026-11-17T18:32:38.681505+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/17/mcdonaldshomealone-1794931412510.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-17T18:32:40.174689+00:00"
-    },
-    {
       "fingerprint": "40ff6056359fef735859fe37",
       "title": "The BROTTAR 65\" Tall Display Cabinet Drops to $110 for Black Friday, More Room to Showcase Your Collection",
       "url": "https://ign.com/articles/brottar-corner-display-cabinet-deal-november-2026",
@@ -20488,7 +20471,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/training_logo.png?w=1600&h=900&fit=crop",
       "threads_published_at": "2026-12-11T19:02:49.713023+00:00"
+    },
+    {
+      "fingerprint": "8ff87dfb88ee2c29fd9b0d26",
+      "title": "FromSoftware's The Duskbloods finally gets a release date at The Game Awards 2026",
+      "url": "https://eurogamer.net/the-duskbloods-switch-2-release-date-the-game-awards-2026",
+      "source": "Eurogamer",
+      "published_at_source": "2026-12-11T02:09:30+00:00",
+      "score": 13,
+      "event_key": "FromSoftware announces The Duskbloods release date The Game Awards 2026",
+      "title_ru": "FromSoftware анонсировала дату выхода The Duskbloods",
+      "threads_teaser_ru": "FromSoftware наконец-то назвала дату выхода The Duskbloods: игра появится 18 марта эксклюзивно на Switch 2. Также стало известно, как разработчики планируют поддерживать новичков в PvP-сражениях и что ждет фанатов синглплеерных проектов студии в будущем.",
+      "telegram_message_id": "4014",
+      "telegram_url": "https://t.me/gamepulse_newss/4014",
+      "telegram_published_at": "2026-12-11T19:17:38.744020+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/Screenshot-from-The-Duskbloods-showing-a-female-character-in-a-blue-jakcet-and-hat-standing-against-the-backdrop-of-a-dark-starry-sky.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-11T19:02:49.713114+00:00"
+  "updated_at": "2026-12-11T19:17:38.744112+00:00"
 }
