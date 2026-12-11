@@ -20485,9 +20485,10 @@
       "telegram_message_id": "4011",
       "telegram_url": "https://t.me/gamepulse_newss/4011",
       "telegram_published_at": "2026-12-11T18:32:18.234989+00:00",
-      "threads_id": null,
-      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/Tifa-SF6.jpg?w=300"
+      "threads_id": "disabled",
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/Tifa-SF6.jpg?w=300",
+      "threads_published_at": "2026-12-11T18:32:19.794173+00:00"
     }
   ],
-  "updated_at": "2026-12-11T18:32:18.235076+00:00"
+  "updated_at": "2026-12-11T18:32:19.794266+00:00"
 }
