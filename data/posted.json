@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "4f5eb0b5d54102b798dbd6af",
-      "title": "Gabe Newell Praised by Fans for 'Special' Way He Treats the Crew on His $500 Million Superyacht",
-      "url": "https://ign.com/articles/gabe-newell-praised-by-fans-for-special-way-he-treats-the-crew-on-his-500-million-superyacht",
-      "source": "IGN",
-      "published_at_source": "2026-11-17T21:28:06+00:00",
-      "score": 11,
-      "event_key": "gabe_newell_leviathan_superyacht_crew_praise",
-      "title_ru": "Совладелец Valve получил похвалу за отношение к команде своей яхты",
-      "threads_teaser_ru": "Гейб Ньюэлл удивил пользователей сети уважительным отношением к команде своей суперияхты Leviathan стоимостью 500 миллионов долларов. На судне есть зоны для совместных игр, удобные каюты и общие обеды с экипажем.",
-      "telegram_message_id": "2821",
-      "telegram_url": "https://t.me/gamepulse_newss/2821",
-      "telegram_published_at": "2026-11-17T22:02:47.374868+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/17/gabe-newell-superyacht-reactions-1794950231881.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-17T22:02:48.958696+00:00"
-    },
-    {
       "fingerprint": "d8a8c7574f04479e031a76b3",
       "title": "Nearly Half of Polled IGN Readers Are Taking Time Off to Play GTA 6",
       "url": "https://ign.com/articles/nearly-half-of-polled-ign-readers-are-taking-time-off-to-play-gta-6",
@@ -20488,7 +20471,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/A-sunset-in-Big-Walk.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-11T21:47:10.457903+00:00"
+    },
+    {
+      "fingerprint": "b6c0dbaf0da0bf4c35161aa8",
+      "title": "Gamespot Breaks Down the Latest Announcements for Warframe and Soulframe",
+      "url": "https://gamespot.com/videos/gamespot-breaks-down-the-latest-announcements-for-warframe-and-soulframe",
+      "source": "GameSpot",
+      "published_at_source": "2026-12-11T21:29:22+00:00",
+      "score": 15,
+      "event_key": "interview with creative director for warframe and soulframe",
+      "title_ru": "Интервью с креативным директором Warframe и Soulframe",
+      "threads_teaser_ru": "GameSpot обсудил последние новости по Warframe и Soulframe с креативным директором проектов Реб Форд.",
+      "telegram_message_id": "4024",
+      "telegram_url": "https://t.me/gamepulse_newss/4024",
+      "telegram_published_at": "2026-12-11T22:02:14.173340+00:00",
+      "threads_id": null,
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/1_7ceef4.jpg?w=300"
     }
   ],
-  "updated_at": "2026-12-11T21:47:10.458003+00:00"
+  "updated_at": "2026-12-11T22:02:14.173440+00:00"
 }
