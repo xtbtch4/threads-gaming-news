@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "733c2c41a414388e3101ada8",
-      "title": "The Legend of Zelda: Ocarina of Time Remake Is Already Running Rampant on PC — but Can Nintendo Do Anything About It?",
-      "url": "https://ign.com/articles/the-legend-of-zelda-ocarina-of-time-remake-is-already-running-rampant-on-pc-but-can-nintendo-do-anything-about-it",
-      "source": "IGN",
-      "published_at_source": "2026-11-17T11:23:51+00:00",
-      "score": 11,
-      "event_key": "The Legend of Zelda: Ocarina of Time remake PC port legality",
-      "title_ru": "Ремейк The Legend of Zelda: Ocarina of Time уже работает на PC: юридические перспективы борьбы Nintendo",
-      "threads_teaser_ru": "Ремейк The Legend of Zelda: Ocarina of Time уже запустили на PC через эмуляторы и инструменты рекомпиляции. Юристы обсуждают, сможет ли Nintendo заблокировать этот софт, учитывая прецеденты легальности эмуляции и строгие законы о защите авторских прав (DMCA).",
-      "telegram_message_id": "2792",
-      "telegram_url": "https://t.me/gamepulse_newss/2792",
-      "telegram_published_at": "2026-11-17T12:17:23.962873+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/17/thelegendofzeldaocarinaoftime-48-1794914142571.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-17T12:17:25.464564+00:00"
-    },
-    {
       "fingerprint": "02be8ae1d96fa3d2d172bad7",
       "title": "Is it time to retire Dragon Quest as a series? Chrono Trigger composer Yasunori Mitsuda thinks it might be",
       "url": "https://eurogamer.net/dragon-quest-series-composer-akira-toriyama",
@@ -20490,7 +20473,23 @@
       "threads_id": "disabled",
       "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/XboxCom-Wallpaper-Console-KEY-ART-54e7213e436435529cc5-1024x576.png",
       "threads_published_at": "2026-12-11T03:02:44.393190+00:00"
+    },
+    {
+      "fingerprint": "66c28b87506e183d6c9d2401",
+      "title": "The Fall of Sil Myrrha Revealed: A Puzzle-Adventure Set in the Universe of Chants of Sennaar",
+      "url": "https://news.xbox.com/en-us/2026/12/10/the-fall-of-sil-myrrha-revealed",
+      "source": "Xbox Wire",
+      "published_at_source": "2026-12-11T03:08:48+00:00",
+      "score": 16,
+      "event_key": "the_fall_of_sil_myrrha_announced_tga_2026",
+      "title_ru": "Анонсирована The Fall of Sil Myrrha от создателей Chants of Sennaar",
+      "threads_teaser_ru": "На The Game Awards 2026 анонсировали приключенческую головоломку The Fall of Sil Myrrha во вселенной Chants of Sennaar для XBOX Series X|S.",
+      "telegram_message_id": "3995",
+      "telegram_url": "https://t.me/gamepulse_newss/3995",
+      "telegram_published_at": "2026-12-11T03:16:53.900281+00:00",
+      "threads_id": null,
+      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Sil-Myrrha-HERO-bb6bbbd74663d3ee3eec.jpg"
     }
   ],
-  "updated_at": "2026-12-11T03:02:44.393279+00:00"
+  "updated_at": "2026-12-11T03:16:53.900373+00:00"
 }
