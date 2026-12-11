@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "3e4b3be8556d79d66992b818",
-      "title": "Exodus Reveals Female Protagonist and Voice Actor, Shown in New Trailer for Upcoming Mass Effect-Like RPG",
-      "url": "https://ign.com/articles/exodus-reveals-female-protagonist-and-voice-actor-shown-in-new-trailer-for-upcoming-mass-effect-like-rpg",
-      "source": "IGN",
-      "published_at_source": "2026-11-17T15:45:52+00:00",
-      "score": 13,
-      "event_key": "Exodus reveals female protagonist Jun Aslan voice actor",
-      "title_ru": "В новом трейлере Exodus показали женскую версию главного героя и раскрыли актрису озвучивания",
-      "threads_teaser_ru": "Студия Archetype Entertainment представила новый трейлер RPG Exodus, где впервые показали женскую версию протагониста Jun Aslan. Её озвучила Carina Conti, тогда как за мужскую версию по-прежнему отвечает Stephen Oyoung. Выход игры ожидается 7 апреля 2027 года.",
-      "telegram_message_id": "2803",
-      "telegram_url": "https://t.me/gamepulse_newss/2803",
-      "telegram_published_at": "2026-11-17T16:02:59.636480+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/17/female-jun-1-1794928969400.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-17T16:03:01.829399+00:00"
-    },
-    {
       "fingerprint": "a4aa4b50c2f3fc9b0fdcd632",
       "title": "'I'm Certain No One Noticed This' — Former Rockstar Developer Explains Tiny GTA 5 Detail You Might Have Missed",
       "url": "https://ign.com/articles/rockstar-developer-explains-tiny-gta-5-detail-you-missed",
@@ -20488,7 +20471,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/MSFT-blood-2_TA2utcq.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-11T12:17:45.376392+00:00"
+    },
+    {
+      "fingerprint": "287cc3aca24b7d00c518e8ff",
+      "title": "I hope Crystal Dynamic's just-revealed Lord of the Rings: Legolas captures how deeply embarrassing Legolas is, rather than just reskinning Lara Croft",
+      "url": "https://rockpapershotgun.com/i-hope-crystal-dynamics-just-revealed-lord-of-the-rings-legolas-captures-how-deeply-embarrassing-legolas-is-rather-than-just-reskinning-lara-croft",
+      "source": "Rock Paper Shotgun",
+      "published_at_source": "2026-12-11T12:30:00+00:00",
+      "score": 14,
+      "event_key": "Crystal Dynamics announces The Lord of the Rings: Legolas game",
+      "title_ru": "Crystal Dynamics анонсировала игру The Lord of the Rings: Legolas",
+      "threads_teaser_ru": "Crystal Dynamics анонсировала игру The Lord of the Rings: Legolas. В тизере показали сражения с пауками и феллбистами, но деталей о сюжете или участии Орландо Блума пока нет. Дата выхода проекта остается неизвестной.",
+      "telegram_message_id": "4006",
+      "telegram_url": "https://t.me/gamepulse_newss/4006",
+      "telegram_published_at": "2026-12-11T12:32:58.769412+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/lotr-legolas-1.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-11T12:17:45.376483+00:00"
+  "updated_at": "2026-12-11T12:32:58.769513+00:00"
 }
