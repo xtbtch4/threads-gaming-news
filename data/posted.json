@@ -20485,9 +20485,10 @@
       "telegram_message_id": "4009",
       "telegram_url": "https://t.me/gamepulse_newss/4009",
       "telegram_published_at": "2026-12-11T15:17:28.117861+00:00",
-      "threads_id": null,
-      "image_url": "https://assets-prd.ignimgs.com/2026/12/11/witcher-4-zayin-1796996273036.jpg?width=1280&format=jpg&auto=webp&quality=80"
+      "threads_id": "disabled",
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/11/witcher-4-zayin-1796996273036.jpg?width=1280&format=jpg&auto=webp&quality=80",
+      "threads_published_at": "2026-12-11T15:17:29.904728+00:00"
     }
   ],
-  "updated_at": "2026-12-11T15:17:28.117960+00:00"
+  "updated_at": "2026-12-11T15:17:29.904816+00:00"
 }
