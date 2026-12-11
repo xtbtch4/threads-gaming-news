@@ -20486,9 +20486,10 @@
       "telegram_message_id": "4003",
       "telegram_url": "https://t.me/gamepulse_newss/4003",
       "telegram_published_at": "2026-12-11T08:47:08.118401+00:00",
-      "threads_id": null,
-      "image_url": "https://assetsio.gnwcdn.com/Simpsons-hit-and-run-remake.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+      "threads_id": "disabled",
+      "image_url": "https://assetsio.gnwcdn.com/Simpsons-hit-and-run-remake.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "threads_published_at": "2026-12-11T08:47:09.639987+00:00"
     }
   ],
-  "updated_at": "2026-12-11T08:47:08.118486+00:00"
+  "updated_at": "2026-12-11T08:47:09.640073+00:00"
 }
