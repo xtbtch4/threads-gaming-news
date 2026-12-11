@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "e1b659738e6b1aaf110d2947",
-      "title": "How HoYoverse Is Keeping Petit Planet’s AI NPCs From Harassing Players",
-      "url": "https://gamespot.com/articles/how-hoyoverse-is-keeping-petit-planets-ai-npcs-from-harassing-players",
-      "source": "GameSpot",
-      "published_at_source": "2026-11-17T10:36:49+00:00",
-      "score": 13,
-      "event_key": "hoyoverse_petit_planet_ai_npc_safety_moderation",
-      "title_ru": "Как HoYoverse решает проблемы безопасности с ИИ-NPC в Petit Planet",
-      "threads_teaser_ru": "Разработчики Petit Planet рассказали, как они планируют обезопасить игроков от нежелательного контента при общении с ИИ-персонажем Nalo, и почему эту функцию можно будет полностью отключить.",
-      "telegram_message_id": "2786",
-      "telegram_url": "https://t.me/gamepulse_newss/2786",
-      "telegram_published_at": "2026-11-17T10:47:02.520456+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/11/Cafe-Untamed.png?w=300",
-      "threads_published_at": "2026-11-17T10:47:04.214872+00:00"
-    },
-    {
       "fingerprint": "a5732fbecd1e1ef64f77ea3d",
       "title": "Sony Squeezes in Last-Minute PS5 Firmware Security Update Ahead of GTA 6 Release Date, Amid Fresh Hacker Claim",
       "url": "https://ign.com/articles/sony-squeezes-in-last-minute-ps5-firmware-security-update-ahead-of-gta-6-release-date-amid-fresh-hacker-claim",
@@ -20489,7 +20472,23 @@
       "threads_id": "disabled",
       "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/Screenshot-2026-12-10-at-8.17.03-PM.png?w=300",
       "threads_published_at": "2026-12-11T01:32:34.294707+00:00"
+    },
+    {
+      "fingerprint": "035507047570373789c6f611",
+      "title": "The Game Awards: First Look At Tifa In Street Fighter 6, Release Date Revealed",
+      "url": "https://gamespot.com/articles/the-game-awards-first-look-at-tifa-in-street-fighter-iv-release-date-revealed",
+      "source": "GameSpot",
+      "published_at_source": "2026-12-11T01:06:53+00:00",
+      "score": 15,
+      "event_key": "Tifa guest character in Street Fighter 6 release date",
+      "title_ru": "Tifa из Final Fantasy VII появится в Street Fighter 6 в январе",
+      "threads_teaser_ru": "Capcom показала геймплей за гостевого персонажа Tifa из Final Fantasy VII в Street Fighter VI. Стала известна точная дата выхода дополнения.",
+      "telegram_message_id": "3989",
+      "telegram_url": "https://t.me/gamepulse_newss/3989",
+      "telegram_published_at": "2026-12-11T01:46:51.024355+00:00",
+      "threads_id": null,
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/Screenshot-2026-12-10-170437.png?w=300"
     }
   ],
-  "updated_at": "2026-12-11T01:32:34.294799+00:00"
+  "updated_at": "2026-12-11T01:46:51.024445+00:00"
 }
