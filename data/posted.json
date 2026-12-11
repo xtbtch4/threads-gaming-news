@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "ba2b6b0aaee5d79f6847239c",
-      "title": "Critical Role's Newest Campaign Officially Gets a Release Date and Cast Announcement",
-      "url": "https://polygon.com/critical-role-new-campaign-reign-of-the-weredragon-chris-perkins-release-date",
-      "source": "Polygon",
-      "published_at_source": "2026-11-17T17:00:20+00:00",
-      "score": 11,
-      "event_key": "critical-role-reign-of-the-weredragon-release-date",
-      "title_ru": "Critical Role анонсировала дату выхода мини-сериала Reign of the Weredragon",
-      "threads_teaser_ru": "Critical Role назвала дату премьеры мини-сериала Reign of the Weredragon по Daggerheart. Мастером игры выступит Крис Перкинс, а действие развернется в темном фэнтезийном мире Whelvia.",
-      "telegram_message_id": "2809",
-      "telegram_url": "https://t.me/gamepulse_newss/2809",
-      "telegram_published_at": "2026-11-17T17:47:14.008090+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/06/Chris-Perkins-and-Jeremy-Crawford-join-Critical-Role.jpg?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-17T17:47:15.593255+00:00"
-    },
-    {
       "fingerprint": "2910dc9777ad8174f3ed69ec",
       "title": "GTA 6’s Lucia Actor Revealed, And It’s The Person Everyone Already Guessed",
       "url": "https://gamespot.com/articles/gta-6s-lucia-actor-revealed-and-its-the-person-everyone-already-guessed",
@@ -20488,7 +20471,23 @@
       "threads_id": "disabled",
       "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/Tifa-SF6.jpg?w=300",
       "threads_published_at": "2026-12-11T18:32:19.794173+00:00"
+    },
+    {
+      "fingerprint": "3fb38ebec200e68c24e7de02",
+      "title": "Amplitude reveal Humankind 2's early access release date with a trailer about that meddling oaf, Mother Nature",
+      "url": "https://rockpapershotgun.com/amplitude-reveal-humankind-2s-early-access-release-date-with-a-trailer-about-that-meddling-oaf-mother-nature",
+      "source": "Rock Paper Shotgun",
+      "published_at_source": "2026-12-11T18:27:20+00:00",
+      "score": 14,
+      "event_key": "humankind_2_early_access_release_date_announced",
+      "title_ru": "Humankind 2 выходит в ранний доступ в марте 2027 года",
+      "threads_teaser_ru": "Студия Amplitude объявила дату выхода 4X-стратегии Humankind 2 в ранний доступ — игра появится в продаже 16 марта 2027 года. Авторы выпустили трейлер «Mother Nature», посвященный внутриигровой системе климатических изменений.",
+      "telegram_message_id": "4012",
+      "telegram_url": "https://t.me/gamepulse_newss/4012",
+      "telegram_published_at": "2026-12-11T18:47:17.630374+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/humankind-2-ice_T9NXsri.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-11T18:32:19.794266+00:00"
+  "updated_at": "2026-12-11T18:47:17.630465+00:00"
 }
