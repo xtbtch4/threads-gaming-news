@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "47f70794aceafa30448e1b07",
-      "title": "The GTA 6 Uninstallation Graveyard: Everything We Deleted To Make Room",
-      "url": "https://gamespot.com/articles/the-gta-6-uninstallation-graveyard-everything-we-deleted-to-make-room",
-      "source": "GameSpot",
-      "published_at_source": "2026-11-17T13:36:00+00:00",
-      "score": 10,
-      "event_key": "Grand Theft Auto VI large storage space requirement",
-      "title_ru": "Grand Theft Auto VI требует много места на SSD",
-      "threads_teaser_ru": "Релиз Grand Theft Auto VI заставил многих игроков столкнуться с нехваткой места на SSD. Чтобы установить долгожданный проект, приходится удалять другие игры из своей библиотеки. В редакции GameSpot рассказали, с чем пришлось расстаться ради освобождения пространства.",
-      "telegram_message_id": "2828",
-      "telegram_url": "https://t.me/gamepulse_newss/2828",
-      "telegram_published_at": "2026-11-17T23:47:39.193277+00:00",
-      "threads_id": "disabled",
-      "image_url": "",
-      "threads_published_at": "2026-11-17T23:47:40.696519+00:00"
-    },
-    {
       "fingerprint": "7840f3044b980276ab8efb3e",
       "title": "GTA 6 Vice City NBA Court Revealed by Miami Heat",
       "url": "https://ign.com/articles/gta-6-vice-city-nba-court-revealed-by-miami-heat",
@@ -20488,7 +20471,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/clutch-header.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-11T23:03:10.812388+00:00"
+    },
+    {
+      "fingerprint": "59ca604f59f1399278871bd9",
+      "title": "Until Dawn 2's tropical horror makes a fresh splash with new trailer ahead of January's arrival",
+      "url": "https://eurogamer.net/until-dawn-2-new-trailer-game-awards-2026",
+      "source": "Eurogamer",
+      "published_at_source": "2026-12-11T03:43:40+00:00",
+      "score": 11,
+      "event_key": "until-dawn-2-trailer-game-awards-2026",
+      "title_ru": "Новый трейлер Until Dawn 2",
+      "threads_teaser_ru": "Sony представила новый трейлер хоррора Until Dawn 2 накануне релиза игры, который состоится 28 января на PlayStation 5. Действие сиквела развернется в тропиках.",
+      "telegram_message_id": "4028",
+      "telegram_url": "https://t.me/gamepulse_newss/4028",
+      "telegram_published_at": "2026-12-11T23:16:59.610030+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/until-dawn-2-header-(1).jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-11T23:03:10.812473+00:00"
+  "updated_at": "2026-12-11T23:16:59.610131+00:00"
 }
