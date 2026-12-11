@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "2910dc9777ad8174f3ed69ec",
-      "title": "GTA 6’s Lucia Actor Revealed, And It’s The Person Everyone Already Guessed",
-      "url": "https://gamespot.com/articles/gta-6s-lucia-actor-revealed-and-its-the-person-everyone-already-guessed",
-      "source": "GameSpot",
-      "published_at_source": "2026-11-17T10:00:00+00:00",
-      "score": 14,
-      "event_key": "gta 6 lucia actor manni l perez revealed",
-      "title_ru": "Раскрыта актриса роли Lucia в GTA 6",
-      "threads_teaser_ru": "Наконец-то официально раскрыта актриса, сыгравшая Lucia в Grand Theft Auto 6. Подтвердились давние догадки фанатов, вычисливших её задолго до анонса.",
-      "telegram_message_id": "2810",
-      "telegram_url": "https://t.me/gamepulse_newss/2810",
-      "telegram_published_at": "2026-11-17T18:17:05.112585+00:00",
-      "threads_id": "disabled",
-      "image_url": "",
-      "threads_published_at": "2026-11-17T18:17:06.690871+00:00"
-    },
-    {
       "fingerprint": "d2dd0a9359d0d5dd2e9960a3",
       "title": "Macaulay Culkin Returns as Kevin for the McDonald's Home Alone Meal, Featuring Collectible Socks and a New Pizza Sauce",
       "url": "https://ign.com/articles/macaulay-culkin-returns-as-kevin-for-the-mcdonalds-home-alone-meal-featuring-collectible-socks-and-a-new-pizza-sauce",
@@ -20488,7 +20471,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/humankind-2-ice_T9NXsri.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-11T18:47:19.359172+00:00"
+    },
+    {
+      "fingerprint": "e89f83ea91783a053ab4967e",
+      "title": "The Game Awards Reveals Traded an Exciting Future for a Glorious Past",
+      "url": "https://polygon.com/patch-notes-game-awards-2026-reveals-nostalgia",
+      "source": "Polygon",
+      "published_at_source": "2026-12-11T19:00:18+00:00",
+      "score": 14,
+      "event_key": "the-game-awards-2026-nostalgia-remakes-trend",
+      "title_ru": "The Game Awards 2026 запомнился обилием ремейков и ностальгических анонсов",
+      "threads_teaser_ru": "Церемония The Game Awards 2026 сфокусировалась на ностальгии: вместо взгляда в будущее шоу запомнилось ремейками и возвращениями культовых серий вроде BioShock, Star Wars: Knights of the Old Republic и Tomb Raider.",
+      "telegram_message_id": "4013",
+      "telegram_url": "https://t.me/gamepulse_newss/4013",
+      "telegram_published_at": "2026-12-11T19:02:48.140952+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/training_logo.png?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-12-11T18:47:19.359277+00:00"
+  "updated_at": "2026-12-11T19:02:48.141043+00:00"
 }
