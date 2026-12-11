@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "0fd0b25e25413bbbd8d6ec24",
-      "title": "World of Fallout Exhibit at the Las Vegas Atomic Museum Expands – and It’s Full of Easter Eggs for Fans",
-      "url": "https://news.xbox.com/en-us/2026/11/17/world-of-fallout-expansion",
-      "source": "Xbox Wire",
-      "published_at_source": "2026-11-17T21:10:49+00:00",
-      "score": 12,
-      "event_key": "world of fallout exhibit expands las vegas atomic museum",
-      "title_ru": "Выставка World of Fallout в Лас-Вегасе увеличилась вдвое",
-      "threads_teaser_ru": "Экспозиция World of Fallout в музее Лас-Вегаса увеличилась вдвое благодаря двум новым галереям. Посетителей ждут робот Mister Handy, костюмы из сериала Fallout, интерактивный Overseer’s Desk и множество пасхалок.",
-      "telegram_message_id": "2818",
-      "telegram_url": "https://t.me/gamepulse_newss/2818",
-      "telegram_published_at": "2026-11-17T21:17:04.283795+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/11/world-of-fallout-prepare-for-the-future_55651439266_o-b9c32d7a0950a13cc7c7.jpg",
-      "threads_published_at": "2026-11-17T21:17:05.855761+00:00"
-    },
-    {
       "fingerprint": "668dea22cfbb0af8c6ca5ad2",
       "title": "Carenado Releases a Microsoft Flight Simulator Marketplace Exclusive: The DO228-200",
       "url": "https://news.xbox.com/en-us/2026/11/17/carenado-releases-a-microsoft-flight-simulator-marketplace-exclusive-the-do228-200",
@@ -20488,7 +20471,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/arkheron_RJFobhX.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-11T21:02:41.260987+00:00"
+    },
+    {
+      "fingerprint": "c22cfe6d27cb034b73fbcb35",
+      "title": "GTA 6 Online Might Not Be Here For A While, Report Says",
+      "url": "https://gamespot.com/articles/gta-6-online-might-not-be-here-for-a-while-report-says",
+      "source": "GameSpot",
+      "published_at_source": "2026-12-10T09:14:00+00:00",
+      "score": 12,
+      "event_key": "GTA 6 multiplayer launch strategy report",
+      "title_ru": "Мультиплеер в GTA 6 может задержаться",
+      "threads_teaser_ru": "Отсутствие онлайн-режима в GTA 6 на момент выхода не стало сюрпризом для индустрии. Разработчики из Rockstar придерживаются стратегии, которую уже использовали при запуске двух своих предыдущих крупных тайтлов. Стало известно, сколько времени занял релиз мультиплеера в прошлый раз.",
+      "telegram_message_id": "4021",
+      "telegram_url": "https://t.me/gamepulse_newss/4021",
+      "telegram_published_at": "2026-12-11T21:18:13.662107+00:00",
+      "threads_id": null,
+      "image_url": ""
     }
   ],
-  "updated_at": "2026-12-11T21:02:41.261110+00:00"
+  "updated_at": "2026-12-11T21:18:13.662209+00:00"
 }
