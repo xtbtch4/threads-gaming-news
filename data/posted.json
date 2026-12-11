@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "ad08df4b996d2d3fd9291cd8",
-      "title": "Play Nintendo Switch 2 and discover gift ideas at the Nintendo Switch 2 Holiday Experience, Starting Nov. 25 - News - Nintendo Official Site",
-      "url": "https://nintendo.com/us/whatsnew/play-nintendo-switch-2-and-discover-gift-ideas-at-the-nintendo-switch-2-holiday-experience-starting-nov-25",
-      "source": "Nintendo",
-      "published_at_source": "2026-11-17T17:00:00+00:00",
-      "score": 13,
-      "event_key": "nintendo-switch-2-holiday-experience-announcement-2026",
-      "title_ru": "Nintendo анонсировала праздничные мероприятия Nintendo Switch 2 Holiday Experience",
-      "threads_teaser_ru": "С 25 ноября по 23 декабря в США пройдет Nintendo Switch 2 Holiday Experience. Посетители смогут протестировать новую консоль и игры для нее, включая Mario Kart World и The Legend of Zelda: Ocarina of Time.",
-      "telegram_message_id": "2801",
-      "telegram_url": "https://t.me/gamepulse_newss/2801",
-      "telegram_published_at": "2026-11-17T15:02:29.805793+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets.nintendo.com/image/upload/v1643742733/ncom/global/social-share.jpg",
-      "threads_published_at": "2026-11-17T15:02:31.102298+00:00"
-    },
-    {
       "fingerprint": "8f5c6cf5116002906ff879a4",
       "title": "Introducing Hounded: Crafting the dog adventure coming to PS5 in 2027",
       "url": "https://blog.playstation.com/2026/11/17/introducing-hounded-crafting-the-dog-adventure-coming-to-ps5-in-2027",
@@ -20489,7 +20472,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/Simpsons-hit-and-run-remake.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-11T08:47:09.639987+00:00"
+    },
+    {
+      "fingerprint": "329d2f5b36c82fbdc11b285a",
+      "title": "Lady Gaga, Matthew Lewis, and Travis Fimmel Join The Witcher 4, Cinematic Trailer Revealed at The Game Awards - CD PROJEKT RED Press Center",
+      "url": "https://press.cdprojektred.com/en/news/1933/lady-gaga-matthew-lewis-and-travis-fimmel-join-the-witcher-4-cinematic-trailer-revealed-at-the-game-awards",
+      "source": "CD Projekt RED",
+      "published_at_source": "2026-12-11T00:00:00+00:00",
+      "score": 16,
+      "event_key": "lady gaga matthew lewis travis fimmel the witcher 4 game awards",
+      "title_ru": "Lady Gaga, Matthew Lewis и Travis Fimmel вошли в актерский состав The Witcher 4",
+      "threads_teaser_ru": "На The Game Awards показали кинематографический трейлер The Witcher 4 и объявили звездный актерский состав. К проекту присоединились Lady Gaga, Matthew Lewis и Travis Fimmel.",
+      "telegram_message_id": "4004",
+      "telegram_url": "https://t.me/gamepulse_newss/4004",
+      "telegram_published_at": "2026-12-11T10:32:15.119735+00:00",
+      "threads_id": null,
+      "image_url": "https://cdn-s-press.cdprojektred.com/og-image/og_image.jpg"
     }
   ],
-  "updated_at": "2026-12-11T08:47:09.640073+00:00"
+  "updated_at": "2026-12-11T10:32:15.119819+00:00"
 }
