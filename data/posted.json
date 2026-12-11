@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "668dea22cfbb0af8c6ca5ad2",
-      "title": "Carenado Releases a Microsoft Flight Simulator Marketplace Exclusive: The DO228-200",
-      "url": "https://news.xbox.com/en-us/2026/11/17/carenado-releases-a-microsoft-flight-simulator-marketplace-exclusive-the-do228-200",
-      "source": "Xbox Wire",
-      "published_at_source": "2026-11-17T21:30:00+00:00",
-      "score": 12,
-      "event_key": "carenado releases do228-200 for microsoft flight simulator",
-      "title_ru": "Carenado выпустила DO228-200 для Microsoft Flight Simulator",
-      "threads_teaser_ru": "Компания Carenado выпустила новое дополнение для Microsoft Flight Simulator. Самолет DO228-200 стал эксклюзивом внутриигрового магазина Marketplace.",
-      "telegram_message_id": "2819",
-      "telegram_url": "https://t.me/gamepulse_newss/2819",
-      "telegram_published_at": "2026-11-17T21:32:07.421662+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/11/MSFS_Do228_NoSnipe_NoLogo_NoText-JPG-182b68b8ea0ab412e237.jpg",
-      "threads_published_at": "2026-11-17T21:32:08.735832+00:00"
-    },
-    {
       "fingerprint": "31ab7abe7dad06ddfd5b4b59",
       "title": "Ice Cream Simulator: Why We Gave Our Customers Infinite Patience",
       "url": "https://news.xbox.com/en-us/2026/11/17/ice-cream-simulator",
@@ -20488,7 +20471,23 @@
       "threads_id": "disabled",
       "image_url": "",
       "threads_published_at": "2026-12-11T21:18:15.126862+00:00"
+    },
+    {
+      "fingerprint": "423aeb064aa4dd2e2adb7c25",
+      "title": "Spaceballs: The New One Reveals First Look at Josh Gad as Barf's Son Spew",
+      "url": "https://ign.com/articles/spaceballs-the-new-one-reveals-first-look-at-josh-gad-as-barfs-son-spew",
+      "source": "IGN",
+      "published_at_source": "2026-12-11T18:59:09+00:00",
+      "score": 11,
+      "event_key": "Josh Gad character revealed in Spaceballs: The New One",
+      "title_ru": "Представлен первый взгляд на персонажа Джоша Гэда в Spaceballs: The New One",
+      "threads_teaser_ru": "Опубликован первый взгляд на сына Барфа из Spaceballs: The New One. Джош Гэд сыграл персонажа по имени Спью, а также стал одним из сценаристов фильма. Картина выйдет в прокат 23 апреля 2027 года и пародирует современную научную фантастику.",
+      "telegram_message_id": "4022",
+      "telegram_url": "https://t.me/gamepulse_newss/4022",
+      "telegram_published_at": "2026-12-11T21:32:30.368123+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/11/spaceballs-john-candy-barf-1280a-1797018107066.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-11T21:18:15.126933+00:00"
+  "updated_at": "2026-12-11T21:32:30.368209+00:00"
 }
