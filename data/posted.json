@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "87ccb27004e1f8182cb58ef6",
-      "title": "Warnings, Encouragement, and Gift Cards: How Schools Are Preparing for Mass Absences on GTA 6 Launch Day",
-      "url": "https://ign.com/articles/warnings-encouragement-and-gift-cards-how-schools-are-preparing-for-mass-absences-on-gta-6-launch-day",
-      "source": "IGN",
-      "published_at_source": "2026-11-17T13:32:25+00:00",
-      "score": 13,
-      "event_key": "schools prepare for mass absences on gta 6 launch day",
-      "title_ru": "Как школы готовятся к массовым прогулам в день релиза GTA 6",
-      "threads_teaser_ru": "Школы по всему миру готовятся к массовым прогулам учеников из-за релиза GTA 6. Одни учебные заведения рассылают предупреждения родителям, другие — разыгрывают подарочные карты.",
-      "telegram_message_id": "2797",
-      "telegram_url": "https://t.me/gamepulse_newss/2797",
-      "telegram_published_at": "2026-11-17T14:02:39.429401+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/10/29/gta-6-jason-and-lucia-drive-by-1793234705694.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-17T14:02:40.909246+00:00"
-    },
-    {
       "fingerprint": "ccde74890be2e84ddd093b44",
       "title": "First details on MLB The Show 27",
       "url": "https://blog.playstation.com/2026/11/17/first-details-on-mlb-the-show-27",
@@ -20490,7 +20473,23 @@
       "threads_id": "disabled",
       "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/Ananta.jpg?w=300",
       "threads_published_at": "2026-12-11T04:16:53.825182+00:00"
+    },
+    {
+      "fingerprint": "a3f5aa99c5154d3b97bf3082",
+      "title": "Vindictus: Defying Fate Gets First Gameplay Trailer, Open Beta Coming In January",
+      "url": "https://gamespot.com/articles/vindictus-defying-fate-gets-first-gameplay-trailer-open-beta-coming-in-january",
+      "source": "GameSpot",
+      "published_at_source": "2026-12-11T04:00:00+00:00",
+      "score": 15,
+      "event_key": "Nexon reveals gameplay trailer for Vindictus: Defying Fate",
+      "title_ru": "Nexon показала геймплейный трейлер Vindictus: Defying Fate",
+      "threads_teaser_ru": "На The Game Awards 2026 показали геймплей Vindictus: Defying Fate. Стали известны детали боевой системы, список доступных персонажей для будущего тестирования и сроки проведения открытой «беты» на PC и PS5.",
+      "telegram_message_id": "4000",
+      "telegram_url": "https://t.me/gamepulse_newss/4000",
+      "telegram_published_at": "2026-12-11T04:32:35.399896+00:00",
+      "threads_id": null,
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/Vindictus.jpg?w=300"
     }
   ],
-  "updated_at": "2026-12-11T04:16:53.825276+00:00"
+  "updated_at": "2026-12-11T04:32:35.399992+00:00"
 }
