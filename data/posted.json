@@ -20486,9 +20486,10 @@
       "telegram_message_id": "3985",
       "telegram_url": "https://t.me/gamepulse_newss/3985",
       "telegram_published_at": "2026-12-11T00:47:11.390177+00:00",
-      "threads_id": null,
-      "image_url": "https://assets-prd.ignimgs.com/2026/12/11/ign-samsung-galaxy-tab-s12-c-adam-mathew-3-1796947649074.jpg?width=1280&format=jpg&auto=webp&quality=80"
+      "threads_id": "disabled",
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/11/ign-samsung-galaxy-tab-s12-c-adam-mathew-3-1796947649074.jpg?width=1280&format=jpg&auto=webp&quality=80",
+      "threads_published_at": "2026-12-11T00:47:13.008685+00:00"
     }
   ],
-  "updated_at": "2026-12-11T00:47:11.390264+00:00"
+  "updated_at": "2026-12-11T00:47:13.008769+00:00"
 }
