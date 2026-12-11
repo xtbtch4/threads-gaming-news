@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "cecfe06d08801f9644c78d73",
-      "title": "GTA 6 Will Never Be Able to Beat Clair Obscur at The Game Awards",
-      "url": "https://polygon.com/gta-6-game-awards-records-clair-obscur-goty",
-      "source": "Polygon",
-      "published_at_source": "2026-11-17T12:51:13+00:00",
-      "score": 12,
-      "event_key": "GTA 6 unlikely to beat Clair Obscur The Game Awards records",
-      "title_ru": "GTA 6 вряд ли побьет рекорды Clair Obscur: Expedition 33 на The Game Awards",
-      "threads_teaser_ru": "Сможет ли GTA 6 превзойти рекорды Clair Obscur: Expedition 33 на The Game Awards? Аналитики Polygon считают, что это практически невозможно из-за ограничений в категориях номинаций, несмотря на статус главного фаворита года.",
-      "telegram_message_id": "2795",
-      "telegram_url": "https://t.me/gamepulse_newss/2795",
-      "telegram_published_at": "2026-11-17T13:32:40.833995+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/jason_duval_07.jpg?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-17T13:32:42.611720+00:00"
-    },
-    {
       "fingerprint": "dacb9b731ff918174bf63d6a",
       "title": "Call of Duty might have swapped guns and tanks for knights and swords if an Infinity Ward experiment had panned out",
       "url": "https://eurogamer.net/call-of-duty-medieval-prototype-infinity-ward",
@@ -20490,7 +20473,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/11/back-4-blood-2-announcement-trailer-1-28-screenshot-1796957666342.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-11T03:47:02.560385+00:00"
+    },
+    {
+      "fingerprint": "17c9f9a1d79ab875cd9986da",
+      "title": "Race to the Top in Forza Horizon 6: Racers Paradise, Coming January 21",
+      "url": "https://news.xbox.com/en-us/2026/12/10/forza-horizon-6-dlc-racers-paradise",
+      "source": "Xbox Wire",
+      "published_at_source": "2026-12-11T04:00:57+00:00",
+      "score": 16,
+      "event_key": "forza horizon 6 racers paradise expansion announced",
+      "title_ru": "Анонсировано дополнение Racers Paradise для Forza Horizon 6",
+      "threads_teaser_ru": "Студия Playground Games анонсировала дополнение Racers Paradise для Forza Horizon 6, действие которого развернется на тропическом острове Окинава. Релиз состоится 21 января 2027 года на нескольких платформах.",
+      "telegram_message_id": "3998",
+      "telegram_url": "https://t.me/gamepulse_newss/3998",
+      "telegram_published_at": "2026-12-11T04:02:42.663392+00:00",
+      "threads_id": null,
+      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/FH6_Exp-1-Reveal_KeyArt_Horizontal_1920x1080_RGB-441796eaff3f9b82b895.jpg"
     }
   ],
-  "updated_at": "2026-12-11T03:47:02.560474+00:00"
+  "updated_at": "2026-12-11T04:02:42.663474+00:00"
 }
