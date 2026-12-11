@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "1ac4e83915d5d0c43226744d",
-      "title": "Civilization Dev Lays Off 1/3 Of Staff, New XCOM Game Facing “Development Struggles” – Report",
-      "url": "https://gamespot.com/articles/civilization-dev-lays-off-1-3-of-staff-new-xcom-game-facing-development-struggles-report",
-      "source": "GameSpot",
-      "published_at_source": "2026-11-17T20:05:42+00:00",
-      "score": 15,
-      "event_key": "Firaxis Games layoffs and XCOM development struggles",
-      "title_ru": "Firaxis Games сокращает треть штата на фоне проблем с разработкой новой игры",
-      "threads_teaser_ru": "Студия Firaxis Games увольняет треть сотрудников. В компании также сменится руководство: пост главы покидает Хизер Хейзен. Разработка новой игры во вселенной XCOM продолжается, несмотря на внутренние проблемы, возникшие прошлым летом.",
-      "telegram_message_id": "2815",
-      "telegram_url": "https://t.me/gamepulse_newss/2815",
-      "telegram_published_at": "2026-11-17T20:33:03.685791+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/11/civ7.png?w=300",
-      "threads_published_at": "2026-11-17T20:33:05.145744+00:00"
-    },
-    {
       "fingerprint": "78e1ba6e22c4f9a023906f67",
       "title": "This Lord of the Rings Headset Stand Can Charge Your PS5 Controller With the Power of the Dark Lord",
       "url": "https://ign.com/articles/saurons-hand-ps5-controller-lord-of-the-rings-gift-idea-2026",
@@ -20488,7 +20471,23 @@
       "threads_id": "disabled",
       "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/Screenshot-2026-12-11-095902.png?w=300",
       "threads_published_at": "2026-12-11T20:02:57.091477+00:00"
+    },
+    {
+      "fingerprint": "0db7ae7c2d75b64792e30cbd",
+      "title": "Brave the Flooded Banks of the Tigris in Gallipoli’s new Hanna Expedition",
+      "url": "https://news.xbox.com/en-us/2026/12/11/brave-the-flooded-banks-of-the-tigris-in-gallipolis-new-hanna-expedition",
+      "source": "Xbox Wire",
+      "published_at_source": "2026-12-11T20:30:00+00:00",
+      "score": 16,
+      "event_key": "gallipoli_hanna_expedition_update_december_2026",
+      "title_ru": "Для Gallipoli вышло масштабное обновление Hanna Expedition",
+      "threads_teaser_ru": "Для Gallipoli вышло крупнейшее обновление Hanna Expedition. Оно добавляет новые марши у реки Тигр, оружие, погоду, голосовой чат и косметику.",
+      "telegram_message_id": "4018",
+      "telegram_url": "https://t.me/gamepulse_newss/4018",
+      "telegram_published_at": "2026-12-11T20:32:15.576521+00:00",
+      "threads_id": null,
+      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Gallipoli-Keyart-256567c5e93fd2ce0003.jpg"
     }
   ],
-  "updated_at": "2026-12-11T20:02:57.091566+00:00"
+  "updated_at": "2026-12-11T20:32:15.576602+00:00"
 }
