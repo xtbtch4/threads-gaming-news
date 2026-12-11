@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "31ab7abe7dad06ddfd5b4b59",
-      "title": "Ice Cream Simulator: Why We Gave Our Customers Infinite Patience",
-      "url": "https://news.xbox.com/en-us/2026/11/17/ice-cream-simulator",
-      "source": "Xbox Wire",
-      "published_at_source": "2026-11-17T21:00:00+00:00",
-      "score": 12,
-      "event_key": "ice cream simulator infinite patience developer insights",
-      "title_ru": "Разработчики Ice Cream Simulator рассказали о решении наделить покупателей бесконечным терпением",
-      "threads_teaser_ru": "Авторы Ice Cream Simulator объяснили, почему наделили покупателей бесконечным терпением. Это позволяет игрокам не спешить, управлять бизнесом в своем темпе и сосредоточиться на выборе ингредиентов, ремонте и привлечении разных типов клиентов.",
-      "telegram_message_id": "2820",
-      "telegram_url": "https://t.me/gamepulse_newss/2820",
-      "telegram_published_at": "2026-11-17T21:46:55.526245+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/11/IceCream-titled-646aa8dc82be25fc62b1.jpeg",
-      "threads_published_at": "2026-11-17T21:46:56.995070+00:00"
-    },
-    {
       "fingerprint": "4f5eb0b5d54102b798dbd6af",
       "title": "Gabe Newell Praised by Fans for 'Special' Way He Treats the Crew on His $500 Million Superyacht",
       "url": "https://ign.com/articles/gabe-newell-praised-by-fans-for-special-way-he-treats-the-crew-on-his-500-million-superyacht",
@@ -20488,7 +20471,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/11/spaceballs-john-candy-barf-1280a-1797018107066.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-11T21:32:31.755070+00:00"
+    },
+    {
+      "fingerprint": "6f094446e8fc827c798c1870",
+      "title": "Untitled Goose Game and Big Walk developer calls for an Xbox boycott on stage at The Game Awards: \"Free Palestine\"",
+      "url": "https://eurogamer.net/big-walk-xbox-boycott-free-palestine",
+      "source": "Eurogamer",
+      "published_at_source": "2026-12-11T10:26:50+00:00",
+      "score": 12,
+      "event_key": "house house developer calls for xbox boycott at tga 2026",
+      "title_ru": "Разработчик Big Walk призвал бойкотировать Xbox на The Game Awards 2026",
+      "threads_teaser_ru": "На церемонии The Game Awards 2026 разработчик из House House призвал к бойкоту Xbox и отмене подписок на Game Pass в поддержку движения Free Palestine.",
+      "telegram_message_id": "4023",
+      "telegram_url": "https://t.me/gamepulse_newss/4023",
+      "telegram_published_at": "2026-12-11T21:47:08.964546+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/A-sunset-in-Big-Walk.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-11T21:32:31.755158+00:00"
+  "updated_at": "2026-12-11T21:47:08.964649+00:00"
 }
