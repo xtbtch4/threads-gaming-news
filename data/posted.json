@@ -20485,9 +20485,10 @@
       "telegram_message_id": "4012",
       "telegram_url": "https://t.me/gamepulse_newss/4012",
       "telegram_published_at": "2026-12-11T18:47:17.630374+00:00",
-      "threads_id": null,
-      "image_url": "https://assetsio.gnwcdn.com/humankind-2-ice_T9NXsri.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+      "threads_id": "disabled",
+      "image_url": "https://assetsio.gnwcdn.com/humankind-2-ice_T9NXsri.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "threads_published_at": "2026-12-11T18:47:19.359172+00:00"
     }
   ],
-  "updated_at": "2026-12-11T18:47:17.630465+00:00"
+  "updated_at": "2026-12-11T18:47:19.359277+00:00"
 }
