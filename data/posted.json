@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "7b3b4297c9478a2f9ea9969f",
-      "title": "Mondrayn is a putrid, crunchy pixel art RPG about escaping from limbo where \"dying doesn't mean the end of your suffering\"",
-      "url": "https://rockpapershotgun.com/mondrayn-is-a-putrid-crunchy-pixel-art-rpg-about-escaping-from-limbo-where-dying-doesnt-mean-the-end-of-your-suffering",
-      "source": "Rock Paper Shotgun",
-      "published_at_source": "2026-11-17T19:57:20+00:00",
-      "score": 10,
-      "event_key": "mondrayn-grim-jrpg-survival-limbo-announcement",
-      "title_ru": "Анонсирована Mondrayn — мрачная JRPG с элементами выживания про побег из лимба",
-      "threads_teaser_ru": "Анонсирована Mondrayn — мрачная пиксельная JRPG с элементами выживания и пошаговыми боями, где игрокам предстоит сбежать из охваченного болезнью лимба. У игры пока нет даты выхода.",
-      "telegram_message_id": "2813",
-      "telegram_url": "https://t.me/gamepulse_newss/2813",
-      "telegram_published_at": "2026-11-17T20:02:49.972396+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/mondrayn.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-17T20:02:51.793169+00:00"
-    },
-    {
       "fingerprint": "26d8e224bf1b383e5c6c2154",
       "title": "'These Decisions Are Never Easy' — Civilization Developer Firaxis Lays Off One Third of Its Workforce",
       "url": "https://ign.com/articles/firaxis-lays-off-one-third-of-its-workforce",
@@ -20488,7 +20471,23 @@
       "threads_id": "disabled",
       "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/1920x1080-12e7db07d286123c0366.jpg",
       "threads_published_at": "2026-12-11T19:33:00.327655+00:00"
+    },
+    {
+      "fingerprint": "658333dea4836144075b7b1e",
+      "title": "From Springfield to Okinawa: New XBOX Announcements from The Game Awards 2026",
+      "url": "https://news.xbox.com/en-us/2026/12/10/new-xbox-announcements-from-the-game-awards-2026",
+      "source": "Xbox Wire",
+      "published_at_source": "2026-12-11T04:20:00+00:00",
+      "score": 14,
+      "event_key": "xbox announcements the game awards 2026 simpspons spyro forza",
+      "title_ru": "Анонсы Xbox на The Game Awards 2026",
+      "threads_teaser_ru": "На The Game Awards 2026 компания Xbox показала массу новинок: ремастер The Simpsons: Hit & Run, дату выхода Spyro: A Realm Beyond, дополнение Racers Paradise для Forza Horizon 6 и многое другое.",
+      "telegram_message_id": "4016",
+      "telegram_url": "https://t.me/gamepulse_newss/4016",
+      "telegram_published_at": "2026-12-11T19:47:20.489169+00:00",
+      "threads_id": null,
+      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/2026_TGA_CAM_3_4_w_streaks-copy-58ab5c4acd4abf2908e7-scaled.jpg"
     }
   ],
-  "updated_at": "2026-12-11T19:33:00.327746+00:00"
+  "updated_at": "2026-12-11T19:47:20.489253+00:00"
 }
