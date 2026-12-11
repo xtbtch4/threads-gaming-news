@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "a8fff12c5a0df4771a2551a7",
-      "title": "Save 40% Off the PlayStation Pulse Explore Planar Magnetic Gaming Earbuds for Black Friday",
-      "url": "https://ign.com/articles/sony-pulse-playstation-gaming-earbuds-deal-november-2026",
-      "source": "IGN",
-      "published_at_source": "2026-11-17T21:00:00+00:00",
-      "score": 13,
-      "event_key": "playstation-pulse-explore-earbuds-black-friday-discount-2026",
-      "title_ru": "Скидка 40% на беспроводные наушники PlayStation Pulse Explore в рамках распродажи Black Friday",
-      "threads_teaser_ru": "Amazon снизил цену на беспроводные наушники PlayStation Pulse Explore на 40% в рамках распродажи Black Friday. Устройство с планарными магнитными драйверами доступно за 119 долларов США.",
-      "telegram_message_id": "2817",
-      "telegram_url": "https://t.me/gamepulse_newss/2817",
-      "telegram_published_at": "2026-11-17T21:02:41.533958+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/17/pspulseexploreblack-1794947790301.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-17T21:02:43.314675+00:00"
-    },
-    {
       "fingerprint": "0fd0b25e25413bbbd8d6ec24",
       "title": "World of Fallout Exhibit at the Las Vegas Atomic Museum Expands – and It’s Full of Easter Eggs for Fans",
       "url": "https://news.xbox.com/en-us/2026/11/17/world-of-fallout-expansion",
@@ -20488,7 +20471,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/exodus-bioware-mass-effect.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-11T20:47:38.207642+00:00"
+    },
+    {
+      "fingerprint": "42b748188c89dd05f0e91122",
+      "title": "\"The numbers to keep Arkheron alive are achievable\": After Bonfire Studios announced the end of their debut game, they're making one last shot to keep it going",
+      "url": "https://rockpapershotgun.com/the-numbers-to-keep-arkheron-alive-are-achievable-after-bonfire-studios-announced-the-end-of-their-debut-game-theyre-making-one-last-shot-to-keep-it-going",
+      "source": "Rock Paper Shotgun",
+      "published_at_source": "2026-12-10T21:39:10+00:00",
+      "score": 12,
+      "event_key": "Bonfire Studios makes Arkheron free to avoid shutdown",
+      "title_ru": "Bonfire Studios делает Arkheron бесплатной в попытке спасти игру от закрытия",
+      "threads_teaser_ru": "После неудачного старта и всего 10 000 проданных копий Bonfire Studios планировала закрыть PvP-шутер Arkheron. Но теперь разработчики решили сделать игру бесплатной и играть в неё сами «круглосуточно», чтобы попробовать спасти проект от закрытия в конце месяца.",
+      "telegram_message_id": "4020",
+      "telegram_url": "https://t.me/gamepulse_newss/4020",
+      "telegram_published_at": "2026-12-11T21:02:39.891291+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/arkheron_RJFobhX.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-11T20:47:38.207738+00:00"
+  "updated_at": "2026-12-11T21:02:39.891383+00:00"
 }
