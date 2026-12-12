@@ -1,24 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "d369b78a3052f3cdcc6c86ea",
-      "title": "Dune Magic: The Gathering Crossover Officially Confirmed After Major Leak",
-      "url": "https://polygon.com/dune-magic-the-gathering-secret-lair-superdrop-november-2026",
-      "source": "Polygon",
-      "published_at_source": "2026-11-17T19:22:17+00:00",
-      "score": 7,
-      "event_key": "Dune Magic The Gathering Secret Lair collaboration announcement",
-      "title_ru": "Анонсирована коллаборация Dune и Magic: The Gathering",
-      "threads_teaser_ru": "Вселенная Dune официально приходит в Magic: The Gathering. Wizards of the Coast анонсировали тематический супердроп Secret Lair, который включает новые карты с персонажами франшизы, планетой Arrakis и легендарными червями. Старт продаж намечен на 30 ноября.",
-      "telegram_message_id": "2845",
-      "telegram_url": "https://t.me/gamepulse_newss/2845",
-      "telegram_published_at": "2026-11-18T04:32:34.323708+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/01/Timothee-Chalamet-Paul-Atreides-Zendaya-Chani-Dune-Part-2.jpg?w=1200&h=675&fit=crop",
-      "video_url": "https://video.polygonimages.com/2026/11/gamedirectorsfinal-1794862917.mp4",
-      "threads_published_at": "2026-11-18T04:32:35.643717+00:00"
-    },
-    {
       "fingerprint": "98b5fa56f7fa454de08a3cf4",
       "title": "The CyberPowerPC RTX 5070 Gaming PC With 32GB of RAM and 2TB SSD Drops Below $2,000 for Black Friday",
       "url": "https://ign.com/articles/cyberpowerpc-rtx-5070-gaming-pc-deal-november-2026",
@@ -20489,7 +20471,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2022/09/26/avatar-1661329947223-1664161740043.jpeg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-12T09:03:05.793819+00:00"
+    },
+    {
+      "fingerprint": "0f85d7fadb436b5569cfa620",
+      "title": "Resident Evil: Veronica Trailer Teases Fall Release",
+      "url": "https://gamespot.com/articles/resident-evil-veronica-trailer-teases-fall-release",
+      "source": "GameSpot",
+      "published_at_source": "2026-12-10T19:45:00+00:00",
+      "score": 8,
+      "event_key": "resident evil veronica trailer fall release game awards",
+      "title_ru": "Трейлер Resident Evil: Veronica намекает на осенний релиз",
+      "threads_teaser_ru": "Компания Capcom показала новый трейлер игры Resident Evil: Veronica на церемонии The Game Awards. Свежий ролик survival-horror проекта намекает на его релиз уже этой осенью.",
+      "telegram_message_id": "4045",
+      "telegram_url": "https://t.me/gamepulse_newss/4045",
+      "telegram_published_at": "2026-12-12T09:46:42.923214+00:00",
+      "threads_id": null,
+      "image_url": ""
     }
   ],
-  "updated_at": "2026-12-12T09:03:05.793903+00:00"
+  "updated_at": "2026-12-12T09:46:42.923302+00:00"
 }
