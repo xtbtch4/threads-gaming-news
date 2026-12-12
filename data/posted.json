@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "514b404dd3f45903f334bbe2",
-      "title": "GTA 6 Finally Changed The Default Rockstar-Game Controls",
-      "url": "https://gamespot.com/articles/gta-6-finally-changed-the-default-rockstar-game-controls",
-      "source": "GameSpot",
-      "published_at_source": "2026-11-18T06:49:00+00:00",
-      "score": 14,
-      "event_key": "gta-6-changed-default-rockstar-game-controls",
-      "title_ru": "В GTA 6 изменили стандартное управление по умолчанию",
-      "threads_teaser_ru": "Стало известно, как изменилось стандартное управление в Grand Theft Auto VI. Разработчики перенесли спринт с привычных кнопок на левый аналоговый стик.",
-      "telegram_message_id": "2871",
-      "telegram_url": "https://t.me/gamepulse_newss/2871",
-      "telegram_published_at": "2026-11-18T15:17:21.029502+00:00",
-      "threads_id": "disabled",
-      "image_url": "",
-      "threads_published_at": "2026-11-18T15:17:22.448925+00:00"
-    },
-    {
       "fingerprint": "a85f58b300fc86804169c907",
       "title": "PlayStation has no Game of the Year nominations at The Game Awards for the first time in 11 years",
       "url": "https://eurogamer.net/playstation-sony-game-awards-no-nominations",
@@ -20489,7 +20472,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/armed-fantasia_7RU1wFs.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-12T19:17:11.898428+00:00"
+    },
+    {
+      "fingerprint": "361b3042c90e3604a2bec840",
+      "title": "The Chaotic Road Trip – Leonida Man: Chapter 2",
+      "url": "https://gamespot.com/videos/the-chaotic-road-trip-leonida-man-chapter-2",
+      "source": "GameSpot",
+      "published_at_source": "2026-12-12T19:00:00+00:00",
+      "score": 7,
+      "event_key": "leonida man chapter 2 chaotic road trip jason",
+      "title_ru": "Второй эпизод The Chaotic Road Trip – Leonida Man",
+      "threads_teaser_ru": "Jason возвращается в новом эпизоде The Chaotic Road Trip: Leonida Man: Chapter 2. Герой отправляется в путешествие по штату, устраивая настоящий хаос на дороге.",
+      "telegram_message_id": "4071",
+      "telegram_url": "https://t.me/gamepulse_newss/4071",
+      "telegram_published_at": "2026-12-12T19:32:07.075525+00:00",
+      "threads_id": null,
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/LeonidaMan_Chapter2_site.jpg?w=300"
     }
   ],
-  "updated_at": "2026-12-12T19:17:11.898546+00:00"
+  "updated_at": "2026-12-12T19:32:07.075614+00:00"
 }
