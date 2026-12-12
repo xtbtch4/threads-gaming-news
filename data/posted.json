@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "b486af3cd3984a91ba698977",
-      "title": "The Baseus 20,000mAh 45W Power Bank With Dual USB-C Cables Drops to $21 After Coupon",
-      "url": "https://ign.com/articles/baseus-20000mah-45w-power-bank-deal-november-2026",
-      "source": "IGN",
-      "published_at_source": "2026-11-17T23:15:00+00:00",
-      "score": 13,
-      "event_key": "baseus-20000mah-45w-power-bank-amazon-deal",
-      "title_ru": "Скидка на внешний аккумулятор Baseus 20,000mAh 45W перед Black Friday",
-      "threads_teaser_ru": "Перед Black Friday на Amazon можно выгодно купить портативный аккумулятор Baseus 20,000mAh 45W со встроенными кабелями USB-C. Устройство подходит для одновременной игры и зарядки портативных консолей.",
-      "telegram_message_id": "2830",
-      "telegram_url": "https://t.me/gamepulse_newss/2830",
-      "telegram_published_at": "2026-11-18T00:17:02.546451+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/17/baseuspowerbank2-1794951685591.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-18T00:17:04.020358+00:00"
-    },
-    {
       "fingerprint": "90a39ebaf05f2b8ce0a7c38a",
       "title": "Sci-fi RPG Exodus continues evoking Mass Effect by revealing female lead and nicknaming her FemJun",
       "url": "https://eurogamer.net/exodus-femjun-femshep-mass-effect-bioware-sci-fi-rpg",
@@ -20488,7 +20471,23 @@
       "threads_id": "disabled",
       "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/VMji1GyjEO4-HD.jpg?w=300",
       "threads_published_at": "2026-12-12T01:31:52.061403+00:00"
+    },
+    {
+      "fingerprint": "d0966eca07fee4c554793248",
+      "title": "ICYMI: IGN Launched Its Own Gift Generator for the 2026 Holidays for Every Geek and Gamer on Your List",
+      "url": "https://ign.com/articles/ign-new-2026-holiday-gift-generator-for-gamers-and-beyond",
+      "source": "IGN",
+      "published_at_source": "2026-12-12T01:37:50+00:00",
+      "score": 11,
+      "event_key": "IGN launched holiday gift generator for gamers",
+      "title_ru": "IGN запустил генератор подарков к праздникам 2026 года",
+      "threads_teaser_ru": "Издание IGN представило новый инструмент Gift Generator, который помогает подобрать праздничные подарки для геймеров и гиков с учетом бюджета, категории и интересов получателя.",
+      "telegram_message_id": "4030",
+      "telegram_url": "https://t.me/gamepulse_newss/4030",
+      "telegram_published_at": "2026-12-12T02:02:31.305387+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2024/11/23/hgg-2024-tech-gifts-1732321709657.png?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-12T01:31:52.061488+00:00"
+  "updated_at": "2026-12-12T02:02:31.305473+00:00"
 }
