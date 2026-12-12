@@ -20485,9 +20485,10 @@
       "telegram_message_id": "4036",
       "telegram_url": "https://t.me/gamepulse_newss/4036",
       "telegram_published_at": "2026-12-12T04:02:31.410520+00:00",
-      "threads_id": null,
-      "image_url": "https://assetsio.gnwcdn.com/day-of-the-devs-dec-2026-header.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+      "threads_id": "disabled",
+      "image_url": "https://assetsio.gnwcdn.com/day-of-the-devs-dec-2026-header.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "threads_published_at": "2026-12-12T04:02:32.945958+00:00"
     }
   ],
-  "updated_at": "2026-12-12T04:02:31.410649+00:00"
+  "updated_at": "2026-12-12T04:02:32.946076+00:00"
 }
