@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "1e761d8ca311414f005c5b37",
-      "title": "\"Abducting your own lover no longer gives you opinion of yourself\" declare the notes for Crusader Kings 3's free Florin update, released alongside Silk and Silver",
-      "url": "https://rockpapershotgun.com/abducting-your-own-lover-no-longer-gives-you-opinion-of-yourself-declare-the-notes-for-crusader-kings-3s-free-florin-update-released-alongside-silk-and-silver",
-      "source": "Rock Paper Shotgun",
-      "published_at_source": "2026-11-18T16:40:00+00:00",
-      "score": 11,
-      "event_key": "Crusader Kings 3 Silk and Silver expansion Florin update released",
-      "title_ru": "Для Crusader Kings 3 вышли дополнение Silk and Silver и бесплатное обновление Florin",
-      "threads_teaser_ru": "В Crusader Kings 3 вышло дополнение Silk and Silver и крупный бесплатный апдейт «Florin». Главное изменение: режим безземельного авантюриста теперь доступен в базовой игре. Рассказываем, что изменилось и какие ограничения остались для тех, у кого нет DLC Roads to Power.",
-      "telegram_message_id": "2881",
-      "telegram_url": "https://t.me/gamepulse_newss/2881",
-      "telegram_published_at": "2026-11-18T18:32:49.477439+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/ck3-header-02.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-18T18:32:50.972031+00:00"
-    },
-    {
       "fingerprint": "2b6b2187009fcc132768ccc7",
       "title": "GTA 6 won't let you use cheats until you complete the main story, and locks progression when you do",
       "url": "https://eurogamer.net/gta-6-no-cheats-until-completing-main-story",
@@ -20489,7 +20472,23 @@
       "threads_id": "disabled",
       "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Halo-Firefight-93626211d221fff31684.jpg",
       "threads_published_at": "2026-12-12T22:47:32.691481+00:00"
+    },
+    {
+      "fingerprint": "76597c7dc1d0fd62a3386034",
+      "title": "Probably Stolen gets its first big update, letting you live your junk life dreams, recycle, and get the need for a random midnight snack",
+      "url": "https://rockpapershotgun.com/probably-stolen-gets-its-first-big-update-letting-you-live-your-junk-life-dreams-recycle-and-get-the-need-for-a-random-midnight-snack",
+      "source": "Rock Paper Shotgun",
+      "published_at_source": "2026-12-12T22:53:50+00:00",
+      "score": 10,
+      "event_key": "Probably Stolen gets first major Junker update",
+      "title_ru": "Вышло первое крупное обновление для Probably Stolen",
+      "threads_teaser_ru": "Для Probably Stolen выпустили первое крупное обновление Junker с новым стартным сценарием, полезными инструментами для переработки мусора, крафтом патронов и гибкой настройкой сложности.",
+      "telegram_message_id": "4081",
+      "telegram_url": "https://t.me/gamepulse_newss/4081",
+      "telegram_published_at": "2026-12-12T23:02:24.310836+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/probably-stolen_IOfcjW6.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-12T22:47:32.691568+00:00"
+  "updated_at": "2026-12-12T23:02:24.310895+00:00"
 }
