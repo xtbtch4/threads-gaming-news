@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "7840f3044b980276ab8efb3e",
-      "title": "GTA 6 Vice City NBA Court Revealed by Miami Heat",
-      "url": "https://ign.com/articles/gta-6-vice-city-nba-court-revealed-by-miami-heat",
-      "source": "IGN",
-      "published_at_source": "2026-11-17T23:51:09+00:00",
-      "score": 15,
-      "event_key": "miami heat unveils gta 6 vice city basketball court",
-      "title_ru": "Miami Heat представили баскетбольную площадку в стиле GTA 6",
-      "threads_teaser_ru": "Команда Miami Heat представила уникальную баскетбольную площадку в стиле GTA 6 для одного из домашних матчей против Milwaukee Bucks. На паркет нанесли фирменный логотип «VI» и цвета игры.",
-      "telegram_message_id": "2829",
-      "telegram_url": "https://t.me/gamepulse_newss/2829",
-      "telegram_published_at": "2026-11-18T00:02:43.686508+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/17/lucia-caminos-14-1794958825605.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-18T00:02:44.975287+00:00"
-    },
-    {
       "fingerprint": "b486af3cd3984a91ba698977",
       "title": "The Baseus 20,000mAh 45W Power Bank With Dual USB-C Cables Drops to $21 After Coupon",
       "url": "https://ign.com/articles/baseus-20000mah-45w-power-bank-deal-november-2026",
@@ -20488,7 +20471,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/until-dawn-2-header-(1).jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-11T23:17:01.083202+00:00"
+    },
+    {
+      "fingerprint": "8ff42b014ef77f1a4ea1cad7",
+      "title": "Amazon Luna’s Latest Releases Discussed",
+      "url": "https://gamespot.com/videos/amazon-lunas-latest-releases-discussed",
+      "source": "GameSpot",
+      "published_at_source": "2026-12-12T01:08:08+00:00",
+      "score": 11,
+      "event_key": "amazon luna latest releases discussed gamespot",
+      "title_ru": "Обзор новых релизов на Amazon Luna",
+      "threads_teaser_ru": "Ведущие GameSpot обсудили свежие релизы и новый музыкальный трейлер, показывающий актуальный каталог игр на Amazon Luna.",
+      "telegram_message_id": "4029",
+      "telegram_url": "https://t.me/gamepulse_newss/4029",
+      "telegram_published_at": "2026-12-12T01:31:50.658981+00:00",
+      "threads_id": null,
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/VMji1GyjEO4-HD.jpg?w=300"
     }
   ],
-  "updated_at": "2026-12-11T23:17:01.083291+00:00"
+  "updated_at": "2026-12-12T01:31:50.659067+00:00"
 }
