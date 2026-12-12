@@ -20486,10 +20486,11 @@
       "telegram_message_id": "4063",
       "telegram_url": "https://t.me/gamepulse_newss/4063",
       "telegram_published_at": "2026-12-12T17:32:39.595983+00:00",
-      "threads_id": null,
+      "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta61.JPG?w=1600&h=900&fit=crop",
-      "video_url": "https://video.polygonimages.com/2026/12/ytdown-com_youtube_media_1ekopphi8i0_crossfire-xenobot-affliction-trailer_003_1080p-1797008738.mp4"
+      "video_url": "https://video.polygonimages.com/2026/12/ytdown-com_youtube_media_1ekopphi8i0_crossfire-xenobot-affliction-trailer_003_1080p-1797008738.mp4",
+      "threads_published_at": "2026-12-12T17:32:41.175268+00:00"
     }
   ],
-  "updated_at": "2026-12-12T17:32:39.596118+00:00"
+  "updated_at": "2026-12-12T17:32:41.175384+00:00"
 }
