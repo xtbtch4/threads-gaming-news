@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "14bf5e07b3b1daed3f2d0b2a",
-      "title": "AI-Fueled Game Development Just Needs a Toy Story-Style Hit to Be Accepted, Former Take-Two CEO Says",
-      "url": "https://ign.com/articles/ai-fueled-game-development-just-needs-a-toy-story-style-hit-to-be-accepted-former-take-two-ceo-says",
-      "source": "IGN",
-      "published_at_source": "2026-11-18T16:43:04+00:00",
-      "score": 11,
-      "event_key": "former Take-Two CEO Ben Feder on AI game development",
-      "title_ru": "Экс-глава Take-Two: индустрии нужен «момент Toy Story», чтобы принять ИИ в разработке игр",
-      "threads_teaser_ru": "Игры с ИИ станут популярны, когда индустрия выпустит проект уровня Toy Story, считает экс-глава Take-Two Бен Федер. По его мнению, качественный продукт окончательно снимет барьер недоверия игроков к технологиям генерации.",
-      "telegram_message_id": "2880",
-      "telegram_url": "https://t.me/gamepulse_newss/2880",
-      "telegram_published_at": "2026-11-18T18:17:45.045632+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/06/12/toystory-recap-blogroll-1781287059744.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-18T18:17:46.611061+00:00"
-    },
-    {
       "fingerprint": "1e761d8ca311414f005c5b37",
       "title": "\"Abducting your own lover no longer gives you opinion of yourself\" declare the notes for Crusader Kings 3's free Florin update, released alongside Silk and Silver",
       "url": "https://rockpapershotgun.com/abducting-your-own-lover-no-longer-gives-you-opinion-of-yourself-declare-the-notes-for-crusader-kings-3s-free-florin-update-released-alongside-silk-and-silver",
@@ -20489,7 +20472,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/vxma_s4_fg_00031723_still039.jpg?w=1600&h=900&fit=crop",
       "threads_published_at": "2026-12-12T22:31:56.817954+00:00"
+    },
+    {
+      "fingerprint": "4316cedcc49a25d14dc710a3",
+      "title": "Firefight Returns in a Free Update to Halo: Campaign Evolved | Official XBOX Podcast",
+      "url": "https://news.xbox.com/en-us/2026/12/12/firefight-returns-in-a-free-update-to-halo-campaign-evolved-official-xbox-podcast",
+      "source": "Xbox Wire",
+      "published_at_source": "2026-12-12T22:36:14+00:00",
+      "score": 16,
+      "event_key": "firefight-returns-halo-campaign-evolved-update",
+      "title_ru": "Firefight возвращается в бесплатном обновлении для Halo: Campaign Evolved",
+      "threads_teaser_ru": "Режим Firefight возвращается в бесплатном зимнем обновлении для Halo: Campaign Evolved. Разработчики приготовили 9 режимов, 10 карт, систему наград и подбор игроков для кооператива до четырех человек.",
+      "telegram_message_id": "4080",
+      "telegram_url": "https://t.me/gamepulse_newss/4080",
+      "telegram_published_at": "2026-12-12T22:47:31.100369+00:00",
+      "threads_id": null,
+      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Halo-Firefight-93626211d221fff31684.jpg"
     }
   ],
-  "updated_at": "2026-12-12T22:31:56.818039+00:00"
+  "updated_at": "2026-12-12T22:47:31.100475+00:00"
 }
