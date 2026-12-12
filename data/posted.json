@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "6c2f0e43bf76b23fe8ec2553",
-      "title": "Most, though not quite all, of the 34 fired Rockstar employees are named in the GTA 6 credits",
-      "url": "https://eurogamer.net/fired-rockstar-employees-named-gta-6-credits-tribunal",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-18T17:35:50+00:00",
-      "score": 15,
-      "event_key": "fired_rockstar_employees_named_in_gta_6_credits",
-      "title_ru": "Уволенные сотрудники Rockstar упомянуты в титрах Grand Theft Auto 6",
-      "threads_teaser_ru": "Не менее 28 из 34 сотрудников, уволенных из Rockstar около года назад, попали в титры Grand Theft Auto 6. Это стало известно на фоне проходящего в Шотландии трибунала по делу об их увольнении.",
-      "telegram_message_id": "2878",
-      "telegram_url": "https://t.me/gamepulse_newss/2878",
-      "telegram_published_at": "2026-11-18T17:47:23.889484+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/brian-gta-6.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-18T17:47:25.436163+00:00"
-    },
-    {
       "fingerprint": "766d49d084c1943e9b162212",
       "title": "GTA 6's Hidden Drug System Is Surprisingly Deep",
       "url": "https://polygon.com/gta-6-drug-system-mechanics-coke-npc-generation-rockstar",
@@ -20489,7 +20472,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/lost-order.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-12T22:02:17.763521+00:00"
+    },
+    {
+      "fingerprint": "0c5948dd1280548d4d7757e0",
+      "title": "James Cameron Fires Back Against Claims He Has 'Bad Blood' With Disney Following Skydance Deal",
+      "url": "https://ign.com/articles/james-cameron-fires-back-against-claims-he-has-bad-blood-with-disney-following-skydance-deal",
+      "source": "IGN",
+      "published_at_source": "2026-12-12T21:16:59+00:00",
+      "score": 10,
+      "event_key": "james-cameron-denies-disney-bad-blood-rumors-skydance",
+      "title_ru": "Режиссер Avatar опроверг слухи о конфликте с Disney после сделки со Skydance",
+      "threads_teaser_ru": "Джеймс Кэмерон прокомментировал слухи о разногласиях с Disney после подписания сделки со Skydance. Режиссер объяснил, как обстоят дела на самом деле и что будет с франшизой Avatar.",
+      "telegram_message_id": "4078",
+      "telegram_url": "https://t.me/gamepulse_newss/4078",
+      "telegram_published_at": "2026-12-12T22:16:50.856058+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/12/james-cameron-disney-1797110181235.png?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-12T22:02:17.763608+00:00"
+  "updated_at": "2026-12-12T22:16:50.856145+00:00"
 }
