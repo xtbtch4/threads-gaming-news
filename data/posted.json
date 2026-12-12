@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "1991a5a448ed20f0b107637e",
-      "title": "Blizzard suspends World of Warcraft: Forever gold exploit abusers, puts trading blocks on their accounts and removes ill-gotten funds for good measure",
-      "url": "https://eurogamer.net/world-of-warcraft-forever-gold-exploit-abusers-suspended-trade-blocked",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-18T09:50:20+00:00",
-      "score": 11,
-      "event_key": "blizzard_suspends_wow_forever_gold_exploit_abusers",
-      "title_ru": "Blizzard наказала игроков за использование эксплойта с золотом в World of Warcraft: Forever",
-      "threads_teaser_ru": "Blizzard заблокировала учетные записи и изъяла золото у игроков, которые намеренно использовали баг для фарма валюты в подземелье Blackmaw Hold в World of Warcraft: Forever.",
-      "telegram_message_id": "2853",
-      "telegram_url": "https://t.me/gamepulse_newss/2853",
-      "telegram_published_at": "2026-11-18T10:32:00.082470+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/goblin-gold.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-18T10:32:01.546744+00:00"
-    },
-    {
       "fingerprint": "5ad1a7cfe0a6ae04cd3dfbfd",
       "title": "Ever wanted to play a multiplayer version of Cyberpunk 2077 with your friends? Well, thanks to a mod now in beta, you can",
       "url": "https://eurogamer.net/cyberpunk-2077-multiplayer-mod-open-beta",
@@ -20488,7 +20471,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/Screenshot-2026-12-12-at-10.45.28.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-12T13:47:46.250991+00:00"
+    },
+    {
+      "fingerprint": "21cf49f5b4f5c6af9f61accd",
+      "title": "Control Resonant Director Reveals Remedy Planned Its Major Protagonist Switch From the Beginning",
+      "url": "https://polygon.com/control-resonant-protagonist-switch-planned",
+      "source": "Polygon",
+      "published_at_source": "2026-12-12T14:30:17+00:00",
+      "score": 14,
+      "event_key": "control resonant protagonist switch planned by remedy",
+      "title_ru": "Режиссер Control Resonant рассказал о смене главного героя",
+      "threads_teaser_ru": "Режиссер Control Resonant Микаэль Касуринен рассказал, что студия Remedy Entertainment планировала смену главного героя со времен первой части. Сиквел посвящен Дилану Фадену и уже стал самой быстро продаваемой игрой студии.",
+      "telegram_message_id": "4053",
+      "telegram_url": "https://t.me/gamepulse_newss/4053",
+      "telegram_published_at": "2026-12-12T14:32:16.152978+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/control-resonant-key-art.png?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-12-12T13:47:46.251076+00:00"
+  "updated_at": "2026-12-12T14:32:16.153072+00:00"
 }
