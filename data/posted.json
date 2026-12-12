@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "1d54ab692182a31c5b3ccafe",
-      "title": "How to Get Ready for November 19",
-      "url": "https://news.xbox.com/en-us/2026/11/17/how-to-get-ready-for-november-19",
-      "source": "Xbox Wire",
-      "published_at_source": "2026-11-18T00:00:00+00:00",
-      "score": 9,
-      "event_key": "xbox preparation guide for november 19 2026 releases",
-      "title_ru": "Как подготовиться к 19 ноября на XBOX",
-      "threads_teaser_ru": "Приближается 19 ноября 2026 года — главный игровой день для владельцев XBOX. Узнайте, как освободить память на консоли, подготовить обновления и настроить всё для комфортной игры.",
-      "telegram_message_id": "2832",
-      "telegram_url": "https://t.me/gamepulse_newss/2832",
-      "telegram_published_at": "2026-11-18T00:46:51.632280+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/11/NOV_19-579506ca340bbdac68fc.jpg",
-      "threads_published_at": "2026-11-18T00:46:53.046068+00:00"
-    },
-    {
       "fingerprint": "a8d27e9abde27e0e3f16b27c",
       "title": "Target Reveals Black Friday Sale Date and Free Gift Cards for Shopping in Stores",
       "url": "https://ign.com/articles/target-reveals-black-friday-sale-ad-for-2026",
@@ -20488,7 +20471,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/bioshock-4-is-coming-out-take-two-boss-01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-12T02:47:11.882818+00:00"
+    },
+    {
+      "fingerprint": "6d9dd0c2ae455819ad788d9c",
+      "title": "Path of Exile 2 Servers Aren't Even Up Yet, but It Already Has Over 200,000 Concurrent Players",
+      "url": "https://ign.com/articles/path-of-exile-2-servers-arent-even-up-yet-but-it-already-has-over-200000-concurrent-players",
+      "source": "IGN",
+      "published_at_source": "2026-12-11T18:32:10+00:00",
+      "score": 10,
+      "event_key": "path of exile 2 massive steam player queue launch",
+      "title_ru": "Path of Exile 2 собрала более 200 000 игроков в очереди до открытия серверов",
+      "threads_teaser_ru": "До полноценного релиза версии 1.0 игры Path of Exile 2 в Steam собралось более 200 000 пользователей, ожидавших на экране входа запуска серверов.",
+      "telegram_message_id": "4032",
+      "telegram_url": "https://t.me/gamepulse_newss/4032",
+      "telegram_published_at": "2026-12-12T03:02:03.729547+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/11/06/paththumb-1794004255776.png?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-12T02:47:11.882904+00:00"
+  "updated_at": "2026-12-12T03:02:03.729668+00:00"
 }
