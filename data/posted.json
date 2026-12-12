@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "5ad1a7cfe0a6ae04cd3dfbfd",
-      "title": "Ever wanted to play a multiplayer version of Cyberpunk 2077 with your friends? Well, thanks to a mod now in beta, you can",
-      "url": "https://eurogamer.net/cyberpunk-2077-multiplayer-mod-open-beta",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-16T06:19:00+00:00",
-      "score": 7,
-      "event_key": "cyberpunk 2077 cybermp multiplayer mod open beta launch",
-      "title_ru": "Для Cyberpunk 2077 вышла открытая бета-версия мультиплеерного мода CyberMP",
-      "threads_teaser_ru": "Спустя почти шесть лет разработки фанатский мультиплеерный мод CyberMP для Cyberpunk 2077 вышел в открытую бета-версию. Теперь игроки могут вместе исследовать Night City и участвовать в боях на выделенных серверах.",
-      "telegram_message_id": "2854",
-      "telegram_url": "https://t.me/gamepulse_newss/2854",
-      "telegram_published_at": "2026-11-18T10:46:38.455531+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/CyberMP-header.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-18T10:46:40.306919+00:00"
-    },
-    {
       "fingerprint": "50423575bb950b93a2e7cd54",
       "title": "GTA 6 Photo Mode Confirmed at Launch",
       "url": "https://ign.com/articles/gta-6-photo-mode-confirmed-at-launch",
@@ -20488,7 +20471,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/control-resonant-key-art.png?w=1600&h=900&fit=crop",
       "threads_published_at": "2026-12-12T14:32:17.663342+00:00"
+    },
+    {
+      "fingerprint": "3e60615359ed29a70ce947a1",
+      "title": "Part 2 of the Pokémon Pokopia Expansion Pass paid DLC is out now! It's time to get fancy. - News - Nintendo Official Site",
+      "url": "https://nintendo.com/us/whatsnew/part-2-of-the-pokemon-pokopia-expansion-pass-paid-dlc-is-out-now-its-time-to-get-fancy",
+      "source": "Nintendo",
+      "published_at_source": "2026-12-09T17:00:00+00:00",
+      "score": 13,
+      "event_key": "pokemon-pokopia-expansion-pass-part-2-release",
+      "title_ru": "Вышло второе дополнение для Pokémon Pokopia Expansion Pass и бесплатное обновление",
+      "threads_teaser_ru": "Для Pokémon Pokopia вышло бесплатное обновление с дроном для фото и поиском предметов, а также платное DLC Part 2: Dazzling Decorations с аксессуарами, мебелью и новыми Pokémon.",
+      "telegram_message_id": "4054",
+      "telegram_url": "https://t.me/gamepulse_newss/4054",
+      "telegram_published_at": "2026-12-12T14:46:38.523851+00:00",
+      "threads_id": null,
+      "image_url": "https://assets.nintendo.com/image/upload/v1643742733/ncom/global/social-share.jpg"
     }
   ],
-  "updated_at": "2026-12-12T14:32:17.663441+00:00"
+  "updated_at": "2026-12-12T14:46:38.523977+00:00"
 }
