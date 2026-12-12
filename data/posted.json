@@ -20485,9 +20485,10 @@
       "telegram_message_id": "4031",
       "telegram_url": "https://t.me/gamepulse_newss/4031",
       "telegram_published_at": "2026-12-12T02:47:10.471269+00:00",
-      "threads_id": null,
-      "image_url": "https://assetsio.gnwcdn.com/bioshock-4-is-coming-out-take-two-boss-01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+      "threads_id": "disabled",
+      "image_url": "https://assetsio.gnwcdn.com/bioshock-4-is-coming-out-take-two-boss-01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "threads_published_at": "2026-12-12T02:47:11.882818+00:00"
     }
   ],
-  "updated_at": "2026-12-12T02:47:10.471356+00:00"
+  "updated_at": "2026-12-12T02:47:11.882904+00:00"
 }
