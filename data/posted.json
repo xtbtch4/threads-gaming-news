@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "48a0f012ac39a0fcca360689",
-      "title": "Fox News Talked About GTA 6, and It Went as Well as You'd Expect",
-      "url": "https://ign.com/articles/fox-news-talked-about-gta-6-and-it-went-as-well-as-youd-expect",
-      "source": "IGN",
-      "published_at_source": "2026-11-16T07:40:00+00:00",
-      "score": 6,
-      "event_key": "Fox News covers GTA 6 release and characters",
-      "title_ru": "Телеканал Fox News обсудил GTA 6",
-      "threads_teaser_ru": "Телеканал Fox News обсудил предстоящую GTA 6, вызвав неоднозначную реакцию. Ведущая Rachel Campos-Duffy заявила, что игра может навредить обществу, а также ошибочно назвала одного из главных героев игры, Lucia, «проституткой».",
-      "telegram_message_id": "2848",
-      "telegram_url": "https://t.me/gamepulse_newss/2848",
-      "telegram_published_at": "2026-11-18T05:17:24.617802+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/05/lucia-caminos-14-1793891731331.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-18T05:17:25.945881+00:00"
-    },
-    {
       "fingerprint": "7b32a34839c73120f6b13699",
       "title": "63 Years Later, the Best 'Peanuts' Sally Line Is Still an Iconic Comic Strip Quote",
       "url": "https://polygon.com/sally-brown-best-quotes-peanuts-charlie-brown",
@@ -20488,7 +20471,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/xbox-logo_OJRhRlL.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-12T11:46:34.063210+00:00"
+    },
+    {
+      "fingerprint": "5035e792c985eb083ea341ed",
+      "title": "7 Major Changes The Game Awards Needs to Make to Be Taken Seriously",
+      "url": "https://polygon.com/the-game-awards-changes",
+      "source": "Polygon",
+      "published_at_source": "2026-12-12T12:00:17+00:00",
+      "score": 8,
+      "event_key": "polygon_proposes_changes_to_the_game_awards",
+      "title_ru": "Polygon предложил изменения для The Game Awards",
+      "threads_teaser_ru": "Издание Polygon выпустило материал с предложениями по реформированию The Game Awards. Среди идей — перенос церемонии на начало года, пересмотр категорий актеров, учет PC-игр и большая прозрачность голосования.",
+      "telegram_message_id": "4048",
+      "telegram_url": "https://t.me/gamepulse_newss/4048",
+      "telegram_published_at": "2026-12-12T12:17:02.614979+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2024/12/gettyimages-1358177637.jpg?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-12-12T11:46:34.063285+00:00"
+  "updated_at": "2026-12-12T12:17:02.615076+00:00"
 }
