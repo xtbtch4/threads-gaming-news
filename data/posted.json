@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "80e00bfe3fc5d46951059bf2",
-      "title": "This Fighting Game Is Nominated For A TGA Despite Development Shutting Down",
-      "url": "https://gamespot.com/articles/this-fighting-game-is-nominated-for-a-tga-despite-development-shutting-down",
-      "source": "GameSpot",
-      "published_at_source": "2026-11-17T20:59:17+00:00",
-      "score": 8,
-      "event_key": "2xko nominated for tga despite shutdown",
-      "title_ru": "Закрывающаяся 2XKO получила номинацию на The Game Awards 2026",
-      "threads_teaser_ru": "Файтинг 2XKO от Riot Games неожиданно получил номинацию на The Game Awards 2026 в категории «Лучший файтинг», хотя ранее разработчики объявили о сворачивании поддержки и закрытии игры в декабре.",
-      "telegram_message_id": "2837",
-      "telegram_url": "https://t.me/gamepulse_newss/2837",
-      "telegram_published_at": "2026-11-18T02:02:42.258671+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/11/2xko.jpg?w=300",
-      "threads_published_at": "2026-11-18T02:02:43.823555+00:00"
-    },
-    {
       "fingerprint": "929b3f1ac10570dbf0d77766",
       "title": "The Hunger Games: What You Need to Know Before Sunrise on the Reaping",
       "url": "https://ign.com/articles/the-hunger-games-what-you-need-to-know-before-sunrise-on-the-reaping",
@@ -20488,7 +20471,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/day-of-the-devs-dec-2026-header.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-12T04:02:32.945958+00:00"
+    },
+    {
+      "fingerprint": "ad1f6c8c5d7047a4e2bb1be2",
+      "title": "The music of Until Dawn 2: composer revealed, soundtrack detailed",
+      "url": "https://blog.playstation.com/2026/12/11/the-music-of-until-dawn-2-composer-revealed-soundtrack-detailed",
+      "source": "PlayStation Blog",
+      "published_at_source": "2026-12-12T04:08:37+00:00",
+      "score": 16,
+      "event_key": "until-dawn-2-composer-soundtrack-details-revealed",
+      "title_ru": "Авторы Until Dawn 2 представили композитора и детали саундтрека",
+      "threads_teaser_ru": "Sony и студия Firesprite раскрыли детали музыкального сопровождения Until Dawn 2. Главную тему исполнила Ella Boh, а композитором игры стал Blanck Mass, создавший саундтрек в стиле тропического хоррора.",
+      "telegram_message_id": "4037",
+      "telegram_url": "https://t.me/gamepulse_newss/4037",
+      "telegram_published_at": "2026-12-12T04:16:46.216047+00:00",
+      "threads_id": null,
+      "image_url": "https://blog.playstation.com/tachyon/2026/12/6b74010efad710d09ca86d50747a03080cf18a29-scaled.jpg"
     }
   ],
-  "updated_at": "2026-12-12T04:02:32.946076+00:00"
+  "updated_at": "2026-12-12T04:16:46.216142+00:00"
 }
