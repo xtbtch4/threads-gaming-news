@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "61f2743a1a9a4e6320910da1",
-      "title": "Resident Evil Requiem’s Game Awards Nominee Is Ready for Resident Evil 10",
-      "url": "https://polygon.com/resident-evil-requiem-grace-angela-santalbano-actor-game-awards-nomination-2026",
-      "source": "Polygon",
-      "published_at_source": "2026-11-17T23:00:17+00:00",
-      "score": 7,
-      "event_key": "Angela Sant'Albano Resident Evil Requiem Game Awards nomination",
-      "title_ru": "Актриса Resident Evil Requiem о номинации на The Game Awards и будущем своей героини",
-      "threads_teaser_ru": "Анджела Сант'Альбано, сыгравшая Грейс в Resident Evil Requiem, получила номинацию на The Game Awards. Актриса поделилась деталями работы с motion capture и рассказала, почему считает, что история её героини ещё не закончена.",
-      "telegram_message_id": "2841",
-      "telegram_url": "https://t.me/gamepulse_newss/2841",
-      "telegram_published_at": "2026-11-18T03:03:18.770370+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grace-ashcroft-holding-flashlight.png?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-18T03:03:20.455609+00:00"
-    },
-    {
       "fingerprint": "dcb687bd8c34284ca7c6d879",
       "title": "Millions of Butt Slaps: Last Pirates Sails into XBOX Game Preview",
       "url": "https://news.xbox.com/en-us/2026/11/17/millions-of-butt-slaps-last-pirates",
@@ -20489,7 +20472,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/11/mcdonaldsanime-1797021989469.png?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-12T05:02:17.457911+00:00"
+    },
+    {
+      "fingerprint": "355384b33d42568c760b9042",
+      "title": "Until Dawn 2 Is Coming to PS5 in January – Here’s Where You Can Preorder It",
+      "url": "https://ign.com/articles/until-dawn-2-ps5-where-to-buy",
+      "source": "IGN",
+      "published_at_source": "2026-12-11T18:45:39+00:00",
+      "score": 8,
+      "event_key": "until dawn 2 preorders open for ps5 release",
+      "title_ru": "Открылись предзаказы на Until Dawn 2 для PS5",
+      "threads_teaser_ru": "Стартовали предзаказы на Until Dawn 2. Сиквел от студии Firesprite выйдет на PS5 28 января. Игра предложит историю о группе охотников за привидениями, оказавшихся на заброшенном острове, где мистические угрозы станут реальными. Известны детали изданий и бонусы за раннюю покупку.",
+      "telegram_message_id": "4041",
+      "telegram_url": "https://t.me/gamepulse_newss/4041",
+      "telegram_published_at": "2026-12-12T06:02:13.555133+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/11/until-dawn-2-preorder-1797000587509.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-12T05:02:17.458004+00:00"
+  "updated_at": "2026-12-12T06:02:13.555196+00:00"
 }
