@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "84eb1c85fb6826ba66c49234",
-      "title": "GTA 6 Uses FSR 4.1 on Xbox Series S to Upscale From 720p to 1080p",
-      "url": "https://ign.com/articles/gta-6-uses-fsr-41-on-xbox-series-s-to-upscale-from-720p-to-1080p",
-      "source": "IGN",
-      "published_at_source": "2026-11-18T12:24:45+00:00",
-      "score": 13,
-      "event_key": "gta-6-fsr-4-1-xbox-series-s",
-      "title_ru": "GTA 6 использует FSR 4.1 на Xbox Series S",
-      "threads_teaser_ru": "Стали известны технические детали работы GTA 6 на консоли Xbox Series S. Разработчики применили технологию FSR 4.1 для апскейла с 720p до 1080p.",
-      "telegram_message_id": "2864",
-      "telegram_url": "https://t.me/gamepulse_newss/2864",
-      "telegram_published_at": "2026-11-18T13:17:12.621466+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/18/gtavi-41-1795004610502.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-18T13:17:14.159556+00:00"
-    },
-    {
       "fingerprint": "e29a87770c579554873e4ad6",
       "title": "SteamDB will add \"affiliate links to authorised game retailers\" and a new tab dedicated to mods, first update since Nexus Mods takeover confirms",
       "url": "https://rockpapershotgun.com/steamdb-will-add-affiliate-links-to-authorised-game-retailers-and-a-new-tab-dedicated-to-mods-first-update-since-nexus-mods-takeover-confirms",
@@ -20490,7 +20473,23 @@
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta61.JPG?w=1600&h=900&fit=crop",
       "video_url": "https://video.polygonimages.com/2026/12/ytdown-com_youtube_media_1ekopphi8i0_crossfire-xenobot-affliction-trailer_003_1080p-1797008738.mp4",
       "threads_published_at": "2026-12-12T17:32:41.175268+00:00"
+    },
+    {
+      "fingerprint": "75cd6859c6bad3b9a6d57d69",
+      "title": "Fortnite Officially Reveals Big Plans for the Future",
+      "url": "https://polygon.com/fortnite-future-plans-wonk-style-ui-overhaul-2027",
+      "source": "Polygon",
+      "published_at_source": "2026-12-12T15:37:40+00:00",
+      "score": 10,
+      "event_key": "fortnite major overhaul style ui roots 10th anniversary",
+      "title_ru": "Epic Games готовит масштабный редизайн Fortnite и возврат к истокам",
+      "threads_teaser_ru": "Epic Games анонсировала масштабный редизайн Fortnite с упором на возвращение к истокам и изменение интерфейса. Нововведения будут внедряться постепенно в течение следующих сезонов.",
+      "telegram_message_id": "4064",
+      "telegram_url": "https://t.me/gamepulse_newss/4064",
+      "telegram_published_at": "2026-12-12T17:47:13.956669+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/one-piece-luffy-and-zoro.jpg?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-12-12T17:32:41.175384+00:00"
+  "updated_at": "2026-12-12T17:47:13.956761+00:00"
 }
