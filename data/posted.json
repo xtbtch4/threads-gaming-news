@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "839502d7cd9d68138e65292f",
-      "title": "GTA 6: 15 Minutes of First Mission Gameplay",
-      "url": "https://ign.com/articles/gta-6-15-minutes-of-first-mission-gameplay",
-      "source": "IGN",
-      "published_at_source": "2026-11-18T11:20:00+00:00",
-      "score": 9,
-      "event_key": "gta 6 15 minutes first mission gameplay ps5 pro",
-      "title_ru": "15 минут игрового процесса первой миссии GTA 6",
-      "threads_teaser_ru": "IGN показал 15 минут геймплея первой полноценной миссии GTA 6 на PS5 Pro. Ролик записан без сюжетных спойлеров из пролога и демонстрирует задание по перевозке наркотиков на архипелаге Florida Keys.",
-      "telegram_message_id": "2866",
-      "telegram_url": "https://t.me/gamepulse_newss/2866",
-      "telegram_published_at": "2026-11-18T13:47:12.014664+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/18/first-mission-blog-1794991763105.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-18T13:47:13.633189+00:00"
-    },
-    {
       "fingerprint": "91aea7ed39ba462230ec022c",
       "title": "Ridley Scott's Sci-Fi Masterpiece Could Return to Theaters in a Shocking Way, Producers Reveal",
       "url": "https://polygon.com/blade-runner-2099-franchise-interview",
@@ -20490,7 +20473,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/zelda_2-1.jpg?w=1200&h=675&fit=crop",
       "threads_published_at": "2026-12-12T18:02:25.347364+00:00"
+    },
+    {
+      "fingerprint": "b10040bad0c7f45d02c602a7",
+      "title": "'Was That in the Books?' Is Exactly the Question HBO's Harry Potter Wants You Asking",
+      "url": "https://ign.com/articles/harry-potter-hbo-series-dumbledore-detective-storyline",
+      "source": "IGN",
+      "published_at_source": "2026-12-12T16:15:00+00:00",
+      "score": 9,
+      "event_key": "hbo harry potter series expanded storylines character perspectives",
+      "title_ru": "Создатели сериала Harry Potter рассказали о расширении вселенной и новых сюжетных линиях",
+      "threads_teaser_ru": "Создатели сериала Harry Potter от HBO рассказали, как телевизионный формат позволил расширить историю за пределы точки зрения Гарри Поттера, включая новую детективную сюжетную линию для Дамблдора и более глубокое раскрытие других героев.",
+      "telegram_message_id": "4066",
+      "telegram_url": "https://t.me/gamepulse_newss/4066",
+      "telegram_published_at": "2026-12-12T18:17:21.314489+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/10/harrypotter-cast-blogroll-1796939419846.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-12T18:02:25.347441+00:00"
+  "updated_at": "2026-12-12T18:17:21.314575+00:00"
 }
