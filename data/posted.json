@@ -1,24 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "a7972848c0172ecf26c7852a",
-      "title": "66 Years Later, William Shatner's Forgotten 'Twilight Zone' Is Still a Haunting Masterpiece",
-      "url": "https://polygon.com/william-shatner-the-twilight-zone-nick-of-time",
-      "source": "Polygon",
-      "published_at_source": "2026-11-18T05:00:18+00:00",
-      "score": 8,
-      "event_key": "william shatner nick of time twilight zone anniversary",
-      "title_ru": "Эпизоду The Twilight Zone с Уильямом Шатнером исполнилось 66 лет",
-      "threads_teaser_ru": "Издание Polygon напомнило о классическом эпизоде «Nick of Time» сериала The Twilight Zone с Уильямом Шатнером, который вышел ровно 66 лет назад. В центре сюжета — одержимость загадочным гадальным автографом в небольшой закусочной.",
-      "telegram_message_id": "2847",
-      "telegram_url": "https://t.me/gamepulse_newss/2847",
-      "telegram_published_at": "2026-11-18T05:02:18.400240+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/pmdwish_ec001.jpg?w=1600&h=900&fit=crop",
-      "video_url": "https://video.polygonimages.com/2026/11/sq-mcelroys-3draft-1794512609.mp4",
-      "threads_published_at": "2026-11-18T05:02:19.703650+00:00"
-    },
-    {
       "fingerprint": "48a0f012ac39a0fcca360689",
       "title": "Fox News Talked About GTA 6, and It Went as Well as You'd Expect",
       "url": "https://ign.com/articles/fox-news-talked-about-gta-6-and-it-went-as-well-as-youd-expect",
@@ -20489,7 +20471,23 @@
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/anthony-edwards-miracle-mile.jpg?w=1200&h=675&fit=crop",
       "video_url": "https://video.polygonimages.com/2024/10/20180103_miracle-mile-1988-original-trailer-hd-1080p-1729181787.mp4",
       "threads_published_at": "2026-12-12T11:02:40.182545+00:00"
+    },
+    {
+      "fingerprint": "576608b5a36eb3f661572425",
+      "title": "Xbox employees' confidence in leadership is falling, according to leaked internal survey",
+      "url": "https://eurogamer.net/xbox-internal-signals-survey-belonging-leadership-confidence",
+      "source": "Eurogamer",
+      "published_at_source": "2026-12-12T11:44:40+00:00",
+      "score": 11,
+      "event_key": "xbox-employees-confidence-in-leadership-falling-internal-survey",
+      "title_ru": "Уверенность сотрудников Xbox в руководстве снижается на фоне утечки данных опроса",
+      "threads_teaser_ru": "Внутренний опрос Microsoft показал падение уверенности сотрудников Xbox в руководстве и ухудшение показателей по категории Belonging at Xbox после серии масштабных сокращений.",
+      "telegram_message_id": "4047",
+      "telegram_url": "https://t.me/gamepulse_newss/4047",
+      "telegram_published_at": "2026-12-12T11:46:32.703403+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/xbox-logo_OJRhRlL.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-12T11:02:40.182652+00:00"
+  "updated_at": "2026-12-12T11:46:32.703516+00:00"
 }
