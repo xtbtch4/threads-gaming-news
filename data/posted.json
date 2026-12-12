@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "4041283614f324b2d46a5243",
-      "title": "Parties, Murals, and Anxiety — What It's Like to Launch a GTA Game",
-      "url": "https://ign.com/articles/parties-murals-and-anxiety-what-its-like-to-launch-a-gta-game",
-      "source": "IGN",
-      "published_at_source": "2026-11-18T09:43:08+00:00",
-      "score": 13,
-      "event_key": "rockstar_developers_share_gta_launch_experiences",
-      "title_ru": "Бывшие разработчики Rockstar рассказали о запуске игр серии GTA",
-      "threads_teaser_ru": "Бывшие разработчики Rockstar Games поделились воспоминаниями о создании и запуске игр серии GTA. Они рассказали о масштабных промо-кампаниях, вечеринках и внутренней тревоге перед релизами.",
-      "telegram_message_id": "2852",
-      "telegram_url": "https://t.me/gamepulse_newss/2852",
-      "telegram_published_at": "2026-11-18T10:16:50.249668+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/18/vintage-vice-city-pack-01-1794994490507.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-18T10:16:51.661304+00:00"
-    },
-    {
       "fingerprint": "1991a5a448ed20f0b107637e",
       "title": "Blizzard suspends World of Warcraft: Forever gold exploit abusers, puts trading blocks on their accounts and removes ill-gotten funds for good measure",
       "url": "https://eurogamer.net/world-of-warcraft-forever-gold-exploit-abusers-suspended-trade-blocked",
@@ -20488,7 +20471,23 @@
       "threads_id": "disabled",
       "image_url": "",
       "threads_published_at": "2026-12-12T13:32:11.360389+00:00"
+    },
+    {
+      "fingerprint": "f691a1f06d5509e502f63ad4",
+      "title": "007 First Light tops 5 million sales",
+      "url": "https://eurogamer.net/007-first-light-5-million-copies-sold",
+      "source": "Eurogamer",
+      "published_at_source": "2026-12-12T11:04:10+00:00",
+      "score": 6,
+      "event_key": "007 First Light sales reach 5 million copies",
+      "title_ru": "Продажи 007 First Light превысили 5 миллионов копий",
+      "threads_teaser_ru": "Игра 007 First Light достигла отметки в 5 миллионов проданных копий. Разработчики также раскрыли детали первого дополнения Crown of Aleph, которое ожидается в феврале 2027 года.",
+      "telegram_message_id": "4052",
+      "telegram_url": "https://t.me/gamepulse_newss/4052",
+      "telegram_published_at": "2026-12-12T13:47:44.760119+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/Screenshot-2026-12-12-at-10.45.28.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-12T13:32:11.360474+00:00"
+  "updated_at": "2026-12-12T13:47:44.760179+00:00"
 }
