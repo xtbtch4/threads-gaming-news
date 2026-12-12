@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "dcb687bd8c34284ca7c6d879",
-      "title": "Millions of Butt Slaps: Last Pirates Sails into XBOX Game Preview",
-      "url": "https://news.xbox.com/en-us/2026/11/17/millions-of-butt-slaps-last-pirates",
-      "source": "Xbox Wire",
-      "published_at_source": "2026-11-17T23:00:00+00:00",
-      "score": 7,
-      "event_key": "Last Pirates: Die Together releases in XBOX Game Preview",
-      "title_ru": "Last Pirates: Die Together вышла в XBOX Game Preview",
-      "threads_teaser_ru": "Кооперативный хоррор Last Pirates: Die Together от украинской студии RetroStyle Games стал доступен в XBOX Game Preview на XBOX Series X|S и PC. В игре реализован кроссплей с версией из Steam.",
-      "telegram_message_id": "2842",
-      "telegram_url": "https://t.me/gamepulse_newss/2842",
-      "telegram_published_at": "2026-11-18T03:47:37.701586+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/11/LPDT_Wire_Hero_1920x1080-1d5b148eefa8a5a971a2.jpg",
-      "threads_published_at": "2026-11-18T03:47:39.290386+00:00"
-    },
-    {
       "fingerprint": "4edf37c02e3514be5003be21",
       "title": "Slow down a bit and help a cow find a friend in the lush-looking, hand-drawn, milk deliver-em-up Milki Delivery, which is out now",
       "url": "https://rockpapershotgun.com/slow-down-a-bit-and-help-a-cow-find-a-friend-in-the-lush-looking-hand-drawn-milk-deliver-em-up-milki-delivery-which-is-out-now",
@@ -20489,7 +20472,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/11/until-dawn-2-preorder-1797000587509.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-12T06:02:14.854190+00:00"
+    },
+    {
+      "fingerprint": "d0c30334561f51547e3b47d0",
+      "title": "Keanu Reeves Returns to Cyberpunk in Night City Stories on Netflix - CD PROJEKT RED Press Center",
+      "url": "https://press.cdprojektred.com/en/news/1931/keanu-reeves-returns-to-cyberpunk-in-night-city-stories-on-netflix",
+      "source": "CD Projekt RED",
+      "published_at_source": "2026-12-11T00:00:00+00:00",
+      "score": 8,
+      "event_key": "netflix announces cyberpunk night city stories animated series",
+      "title_ru": "Netflix анонсировал анимационный сериал Cyberpunk: Night City Stories",
+      "threads_teaser_ru": "Анонсирован новый анимационный сериал Cyberpunk: Night City Stories — антология выйдет на Netflix в 2027 году. Киану Ривз вернется к роли Джонни Сильверхенда, а над сюжетом работает Бартош Штыбор, известный по Cyberpunk: Edgerunners.",
+      "telegram_message_id": "4042",
+      "telegram_url": "https://t.me/gamepulse_newss/4042",
+      "telegram_published_at": "2026-12-12T07:17:06.074305+00:00",
+      "threads_id": null,
+      "image_url": "https://cdn-s-press.cdprojektred.com/og-image/og_image.jpg"
     }
   ],
-  "updated_at": "2026-12-12T06:02:14.854249+00:00"
+  "updated_at": "2026-12-12T07:17:06.074398+00:00"
 }
