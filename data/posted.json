@@ -20486,9 +20486,10 @@
       "telegram_message_id": "4062",
       "telegram_url": "https://t.me/gamepulse_newss/4062",
       "telegram_published_at": "2026-12-12T17:16:53.773344+00:00",
-      "threads_id": null,
-      "image_url": "https://assetsio.gnwcdn.com/marathon-march.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+      "threads_id": "disabled",
+      "image_url": "https://assetsio.gnwcdn.com/marathon-march.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "threads_published_at": "2026-12-12T17:16:55.284931+00:00"
     }
   ],
-  "updated_at": "2026-12-12T17:16:53.773430+00:00"
+  "updated_at": "2026-12-12T17:16:55.285016+00:00"
 }
