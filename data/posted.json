@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "11315cee636b6ed4533996c7",
-      "title": "PC remains GTA 6's last hope for 60fps smoothness as Rockstar confirm such an option isn't coming to even the swankiest consoles",
-      "url": "https://rockpapershotgun.com/pc-remains-gta-6s-last-hope-for-60fps-smoothness-as-rockstar-confirm-such-an-option-isnt-coming-to-even-the-swankiest-consoles",
-      "source": "Rock Paper Shotgun",
-      "published_at_source": "2026-11-18T12:06:00+00:00",
-      "score": 9,
-      "event_key": "rockstar-confirms-gta-6-console-30fps-limit",
-      "title_ru": "Rockstar подтвердила отсутствие режима 60 FPS для GTA 6 на консолях",
-      "threads_teaser_ru": "Консольный релиз GTA 6 на этой неделе идет в 30 FPS, и Rockstar подтвердила, что режимы с повышенной частотой кадров не появятся даже на PS5 Pro из-за ограничений центрального процессора.",
-      "telegram_message_id": "2862",
-      "telegram_url": "https://t.me/gamepulse_newss/2862",
-      "telegram_published_at": "2026-11-18T12:46:54.232300+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/gta-6-dnacers.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-18T12:46:55.595204+00:00"
-    },
-    {
       "fingerprint": "a2921fd40331335926dfc172",
       "title": "GTA 6 Will Never Get a 60fps Update on PlayStation Pro as It's 'Not Powerful Enough'",
       "url": "https://ign.com/articles/gta-6-will-never-get-a-60fps-update-on-playstation-pro-as-its-not-powerful-enough",
@@ -20489,7 +20472,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/tga26_closeup_textless.jpg?w=1600&h=900&fit=crop",
       "threads_published_at": "2026-12-12T17:02:41.745950+00:00"
+    },
+    {
+      "fingerprint": "ac37c2a320e3efdfde9de373",
+      "title": "As Symbiosis breathes a bit more life back into Marathon, Bungie detail new PvP modes and how that big March update will let you individualise your shell more",
+      "url": "https://rockpapershotgun.com/as-symbiosis-breathes-a-bit-more-life-back-into-marathon-bungie-detail-new-pvp-modes-and-how-that-big-march-update-will-let-you-individualise-your-shell-more",
+      "source": "Rock Paper Shotgun",
+      "published_at_source": "2026-12-12T17:11:00+00:00",
+      "score": 10,
+      "event_key": "bungie-details-marathon-pvp-modes-and-march-update",
+      "title_ru": "Bungie поделилась подробностями о новых PvP-режимах и мартовском обновлении для Marathon",
+      "threads_teaser_ru": "Bungie раскрыла подробности о новых PvP-режимах для Marathon и изменениях в системе прокачки, которые ждут игроков с мартовским обновлением.",
+      "telegram_message_id": "4062",
+      "telegram_url": "https://t.me/gamepulse_newss/4062",
+      "telegram_published_at": "2026-12-12T17:16:53.773344+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/marathon-march.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-12T17:02:41.746041+00:00"
+  "updated_at": "2026-12-12T17:16:53.773430+00:00"
 }
