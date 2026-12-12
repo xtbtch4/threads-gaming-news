@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "b0a570c25836114442308483",
-      "title": "'We're Getting GTA 6 First': New Zealand Trick Celebrated by Country's Official Tourist Board",
-      "url": "https://ign.com/articles/were-getting-gta-6-first-new-zealand-trick-celebrated-by-countrys-official-tourist-board",
-      "source": "IGN",
-      "published_at_source": "2026-11-18T09:55:55+00:00",
-      "score": 13,
-      "event_key": "New Zealand tourist board acknowledges GTA 6 early access trick",
-      "title_ru": "Официальный совет по туризму Новой Зеландии признал «трюк» с ранним доступом к GTA 6",
-      "threads_teaser_ru": "Новая Зеландия официально «признала» популярный среди геймеров метод смены региона для раннего запуска GTA 6. Местный совет по туризму в шутку поприветствовал игроков, которые собираются воспользоваться этим трюком, чтобы получить доступ к игре раньше других.",
-      "telegram_message_id": "2851",
-      "telegram_url": "https://t.me/gamepulse_newss/2851",
-      "telegram_published_at": "2026-11-18T10:02:39.752412+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2023/12/07/gta6-trailer-4k-00-00-38-29-still001-1701962524689.png?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-18T10:02:41.122021+00:00"
-    },
-    {
       "fingerprint": "4041283614f324b2d46a5243",
       "title": "Parties, Murals, and Anxiety — What It's Like to Launch a GTA Game",
       "url": "https://ign.com/articles/parties-murals-and-anxiety-what-its-like-to-launch-a-gta-game",
@@ -20488,7 +20471,23 @@
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/24888217/WOFT_S2_UT_211019_THIJAN_00562_1_3000.jpg?w=1600&h=900&fit=crop",
       "video_url": "https://video.polygonimages.com/2026/12/frank-alvarez-is-a-gamer-dad-_-shelf-quest-1796313393.mp4",
       "threads_published_at": "2026-12-12T13:02:20.745328+00:00"
+    },
+    {
+      "fingerprint": "159a6286d969c49f42112080",
+      "title": "Play It Now: Who Needs Bloodborne Remastered Now That There’s Bloodborne For Bisexuals",
+      "url": "https://gamespot.com/articles/play-it-now-who-needs-bloodborne-remastered-now-that-theres-bloodborne-for-bisexuals",
+      "source": "GameSpot",
+      "published_at_source": "2026-12-12T04:59:00+00:00",
+      "score": 8,
+      "event_key": "demo release of soulslike game Prison of Husks",
+      "title_ru": "Вышла демоверсия Prison of Husks",
+      "threads_teaser_ru": "Стала доступна демоверсия souls-like игры Prison of Husks. Проект перенимает элементы окружения, характерные для таких известных франшиз, как Dark Souls и Bloodborne. Узнайте, что именно авторы позаимствовали у признанной классики.",
+      "telegram_message_id": "4051",
+      "telegram_url": "https://t.me/gamepulse_newss/4051",
+      "telegram_published_at": "2026-12-12T13:32:09.987140+00:00",
+      "threads_id": null,
+      "image_url": ""
     }
   ],
-  "updated_at": "2026-12-12T13:02:20.745438+00:00"
+  "updated_at": "2026-12-12T13:32:09.987244+00:00"
 }
