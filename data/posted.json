@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "a2921fd40331335926dfc172",
-      "title": "GTA 6 Will Never Get a 60fps Update on PlayStation Pro as It's 'Not Powerful Enough'",
-      "url": "https://ign.com/articles/gta-6-will-never-get-a-60fps-update-on-playstation-pro-as-its-not-powerful-enough",
-      "source": "IGN",
-      "published_at_source": "2026-11-18T12:50:38+00:00",
-      "score": 13,
-      "event_key": "gta-6-no-60fps-on-playstation-5-pro",
-      "title_ru": "GTA 6 не получит патч до 60fps на PlayStation 5 Pro",
-      "threads_teaser_ru": "Разработчики из Rockstar подтвердили, что GTA 6 не получит режим 60fps на PlayStation 5 Pro из-за ограничений процессора. Игра на всех консолях будет работать при 30fps.",
-      "telegram_message_id": "2863",
-      "telegram_url": "https://t.me/gamepulse_newss/2863",
-      "telegram_published_at": "2026-11-18T13:02:26.952747+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/18/gtavi-18-1795006209352.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-18T13:02:28.598148+00:00"
-    },
-    {
       "fingerprint": "84eb1c85fb6826ba66c49234",
       "title": "GTA 6 Uses FSR 4.1 on Xbox Series S to Upscale From 720p to 1080p",
       "url": "https://ign.com/articles/gta-6-uses-fsr-41-on-xbox-series-s-to-upscale-from-720p-to-1080p",
@@ -20489,7 +20472,24 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/marathon-march.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-12T17:16:55.284931+00:00"
+    },
+    {
+      "fingerprint": "fa8b46313fa980cf73909d6f",
+      "title": "Naughty Dog Veteran on GTA 6: ‘They’re Skating to Where We’ve Been for a Very Long Time’",
+      "url": "https://polygon.com/crossfire-gta-6-interview-taylor-kurosaki",
+      "source": "Polygon",
+      "published_at_source": "2026-12-12T16:00:17+00:00",
+      "score": 10,
+      "event_key": "thats no moon taylor kurosaki crossfire gta 6 interview",
+      "title_ru": "Разработчик Crossfire сравнил подход своей игры с Grand Theft Auto 6",
+      "threads_teaser_ru": "Ветеран Naughty Dog и креативный директор That’s No Moon Тейлор Куросаки считает, что подход к повествованию в Crossfire близок к идеям Grand Theft Auto 6, хотя студия применяет наработки прошлых лет.",
+      "telegram_message_id": "4063",
+      "telegram_url": "https://t.me/gamepulse_newss/4063",
+      "telegram_published_at": "2026-12-12T17:32:39.595983+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta61.JPG?w=1600&h=900&fit=crop",
+      "video_url": "https://video.polygonimages.com/2026/12/ytdown-com_youtube_media_1ekopphi8i0_crossfire-xenobot-affliction-trailer_003_1080p-1797008738.mp4"
     }
   ],
-  "updated_at": "2026-12-12T17:16:55.285016+00:00"
+  "updated_at": "2026-12-12T17:32:39.596118+00:00"
 }
