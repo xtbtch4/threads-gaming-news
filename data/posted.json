@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "91aea7ed39ba462230ec022c",
-      "title": "Ridley Scott's Sci-Fi Masterpiece Could Return to Theaters in a Shocking Way, Producers Reveal",
-      "url": "https://polygon.com/blade-runner-2099-franchise-interview",
-      "source": "Polygon",
-      "published_at_source": "2026-11-18T14:00:18+00:00",
-      "score": 10,
-      "event_key": "blade runner producers discuss franchise future and 2099 series",
-      "title_ru": "Продюсеры Blade Runner поделились планами на будущее франшизы",
-      "threads_teaser_ru": "Продюсеры Blade Runner оценили будущее франшизы и возможное возвращение на киноэкраны после премьеры сериала Blade Runner 2099 на Prime Video.",
-      "telegram_message_id": "2867",
-      "telegram_url": "https://t.me/gamepulse_newss/2867",
-      "telegram_published_at": "2026-11-18T14:02:56.993329+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/blade-runner-2099-skyline.png?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-18T14:02:58.296228+00:00"
-    },
-    {
       "fingerprint": "83d1c8dcd824d9989c1e255b",
       "title": "\"It’s hard not to worry\": Even as GTA 6 launches on console amid glowing reviews, Rockstar devs are already concerned about getting laid off",
       "url": "https://rockpapershotgun.com/its-hard-not-to-worry-even-as-gta-6-launches-on-console-amid-glowing-reviews-rockstar-devs-are-already-concerned-about-getting-laid-off",
@@ -20490,7 +20473,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/10/harrypotter-cast-blogroll-1796939419846.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-12T18:17:22.821473+00:00"
+    },
+    {
+      "fingerprint": "f19ae5a32504fd34b40bfe42",
+      "title": "Crimson Desert's latest update lets you hire 100 Greymanes and finally fills your wedding with guests",
+      "url": "https://eurogamer.net/crimson-desert-patch-2-07-00-greymanes-wedding-castle",
+      "source": "Eurogamer",
+      "published_at_source": "2026-12-12T18:20:20+00:00",
+      "score": 11,
+      "event_key": "crimson-desert-patch-2-07-00-greymanes-wedding-castle",
+      "title_ru": "Вышло обновление 2.07.00 для Crimson Desert",
+      "threads_teaser_ru": "Для Crimson Desert вышло крупное обновление 2.07.00. Патч позволяет нанимать до 100 Honorary Greymanes, добавляет гостей на свадьбу и меняет механику строительства замков.",
+      "telegram_message_id": "4067",
+      "telegram_url": "https://t.me/gamepulse_newss/4067",
+      "telegram_published_at": "2026-12-12T18:32:15.696519+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/crimson-desert-dlc-header-lightened.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-12T18:17:22.821573+00:00"
+  "updated_at": "2026-12-12T18:32:15.696669+00:00"
 }
