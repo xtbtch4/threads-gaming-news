@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "83d1c8dcd824d9989c1e255b",
-      "title": "\"It’s hard not to worry\": Even as GTA 6 launches on console amid glowing reviews, Rockstar devs are already concerned about getting laid off",
-      "url": "https://rockpapershotgun.com/its-hard-not-to-worry-even-as-gta-6-launches-on-console-amid-glowing-reviews-rockstar-devs-are-already-concerned-about-getting-laid-off",
-      "source": "Rock Paper Shotgun",
-      "published_at_source": "2026-11-18T14:04:00+00:00",
-      "score": 11,
-      "event_key": "rockstar devs concerned about layoffs amid gta 6 launch",
-      "title_ru": "Разработчики GTA 6 опасаются увольнений после релиза",
-      "threads_teaser_ru": "В день релиза GTA 6 на консолях сотрудники Rockstar Games обеспокоены возможными сокращениями. На фоне этого разработчики призывают поддержать профсоюзное голосование в Rockstar North.",
-      "telegram_message_id": "2868",
-      "telegram_url": "https://t.me/gamepulse_newss/2868",
-      "telegram_published_at": "2026-11-18T14:32:12.600276+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/gta-6-headline-launch-gallery-35.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-18T14:32:14.065461+00:00"
-    },
-    {
       "fingerprint": "ac21521a7d3dbcd81f619ae7",
       "title": "You cannot replay missions in GTA 6, but you can use multiple save files, as Rockstar explains how it made missions \"harder to fail\"",
       "url": "https://eurogamer.net/gta-6-multiple-save-files-replay-missions",
@@ -20490,7 +20473,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/crimson-desert-dlc-header-lightened.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-12T18:32:17.176234+00:00"
+    },
+    {
+      "fingerprint": "4ab1d3edb3ea76d5ae456b56",
+      "title": "\"It's an opportunity\": Exodus devs Archetype are sad about the death of BioWare, but they are hoping they can hold a candle to the Mass Effect studio",
+      "url": "https://rockpapershotgun.com/its-an-opportunity-exodus-devs-archetype-are-sad-about-the-death-of-bioware-but-they-are-hoping-they-can-hold-a-candle-to-the-mass-effect-studio",
+      "source": "Rock Paper Shotgun",
+      "published_at_source": "2026-12-12T18:00:30+00:00",
+      "score": 8,
+      "event_key": "archetype_developers_react_to_bioware_closure_and_exodus",
+      "title_ru": "Разработчики Exodus из Archetype прокомментировали закрытие BioWare",
+      "threads_teaser_ru": "Создатели Exodus из студии Archetype поделились мыслями о закрытии BioWare и сравнениях их нового проекта с Mass Effect. Разработчики признались, что расстроены уходом легендарной команды, но видят в ситуации возможность.",
+      "telegram_message_id": "4068",
+      "telegram_url": "https://t.me/gamepulse_newss/4068",
+      "telegram_published_at": "2026-12-12T18:46:52.718784+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/exodus-jun.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-12T18:32:17.176334+00:00"
+  "updated_at": "2026-12-12T18:46:52.718887+00:00"
 }
