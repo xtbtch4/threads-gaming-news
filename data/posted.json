@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "90a39ebaf05f2b8ce0a7c38a",
-      "title": "Sci-fi RPG Exodus continues evoking Mass Effect by revealing female lead and nicknaming her FemJun",
-      "url": "https://eurogamer.net/exodus-femjun-femshep-mass-effect-bioware-sci-fi-rpg",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-17T15:30:00+00:00",
-      "score": 10,
-      "event_key": "exodus-female-jun-reveal-2027",
-      "title_ru": "В научной фантастике Exodus показана женская версия главного героя",
-      "threads_teaser_ru": "Студия Archetype раскрыла женскую версию главного героя Exodus и назвала ее FemJun. Роли озвучили Карина Конти и Стивен Оянг, а релиз игры намечен на апрель 2027 года.",
-      "telegram_message_id": "2831",
-      "telegram_url": "https://t.me/gamepulse_newss/2831",
-      "telegram_published_at": "2026-11-18T00:32:31.096467+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/exodus-femjun-2.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-18T00:32:32.500179+00:00"
-    },
-    {
       "fingerprint": "1d54ab692182a31c5b3ccafe",
       "title": "How to Get Ready for November 19",
       "url": "https://news.xbox.com/en-us/2026/11/17/how-to-get-ready-for-november-19",
@@ -20488,7 +20471,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2024/11/23/hgg-2024-tech-gifts-1732321709657.png?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-12T02:02:32.915734+00:00"
+    },
+    {
+      "fingerprint": "4076737f82f59e3fb3998f3b",
+      "title": "The original three BioShock games have received a suspiciously timed update that adds in new bits of collectible lore and quality of life improvements",
+      "url": "https://rockpapershotgun.com/the-original-three-bioshock-games-have-received-a-suspiciously-timed-update-that-adds-in-new-bits-of-collectible-lore-and-quality-of-life-improvements",
+      "source": "Rock Paper Shotgun",
+      "published_at_source": "2026-12-10T11:57:00+00:00",
+      "score": 11,
+      "event_key": "original-bioshock-games-receive-unexpected-lore-updates",
+      "title_ru": "Три первые игры серии BioShock получили неожиданные обновления",
+      "threads_teaser_ru": "Оригинальные BioShock, BioShock 2 и BioShock Infinite получили бесплатные обновления с коллекционными предметами, расширяющими лор, и новыми достижениями.",
+      "telegram_message_id": "4031",
+      "telegram_url": "https://t.me/gamepulse_newss/4031",
+      "telegram_published_at": "2026-12-12T02:47:10.471269+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/bioshock-4-is-coming-out-take-two-boss-01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-12T02:02:32.915823+00:00"
+  "updated_at": "2026-12-12T02:47:10.471356+00:00"
 }
