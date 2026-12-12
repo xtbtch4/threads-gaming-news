@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "1287c1e25a7e1a98eb066b10",
-      "title": "Firaxis reportedly cuts a third of its staff as studio head departs and new XCOM struggles",
-      "url": "https://eurogamer.net/firaxis-layoffs-civilization-xcom-heather-hazen",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-17T18:13:20+00:00",
-      "score": 8,
-      "event_key": "firaxis_layoffs_studio_head_departure_2026",
-      "title_ru": "Firaxis сократила треть штата на фоне ухода главы студии",
-      "threads_teaser_ru": "Студия Firaxis Games сократила около трети сотрудников на фоне ухода руководителя Heather Hazen и проблем с разработкой новой игры XCOM.",
-      "telegram_message_id": "2840",
-      "telegram_url": "https://t.me/gamepulse_newss/2840",
-      "telegram_published_at": "2026-11-18T02:47:01.375258+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/Sid-Meier_s-Civilization-VII---Benjamin-Franklin-vs.-Ashoka.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-18T02:47:02.820126+00:00"
-    },
-    {
       "fingerprint": "61f2743a1a9a4e6320910da1",
       "title": "Resident Evil Requiem’s Game Awards Nominee Is Ready for Resident Evil 10",
       "url": "https://polygon.com/resident-evil-requiem-grace-angela-santalbano-actor-game-awards-nomination-2026",
@@ -20489,7 +20472,23 @@
       "threads_id": "disabled",
       "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/1_e85d53.jpg?w=300",
       "threads_published_at": "2026-12-12T04:47:33.478807+00:00"
+    },
+    {
+      "fingerprint": "482b69ce9e1070f6b0521acd",
+      "title": "McDonald’s U.S. Is Getting the Uno x Anime Happy Meal — But Some Fans Aren’t Pleased With the Featured Characters",
+      "url": "https://ign.com/articles/mcdonalds-us-is-getting-the-uno-x-anime-happy-meal-but-some-fans-arent-pleased-with-the-featured-characters",
+      "source": "IGN",
+      "published_at_source": "2026-12-11T21:29:49+00:00",
+      "score": 12,
+      "event_key": "mcdonalds-us-uno-anime-happy-meal-announcement",
+      "title_ru": "Анонс Happy Meal с картами Uno в стиле аниме в США вызвал споры среди фанатов",
+      "threads_teaser_ru": "Новый Happy Meal в США предложит фанатам мини-колоды Uno с героями популярных аниме. Однако выбор персонажей устроил далеко не всех.",
+      "telegram_message_id": "4040",
+      "telegram_url": "https://t.me/gamepulse_newss/4040",
+      "telegram_published_at": "2026-12-12T05:02:16.121526+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/11/mcdonaldsanime-1797021989469.png?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-12T04:47:33.478881+00:00"
+  "updated_at": "2026-12-12T05:02:16.121623+00:00"
 }
