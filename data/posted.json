@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "766d49d084c1943e9b162212",
-      "title": "GTA 6's Hidden Drug System Is Surprisingly Deep",
-      "url": "https://polygon.com/gta-6-drug-system-mechanics-coke-npc-generation-rockstar",
-      "source": "Polygon",
-      "published_at_source": "2026-11-18T17:34:42+00:00",
-      "score": 14,
-      "event_key": "rockstar_details_hidden_drug_system_in_gta_6",
-      "title_ru": "Rockstar рассказала о скрытой системе наркоторговли в GTA 6",
-      "threads_teaser_ru": "В GTA 6 будет глубокая фоновая система наркоторговли, которая работает даже без участия игрока. Разработчики полностью прописали цепочку поставок от источников до улиц, чтобы мир казался более живым.",
-      "telegram_message_id": "2879",
-      "telegram_url": "https://t.me/gamepulse_newss/2879",
-      "telegram_published_at": "2026-11-18T18:02:23.079808+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-jason-and-lucia-dancing.jpg?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-18T18:02:24.495204+00:00"
-    },
-    {
       "fingerprint": "14bf5e07b3b1daed3f2d0b2a",
       "title": "AI-Fueled Game Development Just Needs a Toy Story-Style Hit to Be Accepted, Former Take-Two CEO Says",
       "url": "https://ign.com/articles/ai-fueled-game-development-just-needs-a-toy-story-style-hit-to-be-accepted-former-take-two-ceo-says",
@@ -20489,7 +20472,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/12/james-cameron-disney-1797110181235.png?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-12T22:16:52.347868+00:00"
+    },
+    {
+      "fingerprint": "7053e425a974eb64876a5c32",
+      "title": "Critical Role's long-awaited video game is more than a dream: 'We’re deep in the laboratory'",
+      "url": "https://polygon.com/critical-role-video-game-update-adhoc-studio-dispatch",
+      "source": "Polygon",
+      "published_at_source": "2026-12-11T09:57:00+00:00",
+      "score": 5,
+      "event_key": "critical role video game update at game awards 2026",
+      "title_ru": "Новые подробности о долгожданной видеоигре по Critical Role",
+      "threads_teaser_ru": "Сооснователь Critical Role Трэвис Уиллингем поделился свежими новостями о видеоигре во вселенной Exandria, которую разрабатывает студия AdHoc Studios. Ждать ли анонсов в 2027 году?",
+      "telegram_message_id": "4079",
+      "telegram_url": "https://t.me/gamepulse_newss/4079",
+      "telegram_published_at": "2026-12-12T22:31:55.411050+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/vxma_s4_fg_00031723_still039.jpg?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-12-12T22:16:52.347958+00:00"
+  "updated_at": "2026-12-12T22:31:55.411131+00:00"
 }
