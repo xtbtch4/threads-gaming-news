@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "2b6b2187009fcc132768ccc7",
-      "title": "GTA 6 won't let you use cheats until you complete the main story, and locks progression when you do",
-      "url": "https://eurogamer.net/gta-6-no-cheats-until-completing-main-story",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-18T18:42:20+00:00",
-      "score": 13,
-      "event_key": "GTA 6 cheats unlock requirement after main story",
-      "title_ru": "В GTA 6 читы станут доступны только после прохождения основной сюжетной линии",
-      "threads_teaser_ru": "В Grand Theft Auto 6 нельзя использовать читы до завершения основного сюжета. После прохождения откроется специальное меню, но для получения самих кодов придется выполнять дополнительные задания. Активация «читерства» также блокирует сохранения и достижения.",
-      "telegram_message_id": "2882",
-      "telegram_url": "https://t.me/gamepulse_newss/2882",
-      "telegram_published_at": "2026-11-18T18:47:56.435628+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/GTA-6-review-2.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-18T18:47:57.939264+00:00"
-    },
-    {
       "fingerprint": "d98bb5d423a3f4ff18e3cb39",
       "title": "GTA 6 Withholds Your 100% Stats Until the End — For Good Reason",
       "url": "https://polygon.com/gta-6-completion-menu-ending",
@@ -20489,7 +20472,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/probably-stolen_IOfcjW6.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-12T23:02:25.832557+00:00"
+    },
+    {
+      "fingerprint": "d7e922efefda6b397ae58d70",
+      "title": "Joe Carnahan Says He Wrote a Version of Bad Boys 5 in Just 3.5 Weeks, Thanks to AI",
+      "url": "https://ign.com/articles/joe-carnahan-says-he-wrote-a-version-of-bad-boys-5-in-just-35-weeks-thanks-to-ai",
+      "source": "IGN",
+      "published_at_source": "2026-12-12T23:24:52+00:00",
+      "score": 9,
+      "event_key": "joe-carnahan-wrote-bad-boys-5-script-using-ai",
+      "title_ru": "Сценарист Joe Carnahan написал черновик Bad Boys 5 за три с половиной недели с помощью ИИ",
+      "threads_teaser_ru": "Сценарист Joe Carnahan заявил, что написал черновик Bad Boys 5 всего за три с половиной недели. Ускорить работу ему помог искусственный интеллект, который автор использовал в качестве исследовательского ассистента.",
+      "telegram_message_id": "4082",
+      "telegram_url": "https://t.me/gamepulse_newss/4082",
+      "telegram_published_at": "2026-12-13T00:02:12.909824+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2023/01/31/bad-boys-for-life-review-blogroll-1579118195182-1675194632280.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-12T23:02:25.832665+00:00"
+  "updated_at": "2026-12-13T00:02:12.909903+00:00"
 }
