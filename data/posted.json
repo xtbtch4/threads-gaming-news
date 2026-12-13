@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "6e8fab4e07f5c8f881dd38a0",
-      "title": "New Avengers: Doomsday Posters Reveal Key Characters and Tease Thor’s Odinforce",
-      "url": "https://ign.com/articles/new-avengers-doomsday-posters-reveal-key-characters-and-tease-thors-odinforce",
-      "source": "IGN",
-      "published_at_source": "2026-11-18T19:14:52+00:00",
-      "score": 13,
-      "event_key": "new_avengers_doomsday_posters_reveal_characters_and_thor_upgrade",
-      "title_ru": "Новые постеры Avengers: Doomsday раскрывают персонажей и тизерят силу Одина у Thor",
-      "threads_teaser_ru": "Marvel показала масштабную серию постеров фильма Avengers: Doomsday, объединяющихся в общий арт. На них запечатлены X-Men, Fantastic Four и Avengers в битве с Доктором Думом, а фанаты уже обсуждают намек на появление силы Одина у Thor.",
-      "telegram_message_id": "2887",
-      "telegram_url": "https://t.me/gamepulse_newss/2887",
-      "telegram_published_at": "2026-11-18T20:16:47.344960+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/18/avengers-doomsday-posters-blogroll-1795027693334.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-18T20:16:48.851597+00:00"
-    },
-    {
       "fingerprint": "7e145b726d8ddf2b2939a6d5",
       "title": "Skyrim's Most Iconic Region Is Making a Major Comeback",
       "url": "https://polygon.com/elder-scrolls-online-skyrim-winterhold-2027",
@@ -20489,7 +20472,24 @@
       "threads_id": "disabled",
       "image_url": "",
       "threads_published_at": "2026-12-13T07:02:08.241765+00:00"
+    },
+    {
+      "fingerprint": "04647f914684d9af4b076da9",
+      "title": "38 Years Later, Calvin and Hobbes’ Funniest Running Joke About Bedtime Still Holds Up",
+      "url": "https://polygon.com/calvin-hobbes-hamster-huey",
+      "source": "Polygon",
+      "published_at_source": "2026-12-13T09:00:16+00:00",
+      "score": 8,
+      "event_key": "calvin and hobbles hamster huey bedtime story overview",
+      "title_ru": "Эволюция шутки про сказку на ночь в Calvin and Hobbes",
+      "threads_teaser_ru": "В комиксе Calvin and Hobbes история Hamster Huey and the Gooey Kablooie стала главным испытанием для отца главного героя перед сном.",
+      "telegram_message_id": "4087",
+      "telegram_url": "https://t.me/gamepulse_newss/4087",
+      "telegram_published_at": "2026-12-13T09:02:37.690675+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/calvin-and-hobbes-scientific-progress-goes-boink-interior-art.jpg?w=1600&h=900&fit=crop",
+      "video_url": "https://video.polygonimages.com/2026/08/how-are-comics-made-and-who-makes-them-1787662417.mp4"
     }
   ],
-  "updated_at": "2026-12-13T07:02:08.241842+00:00"
+  "updated_at": "2026-12-13T09:02:37.690782+00:00"
 }
