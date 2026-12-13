@@ -20486,9 +20486,10 @@
       "telegram_message_id": "4083",
       "telegram_url": "https://t.me/gamepulse_newss/4083",
       "telegram_published_at": "2026-12-13T02:17:25.533053+00:00",
-      "threads_id": null,
-      "image_url": "https://assetsio.gnwcdn.com/lady-gaga-witcher-4.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+      "threads_id": "disabled",
+      "image_url": "https://assetsio.gnwcdn.com/lady-gaga-witcher-4.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "threads_published_at": "2026-12-13T02:17:26.997308+00:00"
     }
   ],
-  "updated_at": "2026-12-13T02:17:25.533142+00:00"
+  "updated_at": "2026-12-13T02:17:26.997410+00:00"
 }
