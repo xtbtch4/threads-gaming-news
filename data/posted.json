@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "901e8f54b66b8d095a28eab0",
-      "title": "GTA 6’s Best Song Is A Nelly Furtado Cover From Azerbaijan",
-      "url": "https://gamespot.com/articles/gta-6s-best-song-is-a-nelly-furtado-cover-from-azerbaijan",
-      "source": "GameSpot",
-      "published_at_source": "2026-11-18T20:58:49+00:00",
-      "score": 9,
-      "event_key": "gta-6-kaleidoscope-fm-radio-station-covers",
-      "title_ru": "Радиостанция Kaleidoscope FM в GTA 6 включает каверы на известные песни от зарубежных артистов",
-      "threads_teaser_ru": "Радиостанция Kaleidoscope FM в GTA 6 предлагает необычные каверы на известные песни со всего мира. Одним из главных сюрпризов стало появление азербайджанских исполнителей мугама.",
-      "telegram_message_id": "2895",
-      "telegram_url": "https://t.me/gamepulse_newss/2895",
-      "telegram_published_at": "2026-11-18T22:16:54.300695+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/11/New-Project.jpg?w=300",
-      "threads_published_at": "2026-11-18T22:16:55.597619+00:00"
-    },
-    {
       "fingerprint": "08915c68c21a1e82b0a94c0d",
       "title": "Burger King’s Chocolate Whopper Prank Is Being Turned Into a Real Burger",
       "url": "https://ign.com/articles/burger-kings-chocolate-whopper-prank-is-being-turned-into-a-real-burger",
@@ -20490,7 +20473,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/star-trek-the-next-generation-picard-1.jpg?w=1600&h=900&fit=crop",
       "threads_published_at": "2026-12-13T15:02:35.108860+00:00"
+    },
+    {
+      "fingerprint": "10bdc3c0daac7d2ad5f59c30",
+      "title": "Injustice 3's new Batman, Roger Craig Smith, will reportedly voice the Dark Knight in Rocksteady's next Arkham game, too",
+      "url": "https://eurogamer.net/roger-craig-smith-batman-arkham-rocksteady-injustice-3",
+      "source": "Eurogamer",
+      "published_at_source": "2026-12-13T15:46:00+00:00",
+      "score": 9,
+      "event_key": "roger-craig-smith-batman-injustice-3-rocksteady-arkham",
+      "title_ru": "Роджер Крейг Смит может озвучить Бэтмена в новой игре серии Batman: Arkham от Rocksteady",
+      "threads_teaser_ru": "По слухам, актер Роджер Крейг Смит, который озвучит Бэтмена в Injustice 3, подарит свой голос Темному Рыцарю и в новой игре серии Batman: Arkham от студии Rocksteady на Unreal Engine 5.",
+      "telegram_message_id": "4095",
+      "telegram_url": "https://t.me/gamepulse_newss/4095",
+      "telegram_published_at": "2026-12-13T15:46:55.519672+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/HZOqoBnbcAAzzvT.jpeg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-13T15:02:35.108947+00:00"
+  "updated_at": "2026-12-13T15:46:55.519769+00:00"
 }
