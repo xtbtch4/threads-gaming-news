@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "898c967f270e9e08a06726bd",
-      "title": "GTA 6 is so big, it managed to break Reddit - and it isn't even actually out yet",
-      "url": "https://eurogamer.net/grand-theft-auto-6-breaks-reddit-not-out-yet",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-18T16:07:50+00:00",
-      "score": 12,
-      "event_key": "grand-theft-auto-6-breaks-reddit-before-release",
-      "title_ru": "Grand Theft Auto 6 сломала Reddit еще до релиза",
-      "threads_teaser_ru": "Ожидание релиза Grand Theft Auto 6 привело к техническим сбоям на официальном сабреддите игры еще до ее выхода. Модераторы сообщили о неполадках с флейрами и публикациями из-за колоссальной нагрузки.",
-      "telegram_message_id": "2894",
-      "telegram_url": "https://t.me/gamepulse_newss/2894",
-      "telegram_published_at": "2026-11-18T22:02:31.085474+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/reddit-gta-6.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-18T22:02:32.546991+00:00"
-    },
-    {
       "fingerprint": "901e8f54b66b8d095a28eab0",
       "title": "GTA 6’s Best Song Is A Nelly Furtado Cover From Azerbaijan",
       "url": "https://gamespot.com/articles/gta-6s-best-song-is-a-nelly-furtado-cover-from-azerbaijan",
@@ -20490,7 +20473,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/12/gta-6-cellerica-1797068867499.webp?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-13T14:02:46.296496+00:00"
+    },
+    {
+      "fingerprint": "65d47a4082219849bd917111",
+      "title": "34 Years Ago, Star Trek Replaced Captain Picard and Delivered a 10/10 Two-Parter",
+      "url": "https://polygon.com/star-trek-next-generation-chain-of-command-anniversary",
+      "source": "Polygon",
+      "published_at_source": "2026-12-13T15:00:17+00:00",
+      "score": 8,
+      "event_key": "star-trek-next-generation-chain-of-command-34th-anniversary",
+      "title_ru": "Star Trek: The The Next Generation: эпизоду “Chain of Command” исполнилось 34 года",
+      "threads_teaser_ru": "Седьмой сезон Star Trek: The Next Generation подарил зрителям культовую арку «Chain of Command», где Пикар сталкивается с жестоким пленом, а Enterprise возглавляет новый строгий капитан.",
+      "telegram_message_id": "4094",
+      "telegram_url": "https://t.me/gamepulse_newss/4094",
+      "telegram_published_at": "2026-12-13T15:02:33.620111+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/star-trek-the-next-generation-picard-1.jpg?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-12-13T14:02:46.296590+00:00"
+  "updated_at": "2026-12-13T15:02:33.620203+00:00"
 }
