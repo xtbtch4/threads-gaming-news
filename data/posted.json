@@ -20487,9 +20487,10 @@
       "telegram_message_id": "4092",
       "telegram_url": "https://t.me/gamepulse_newss/4092",
       "telegram_published_at": "2026-12-13T13:47:06.253659+00:00",
-      "threads_id": null,
-      "image_url": "https://assetsio.gnwcdn.com/eve-online-ship_y3b6jAZ.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+      "threads_id": "disabled",
+      "image_url": "https://assetsio.gnwcdn.com/eve-online-ship_y3b6jAZ.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "threads_published_at": "2026-12-13T13:47:07.630315+00:00"
     }
   ],
-  "updated_at": "2026-12-13T13:47:06.253763+00:00"
+  "updated_at": "2026-12-13T13:47:07.630389+00:00"
 }
