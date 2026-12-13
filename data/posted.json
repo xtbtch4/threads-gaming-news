@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "fdb19ef4ed3eccfff31a1bc8",
-      "title": "Delete GTA 6 from your hard drive and indie publisher Devolver Digital might give you a free game",
-      "url": "https://eurogamer.net/delete-gta-6-free-game-devolver-digital",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-18T19:08:20+00:00",
-      "score": 13,
-      "event_key": "devolver digital giveaway free game for deleting gta 6",
-      "title_ru": "Devolver Digital дарит игру тем, кто удалит GTA 6",
-      "threads_teaser_ru": "Devolver Digital предложила игрокам выиграть бесплатную копию Volvy's Adventure: Reslimed в Steam, если они докажут, что удалили предзагрузку GTA 6 со своего жесткого диска.",
-      "telegram_message_id": "2885",
-      "telegram_url": "https://t.me/gamepulse_newss/2885",
-      "telegram_published_at": "2026-11-18T19:47:20.164968+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/Volvy-Adventure.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-18T19:47:22.028377+00:00"
-    },
-    {
       "fingerprint": "1f3ac2fc34e8a1e50b131269",
       "title": "DevGamm Awards 2026 Winners Revealed",
       "url": "https://ign.com/articles/devgamm-awards-2026-winners-revealed",
@@ -20489,7 +20472,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/Bioshock_HbphgmJ.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-13T02:32:25.126716+00:00"
+    },
+    {
+      "fingerprint": "2e42e0abead58839419a9f7c",
+      "title": "I Really Want To Like Stage Tour But…",
+      "url": "https://gamespot.com/videos/i-really-want-to-like-stage-tour-but",
+      "source": "GameSpot",
+      "published_at_source": "2026-12-13T04:00:00+00:00",
+      "score": 11,
+      "event_key": "gamespots-review-and-impressions-of-stage-tour",
+      "title_ru": "Впечатления от Stage Tour",
+      "threads_teaser_ru": "GameSpot поделился впечатлениями от Stage Tour. Новинка оказалась лишь посредственной игрой, которой не хватает стиля предшественницы, а также кастомизации и поддержки сообщества.",
+      "telegram_message_id": "4085",
+      "telegram_url": "https://t.me/gamepulse_newss/4085",
+      "telegram_published_at": "2026-12-13T04:16:48.590441+00:00",
+      "threads_id": null,
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/Opinon_StageTour_20261211_SITE.jpg?w=300"
     }
   ],
-  "updated_at": "2026-12-13T02:32:25.126817+00:00"
+  "updated_at": "2026-12-13T04:16:48.590524+00:00"
 }
