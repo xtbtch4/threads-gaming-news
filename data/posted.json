@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "e77e7ede03529d575acee073",
-      "title": "GTA 6 Owner Take-Two’s Stock Adds Billions After Rave Reviews, But It’s Not All Good News",
-      "url": "https://gamespot.com/articles/gta-6-owner-take-twos-stock-explodes-after-high-review-scores-but-its-still-down-massively-this-year",
-      "source": "GameSpot",
-      "published_at_source": "2026-11-18T11:49:00+00:00",
-      "score": 9,
-      "event_key": "take two stock rises after gta 6 release",
-      "title_ru": "Акции Take-Two выросли после релиза GTA 6",
-      "threads_teaser_ru": "Долгожданная GTA 6 от Rockstar наконец стала доступна игрокам в Новой Зеландии и Австралии. На фоне высоких оценок акции Take-Two резко выросли, но общая картина года остается сложной.",
-      "telegram_message_id": "2897",
-      "telegram_url": "https://t.me/gamepulse_newss/2897",
-      "telegram_published_at": "2026-11-18T22:46:46.953218+00:00",
-      "threads_id": "disabled",
-      "image_url": "",
-      "threads_published_at": "2026-11-18T22:46:48.295035+00:00"
-    },
-    {
       "fingerprint": "db35c5f26937155f77d78ea9",
       "title": "Robert Downey Jr. Teases Avengers: Doomsday With New Behind the Scenes Footage",
       "url": "https://ign.com/articles/robert-downey-jr-teases-avengers-doomsday-with-new-behind-the-scenes-footage",
@@ -20491,7 +20474,24 @@
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/eve-oracle-navy-attack-battlecruiser-2.png?w=1600&h=900&fit=crop",
       "video_url": "https://video.polygonimages.com/2026/09/rev2-mmos-1789663154.mp4",
       "threads_published_at": "2026-12-13T16:16:32.493985+00:00"
+    },
+    {
+      "fingerprint": "d33d42f1157c938702e32f9b",
+      "title": "James Cameron Officially Responds To Report About His Future With Disney And Avatar",
+      "url": "https://polygon.com/james-cameron-responds-to-disney-skydance-report",
+      "source": "Polygon",
+      "published_at_source": "2026-12-13T16:28:55+00:00",
+      "score": 6,
+      "event_key": "james-cameron-responds-to-disney-skydance-report-avatar",
+      "title_ru": "Джеймс Кэмерон ответил на слухи о своем будущем с Disney и Avatar",
+      "threads_teaser_ru": "Джеймс Кэмерон опроверг слухи о конфликте с Disney из-за новой сделки со Skydance и подтвердил, что планирует вернуться к работе над сагой Avatar в будущем.",
+      "telegram_message_id": "4097",
+      "telegram_url": "https://t.me/gamepulse_newss/4097",
+      "telegram_published_at": "2026-12-13T16:32:37.038940+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/12/afa-tp-88863.jpg?w=1600&h=900&fit=crop",
+      "video_url": "https://video.polygonimages.com/2026/01/avatar-fire-and-ash-new-trailer-1768512013.mp4"
     }
   ],
-  "updated_at": "2026-12-13T16:16:32.494090+00:00"
+  "updated_at": "2026-12-13T16:32:37.039039+00:00"
 }
