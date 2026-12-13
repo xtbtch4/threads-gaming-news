@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "f7a7dfac9bd8fee367a3cd3d",
-      "title": "A GTA 6 Location Was Teased by Rockstar All the Way Back in 2021 — And What's Inside Was Worth the Wait",
-      "url": "https://ign.com/articles/a-gta-6-location-was-teased-by-rockstar-all-the-way-back-in-2021-and-whats-inside-was-worth-the-wait",
-      "source": "IGN",
-      "published_at_source": "2026-11-18T20:56:31+00:00",
-      "score": 13,
-      "event_key": "gta-6-2021-house-easter-egg-discovered",
-      "title_ru": "Пасхалка в GTA 6 раскрывает дом, показанный в 2021 году",
-      "threads_teaser_ru": "Дом из сборника 2021 года действительно появился в GTA 6, а внутри него спрятали забавную пасхалку о конспирологе, который догадывается, что живет внутри видеоигры.",
-      "telegram_message_id": "2890",
-      "telegram_url": "https://t.me/gamepulse_newss/2890",
-      "telegram_published_at": "2026-11-18T21:02:40.427044+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/18/gta-6-jason-house-1795034681860.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-18T21:02:42.295119+00:00"
-    },
-    {
       "fingerprint": "70233642fafe81cb53f7f58d",
       "title": "Magic: The Gathering Designer Reveals the Biggest Problem With Marvel’s Infinity Stones",
       "url": "https://polygon.com/mtg-marvel-infinity-stones-spoilers-mark-rosewater-interview",
@@ -20490,7 +20473,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/download_INfCDDN.jpeg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-13T12:02:01.000198+00:00"
+    },
+    {
+      "fingerprint": "fc9c33b518f027d603cbda2b",
+      "title": "Sega wants you to vote on which classic series it brings \"back into the spotlight\" in 2027",
+      "url": "https://eurogamer.net/sega-universe-2027-vote-classic-series",
+      "source": "Eurogamer",
+      "published_at_source": "2026-12-13T13:04:20+00:00",
+      "score": 9,
+      "event_key": "sega-universe-2027-classic-series-vote",
+      "title_ru": "Sega запустила голосование по возвращению классических серий в 2027 году",
+      "threads_teaser_ru": "Sega предложила фанатам выбрать классические серии для возвращения в 2027 году в рамках проекта Sega Universe. В список вошли 36 франшиз, включая Golden Axe, Shenmue и Shinobi.",
+      "telegram_message_id": "4090",
+      "telegram_url": "https://t.me/gamepulse_newss/4090",
+      "telegram_published_at": "2026-12-13T13:17:12.421031+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/Screenshot-2026-12-13-at-13.01.08.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-13T12:02:01.000297+00:00"
+  "updated_at": "2026-12-13T13:17:12.421118+00:00"
 }
