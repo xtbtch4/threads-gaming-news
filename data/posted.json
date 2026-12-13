@@ -1,24 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "70233642fafe81cb53f7f58d",
-      "title": "Magic: The Gathering Designer Reveals the Biggest Problem With Marvel’s Infinity Stones",
-      "url": "https://polygon.com/mtg-marvel-infinity-stones-spoilers-mark-rosewater-interview",
-      "source": "Polygon",
-      "published_at_source": "2026-11-18T19:00:18+00:00",
-      "score": 10,
-      "event_key": "Mark Rosewater discusses Magic: The Gathering Marvel Infinity Stones design challenges",
-      "title_ru": "Mark Rosewater о проблемах дизайна Infinity Stones в Magic: The Gathering",
-      "threads_teaser_ru": "Дизайнер Magic: The Gathering Mark Rosewater объяснил, как команда адаптировала шесть камней Infinity Stones под пять цветов маны игры. Это решение потребовало компромиссов для сохранения баланса и механик.",
-      "telegram_message_id": "2891",
-      "telegram_url": "https://t.me/gamepulse_newss/2891",
-      "telegram_published_at": "2026-11-18T21:17:17.191164+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/two-hands-cup-the-time-stone-in-art-from-magic-the-gathering.jpg?w=1600&h=900&fit=crop",
-      "video_url": "https://video.polygonimages.com/2026/11/ytdown-com_youtube_media_srkvfow4t08_magic-the-gathering-i-marvel-darkhold-destiny-official-announcement_001_1080p-1794853417.mp4",
-      "threads_published_at": "2026-11-18T21:17:18.864283+00:00"
-    },
-    {
       "fingerprint": "92e45493532586d2d5847d63",
       "title": "Goodbye, Lucia: GTA 6 Fans' Official New Obsession Is Mandy",
       "url": "https://polygon.com/gta-6-mandy-who-is-pipework-mission-lucia-jason-chapter-reddit",
@@ -20490,7 +20472,24 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/Screenshot-2026-12-13-at-13.01.08.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-13T13:17:13.887710+00:00"
+    },
+    {
+      "fingerprint": "ac50ccac0d102cbda3d0e524",
+      "title": "‘Dead in a Ditch’: Vic Michaelis Already Knows How Very Important People Will End",
+      "url": "https://polygon.com/dropout-very-important-people-season-4-vic-michaeli-interview",
+      "source": "Polygon",
+      "published_at_source": "2026-12-13T13:00:17+00:00",
+      "score": 8,
+      "event_key": "vic michaelis discusses very important people season 4",
+      "title_ru": "Интервью с Vic Michaelis о четвёртом сезоне Very Important People",
+      "threads_teaser_ru": "Vic Michaelis обсудила с Polygon четвёртый сезон шоу Very Important People на Dropout. Как изменился проект, почему на съплках важна импровизация и что ждет Host Vic дальше.",
+      "telegram_message_id": "4091",
+      "telegram_url": "https://t.me/gamepulse_newss/4091",
+      "telegram_published_at": "2026-12-13T13:32:02.164955+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/very-important-people-vic-michaelis.jpg?w=1600&h=900&fit=crop",
+      "video_url": "https://video.polygonimages.com/2026/11/very-important-people-season-4-trailer-preview-1795629155.mp4"
     }
   ],
-  "updated_at": "2026-12-13T13:17:13.887791+00:00"
+  "updated_at": "2026-12-13T13:32:02.165049+00:00"
 }
