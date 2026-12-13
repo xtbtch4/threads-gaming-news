@@ -20489,9 +20489,10 @@
       "telegram_message_id": "4101",
       "telegram_url": "https://t.me/gamepulse_newss/4101",
       "telegram_published_at": "2026-12-13T22:02:30.723467+00:00",
-      "threads_id": null,
-      "image_url": "https://assets-prd.ignimgs.com/2026/12/13/avengers-doomsday-magneto-1797196638696.png?width=1280&format=jpg&auto=webp&quality=80"
+      "threads_id": "disabled",
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/13/avengers-doomsday-magneto-1797196638696.png?width=1280&format=jpg&auto=webp&quality=80",
+      "threads_published_at": "2026-12-13T22:02:32.148648+00:00"
     }
   ],
-  "updated_at": "2026-12-13T22:02:30.723552+00:00"
+  "updated_at": "2026-12-13T22:02:32.148740+00:00"
 }
