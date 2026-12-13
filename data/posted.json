@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "a38461107c83300ef359b5d1",
-      "title": "GTA 6's Completely Unrealistic Mountains Had to Be in the Game, Rockstar Says",
-      "url": "https://polygon.com/gta-6-rockstar-lummox-county",
-      "source": "Polygon",
-      "published_at_source": "2026-11-18T19:28:46+00:00",
-      "score": 14,
-      "event_key": "rockstar_explains_unrealistic_mountains_in_gta_6",
-      "title_ru": "Rockstar объяснила появление нереалистичных гор в GTA 6",
-      "threads_teaser_ru": "В Grand Theft Auto 6 появится северная локация Lummox County с горами, хотя реальная Флорида очень плоская. Разработчики из Rockstar объяснили, почему пошли на такое изменение карты.",
-      "telegram_message_id": "2884",
-      "telegram_url": "https://t.me/gamepulse_newss/2884",
-      "telegram_published_at": "2026-11-18T19:32:46.218698+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/gta-6-kalaga-mountains.jpg?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-18T19:32:55.168441+00:00"
-    },
-    {
       "fingerprint": "fdb19ef4ed3eccfff31a1bc8",
       "title": "Delete GTA 6 from your hard drive and indie publisher Devolver Digital might give you a free game",
       "url": "https://eurogamer.net/delete-gta-6-free-game-devolver-digital",
@@ -20489,7 +20472,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/lady-gaga-witcher-4.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-13T02:17:26.997308+00:00"
+    },
+    {
+      "fingerprint": "2526f7eeb727e1da9489fe3e",
+      "title": "2K's troubled new BioShock game, Memento Mori, rears its head at The Game Awards, shows a brief teaser trailer",
+      "url": "https://eurogamer.net/bioshock-4-game-awards-2k-reveal",
+      "source": "Eurogamer",
+      "published_at_source": "2026-12-10T17:21:00+00:00",
+      "score": 9,
+      "event_key": "bioshock memento mori revealed at the game awards",
+      "title_ru": "Тизер BioShock с подзаголовком Memento Mori показан на The Game Awards",
+      "threads_teaser_ru": "На The Game Awards показали первый тизер BioShock с подзаголовком Memento Mori от студии Cloud Chamber. Проект задержится из-за масштабной переработки и кадровых перетасовок в 2k.",
+      "telegram_message_id": "4084",
+      "telegram_url": "https://t.me/gamepulse_newss/4084",
+      "telegram_published_at": "2026-12-13T02:32:23.577714+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/Bioshock_HbphgmJ.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-13T02:17:26.997410+00:00"
+  "updated_at": "2026-12-13T02:32:23.577806+00:00"
 }
