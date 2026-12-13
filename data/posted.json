@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "db35c5f26937155f77d78ea9",
-      "title": "Robert Downey Jr. Teases Avengers: Doomsday With New Behind the Scenes Footage",
-      "url": "https://ign.com/articles/robert-downey-jr-teases-avengers-doomsday-with-new-behind-the-scenes-footage",
-      "source": "IGN",
-      "published_at_source": "2026-11-18T18:11:47+00:00",
-      "score": 8,
-      "event_key": "robert downey jr discusses avengers doomsday behind the scenes footage",
-      "title_ru": "Robert Downey Jr. поделился новыми кадрами со съемок Avengers: Doomsday",
-      "threads_teaser_ru": "Marvel выпустила новое видео со съемок Avengers: Doomsday с участием Robert Downey Jr., приуроченное к месяцу до премьеры фильма в кинотеатрах.",
-      "telegram_message_id": "2898",
-      "telegram_url": "https://t.me/gamepulse_newss/2898",
-      "telegram_published_at": "2026-11-18T23:02:57.885656+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/18/screenshot-2026-11-18-171305-1795024150465.png?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-18T23:02:59.484830+00:00"
-    },
-    {
       "fingerprint": "28f5385d5cf28b9d6db55327",
       "title": "Clair Obscur: Expedition 33's Lead Writer Has Left Sandfall to Help Game Devs Tell Better Stories",
       "url": "https://ign.com/articles/clair-obscur-expedition-33-lead-writer-left-sandfall",
@@ -20492,7 +20475,23 @@
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/12/afa-tp-88863.jpg?w=1600&h=900&fit=crop",
       "video_url": "https://video.polygonimages.com/2026/01/avatar-fire-and-ash-new-trailer-1768512013.mp4",
       "threads_published_at": "2026-12-13T16:32:38.510948+00:00"
+    },
+    {
+      "fingerprint": "adcc953267625dc061d60542",
+      "title": "Post Malone's Weird Card Game Announcement Actually Makes A Lot Of Sense",
+      "url": "https://polygon.com/post-malone-sundown-announcement-context",
+      "source": "Polygon",
+      "published_at_source": "2026-12-13T17:51:22+00:00",
+      "score": 10,
+      "event_key": "post-malone-announces-sundown-card-game-the-game-awards-2026",
+      "title_ru": "Анонс карточной игры Sundown от Post Malone",
+      "threads_teaser_ru": "На The Game Awards 2026 анонсировали Sundown — тактическую карточную игру в сеттинге космического вестерна, к созданию которой приложил руку музыкант Post Malone. Релиз в Steam Early Access состоится в 2027 году.",
+      "telegram_message_id": "4098",
+      "telegram_url": "https://t.me/gamepulse_newss/4098",
+      "telegram_published_at": "2026-12-13T18:02:25.113419+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/sundown-post-malone.jpg?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-12-13T16:32:38.511050+00:00"
+  "updated_at": "2026-12-13T18:02:25.113493+00:00"
 }
