@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "8b2f516bb6c3f95c662773ae",
-      "title": "GTA 6's Japanese version only partially obscures male nudity by putting Jason in a thong, seemingly due to regional censorship",
-      "url": "https://eurogamer.net/gta-6-japanese-jason-thong-regional-censorship",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-18T20:40:20+00:00",
-      "score": 11,
-      "event_key": "GTA 6 male nudity censorship in Japanese version",
-      "title_ru": "В японской версии GTA 6 мужскую наготу частично скрыли с помощью нижнего белья",
-      "threads_teaser_ru": "Игроки из Японии сообщают о цензуре в GTA 6: мужских персонажей, которые в международной версии появляются обнаженными, «прикрыли» черными стрингами. Похоже, это решение было принято для получения возрастного рейтинга в стране.",
-      "telegram_message_id": "2889",
-      "telegram_url": "https://t.me/gamepulse_newss/2889",
-      "telegram_published_at": "2026-11-18T20:47:35.966330+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/gta-6-jason-and-lucia.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-18T20:47:37.621927+00:00"
-    },
-    {
       "fingerprint": "f7a7dfac9bd8fee367a3cd3d",
       "title": "A GTA 6 Location Was Teased by Rockstar All the Way Back in 2021 — And What's Inside Was Worth the Wait",
       "url": "https://ign.com/articles/a-gta-6-location-was-teased-by-rockstar-all-the-way-back-in-2021-and-whats-inside-was-worth-the-wait",
@@ -20490,7 +20473,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/snoopy-unleashed-2027-apple-tv.jpg?w=1600&h=900&fit=crop",
       "threads_published_at": "2026-12-13T09:17:06.166514+00:00"
+    },
+    {
+      "fingerprint": "d0915817bf1824cb99517813",
+      "title": "Phasmophobia's final update of 2026 reworks 42 Edgefield Road and brings back Krampus",
+      "url": "https://eurogamer.net/phasmophobia-42-edgefield-road-rework-winters-jest-2026",
+      "source": "Eurogamer",
+      "published_at_source": "2026-12-13T12:00:40+00:00",
+      "score": 11,
+      "event_key": "phasmophobia final update 2026 edgefield road krampus",
+      "title_ru": "Финальное обновление Phasmophobia в 2026 году добавляет переработанную карту 42 Edgefield Road и возвращает Krampus",
+      "threads_teaser_ru": "Вышло финальное обновление Phasmophobia 2026 года. Оно включает переработанную карту 42 Edgefield Road, визуальное обновление персонажей на движке Unity 6 и возвращение Krampus в событии Winter's Jest.",
+      "telegram_message_id": "4089",
+      "telegram_url": "https://t.me/gamepulse_newss/4089",
+      "telegram_published_at": "2026-12-13T12:01:59.728300+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/download_INfCDDN.jpeg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-13T09:17:06.166601+00:00"
+  "updated_at": "2026-12-13T12:01:59.728387+00:00"
 }
