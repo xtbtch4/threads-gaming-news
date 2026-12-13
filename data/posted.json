@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "6379dac6cc9f82b86a281570",
-      "title": "Korridor turns those Youtube ads for vertical mobile shooters into a new, \"deeply strategic\" genre, and I can't decide if it's lying",
-      "url": "https://rockpapershotgun.com/korridor-turns-those-youtube-ads-for-vertical-mobile-shooters-into-a-new-deeply-strategic-genre-and-i-cant-decide-if-its-lying",
-      "source": "Rock Paper Shotgun",
-      "published_at_source": "2026-11-18T17:10:00+00:00",
-      "score": 7,
-      "event_key": "korridordemo-released-by-tinytoad",
-      "title_ru": "Вышла демоверсия Korridor, превращающая рекламу мобильных шутеров в отдельную игру",
-      "threads_teaser_ru": "Вышла демоверсия Korridor от TinyToad. Проект превращает рекламу мобильных вертикальных шутеров в стратегический «gates shooter» с элементами roguelike и bullet heaven.",
-      "telegram_message_id": "2901",
-      "telegram_url": "https://t.me/gamepulse_newss/2901",
-      "telegram_published_at": "2026-11-18T23:47:23.939052+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/20261118154502_1.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-18T23:47:25.355973+00:00"
-    },
-    {
       "fingerprint": "6a2c135f55a867171ebd89e6",
       "title": "Jason Loves Cats In GTA 6, But Not All Of Them",
       "url": "https://gamespot.com/articles/jason-loves-cats-in-gta-6-but-not-all-of-them",
@@ -20492,7 +20475,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/suikoden-2-key-art.webp?w=1200&h=675&fit=crop",
       "threads_published_at": "2026-12-13T20:02:29.578906+00:00"
+    },
+    {
+      "fingerprint": "7e001ef8ac51598cc8f26b6a",
+      "title": "Robert Downey Jr. Reveals Avengers: Doomsday Teaser Featuring Extended Magneto Fight, Dubs Doctor Doom 'Sorcerer Supreme'",
+      "url": "https://ign.com/articles/robert-downey-jr-reveals-avengers-doomsday-teaser-featuring-extended-magneto-fight-dubs-doctor-doom-sorcerer-supreme",
+      "source": "IGN",
+      "published_at_source": "2026-12-13T21:21:08+00:00",
+      "score": 11,
+      "event_key": "robert downey jr reveals avengers doomsday teaser magneto fight",
+      "title_ru": "Robert Downey Jr. показал новый тизер Avengers: Doomsday с битвой Magneto и Doctor Doom",
+      "threads_teaser_ru": "Robert Downey Jr. представил тизер Avengers: Doomsday с расширенной схваткой Doctor Doom и Magneto, а также назвал своего злодея новым «Sorcerer Supreme». Ролик вышел в рамках промо коллаборации с Fortnite.",
+      "telegram_message_id": "4101",
+      "telegram_url": "https://t.me/gamepulse_newss/4101",
+      "telegram_published_at": "2026-12-13T22:02:30.723467+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/13/avengers-doomsday-magneto-1797196638696.png?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-13T20:02:29.579003+00:00"
+  "updated_at": "2026-12-13T22:02:30.723552+00:00"
 }
