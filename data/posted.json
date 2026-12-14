@@ -20492,9 +20492,10 @@
       "telegram_message_id": "4118",
       "telegram_url": "https://t.me/gamepulse_newss/4118",
       "telegram_published_at": "2026-12-14T12:17:11.916010+00:00",
-      "threads_id": null,
-      "image_url": "https://assetsio.gnwcdn.com/marathon-cryo-archive-gunfight.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+      "threads_id": "disabled",
+      "image_url": "https://assetsio.gnwcdn.com/marathon-cryo-archive-gunfight.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "threads_published_at": "2026-12-14T12:17:13.519957+00:00"
     }
   ],
-  "updated_at": "2026-12-14T12:17:11.916098+00:00"
+  "updated_at": "2026-12-14T12:17:13.520045+00:00"
 }
