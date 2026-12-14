@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "76da00cb5b06002f57b2ce83",
-      "title": "Where Is GTA 6's Disney World Parody? Rockstar North Co-Studio Head Explains No-Show",
-      "url": "https://ign.com/articles/where-is-gta-6s-disney-world-parody-rockstar-north-co-studio-head-explains-no-show",
-      "source": "IGN",
-      "published_at_source": "2026-11-19T16:42:07+00:00",
-      "score": 13,
-      "event_key": "rockstar_explains_no_disney_world_in_gta_6",
-      "title_ru": "Rockstar объяснила отсутствие пародий на Disney World в GTA 6",
-      "threads_teaser_ru": "Почему в GTA 6 решили отказаться от пародии на Disney World? Со-руководитель Rockstar North объяснил это нехваткой сюжетных обоснований для столь масштабной работы.",
-      "telegram_message_id": "2943",
-      "telegram_url": "https://t.me/gamepulse_newss/2943",
-      "telegram_published_at": "2026-11-19T18:47:15.676955+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/19/gtavi-16-1795106399624.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-19T18:47:17.258275+00:00"
-    },
-    {
       "fingerprint": "b96191923d7f36d7142d82ee",
       "title": "Ignore that other game about crime that's out and burgle some ugly farmhouses in Keepsake County, a \"midwestern stealth game\" with a 2000s Cartoon Network vibe",
       "url": "https://rockpapershotgun.com/ignore-that-other-game-about-crime-thats-out-and-burgle-some-ugly-farmhouses-in-keepsake-county-a-midwestern-stealth-game-with-a-2000s-cartoon-network-vibe",
@@ -20496,7 +20479,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/14/duskbloods-limited-edition-nintendo-switch-2-preorders-cover-1797260860150.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-14T18:17:03.229647+00:00"
+    },
+    {
+      "fingerprint": "76edb183c2f96b928bf4bb9e",
+      "title": "Nintendo's updated guidelines seemingly aim to tackle low-effort shovelware and copycat games on the Switch and Switch 2 eShop",
+      "url": "https://eurogamer.net/nintendo-guidelines-switch-eshop-shovelware",
+      "source": "Eurogamer",
+      "published_at_source": "2026-12-14T18:31:00+00:00",
+      "score": 10,
+      "event_key": "nintendo updates eshop guidelines against shovelware and clones",
+      "title_ru": "Nintendo обновила правила eShop для борьбы с низкокачественными играми и клонами",
+      "threads_teaser_ru": "Nintendo внедряет новые правила для борьбы с низкокачественным контентом и клонами в eShop на Switch и Switch 2. Нарушителям грозит удаление игр и блокировка аккаунтов.",
+      "telegram_message_id": "4143",
+      "telegram_url": "https://t.me/gamepulse_newss/4143",
+      "telegram_published_at": "2026-12-14T18:32:20.802648+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/A-lot-of-Yoshis-racing-in-Mario-Kart-World.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-14T18:17:03.229748+00:00"
+  "updated_at": "2026-12-14T18:32:20.802744+00:00"
 }
