@@ -1,24 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "de3a2e58897cd15363630924",
-      "title": "The 10 greatest games to never get a GOTY nomination",
-      "url": "https://polygon.com/greatest-games-no-goty-nominations",
-      "source": "Polygon",
-      "published_at_source": "2026-11-19T00:00:18+00:00",
-      "score": 8,
-      "event_key": "greatest games to never get a goty nomination polygon",
-      "title_ru": "Великие игры без номинаций на GOTY",
-      "threads_teaser_ru": "Издание Polygon вспомнило знаковые видеоигры, которые несмотря на успех и любовь игроков никогда не получали номинацию на Game of the Year. В список вошли хиты прошлых лет вроде Dark Souls 3, Outer Wilds и Hollow Knight.",
-      "telegram_message_id": "2903",
-      "telegram_url": "https://t.me/gamepulse_newss/2903",
-      "telegram_published_at": "2026-11-19T00:17:06.529443+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/mina-the-hollower-best-area-order-3.jpg?w=1600&h=900&fit=crop",
-      "video_url": "https://video.polygonimages.com/2026/08/ghost-of-y-tei-complete-edition-announce-trailer-ps5-games-playstation-1080p-1786547721.mp4",
-      "threads_published_at": "2026-11-19T00:17:07.960914+00:00"
-    },
-    {
       "fingerprint": "60d50540a44152811d12b1c8",
       "title": "GTA 6 Officially Cuts A Controversial Franchise Feature After 25 Years",
       "url": "https://polygon.com/gta-6-prostitutes-hookers-strippers-where-are-npcs-rockstar",
@@ -20492,7 +20474,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/14/nway-power-rangers-shutting-down-1797207496764.png?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-14T01:02:26.492651+00:00"
+    },
+    {
+      "fingerprint": "c11352638dbf39771c69a858",
+      "title": "Fortnite Dev Calls Ali-A Infinite Token Video 'Misleading,' Confirms It Has Been Taken Down",
+      "url": "https://ign.com/articles/fortnite-dev-calls-ali-a-infinite-token-video-misleading-confirms-it-has-been-taken-down",
+      "source": "IGN",
+      "published_at_source": "2026-12-13T23:16:21+00:00",
+      "score": 9,
+      "event_key": "epic games removes misleading alia fortnite video",
+      "title_ru": "Epic Games удалила видео Ali-A по Fortnite из-за дезинформации о коде автора",
+      "threads_teaser_ru": "Epic Games удалила видео контент-мейкера Ali-A по Fortnite после жалоб игроков. Сообщество обвинило автора в том, что он призывал использовать его код поддержки для поиска несуществующего предмета.",
+      "telegram_message_id": "4103",
+      "telegram_url": "https://t.me/gamepulse_newss/4103",
+      "telegram_published_at": "2026-12-14T01:46:45.334213+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/05/fortinfi-vcms-1796483595082.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-14T01:02:26.492734+00:00"
+  "updated_at": "2026-12-14T01:46:45.334303+00:00"
 }
