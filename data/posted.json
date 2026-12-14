@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "804b4bb758f493fdfae1490c",
-      "title": "Infamous GTA 6 leaker CyberLeek is back, and this time the group claims to have leaked a full development build of the game",
-      "url": "https://eurogamer.net/cyberleek-gta-6-dev-build",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-19T21:08:50+00:00",
-      "score": 15,
-      "event_key": "cyberleek-claims-to-leak-gta-6-dev-build",
-      "title_ru": "Хакерская группа CyberLeek заявила об утечке девелоперской сборки GTA 6",
-      "threads_teaser_ru": "Хакерская группа CyberLeek заявила о публикации девелоперской сборки GTA 6 размером 209 ГБ. Главный исполняемый файл пока удерживается на таймере и привязан к криптовалютному токену.",
-      "telegram_message_id": "2949",
-      "telegram_url": "https://t.me/gamepulse_newss/2949",
-      "telegram_published_at": "2026-11-19T21:17:21.547755+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/gta-6-jason-against-fence-with-cops.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-19T21:17:22.985097+00:00"
-    },
-    {
       "fingerprint": "34b4f4708c3b19f092926668",
       "title": "Jason Showers in His Underwear in the Japanese Version of GTA 6, but Censorship Is Nothing New for Rockstar Games",
       "url": "https://ign.com/articles/jason-showers-in-his-underwear-in-the-japanese-version-of-gta-6-but-censorship-is-nothing-new-for-rockstar-games",
@@ -20496,7 +20479,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/spyro-a-realm-beyond_8C8Z8vc.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-14T19:47:35.949714+00:00"
+    },
+    {
+      "fingerprint": "4399a3755b4ce658f04e3d2c",
+      "title": "Blizzard Delays WoW Midnight Season 3, Promises Slower Updates in the Future",
+      "url": "https://ign.com/articles/blizzard-delays-wow-midnight-season-3-promises-slower-updates-in-the-future",
+      "source": "IGN",
+      "published_at_source": "2026-12-14T19:12:58+00:00",
+      "score": 15,
+      "event_key": "blizzard delays wow midnight update 12.2 and slows down release cadence",
+      "title_ru": "Blizzard откладывает патч для World of Warcraft: Midnight и меняет график обновлений",
+      "threads_teaser_ru": "Blizzard переносит выход патча 12.2 Eclipse для World of Warcraft: Midnight с конца января на середину февраля из-за проблем с качеством и багов.",
+      "telegram_message_id": "4149",
+      "telegram_url": "https://t.me/gamepulse_newss/4149",
+      "telegram_published_at": "2026-12-14T20:02:39.966510+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/08/10/worldthumb-1786385578078.png?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-14T19:47:35.949833+00:00"
+  "updated_at": "2026-12-14T20:02:39.966607+00:00"
 }
