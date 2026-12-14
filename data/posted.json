@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "f4ddc320b40c7b76424935f2",
-      "title": "Rockstar Publishes Full GTA 6 Credits — But Beware, They Contain Major Spoilers",
-      "url": "https://ign.com/articles/rockstar-publishes-full-gta-6-credits-but-beware-they-contain-major-spoilers",
-      "source": "IGN",
-      "published_at_source": "2026-11-19T15:43:11+00:00",
-      "score": 15,
-      "event_key": "Rockstar Games publishes full GTA 6 credits containing spoilers",
-      "title_ru": "Rockstar опубликовала полные титры GTA 6, содержащие спойлеры",
-      "threads_teaser_ru": "Rockstar выложила в сеть полные титры GTA 6. В списке из 6000 имен подтвердились актеры главных героев, множество приглашенных знаменитостей и даже указаны уволенные ранее сотрудники. Внимание: в тексте присутствуют сюжетные спойлеры.",
-      "telegram_message_id": "2938",
-      "telegram_url": "https://t.me/gamepulse_newss/2938",
-      "telegram_published_at": "2026-11-19T16:47:35.458990+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/19/jason-and-lucia-02-landscape-1024x576-1795102471167.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-19T16:47:36.788054+00:00"
-    },
-    {
       "fingerprint": "2879ae8ee236e794a8d8a88f",
       "title": "Assassin's Creed Maker Ubisoft Confirms Further Layoffs, With 166 Jobs Lost From 2 Major Studios",
       "url": "https://ign.com/articles/ubisoft-cuts-166-jobs-assassins-creed",
@@ -20497,7 +20480,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/14/ss-e9051c7be3d5b8b7ccdc05518d3e278fc575485f-1920x1080-1797264683652.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-14T17:02:58.605955+00:00"
+    },
+    {
+      "fingerprint": "5a854c8c74d9f4243d8a2045",
+      "title": "Star Wars: KOTOR Remake Devs Talk Big Changes And Starting Over From Scratch",
+      "url": "https://gamespot.com/articles/star-wars-kotor-remake-devs-talk-big-changes-and-starting-over-from-scratch",
+      "source": "GameSpot",
+      "published_at_source": "2026-12-14T16:18:36+00:00",
+      "score": 12,
+      "event_key": "star_wars_kotor_remake_development_details_saber",
+      "title_ru": "Разработчики Star Wars: KOTOR Remake рассказали о создании игры с нуля",
+      "threads_teaser_ru": "Авторы Star Wars: KOTOR Remake из Saber Interactive и Mad Head Games рассказали о полном перезапуске разработки с нуля, сохранении оригинальной истории и новых деталях проекта.",
+      "telegram_message_id": "4138",
+      "telegram_url": "https://t.me/gamepulse_newss/4138",
+      "telegram_published_at": "2026-12-14T17:16:55.701255+00:00",
+      "threads_id": null,
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/ss_3001a026734fa0fe67dbfaf5522e2557fe882583.1920x1080.jpg?w=300"
     }
   ],
-  "updated_at": "2026-12-14T17:02:58.606061+00:00"
+  "updated_at": "2026-12-14T17:16:55.701352+00:00"
 }
