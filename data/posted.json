@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "4650b8354b2400c98fc25fd0",
-      "title": "As GTA 6 Skips Discs, GameStop CEO Says Digital-Only 'Has Hurt Consumers' and Retailers",
-      "url": "https://ign.com/articles/gamestop-ceo-blasts-digital-only-gta-6-no-disc",
-      "source": "IGN",
-      "published_at_source": "2026-11-19T12:46:36+00:00",
-      "score": 11,
-      "event_key": "gamestop-ceo-criticizes-digital-only-gta-6-release",
-      "title_ru": "Глава GameStop критикует отказ от физических дисков в GTA 6",
-      "threads_teaser_ru": "Генеральный директор GameStop Ryan Cohen заявил, что переход GTA 6 и всей индустрии на полностью цифровой формат ущемляет интересы игроков и розничных продавцов.",
-      "telegram_message_id": "2928",
-      "telegram_url": "https://t.me/gamepulse_newss/2928",
-      "telegram_published_at": "2026-11-19T13:03:09.631941+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/19/gettyimages-2304782431-1795091095449.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-19T13:03:11.064104+00:00"
-    },
-    {
       "fingerprint": "1003922d35d1b94ba05c6d37",
       "title": "GameStop CEO slams 'code-in-a-box' games in the wake of GTA 6's discless release",
       "url": "https://eurogamer.net/gta-6-discless-release-code-in-a-box-gamestop-ceo",
@@ -20496,7 +20479,23 @@
       "threads_id": "disabled",
       "image_url": "",
       "threads_published_at": "2026-12-14T14:32:49.498896+00:00"
+    },
+    {
+      "fingerprint": "ed300d6bce2a1268fff388d0",
+      "title": "Super Mario Galaxy Movie Helps Universal Reach A Box Office Milestone For Only The Second Time",
+      "url": "https://gamespot.com/articles/super-mario-galaxy-movie-helps-universal-reach-a-box-office-milestone-for-only-the-second-time",
+      "source": "GameSpot",
+      "published_at_source": "2026-12-14T14:26:24+00:00",
+      "score": 13,
+      "event_key": "Universal crosses 2 billion domestic box office 2026",
+      "title_ru": "Universal преодолела отметку в $2 млрд в домашнем прокате благодаря The Super Mario Galaxy Movie",
+      "threads_teaser_ru": "Киностудия Universal первой преодолела рубеж в $2 миллиарда в домашнем прокате по итогам 2026 года. В достижении этого результата помогли такие хиты, как The Super Mario Galaxy Movie и The Odyssey.",
+      "telegram_message_id": "4128",
+      "telegram_url": "https://t.me/gamepulse_newss/4128",
+      "telegram_published_at": "2026-12-14T14:47:17.150085+00:00",
+      "threads_id": null,
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/mariomovie.png?w=300"
     }
   ],
-  "updated_at": "2026-12-14T14:32:49.498976+00:00"
+  "updated_at": "2026-12-14T14:47:17.150208+00:00"
 }
