@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "4db5092bcfdf87d0ff357e22",
-      "title": "How to keep stolen cars and weapons in GTA 6",
-      "url": "https://polygon.com/gta-6-keep-stolen-vehicles-weapons-register",
-      "source": "Polygon",
-      "published_at_source": "2026-11-19T11:01:18+00:00",
-      "score": 7,
-      "event_key": "how to keep stolen vehicles and weapons in gta 6",
-      "title_ru": "Как сохранять украденный транспорт и оружие в GTA 6",
-      "threads_teaser_ru": "Узнайте, как в Grand Theft Auto 6 сохранить украденные автомобили и найденное оружие. Для машин потребуется регистрация или гараж, а оружие можно прятать в багажнике.",
-      "telegram_message_id": "2924",
-      "telegram_url": "https://t.me/gamepulse_newss/2924",
-      "telegram_published_at": "2026-11-19T11:47:07.870371+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/gta6-claim-vehicles-weapons-1.jpg?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-19T11:47:09.318399+00:00"
-    },
-    {
       "fingerprint": "9c65343d8ebdb75cf0fa8bc2",
       "title": "GTA 6 Estimated to Have Reached 20 Million Preorders Ahead of Launch",
       "url": "https://ign.com/articles/gta-6-estimated-to-have-reached-20-million-preorders-ahead-of-launch",
@@ -20496,7 +20479,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/nioh-series-header.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-14T13:32:05.455567+00:00"
+    },
+    {
+      "fingerprint": "8a5d573279b0fb5aee784184",
+      "title": "Top 10 Most Valuable Pokémon Cards of 2026",
+      "url": "https://ign.com/articles/top-most-valuable-pokemon-cards-2026",
+      "source": "IGN",
+      "published_at_source": "2026-12-14T11:07:00+00:00",
+      "score": 7,
+      "event_key": "top most valuable pokemon cards 2026 ign",
+      "title_ru": "Самые ценные карты Pokémon TCG в 2026 году",
+      "threads_teaser_ru": "IGN назвал самые дорогие карты Pokémon TCG 2026 года. Главными хитами стали редкие карты из набора 30th Celebration и турнирные промо-награды, а рекордсменами — версии RGB Rare Mew, чья цена превышает $4000.",
+      "telegram_message_id": "4124",
+      "telegram_url": "https://t.me/gamepulse_newss/4124",
+      "telegram_published_at": "2026-12-14T13:47:02.588525+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/08/top-most-valuable-pokemon-cards-2026-1796743688207.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-14T13:32:05.455662+00:00"
+  "updated_at": "2026-12-14T13:47:02.588627+00:00"
 }
