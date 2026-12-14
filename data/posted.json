@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "61685560a9409f30d93ffb76",
-      "title": "43 Army Members Reenlisted in Exchange for Paid Time Off to Play GTA 6",
-      "url": "https://ign.com/articles/43-army-members-reenlisted-in-exchange-for-paid-time-off-to-play-gta-6",
-      "source": "IGN",
-      "published_at_source": "2026-11-18T23:00:30+00:00",
-      "score": 11,
-      "event_key": "army members reenlisted for gta 6 paid time off",
-      "title_ru": "43 военнослужащих продлили контракт ради отгулов для игры в Grand Theft Auto VI",
-      "threads_teaser_ru": "43 военнослужащих американской армии продлили контракт в обмен на четыре дня оплачиваемого отпуска для игры в Grand Theft Auto VI. Стали известны подробности необычной акции из Форт-Стюарта.",
-      "telegram_message_id": "2905",
-      "telegram_url": "https://t.me/gamepulse_newss/2905",
-      "telegram_published_at": "2026-11-19T00:46:53.624715+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/17/gta-6-spekulationen-beziehungssystem-1794933650291.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-19T00:46:54.936247+00:00"
-    },
-    {
       "fingerprint": "6897c5e5d1df301fc03681d9",
       "title": "The New Game That Will Be Pulling Me Away From GTA 6",
       "url": "https://gamespot.com/articles/the-new-game-that-will-be-pulling-me-away-from-gta-6",
@@ -20492,7 +20475,24 @@
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/aaaaqsvwbmutuyygxfebvcswpskx9vscutyezcvln4bmjy5p2d4pwu51_oflom3na20dbxxonxrs7ee9kr-qdczlqzr0ize-yjcjafijzt4_yyl15aopiprohh05jfdl7plobqbnyjhxiyqv8fy8qlhtl9dn.jpg?w=1200&h=675&fit=crop",
       "video_url": "https://video.polygonimages.com/2026/09/i-read-all-337-books-in-skyrim-so-you-don-t-have-to-unraveled-1790248492.mp4",
       "threads_published_at": "2026-12-14T02:17:03.234439+00:00"
+    },
+    {
+      "fingerprint": "4487d8435edb72e797deab21",
+      "title": "Star Wars Officially Bringing Back Ezra and Thrawn for New 2027 Release",
+      "url": "https://polygon.com/star-wars-ahsoka-escape-from-thrawn-2027",
+      "source": "Polygon",
+      "published_at_source": "2026-12-14T03:11:17+00:00",
+      "score": 8,
+      "event_key": "star-wars-ahkosa-escape-from-thrawn-comic-2027",
+      "title_ru": "Анонсирован комикс Star Wars: Ahsoka — Escape from Thrawn",
+      "threads_teaser_ru": "Marvel Comics выпустит комикс Star Wars: Ahsoka — Escape from Thrawn, который расскажет о неизведанных приключениях Эзры Бриджера перед вторым сезоном шоу на Disney+.",
+      "telegram_message_id": "4105",
+      "telegram_url": "https://t.me/gamepulse_newss/4105",
+      "telegram_published_at": "2026-12-14T03:16:50.353102+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/21852109/thrawn_treason_interview_tall.jpg?w=1200&h=675&fit=crop",
+      "video_url": "https://video.polygonimages.com/2026/08/star-wars-ahsoka-season-2-teaser-trailer-streaming-january-20-on-disney-1786876555.mp4"
     }
   ],
-  "updated_at": "2026-12-14T02:17:03.234534+00:00"
+  "updated_at": "2026-12-14T03:16:50.353210+00:00"
 }
