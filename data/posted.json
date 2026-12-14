@@ -20494,9 +20494,10 @@
       "telegram_message_id": "4141",
       "telegram_url": "https://t.me/gamepulse_newss/4141",
       "telegram_published_at": "2026-12-14T18:02:56.362929+00:00",
-      "threads_id": null,
-      "image_url": "https://assets-prd.ignimgs.com/2026/12/14/the-lord-of-the-rings-the-hunt-for-gollum-trailer-1797268544434.png?width=1280&format=jpg&auto=webp&quality=80"
+      "threads_id": "disabled",
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/14/the-lord-of-the-rings-the-hunt-for-gollum-trailer-1797268544434.png?width=1280&format=jpg&auto=webp&quality=80",
+      "threads_published_at": "2026-12-14T18:02:57.862020+00:00"
     }
   ],
-  "updated_at": "2026-12-14T18:02:56.363032+00:00"
+  "updated_at": "2026-12-14T18:02:57.862112+00:00"
 }
