@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "b96191923d7f36d7142d82ee",
-      "title": "Ignore that other game about crime that's out and burgle some ugly farmhouses in Keepsake County, a \"midwestern stealth game\" with a 2000s Cartoon Network vibe",
-      "url": "https://rockpapershotgun.com/ignore-that-other-game-about-crime-thats-out-and-burgle-some-ugly-farmhouses-in-keepsake-county-a-midwestern-stealth-game-with-a-2000s-cartoon-network-vibe",
-      "source": "Rock Paper Shotgun",
-      "published_at_source": "2026-11-19T17:05:40+00:00",
-      "score": 12,
-      "event_key": "Keepsake County stealth game release Steam",
-      "title_ru": "Состоялся релиз стелс-игры Keepsake County",
-      "threads_teaser_ru": "Пока внимание многих приковано к другим крупным релизам, в Steam вышла Keepsake County. Это «среднезападная стелс-игра» с процедурной генерацией уровней, где нужно грабить дома и продумывать пути отхода. Главная особенность — системный подход к планированию ограблений.",
-      "telegram_message_id": "2944",
-      "telegram_url": "https://t.me/gamepulse_newss/2944",
-      "telegram_published_at": "2026-11-19T19:03:35.313875+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/keepsake-county.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-19T19:03:36.792202+00:00"
-    },
-    {
       "fingerprint": "e4fc233fcce1e09f5a0b1507",
       "title": "World of Warcraft: Forever has more weekly players than WoW has seen in 15 years, says Blizzard",
       "url": "https://eurogamer.net/wow-forever-weekly-players-15-years",
@@ -20496,7 +20479,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/A-lot-of-Yoshis-racing-in-Mario-Kart-World.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-14T18:32:22.470865+00:00"
+    },
+    {
+      "fingerprint": "9dd96c92ea66d9a90ba573f6",
+      "title": "Amid Half-Life 3 Rumors, Valve Officially Brings Back a Half-Life 2 Release",
+      "url": "https://polygon.com/valve-half-life-2-raising-the-bar-book-half-life-3-news",
+      "source": "Polygon",
+      "published_at_source": "2026-12-14T18:13:39+00:00",
+      "score": 10,
+      "event_key": "valve_releasing_expanded_half_life_2_raising_the_bar_book",
+      "title_ru": "Valve перевыпустит книгу Half-Life 2: Raising the Bar с материалами об отмененном эпизоде",
+      "threads_teaser_ru": "Valve возвращает легендарную книгу Half-Life 2: Raising the Bar. Переиздание получит новые страницы об отмененном Half-Life 2: Episode Three и предисловие от Гейба Ньюэлла.",
+      "telegram_message_id": "4144",
+      "telegram_url": "https://t.me/gamepulse_newss/4144",
+      "telegram_published_at": "2026-12-14T18:47:32.344986+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/ss_ffb00abd45012680e4f209355ec81f961b6dd1fb-1920x1080.jpg?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-12-14T18:32:22.470985+00:00"
+  "updated_at": "2026-12-14T18:47:32.345073+00:00"
 }
