@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "f27491ffcf1182745384c6de",
-      "title": "GTA 6's Viral NPC May Actually Have a Dark Secret",
-      "url": "https://ign.com/articles/gta-6-mandy-serial-killer",
-      "source": "IGN",
-      "published_at_source": "2026-11-19T22:38:34+00:00",
-      "score": 11,
-      "event_key": "GTA 6 Mandy NPC dark secret investigation",
-      "title_ru": "Фанаты GTA 6 обнаружили пугающие детали в истории персонажа по имени Mandy",
-      "threads_teaser_ru": "Похоже, у Mandy из GTA 6 есть очень мрачный секрет. Фанаты начали исследовать её дом после выполнения миссии и нашли улики, указывающие на возможные убийства. Что именно скрывает эта героиня, которую игроки изначально приняли за обычного NPC?",
-      "telegram_message_id": "2952",
-      "telegram_url": "https://t.me/gamepulse_newss/2952",
-      "telegram_published_at": "2026-11-19T23:02:45.973515+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/19/gta-6-mandy-1795125785845.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-19T23:02:48.256372+00:00"
-    },
-    {
       "fingerprint": "f5884a6033ad86ad72b0a3b4",
       "title": "Valve Warns of a Possible Steam Machine Price Hike",
       "url": "https://polygon.com/steam-machine-possible-price-hike",
@@ -20496,7 +20479,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets.nintendo.com/image/upload/v1643742733/ncom/global/social-share.jpg",
       "threads_published_at": "2026-12-14T20:32:29.424851+00:00"
+    },
+    {
+      "fingerprint": "698176472c7dbc9901f74c3b",
+      "title": "Wizards of the Coast Just Issued the Biggest Commander Rules Change in Years",
+      "url": "https://ign.com/articles/wizards-of-the-coast-just-issued-the-biggest-commander-rules-change-in-years",
+      "source": "IGN",
+      "published_at_source": "2026-12-14T18:47:06+00:00",
+      "score": 9,
+      "event_key": "wizards-of-the-coast-commander-bracket-system-update",
+      "title_ru": "Wizards of the Coast внесла крупнейшие изменения в правила Commander за последние годы",
+      "threads_teaser_ru": "Wizards of the Coast обновила систему брекетов для формата Commander в Magic: The Gathering. Третий брекет разделили на две категории, а четвертый и пятый объединили, изменив правила для быстрых мана-карт и комбинаций.",
+      "telegram_message_id": "4152",
+      "telegram_url": "https://t.me/gamepulse_newss/4152",
+      "telegram_published_at": "2026-12-14T20:47:31.921750+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2025/07/10/ign-mtglobstercheflead-1752163435885.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-14T20:32:29.424933+00:00"
+  "updated_at": "2026-12-14T20:47:31.921848+00:00"
 }
