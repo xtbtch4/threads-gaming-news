@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "8e26b1cd97d68eeb07a485dd",
-      "title": "How To Ditch The Cops In GTA 6",
-      "url": "https://gamespot.com/videos/how-to-ditch-the-cops-in-gta-6",
-      "source": "GameSpot",
-      "published_at_source": "2026-11-19T08:00:00+00:00",
-      "score": 9,
-      "event_key": "gta 6 police escape guide gamespot",
-      "title_ru": "Как оторваться от полиции в Grand Theft Auto VI",
-      "threads_teaser_ru": "Полиция в Grand Theft Auto VI представляет серьезную угрозу для игроков, но несколько полезных стратегий помогут легко оторваться от преследования.",
-      "telegram_message_id": "2913",
-      "telegram_url": "https://t.me/gamepulse_newss/2913",
-      "telegram_published_at": "2026-11-19T08:16:56.988487+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/11/GTA5_LoseTheCops_V1.jpg?w=300",
-      "threads_published_at": "2026-11-19T08:16:58.733549+00:00"
-    },
-    {
       "fingerprint": "0f5f3241c482071d9d56bfe1",
       "title": "GTA 6 – 13 Things I Wish I Knew",
       "url": "https://gamespot.com/videos/gta-6-13-things-i-wish-i-knew",
@@ -20494,7 +20477,23 @@
       "threads_id": "disabled",
       "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/hollow-knight-silksong-fishing.jpg?w=300",
       "threads_published_at": "2026-12-14T10:47:28.928242+00:00"
+    },
+    {
+      "fingerprint": "e1805f24563d0ae542664025",
+      "title": "Kevin Feige Says Miles Morales Isn't in Avengers: Secret Wars, but Plays Coy on Tom Holland's Spider-Man Turning Up",
+      "url": "https://ign.com/articles/kevin-feige-says-miles-morales-isnt-in-avengers-secret-wars-but-plays-coy-on-tom-hollands-spider-man-turning-up",
+      "source": "IGN",
+      "published_at_source": "2026-12-14T10:11:10+00:00",
+      "score": 9,
+      "event_key": "Kevin Feige confirms Miles Morales not in Avengers: Secret Wars",
+      "title_ru": "Kevin Feige опроверг появление Miles Morales в фильме Avengers: Secret Wars",
+      "threads_teaser_ru": "Глава Marvel Studios развеял слухи об участии Miles Morales в фильме Avengers: Secret Wars. Kevin Feige объяснил отсутствие героя особенностями повествования киновселенной, но оставил открытым вопрос о возможном появлении Tom Holland.",
+      "telegram_message_id": "4113",
+      "telegram_url": "https://t.me/gamepulse_newss/4113",
+      "telegram_published_at": "2026-12-14T11:02:38.001600+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2024/02/13/live-action-miles-morales-movie-update-1707829705636.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-14T10:47:28.928317+00:00"
+  "updated_at": "2026-12-14T11:02:38.001703+00:00"
 }
