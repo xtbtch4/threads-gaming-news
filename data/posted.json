@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "c86b8fc0b9ea22472cfc18c6",
-      "title": "Dead by Daylight Teases the Arrival of the King of Monsters",
-      "url": "https://polygon.com/godzilla-dead-by-daylight",
-      "source": "Polygon",
-      "published_at_source": "2026-11-19T11:20:38+00:00",
-      "score": 10,
-      "event_key": "dead_by_daylight_godzilla_teaser_hartshorne_mall",
-      "title_ru": "Dead by Daylight тизерит появление Godzilla",
-      "threads_teaser_ru": "Студия Behaviour Interactive выпустила интригующий тизер для Dead by Daylight, намекающий на кроссовер с Godzilla и появление карты Hartshorne Mall уже 24 ноября.",
-      "telegram_message_id": "2923",
-      "telegram_url": "https://t.me/gamepulse_newss/2923",
-      "telegram_published_at": "2026-11-19T11:32:55.934075+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/mcdgomi_ec012.jpg?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-19T11:32:57.684248+00:00"
-    },
-    {
       "fingerprint": "4db5092bcfdf87d0ff357e22",
       "title": "How to keep stolen cars and weapons in GTA 6",
       "url": "https://polygon.com/gta-6-keep-stolen-vehicles-weapons-register",
@@ -20496,7 +20479,23 @@
       "image_url": "https://blog.playstation.com/tachyon/2026/12/e3f92b4bcb83f3cb74f79086a8dd43a3207566e7.jpeg",
       "video_url": "https://stream.mux.com/SfV66n4BMQVhQtCfbSVDM63TO5RMZtbQooApmrex3OM/capped-1080p.mp4?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJzdWIiOiJTZlY2Nm40Qk1RVmhRdENmYlNWRE02M1RPNVJNWnRiUW9vQXBtcmV4M09NIiwiYXVkIjoidiIsImV4cCI6MTc5NzI5NzI4Mywia2lkIjoiNEw1eU9janJWMU5VcVZ6Y1V2SkJuMXdUbTRlVEdHOU1oMDIwMVlrNWp1OU5BIn0.V9LqNzNDiXf8QC6ZI9VOm7hqVLxYcBZKcwNkWPaXAH5zlOD0FFJFRRwy0cllvIhB7wSqpDkZyDwZIA_9FnIglDV-qqjPkaxoovAXcjtFz1C2WASSVxDAF48xdRfkCgGzEH5b3SQpERylY1Z2HgHoNFobKbCJ_j_L3Nf7pIwuvX7QgxAHILTVte_EEJUgq83w9rXjRz1w2yL3LvaDQg-2jC1mz0vtpHnEkxFNXX67mHyruTgHOeK07469Tjczi3UiXJr3CZc14tIdtpHGd4PvBJD8VMSCTYI_qYFIPzpWfhRyMcRo1iIv2t4cCLgLCF_TPwKUESEaZxoHgfdAi_DvyQ",
       "threads_published_at": "2026-12-14T13:17:06.436358+00:00"
+    },
+    {
+      "fingerprint": "6fef8ac223bcfd167ffb478f",
+      "title": "Are we going to get Nioh 4? \"Nothing has been decided yet\", says Team Ninja, but the studio would \"like to create a Nioh with a fresh perspective\"",
+      "url": "https://eurogamer.net/nioh-4-interview-fresh-perspective-team-ninja",
+      "source": "Eurogamer",
+      "published_at_source": "2026-12-14T13:06:30+00:00",
+      "score": 8,
+      "event_key": "team_ninja_discusses_future_of_nioh_series",
+      "title_ru": "Team Ninja высказалась о возможном будущем серии Nioh",
+      "threads_teaser_ru": "Продюсер Team Ninja поделился мыслями о будущем франшизы Nioh после выхода финального DLC для Nioh 3. Выйдет ли продолжение и что говорят разработчики?",
+      "telegram_message_id": "4123",
+      "telegram_url": "https://t.me/gamepulse_newss/4123",
+      "telegram_published_at": "2026-12-14T13:32:04.017356+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/nioh-series-header.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-14T13:17:06.436457+00:00"
+  "updated_at": "2026-12-14T13:32:04.017458+00:00"
 }
