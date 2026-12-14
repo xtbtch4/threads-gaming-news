@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "6f71dcb19508e43336db54a6",
-      "title": "GTA 6's Prologue Can Go Way More Differently Than You Might Think",
-      "url": "https://ign.com/articles/gta-6s-prologue-can-go-way-more-differently-than-you-might-think",
-      "source": "IGN",
-      "published_at_source": "2026-11-19T10:30:00+00:00",
-      "score": 9,
-      "event_key": "gta-6 prologue police escape details",
-      "title_ru": "Детали прохождения пролога в GTA 6",
-      "threads_teaser_ru": "Оказывается, в прологе GTA 6 можно успешно уйти от погони полиции на Seashark, но игра всё равно найдет способ вернуть героиню к сюжетным событиям.",
-      "telegram_message_id": "2921",
-      "telegram_url": "https://t.me/gamepulse_newss/2921",
-      "telegram_published_at": "2026-11-19T11:02:26.163174+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/19/prologue-blog-1795085546484.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-19T11:02:27.707661+00:00"
-    },
-    {
       "fingerprint": "ab3e261933f1f2dd2582a8c2",
       "title": "GTA 6 – Clean Bank Robbery Gameplay",
       "url": "https://gamespot.com/videos/gta-6-clean-bank-robbery-gameplay",
@@ -20495,7 +20478,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/batman-arkham-city-batman-perched-on-a-ledge.jpg?w=1200&h=675&fit=crop",
       "threads_published_at": "2026-12-14T12:47:16.762790+00:00"
+    },
+    {
+      "fingerprint": "be2ed236bc17d121120db172",
+      "title": "The Reason Why CD Projekt Red Finds Casting A-List Stars 'Extremely Valuable'",
+      "url": "https://ign.com/articles/the-reason-why-cd-projekt-red-finds-casting-a-list-stars-extremely-valuable",
+      "source": "IGN",
+      "published_at_source": "2026-12-14T12:07:35+00:00",
+      "score": 9,
+      "event_key": "CD Projekt Red explains casting strategy for AAA stars",
+      "title_ru": "CD Projekt Red объяснила стратегию привлечения голливудских звезд",
+      "threads_teaser_ru": "Зачем CD Projekt Red приглашают Леди Гагу и Киану Ривза? Студия объяснила, что звездные актеры помогают связать игровой мир с реальностью и добавить глубины персонажам, но только если они по-настоящему подходят под образ, не ломая атмосферу проекта.",
+      "telegram_message_id": "4121",
+      "telegram_url": "https://t.me/gamepulse_newss/4121",
+      "telegram_published_at": "2026-12-14T13:02:48.020964+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/11/screenshot-2026-12-11-012933-1796952590105.png?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-14T12:47:16.762880+00:00"
+  "updated_at": "2026-12-14T13:02:48.021062+00:00"
 }
