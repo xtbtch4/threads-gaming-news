@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "81d7ffd7d526e062eb661e9f",
-      "title": "GTA 6 Has Police Departments Across America Begging People Not to Commit Crimes IRL",
-      "url": "https://ign.com/articles/gta-6-has-police-departments-across-america-begging-people-not-to-commit-crimes-irl",
-      "source": "IGN",
-      "published_at_source": "2026-11-19T23:55:01+00:00",
-      "score": 11,
-      "event_key": "police departments advise players not to replicate GTA 6 crimes",
-      "title_ru": "Полиция США призывает геймеров не повторять преступления из GTA 6 в реальности",
-      "threads_teaser_ru": "Релиз GTA 6 заставил полицию США публиковать напоминания о том, что преступления в игре и в жизни — это не одно и то же. Департаменты Атланты и Сан-Хуана призывают игроков оставлять опасное поведение в виртуальном мире, чтобы избежать реальных тюремных сроков.",
-      "telegram_message_id": "2956",
-      "telegram_url": "https://t.me/gamepulse_newss/2956",
-      "telegram_published_at": "2026-11-20T00:02:52.429261+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/19/gta-6-jason-hoodie-1795130436791.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-20T00:02:54.285397+00:00"
-    },
-    {
       "fingerprint": "702096451bb451ecfd0f6d63",
       "title": "The Acer Nitro RX 9060 XT Gaming PC Offers Great 1440p Gaming Performance for $1,110 for Black Friday",
       "url": "https://ign.com/articles/acer-nitro-radeon-rx-9060-xt-gaming-pc-deal-november-2026",
@@ -20496,7 +20479,24 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/ambrosia_06.jpg?w=1600&h=900&fit=crop",
       "threads_published_at": "2026-12-14T21:31:58.221324+00:00"
+    },
+    {
+      "fingerprint": "2f1d3be95c9182bae46cc470",
+      "title": "Behind the scenes of Outbound’s Meet the Locals update, out today on PS5",
+      "url": "https://blog.playstation.com/2026/12/14/behind-the-scenes-of-outbounds-meet-the-locals-update-out-today-on-ps5",
+      "source": "PlayStation Blog",
+      "published_at_source": "2026-12-14T15:00:47+00:00",
+      "score": 8,
+      "event_key": "Outbound Meet the Locals update release on PS5",
+      "title_ru": "Для Outbound вышло обновление Meet the Locals на PS5",
+      "threads_teaser_ru": "В Outbound на PS5 вышло масштабное обновление Meet the Locals. В игре появились уникальные NPC с проработанными диалогами, которые зависят от погоды, прогресса игрока и других условий. Также добавлен новый «Журнал» для отслеживания встреч.",
+      "telegram_message_id": "4156",
+      "telegram_url": "https://t.me/gamepulse_newss/4156",
+      "telegram_published_at": "2026-12-14T21:47:30.693704+00:00",
+      "threads_id": null,
+      "image_url": "https://blog.playstation.com/tachyon/2026/12/a4d5e67efeeef6fff19cd27e9d2d9728dce4ee01.jpg",
+      "video_url": "https://stream.mux.com/ILiULJxNNweBpiCSAEu1DjoeqQlUD4bL4gjf01FDMCc8/capped-1080p.mp4?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJzdWIiOiJJTGlVTEp4Tk53ZUJwaUNTQUV1MURqb2VxUWxVRDRiTDRnamYwMUZETUNjOCIsImF1ZCI6InYiLCJleHAiOjE3OTczMjc5NjQsImtpZCI6IjRMNXlPY2pyVjFOVXFWemNVdkpCbjF3VG00ZVRHRzlNaDAyMDFZazVqdTlOQSJ9.O6Zr6BTI2dV9kxT89Lh2RAJA1PCk1Rm522ZH3-k9E_hpDrkhbf9QtozXranPGgMUGfz3gjnYfJVrt3YYhuAGo_IT-5VfiafRMPn2Ye0vStcKTdhlq5l0ohGipna49HjBNc5oH0_O53oJmKCG2d9ot_vPUoGaJvqN8b4Y6SXhox20bInHm_wdMlQ5t7-fG5ON2s-hTqcFFPVa4fU98ys74bahWN5bwg-l0IBw2o0C67bvuJR0s1qGhv2aPVOVQ16n1U6wWfGq9M5N3z5CAZLAjceC5eLoWh52FeY9dSM0QDMvjfDqeqx7azhhTqWm2GNcozcZ-GewRbny_w0Nu9nfYg"
     }
   ],
-  "updated_at": "2026-12-14T21:31:58.221412+00:00"
+  "updated_at": "2026-12-14T21:47:30.693820+00:00"
 }
