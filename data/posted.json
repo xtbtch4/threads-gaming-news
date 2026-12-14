@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "9323c0bc3fd91c9de2d77841",
-      "title": "GTA 6 Devs Are Still Worried About Layoffs, Despite Making One of the Most Successful Games Ever Made",
-      "url": "https://ign.com/articles/gta-6-devs-are-still-worried-about-layoffs-despite-making-one-of-the-most-successful-games-ever-made",
-      "source": "IGN",
-      "published_at_source": "2026-11-19T19:38:02+00:00",
-      "score": 15,
-      "event_key": "gta-6-developers-worry-about-layoffs-and-unionization",
-      "title_ru": "Разработчики GTA 6 опасаются увольнений на фоне успехов игры",
-      "threads_teaser_ru": "Несмотря на огромный коммерческий успех GTA 6, разработчики игры переживают из-за возможных увольнений и влияния искусственного интеллекта на индустрию.",
-      "telegram_message_id": "2946",
-      "telegram_url": "https://t.me/gamepulse_newss/2946",
-      "telegram_published_at": "2026-11-19T20:02:29.998642+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/19/ultimate-edition-goodtime-gear-01-1782295792418-1795067565426.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-19T20:02:31.496678+00:00"
-    },
-    {
       "fingerprint": "50387872dda2ddc01e3fe63e",
       "title": "GTA 6 Players Should Change This One Setting Before Anything Else",
       "url": "https://polygon.com/gta-6-movement-speed-settings",
@@ -20496,7 +20479,23 @@
       "threads_id": "disabled",
       "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/kotorremake.png?w=300",
       "threads_published_at": "2026-12-14T19:02:46.654778+00:00"
+    },
+    {
+      "fingerprint": "1e5ce2cd7bda55b9453802cf",
+      "title": "GTA 6 Players Have Found A Pretty Crappy Way To Rob Jewelry Stores",
+      "url": "https://gamespot.com/articles/gta-6-players-have-found-a-pretty-crappy-way-to-rob-jewelry-stores",
+      "source": "GameSpot",
+      "published_at_source": "2026-12-14T07:50:00+00:00",
+      "score": 10,
+      "event_key": "gta-6-players-find-crappy-way-to-rob-jewelry-stores",
+      "title_ru": "Игроки GTA 6 нашли необычный способ грабить ювелирные магазины",
+      "threads_teaser_ru": "Сообщество GTA 6 обнаружило оригинальный и весьма специфический способ грабить ювелирные магазины в игре. Этот метод позволяет совершить преступление без каких-либо рисков для игрока.",
+      "telegram_message_id": "4146",
+      "telegram_url": "https://t.me/gamepulse_newss/4146",
+      "telegram_published_at": "2026-12-14T19:17:34.531343+00:00",
+      "threads_id": null,
+      "image_url": ""
     }
   ],
-  "updated_at": "2026-12-14T19:02:46.654878+00:00"
+  "updated_at": "2026-12-14T19:17:34.531428+00:00"
 }
