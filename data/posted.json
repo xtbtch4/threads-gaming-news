@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "ab3e261933f1f2dd2582a8c2",
-      "title": "GTA 6 – Clean Bank Robbery Gameplay",
-      "url": "https://gamespot.com/videos/gta-6-clean-bank-robbery-gameplay",
-      "source": "GameSpot",
-      "published_at_source": "2026-11-19T11:00:00+00:00",
-      "score": 15,
-      "event_key": "gta-6-bank-robbery-gameplay-rockstar",
-      "title_ru": "Геймплей ограбления банка в GTA 6",
-      "threads_teaser_ru": "Издание GameSpot показало новый видеоролик по Grand Theft Auto VI от Rockstar. В ролике главные герои Jason и Lucia практически безупречно грабят банк, демонстрируя важную часть игрового процесса.",
-      "telegram_message_id": "2922",
-      "telegram_url": "https://t.me/gamepulse_newss/2922",
-      "telegram_published_at": "2026-11-19T11:17:10.328351+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/11/GTAVI_FlawlessBankRobbery_site.jpg?w=300",
-      "threads_published_at": "2026-11-19T11:17:12.154327+00:00"
-    },
-    {
       "fingerprint": "c86b8fc0b9ea22472cfc18c6",
       "title": "Dead by Daylight Teases the Arrival of the King of Monsters",
       "url": "https://polygon.com/godzilla-dead-by-daylight",
@@ -20495,7 +20478,24 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/11/screenshot-2026-12-11-012933-1796952590105.png?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-14T13:02:49.648762+00:00"
+    },
+    {
+      "fingerprint": "6e7ff2808bfd47b8dbee141d",
+      "title": "PBA Pro Bowling 2027 rolls onto PS5 December 17",
+      "url": "https://blog.playstation.com/2026/12/14/pba-pro-bowling-2027-rolls-onto-ps5-december-17",
+      "source": "PlayStation Blog",
+      "published_at_source": "2026-12-14T13:00:11+00:00",
+      "score": 16,
+      "event_key": "pba_pro_bowling_2027_ps5_release_december",
+      "title_ru": "PBA Pro Bowling 2027 выходит на PS5 17 декабря",
+      "threads_teaser_ru": "Релиз PBA Pro Bowling 2027 на PS5 состоится 17 декабря. Авторы обещают полностью переработанную физику мячей и кеглей, а также три новых режима для сетевой игры.",
+      "telegram_message_id": "4122",
+      "telegram_url": "https://t.me/gamepulse_newss/4122",
+      "telegram_published_at": "2026-12-14T13:17:03.862184+00:00",
+      "threads_id": null,
+      "image_url": "https://blog.playstation.com/tachyon/2026/12/e3f92b4bcb83f3cb74f79086a8dd43a3207566e7.jpeg",
+      "video_url": "https://stream.mux.com/SfV66n4BMQVhQtCfbSVDM63TO5RMZtbQooApmrex3OM/capped-1080p.mp4?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJzdWIiOiJTZlY2Nm40Qk1RVmhRdENmYlNWRE02M1RPNVJNWnRiUW9vQXBtcmV4M09NIiwiYXVkIjoidiIsImV4cCI6MTc5NzI5NzI4Mywia2lkIjoiNEw1eU9janJWMU5VcVZ6Y1V2SkJuMXdUbTRlVEdHOU1oMDIwMVlrNWp1OU5BIn0.V9LqNzNDiXf8QC6ZI9VOm7hqVLxYcBZKcwNkWPaXAH5zlOD0FFJFRRwy0cllvIhB7wSqpDkZyDwZIA_9FnIglDV-qqjPkaxoovAXcjtFz1C2WASSVxDAF48xdRfkCgGzEH5b3SQpERylY1Z2HgHoNFobKbCJ_j_L3Nf7pIwuvX7QgxAHILTVte_EEJUgq83w9rXjRz1w2yL3LvaDQg-2jC1mz0vtpHnEkxFNXX67mHyruTgHOeK07469Tjczi3UiXJr3CZc14tIdtpHGd4PvBJD8VMSCTYI_qYFIPzpWfhRyMcRo1iIv2t4cCLgLCF_TPwKUESEaZxoHgfdAi_DvyQ"
     }
   ],
-  "updated_at": "2026-12-14T13:02:49.648857+00:00"
+  "updated_at": "2026-12-14T13:17:03.862294+00:00"
 }
