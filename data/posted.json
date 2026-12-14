@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "45aa6f7c7c33be60b74f12d8",
-      "title": "Now That I've Played GTA 6 on PS5 Pro, Here's What I Want Out of the PC Version",
-      "url": "https://ign.com/articles/now-that-ive-played-gta-6-on-ps5-pro-heres-what-i-want-out-of-the-pc-version",
-      "source": "IGN",
-      "published_at_source": "2026-11-19T16:51:41+00:00",
-      "score": 13,
-      "event_key": "ign editor shares expectations for pc version of gta 6",
-      "title_ru": "Чего ожидать от ПК-версии GTA 6 после игры на PS5 Pro",
-      "threads_teaser_ru": "Редактор IGN поделилась ожиданиями от ПК-версии GTA 6 после игры на консолях. Каких улучшений в частоте кадров, графике и технологиях стоит ждать на персональных компьютерах?",
-      "telegram_message_id": "2941",
-      "telegram_url": "https://t.me/gamepulse_newss/2941",
-      "telegram_published_at": "2026-11-19T18:17:06.215739+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/19/gtavi-37-1795107050305.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-19T18:17:07.637660+00:00"
-    },
-    {
       "fingerprint": "dc4577d2e2686f2012b6aec2",
       "title": "Disney Plus Reveals Official Cast for Zombie Apocalypse Reboot of Classic Comic",
       "url": "https://polygon.com/disney-afterlife-with-archie-cast-revealed",
@@ -20497,7 +20480,23 @@
       "threads_id": "disabled",
       "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/masseffect.png?w=300",
       "threads_published_at": "2026-12-14T17:46:56.457342+00:00"
+    },
+    {
+      "fingerprint": "28314940e3acb33391f4388f",
+      "title": "The Lord of the Rings: The Hunt for Gollum Trailer Reveals First Look at Younger Aragorn, Gandalf, and More",
+      "url": "https://ign.com/articles/the-lord-of-the-rings-the-hunt-for-gollum-trailer-reveals-first-look-at-younger-aragorn-gandalf-and-more",
+      "source": "IGN",
+      "published_at_source": "2026-12-14T17:19:29+00:00",
+      "score": 13,
+      "event_key": "the lord of the rings the hunt for gollum trailer release",
+      "title_ru": "Вышел первый трейлер фильма The Lord of the Rings: The Hunt for Gollum",
+      "threads_teaser_ru": "Опубликован первый трейлер фильма The Lord of the Rings: The Hunt for Gollum с молодыми Арагорном, Гэндальфом и другими знакомыми героями.",
+      "telegram_message_id": "4141",
+      "telegram_url": "https://t.me/gamepulse_newss/4141",
+      "telegram_published_at": "2026-12-14T18:02:56.362929+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/14/the-lord-of-the-rings-the-hunt-for-gollum-trailer-1797268544434.png?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-14T17:46:56.457524+00:00"
+  "updated_at": "2026-12-14T18:02:56.363032+00:00"
 }
