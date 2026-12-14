@@ -20493,9 +20493,10 @@
       "telegram_message_id": "4148",
       "telegram_url": "https://t.me/gamepulse_newss/4148",
       "telegram_published_at": "2026-12-14T19:47:34.223292+00:00",
-      "threads_id": null,
-      "image_url": "https://assetsio.gnwcdn.com/spyro-a-realm-beyond_8C8Z8vc.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+      "threads_id": "disabled",
+      "image_url": "https://assetsio.gnwcdn.com/spyro-a-realm-beyond_8C8Z8vc.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "threads_published_at": "2026-12-14T19:47:35.949714+00:00"
     }
   ],
-  "updated_at": "2026-12-14T19:47:34.223377+00:00"
+  "updated_at": "2026-12-14T19:47:35.949833+00:00"
 }
