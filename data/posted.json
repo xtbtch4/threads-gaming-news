@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "8a48f47982595265535ed5c8",
-      "title": "GTA 6 Cast List: Who plays Jason, Lucia and More",
-      "url": "https://polygon.com/gta-6-cast-list-actors-cameos-grand-theft-auto",
-      "source": "Polygon",
-      "published_at_source": "2026-11-19T05:01:18+00:00",
-      "score": 11,
-      "event_key": "grand-theft-auto-6-cast-actors-revealed",
-      "title_ru": "Актёрский состав Grand Theft Auto 6: кто озвучил главных героев",
-      "threads_teaser_ru": "Стало известно, кто озвучил главных героев и ключевых персонажей в Grand Theft Auto 6. В актёрский состав вошли Дилан Рурк, Манни Л. Перес, Боб Мойнихан и Стивен Рут.",
-      "telegram_message_id": "2912",
-      "telegram_url": "https://t.me/gamepulse_newss/2912",
-      "telegram_published_at": "2026-11-19T08:02:16.486739+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/vintage_vice_city_pack_exclusive_looks_01-1.jpg?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-19T08:02:17.969140+00:00"
-    },
-    {
       "fingerprint": "8e26b1cd97d68eeb07a485dd",
       "title": "How To Ditch The Cops In GTA 6",
       "url": "https://gamespot.com/videos/how-to-ditch-the-cops-in-gta-6",
@@ -20494,7 +20477,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/path-of-exile-2_SYf71x8.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-14T10:17:04.327437+00:00"
+    },
+    {
+      "fingerprint": "834cadad1be4461d1beb4234",
+      "title": "Hollow Knight Silksong Fishing Guide – How To Get The Linecaster, All Fish Locations, And More",
+      "url": "https://gamespot.com/articles/hollow-knight-silksong-fishing-all-fish-lures-rewards",
+      "source": "GameSpot",
+      "published_at_source": "2026-12-14T10:13:14+00:00",
+      "score": 7,
+      "event_key": "Hollow Knight Silksong fishing minigame guide",
+      "title_ru": "В Hollow Knight: Silksong появилась мини-игра с рыбалкой",
+      "threads_teaser_ru": "В Hollow Knight: Silksong добавили рыбалку. Чтобы собрать полную коллекцию из 60 видов существ, придется разблокировать инструмент Linecaster, найти правильные приманки и посетить скрытые локации вроде Saltbreak Manor. Рассказываем, с чего начать путь мастера-рыболова.",
+      "telegram_message_id": "4112",
+      "telegram_url": "https://t.me/gamepulse_newss/4112",
+      "telegram_published_at": "2026-12-14T10:47:27.417328+00:00",
+      "threads_id": null,
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/hollow-knight-silksong-fishing.jpg?w=300"
     }
   ],
-  "updated_at": "2026-12-14T10:17:04.327529+00:00"
+  "updated_at": "2026-12-14T10:47:27.417436+00:00"
 }
