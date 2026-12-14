@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "93d13fbd546afc56e9e1af4b",
-      "title": "Microsoft Polls Users After Plastering GTA 6 Artwork Over Xbox Custom Dashboard Backgrounds",
-      "url": "https://ign.com/articles/microsoft-polls-users-after-plastering-gta-6-artwork-over-xbox-custom-dashboard-backgrounds",
-      "source": "IGN",
-      "published_at_source": "2026-11-19T11:00:09+00:00",
-      "score": 11,
-      "event_key": "microsoft-polls-users-xbox-event-backgrounds-gta-6",
-      "title_ru": "Microsoft запустила опрос после жалоб пользователей на рекламу GTA 6 на Xbox",
-      "threads_teaser_ru": "Xbox автоматически заменила кастомные фоны пользователей на рекламу GTA 6, включив функцию Event Backgrounds по умолчанию. Игроки возмущены навязыванием рекламы, а Microsoft собирает отзывы через специальный опрос.",
-      "telegram_message_id": "2926",
-      "telegram_url": "https://t.me/gamepulse_newss/2926",
-      "telegram_published_at": "2026-11-19T12:32:12.937502+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/19/untitled-1-1795085988612.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-19T12:32:14.435511+00:00"
-    },
-    {
       "fingerprint": "b1cc5ac157fb468c66dcb95f",
       "title": "20 Years Ago, Nintendo’s Awkwardly Named Console Defied All Its Biggest Doubters",
       "url": "https://polygon.com/nintendo-wii-20th-anniversary",
@@ -20496,7 +20479,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/14/kotorremaketrailer-ign-blogroll-1796962216247-1797209433392.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-14T14:02:53.208293+00:00"
+    },
+    {
+      "fingerprint": "7189a66386604405dea3afe6",
+      "title": "7 independent games from 2026 that delighted the PlayStation Indies team",
+      "url": "https://blog.playstation.com/2026/12/14/7-independent-games-from-2026-that-delighted-the-playstation-indies-team",
+      "source": "PlayStation Blog",
+      "published_at_source": "2026-12-14T14:01:03+00:00",
+      "score": 14,
+      "event_key": "PlayStation Indies team showcases best independent games of 2026",
+      "title_ru": "PlayStation выбрала 7 инди-игр 2026 года, впечатливших команду платформы",
+      "threads_teaser_ru": "Команда PlayStation Indies составила список ярких инди-игр, вышедших в 2026 году. В подборку попали кооперативное приключение Big Walk, скалолазный симулятор Cairn, драйвовая Denshattack!, экшен-рогалик Hades II и ностальгическая Mixtape. Рассказываем главное о проектах.",
+      "telegram_message_id": "4126",
+      "telegram_url": "https://t.me/gamepulse_newss/4126",
+      "telegram_published_at": "2026-12-14T14:17:23.173794+00:00",
+      "threads_id": null,
+      "image_url": "https://blog.playstation.com/tachyon/2026/12/d7388f7c89e3f40fe0a6c7cb91fcece36da2f43a.jpg"
     }
   ],
-  "updated_at": "2026-12-14T14:02:53.208373+00:00"
+  "updated_at": "2026-12-14T14:17:23.173879+00:00"
 }
