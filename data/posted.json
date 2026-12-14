@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "0a01d64562734eecbe8dea68",
-      "title": "The hunt for World of Warcraft: Forever secrets continue with the discovery of an elusive pet",
-      "url": "https://eurogamer.net/world-of-warcraft-forever-secret-hunter-pet-green-cat",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-19T12:35:00+00:00",
-      "score": 9,
-      "event_key": "world of warcraft forever secret green cat discovered",
-      "title_ru": "В World of Warcraft: Forever нашли секретного зеленого питомца",
-      "threads_teaser_ru": "В World of Warcraft: Forever игроки обнаружили нового секретного питомца — редкого кота Ta'Shkal с необычной расцветкой и высокой скоростью атаки, полезного для PvE и PvP.",
-      "telegram_message_id": "2930",
-      "telegram_url": "https://t.me/gamepulse_newss/2930",
-      "telegram_published_at": "2026-11-19T13:46:56.613093+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/Template-w-shadow%2C-blue%2C-split%2C-switch-2-(1).jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-19T13:46:58.030666+00:00"
-    },
-    {
       "fingerprint": "e5d1fcc8a905725e28eb16bb",
       "title": "GTA 6’s Opening Two Hours Teach You Everything You’ll Ever Need To Know About the Next 100",
       "url": "https://ign.com/articles/gta-6s-opening-two-hours-teach-you-everything-youll-ever-need-to-know-about-the-next-100",
@@ -20496,7 +20479,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/drunken-goddess-reflex-drinking-game.jpg?w=1600&h=900&fit=crop",
       "threads_published_at": "2026-12-14T15:02:20.253184+00:00"
+    },
+    {
+      "fingerprint": "bae8085e59cee604a356c5a0",
+      "title": "State of Survival x Dead By Daylight Crossover Reveal Trailer",
+      "url": "https://gamespot.com/videos/state-of-survival-x-dead-by-daylight-crossover-reveal-trailer",
+      "source": "GameSpot",
+      "published_at_source": "2026-12-14T15:00:00+00:00",
+      "score": 13,
+      "event_key": "State of Survival and Dead by Daylight crossover announcement",
+      "title_ru": "Анонсирован кроссовер State of Survival и Dead by Daylight",
+      "threads_teaser_ru": "В мобильную стратегию State of Survival добавят персонажей из популярного хоррора Dead by Daylight. Стало известно, каких именно выживших стоит ждать в игре.",
+      "telegram_message_id": "4130",
+      "telegram_url": "https://t.me/gamepulse_newss/4130",
+      "telegram_published_at": "2026-12-14T15:17:26.099950+00:00",
+      "threads_id": null,
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/1_7e11e4.jpg?w=300"
     }
   ],
-  "updated_at": "2026-12-14T15:02:20.253275+00:00"
+  "updated_at": "2026-12-14T15:17:26.100044+00:00"
 }
