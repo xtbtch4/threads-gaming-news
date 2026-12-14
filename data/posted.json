@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "6a2c135f55a867171ebd89e6",
-      "title": "Jason Loves Cats In GTA 6, But Not All Of Them",
-      "url": "https://gamespot.com/articles/jason-loves-cats-in-gta-6-but-not-all-of-them",
-      "source": "GameSpot",
-      "published_at_source": "2026-11-18T09:07:00+00:00",
-      "score": 9,
-      "event_key": "jason loves cats in gta 6",
-      "title_ru": "Jason любит кошек в GTA 6",
-      "threads_teaser_ru": "В грядущем блокбастере GTA 6 один из главных героев, Jason, сможет выразить свою любовь к кошкам. Однако, судя по деталям, далеко не все животные удостонятся его симпатии.",
-      "telegram_message_id": "2902",
-      "telegram_url": "https://t.me/gamepulse_newss/2902",
-      "telegram_published_at": "2026-11-19T00:02:56.869394+00:00",
-      "threads_id": "disabled",
-      "image_url": "",
-      "threads_published_at": "2026-11-19T00:02:58.223941+00:00"
-    },
-    {
       "fingerprint": "de3a2e58897cd15363630924",
       "title": "The 10 greatest games to never get a GOTY nomination",
       "url": "https://polygon.com/greatest-games-no-goty-nominations",
@@ -20492,7 +20475,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/13/avengers-doomsday-magneto-1797196638696.png?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-13T22:02:32.148648+00:00"
+    },
+    {
+      "fingerprint": "5ddcc9ee54ca0267dbfc6537",
+      "title": "nWay, Dev Behind Power Rangers: Battle for the Grid, Is Shutting Down",
+      "url": "https://ign.com/articles/nway-dev-behind-power-rangers-battle-for-the-grid-is-shutting-down",
+      "source": "IGN",
+      "published_at_source": "2026-12-14T00:19:00+00:00",
+      "score": 13,
+      "event_key": "nway studio shutting down developer of power rangers",
+      "title_ru": "Студия nWay, создавшая Power Rangers: Battle for the Grid, закрывается",
+      "threads_teaser_ru": "Студия nWay объявила о закрытии после новостей об отключении серверов своего файтинга Power Rangers: Battle for the Grid. Руководитель компании подтвердил информацию в соцсетях.",
+      "telegram_message_id": "4102",
+      "telegram_url": "https://t.me/gamepulse_newss/4102",
+      "telegram_published_at": "2026-12-14T01:02:24.898074+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/14/nway-power-rangers-shutting-down-1797207496764.png?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-13T22:02:32.148740+00:00"
+  "updated_at": "2026-12-14T01:02:24.898158+00:00"
 }
