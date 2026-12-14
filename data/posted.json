@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "54d5be6a9492e72d0b213a7f",
-      "title": "GTA 6 players are being abducted by aliens and knocked out by Bigfoot",
-      "url": "https://eurogamer.net/gta-6-ufo-bigfoot-easter-eggs",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-19T17:48:50+00:00",
-      "score": 13,
-      "event_key": "gta-6-players-find-ufo-and-bigfoot-easter-eggs",
-      "title_ru": "Игроки в Grand Theft Auto 6 нашли UFO и Bigfoot",
-      "threads_teaser_ru": "Спустя часы после релиза Grand Theft Auto 6 игроки обнаружили в игре похищения инопланетянами и встречи с Bigfoot. Рассказываем, где искать эти пасхалки и что для этого нужно.",
-      "telegram_message_id": "2940",
-      "telegram_url": "https://t.me/gamepulse_newss/2940",
-      "telegram_published_at": "2026-11-19T18:02:42.133637+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/Screenshot-2026-11-19-at-17.37.59.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-19T18:02:43.546843+00:00"
-    },
-    {
       "fingerprint": "45aa6f7c7c33be60b74f12d8",
       "title": "Now That I've Played GTA 6 on PS5 Pro, Here's What I Want Out of the PC Version",
       "url": "https://ign.com/articles/now-that-ive-played-gta-6-on-ps5-pro-heres-what-i-want-out-of-the-pc-version",
@@ -20497,7 +20480,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/the-witcher-4-lady-gaga-1183862562.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-14T17:32:04.518132+00:00"
+    },
+    {
+      "fingerprint": "d634390cea1229f92e24c59b",
+      "title": "Mass Effect Veteran Says BioWare Closure Was “Awful,” Hopes The Franchise Can Be Sold",
+      "url": "https://gamespot.com/articles/mass-effect-veteran-says-bioware-closure-was-awful-hopes-the-franchise-can-be-sold",
+      "source": "GameSpot",
+      "published_at_source": "2026-12-14T17:29:47+00:00",
+      "score": 12,
+      "event_key": "bioware closure and mass effect franchise future discussion",
+      "title_ru": "Актриса озвучки высказалась о закрытии BioWare и судьбе Mass Effect",
+      "threads_teaser_ru": "Актриса Alix Wilton Regan назвала закрытие BioWare ужасным и сокрушительным событием. Она надеется, что права на Mass Effect удастся продать.",
+      "telegram_message_id": "4140",
+      "telegram_url": "https://t.me/gamepulse_newss/4140",
+      "telegram_published_at": "2026-12-14T17:46:54.959654+00:00",
+      "threads_id": null,
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/masseffect.png?w=300"
     }
   ],
-  "updated_at": "2026-12-14T17:32:04.518224+00:00"
+  "updated_at": "2026-12-14T17:46:54.959742+00:00"
 }
