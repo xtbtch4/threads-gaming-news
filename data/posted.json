@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "fb33889611d6e06ce1d281ec",
-      "title": "Get to know fearless bounty hunter Samus Aran with these games on Nintendo Switch",
-      "url": "https://nintendo.com/us/whatsnew/get-to-know-fearless-bounty-hunter-samus-aran-with-these-games",
-      "source": "Nintendo",
-      "published_at_source": "2026-11-19T17:00:00+00:00",
-      "score": 12,
-      "event_key": "Nintendo highlights Metroid series and upcoming Metroid Ravenous release",
-      "title_ru": "Nintendo напомнила об истории Samus Aran перед выходом Metroid: Ravenous",
-      "threads_teaser_ru": "Перед релизом Metroid: Ravenous на Nintendo Switch 2, компания Nintendo предложила игрокам освежить в памяти 2D-приключения Samus Aran. Узнайте интересные факты о создании названия серии и эволюции героини, а также о том, как получить доступ к классике через Nintendo Switch Online.",
-      "telegram_message_id": "2951",
-      "telegram_url": "https://t.me/gamepulse_newss/2951",
-      "telegram_published_at": "2026-11-19T22:46:59.823470+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets.nintendo.com/image/upload/v1643742733/ncom/global/social-share.jpg",
-      "threads_published_at": "2026-11-19T22:47:01.084607+00:00"
-    },
-    {
       "fingerprint": "f27491ffcf1182745384c6de",
       "title": "GTA 6's Viral NPC May Actually Have a Dark Secret",
       "url": "https://ign.com/articles/gta-6-mandy-serial-killer",
@@ -20496,7 +20479,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/14/aocportablemonitor-1797270577912.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-14T20:17:34.631301+00:00"
+    },
+    {
+      "fingerprint": "eddbb00ef9cf3e2746e437b8",
+      "title": "Join the Delibird Gift Collection event in Pokémon Pokopia - News - Nintendo Official Site",
+      "url": "https://nintendo.com/us/whatsnew/join-the-delibird-gift-collection-event-in-pokemon-pokopia",
+      "source": "Nintendo",
+      "published_at_source": "2026-12-14T17:00:00+00:00",
+      "score": 10,
+      "event_key": "pokemon pokopia delibird gift collection event",
+      "title_ru": "Событие Delibird Gift Collection в Pokémon Pokopia",
+      "threads_teaser_ru": "В Pokémon Pokopia стартовало праздничное событие Delibird Gift Collection с двумя фазами до 10 января 2027 года. Собирайте подарки, обменивайте их на мебель и готовьтесь к встрече нового года.",
+      "telegram_message_id": "4151",
+      "telegram_url": "https://t.me/gamepulse_newss/4151",
+      "telegram_published_at": "2026-12-14T20:32:27.728027+00:00",
+      "threads_id": null,
+      "image_url": "https://assets.nintendo.com/image/upload/v1643742733/ncom/global/social-share.jpg"
     }
   ],
-  "updated_at": "2026-12-14T20:17:34.631387+00:00"
+  "updated_at": "2026-12-14T20:32:27.728127+00:00"
 }
