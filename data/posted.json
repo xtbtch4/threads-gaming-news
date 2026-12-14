@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "fb9a683b1251ae0848601da4",
-      "title": "Why GTA 6 Doesn’t Include Disney World",
-      "url": "https://gamespot.com/articles/why-gta-6-doesnt-include-disney-world",
-      "source": "GameSpot",
-      "published_at_source": "2026-11-19T14:46:06+00:00",
-      "score": 13,
-      "event_key": "gta 6 does not include disney world parody",
-      "title_ru": "Почему в GTA 6 не будет пародии на Disney World",
-      "threads_teaser_ru": "Разработчики GTA 6 рассказали, почему в игре не появится аналог Walt Disney World. Создатели столкнулись с нехваткой ресурсов и отсутствием сюжетных причин для добавления столь масштабного объекта.",
-      "telegram_message_id": "2936",
-      "telegram_url": "https://t.me/gamepulse_newss/2936",
-      "telegram_published_at": "2026-11-19T15:47:26.705796+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/11/DIS.png?w=300",
-      "threads_published_at": "2026-11-19T15:47:28.207322+00:00"
-    },
-    {
       "fingerprint": "900d9b36181abc410abbf36a",
       "title": "Free Play Days – Deadlink, Slayers X: Terminal Aftermath: Vengance of the Slayer, Polterguys: Possession Party, and More",
       "url": "https://news.xbox.com/en-us/2026/11/19/free-play-days-11-19-2026",
@@ -20497,7 +20480,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/09/batman-arkham-shadow-blogroll-1729841897339-1796780673773.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-14T16:32:33.550970+00:00"
+    },
+    {
+      "fingerprint": "c3ea4203f1e4b3fd5eec8225",
+      "title": "Knights Of The Old Republic Remake Is Dropping The D&D Foundation",
+      "url": "https://gamespot.com/articles/knights-of-the-old-republic-remake-is-dropping-the-dd-foundation",
+      "source": "GameSpot",
+      "published_at_source": "2026-12-14T16:20:23+00:00",
+      "score": 13,
+      "event_key": "knights of the old republic remake dropping d and d foundation",
+      "title_ru": "Ремейк Knights of the Old Republic откажется от правил D&D",
+      "threads_teaser_ru": "Разработчики ремейка Knights of the Old Republic подтвердили отказ от правил Dungeons & Dragons в боевой системе. При этом проект сохранит партийную структуру и тактический геймплей с паузой.",
+      "telegram_message_id": "4136",
+      "telegram_url": "https://t.me/gamepulse_newss/4136",
+      "telegram_published_at": "2026-12-14T16:46:57.760408+00:00",
+      "threads_id": null,
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/ss_75ab42b83d6b8d47cfc703d89c5124ae79affb7f.1920x1080_8c978f.jpg?w=300"
     }
   ],
-  "updated_at": "2026-12-14T16:32:33.551064+00:00"
+  "updated_at": "2026-12-14T16:46:57.760504+00:00"
 }
