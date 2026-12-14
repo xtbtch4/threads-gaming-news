@@ -20493,9 +20493,10 @@
       "telegram_message_id": "4145",
       "telegram_url": "https://t.me/gamepulse_newss/4145",
       "telegram_published_at": "2026-12-14T19:02:45.072101+00:00",
-      "threads_id": null,
-      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/kotorremake.png?w=300"
+      "threads_id": "disabled",
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/kotorremake.png?w=300",
+      "threads_published_at": "2026-12-14T19:02:46.654778+00:00"
     }
   ],
-  "updated_at": "2026-12-14T19:02:45.072195+00:00"
+  "updated_at": "2026-12-14T19:02:46.654878+00:00"
 }
