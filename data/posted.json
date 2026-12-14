@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "21d364c8b1bf1a104f383a87",
-      "title": "Rockstar firings tribunal hears closing statements, with judge promising to deliver a verdict \"as quickly as I possibly can\" - though it may take a while",
-      "url": "https://rockpapershotgun.com/rockstar-firings-tribunal-hears-closing-statements-with-judge-promising-to-deliver-a-verdict-as-quickly-as-i-possibly-can-though-it-may-take-a-while",
-      "source": "Rock Paper Shotgun",
-      "published_at_source": "2026-11-19T10:34:20+00:00",
-      "score": 10,
-      "event_key": "rockstar_employment_tribunal_closing_statements_verdict",
-      "title_ru": "Завершились слушания по делу об увольнениях в Rockstar",
-      "threads_teaser_ru": "В трудовом трибунале подошли к концу слушания по делу об увольнении 34 работников Rockstar. Теперь стороны ждут вердикта судьи, который может занять от нескольких недель до месяцев.",
-      "telegram_message_id": "2920",
-      "telegram_url": "https://t.me/gamepulse_newss/2920",
-      "telegram_published_at": "2026-11-19T10:46:37.494342+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/gta-6-headline-launch-gallery-4.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-19T10:46:38.926176+00:00"
-    },
-    {
       "fingerprint": "6f71dcb19508e43336db54a6",
       "title": "GTA 6's Prologue Can Go Way More Differently Than You Might Think",
       "url": "https://ign.com/articles/gta-6s-prologue-can-go-way-more-differently-than-you-might-think",
@@ -20495,7 +20478,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/hollow-knight-silksong-expansion-sea-of-sorrow-01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-14T12:33:00.605715+00:00"
+    },
+    {
+      "fingerprint": "f48edb948db449973e50455a",
+      "title": "Rocksteady's New Batman: Arkham Game Could Be Closer Than You Think",
+      "url": "https://polygon.com/batman-arkham-rocksteady-rumors",
+      "source": "Polygon",
+      "published_at_source": "2026-12-14T11:55:24+00:00",
+      "score": 8,
+      "event_key": "rocksteady new batman arkham game rumors 2028",
+      "title_ru": "Новая игра в серии Batman: Arkham от Rocksteady может выйти в 2028 году",
+      "threads_teaser_ru": "Инсайдеры сообщили, что студия Rocksteady якобы разрабатывает новую игру серии Batman: Arkham на Unreal Engine 5. Проект может выйти уже в 2028 году, а роль Bruce Wayne может исполнить Roger Craig Smith.",
+      "telegram_message_id": "4120",
+      "telegram_url": "https://t.me/gamepulse_newss/4120",
+      "telegram_published_at": "2026-12-14T12:47:15.065480+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/batman-arkham-city-batman-perched-on-a-ledge.jpg?w=1200&h=675&fit=crop"
     }
   ],
-  "updated_at": "2026-12-14T12:33:00.605815+00:00"
+  "updated_at": "2026-12-14T12:47:15.065587+00:00"
 }
