@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "fe692b387f055a8e4b26d5d1",
-      "title": "All Underwater Discoveries In GTA 6 – Kenton’s Treasures Guide",
-      "url": "https://gamespot.com/articles/gta-6-underwater-discoveries-kentons-treasures-guide",
-      "source": "GameSpot",
-      "published_at_source": "2026-11-19T09:42:51+00:00",
-      "score": 9,
-      "event_key": "gta-6-underwater-discoveries-kentons-treasures-guide",
-      "title_ru": "Гայդ по подводным находкам и сокровищам в Grand Theft Auto 6",
-      "threads_teaser_ru": "В Grand Theft Auto 6 можно искать подводные сокровища в рамках активности Kenton’s Treasures. Узнайте, как начать задания капитана Kenton, использовать металлоискатель и защищаться от акул.",
-      "telegram_message_id": "2919",
-      "telegram_url": "https://t.me/gamepulse_newss/2919",
-      "telegram_published_at": "2026-11-19T10:16:54.967437+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/11/gta-6-underwater-discoveries-kentons-treasures-.jpg?w=300",
-      "threads_published_at": "2026-11-19T10:16:56.385943+00:00"
-    },
-    {
       "fingerprint": "21d364c8b1bf1a104f383a87",
       "title": "Rockstar firings tribunal hears closing statements, with judge promising to deliver a verdict \"as quickly as I possibly can\" - though it may take a while",
       "url": "https://rockpapershotgun.com/rockstar-firings-tribunal-hears-closing-statements-with-judge-promising-to-deliver-a-verdict-as-quickly-as-i-possibly-can-though-it-may-take-a-while",
@@ -20495,7 +20478,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/marathon-cryo-archive-gunfight.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-14T12:17:13.519957+00:00"
+    },
+    {
+      "fingerprint": "6d5285e1083639bc1d840d00",
+      "title": "Overly loud abyssal screams and \"an issue when getting hit by Groll poop\" have been fixed in Hollow Knight: Silksong's first post-Sea of Sorrow update",
+      "url": "https://rockpapershotgun.com/overly-loud-abyssal-screams-and-an-issue-when-getting-hit-by-groll-poop-have-been-fixed-in-hollow-knight-silksongs-first-post-sea-of-sorrow-update",
+      "source": "Rock Paper Shotgun",
+      "published_at_source": "2026-12-14T12:30:00+00:00",
+      "score": 12,
+      "event_key": "hollow knight silksong sea of sorrow first update patch",
+      "title_ru": "Вышло первое обновление Hollow Knight: Silksong после релиза Sea of Sorrow",
+      "threads_teaser_ru": "Для Hollow Knight: Silksong вышло первое обновление после релиза дополнения Sea of Sorrow. Патч исправляет баги с боссами, уменьшает громкость подводных криков и решает проблему с попаданием экскрементов Groll.",
+      "telegram_message_id": "4119",
+      "telegram_url": "https://t.me/gamepulse_newss/4119",
+      "telegram_published_at": "2026-12-14T12:32:59.101970+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/hollow-knight-silksong-expansion-sea-of-sorrow-01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-14T12:17:13.520045+00:00"
+  "updated_at": "2026-12-14T12:32:59.102056+00:00"
 }
