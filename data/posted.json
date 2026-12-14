@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "f5884a6033ad86ad72b0a3b4",
-      "title": "Valve Warns of a Possible Steam Machine Price Hike",
-      "url": "https://polygon.com/steam-machine-possible-price-hike",
-      "source": "Polygon",
-      "published_at_source": "2026-11-19T23:07:46+00:00",
-      "score": 12,
-      "event_key": "Valve warns of possible Steam Machine price increase",
-      "title_ru": "Valve предупредила о возможном повышении цен на Steam Machine",
-      "threads_teaser_ru": "Valve заявила о возможном подорожании Steam Machine и трудностях с производством. Модель 512 GB поступила в свободную продажу, а вот очередь на версию 2 TB закрывается из-за нехватки компонентов.",
-      "telegram_message_id": "2953",
-      "telegram_url": "https://t.me/gamepulse_newss/2953",
-      "telegram_published_at": "2026-11-19T23:17:25.231759+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/steam-machine-pre-order.jpg?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-19T23:17:26.741489+00:00"
-    },
-    {
       "fingerprint": "ede00596714027c3a4827873",
       "title": "Video Game Spending Dropped 14% This October, Possibly Because Everyone Was Preparing for GTA 6",
       "url": "https://ign.com/articles/video-game-spending-dropped-14-percent-this-october-possibly-because-everyone-was-preparing-for-gta-6",
@@ -20496,7 +20479,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2025/07/10/ign-mtglobstercheflead-1752163435885.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-14T20:47:33.464890+00:00"
+    },
+    {
+      "fingerprint": "6500b576aaba990ec8e91786",
+      "title": "The Walking Dead: Dead City Canceled by AMC, Negan Will Return in One of Several New Spinoff Projects",
+      "url": "https://ign.com/articles/the-walking-dead-dead-city-canceled-by-amc-negan-will-return-in-one-of-several-new-spin-off-projects",
+      "source": "IGN",
+      "published_at_source": "2026-12-14T20:28:31+00:00",
+      "score": 13,
+      "event_key": "the walking dead dead city canceled by amc",
+      "title_ru": "The Walking Dead: Dead City закрыт после трех сезонов",
+      "threads_teaser_ru": "Канал AMC закрыл сериал The Walking Dead: Dead City после трех сезонов, но история вселенной продолжит развиваться в новых спин-оффах.",
+      "telegram_message_id": "4153",
+      "telegram_url": "https://t.me/gamepulse_newss/4153",
+      "telegram_published_at": "2026-12-14T21:02:56.040164+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/06/10/twdthumb-1781114141314.png?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-14T20:47:33.464980+00:00"
+  "updated_at": "2026-12-14T21:02:56.040240+00:00"
 }
