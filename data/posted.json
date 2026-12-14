@@ -20488,10 +20488,11 @@
       "telegram_message_id": "4104",
       "telegram_url": "https://t.me/gamepulse_newss/4104",
       "telegram_published_at": "2026-12-14T02:17:01.769050+00:00",
-      "threads_id": null,
+      "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/aaaaqsvwbmutuyygxfebvcswpskx9vscutyezcvln4bmjy5p2d4pwu51_oflom3na20dbxxonxrs7ee9kr-qdczlqzr0ize-yjcjafijzt4_yyl15aopiprohh05jfdl7plobqbnyjhxiyqv8fy8qlhtl9dn.jpg?w=1200&h=675&fit=crop",
-      "video_url": "https://video.polygonimages.com/2026/09/i-read-all-337-books-in-skyrim-so-you-don-t-have-to-unraveled-1790248492.mp4"
+      "video_url": "https://video.polygonimages.com/2026/09/i-read-all-337-books-in-skyrim-so-you-don-t-have-to-unraveled-1790248492.mp4",
+      "threads_published_at": "2026-12-14T02:17:03.234439+00:00"
     }
   ],
-  "updated_at": "2026-12-14T02:17:01.769145+00:00"
+  "updated_at": "2026-12-14T02:17:03.234534+00:00"
 }
