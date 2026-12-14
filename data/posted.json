@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "702096451bb451ecfd0f6d63",
-      "title": "The Acer Nitro RX 9060 XT Gaming PC Offers Great 1440p Gaming Performance for $1,110 for Black Friday",
-      "url": "https://ign.com/articles/acer-nitro-radeon-rx-9060-xt-gaming-pc-deal-november-2026",
-      "source": "IGN",
-      "published_at_source": "2026-11-19T21:35:00+00:00",
-      "score": 11,
-      "event_key": "black friday discount acer nitro gaming pc deal",
-      "title_ru": "Best Buy предлагает скидку на игровой ПК Acer Nitro 65 в рамках Black Friday",
-      "threads_teaser_ru": "Best Buy запустил распродажу к Black Friday: игровой ПК Acer Nitro 65 с AMD Radeon RX 9060 XT (16GB VRAM) доступен за 1 109,99 долларов. Внутри также Ryzen 7 8700F и 16 ГБ DDR5. Разбираемся, почему наличие 16 ГБ видеопамяти важно для 1440p-гейминга.",
-      "telegram_message_id": "2957",
-      "telegram_url": "https://t.me/gamepulse_newss/2957",
-      "telegram_published_at": "2026-11-20T00:32:51.308561+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/19/acernitro85-1795123393965.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-20T00:32:52.853060+00:00"
-    },
-    {
       "fingerprint": "32e9985c25b968f4ed277d57",
       "title": "Ubisoft Creates Generative AI Game Studio Called Motherbrain",
       "url": "https://ign.com/articles/ubisoft-creates-generative-ai-game-studio-called-motherbrain",
@@ -20497,7 +20480,23 @@
       "image_url": "https://blog.playstation.com/tachyon/2026/12/a4d5e67efeeef6fff19cd27e9d2d9728dce4ee01.jpg",
       "video_url": "https://stream.mux.com/ILiULJxNNweBpiCSAEu1DjoeqQlUD4bL4gjf01FDMCc8/capped-1080p.mp4?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJzdWIiOiJJTGlVTEp4Tk53ZUJwaUNTQUV1MURqb2VxUWxVRDRiTDRnamYwMUZETUNjOCIsImF1ZCI6InYiLCJleHAiOjE3OTczMjc5NjQsImtpZCI6IjRMNXlPY2pyVjFOVXFWemNVdkpCbjF3VG00ZVRHRzlNaDAyMDFZazVqdTlOQSJ9.O6Zr6BTI2dV9kxT89Lh2RAJA1PCk1Rm522ZH3-k9E_hpDrkhbf9QtozXranPGgMUGfz3gjnYfJVrt3YYhuAGo_IT-5VfiafRMPn2Ye0vStcKTdhlq5l0ohGipna49HjBNc5oH0_O53oJmKCG2d9ot_vPUoGaJvqN8b4Y6SXhox20bInHm_wdMlQ5t7-fG5ON2s-hTqcFFPVa4fU98ys74bahWN5bwg-l0IBw2o0C67bvuJR0s1qGhv2aPVOVQ16n1U6wWfGq9M5N3z5CAZLAjceC5eLoWh52FeY9dSM0QDMvjfDqeqx7azhhTqWm2GNcozcZ-GewRbny_w0Nu9nfYg",
       "threads_published_at": "2026-12-14T21:47:32.306495+00:00"
+    },
+    {
+      "fingerprint": "34f92ec279b573076a949234",
+      "title": "Elden Ring Is Finally Participating in Xbox Disc to Digital Program",
+      "url": "https://ign.com/articles/elden-ring-is-finally-participating-in-xbox-disc-to-digital-program",
+      "source": "IGN",
+      "published_at_source": "2026-12-14T21:42:22+00:00",
+      "score": 11,
+      "event_key": "elden_ring_xbox_disc_to_digital_program",
+      "title_ru": "Elden Ring вошла в программу Xbox disc to digital",
+      "threads_teaser_ru": "Несколько игр от Bandai Namco и FromSoftware, включая Elden Ring, теперь поддерживают программу Xbox disc to digital. Как проверить совместимость диска?",
+      "telegram_message_id": "4157",
+      "telegram_url": "https://t.me/gamepulse_newss/4157",
+      "telegram_published_at": "2026-12-14T22:02:29.846365+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/08/01/elden-ring-dlc-1785613743564.png?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-14T21:47:32.306595+00:00"
+  "updated_at": "2026-12-14T22:02:29.846457+00:00"
 }
