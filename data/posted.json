@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "e4fc233fcce1e09f5a0b1507",
-      "title": "World of Warcraft: Forever has more weekly players than WoW has seen in 15 years, says Blizzard",
-      "url": "https://eurogamer.net/wow-forever-weekly-players-15-years",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-19T18:52:50+00:00",
-      "score": 11,
-      "event_key": "World of Warcraft Forever record weekly player count 15 years",
-      "title_ru": "Blizzard: еженедельная аудитория World of Warcraft: Forever — рекордная за 15 лет",
-      "threads_teaser_ru": "У World of Warcraft: Forever новый рекорд: еженедельная аудитория игры стала самой большой за 15 лет. Blizzard поделилась впечатляющей статистикой запусков, убийств и квестов за первые две недели после релиза.",
-      "telegram_message_id": "2945",
-      "telegram_url": "https://t.me/gamepulse_newss/2945",
-      "telegram_published_at": "2026-11-19T19:17:49.943473+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/WoW_Forever_Cinematic_Still_12.jpeg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-19T19:17:51.354117+00:00"
-    },
-    {
       "fingerprint": "9323c0bc3fd91c9de2d77841",
       "title": "GTA 6 Devs Are Still Worried About Layoffs, Despite Making One of the Most Successful Games Ever Made",
       "url": "https://ign.com/articles/gta-6-devs-are-still-worried-about-layoffs-despite-making-one-of-the-most-successful-games-ever-made",
@@ -20496,7 +20479,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/ss_ffb00abd45012680e4f209355ec81f961b6dd1fb-1920x1080.jpg?w=1600&h=900&fit=crop",
       "threads_published_at": "2026-12-14T18:47:33.824946+00:00"
+    },
+    {
+      "fingerprint": "0e74a78fab58d85c70f645dc",
+      "title": "KOTOR Remake Does Not Use GenAI, Dev Claims: “Only Humans”",
+      "url": "https://gamespot.com/articles/kotor-remake-does-not-use-genai-dev-claims-only-humans",
+      "source": "GameSpot",
+      "published_at_source": "2026-12-14T18:34:45+00:00",
+      "score": 15,
+      "event_key": "kotor remake developers deny using generative ai",
+      "title_ru": "Разработчики ремейка Star Wars: Knights of the Old Republic не используют генеративный ИИ",
+      "threads_teaser_ru": "Создатели ремейка Star Wars: Knights of the Old Republic заверили, что при разработке игры не используется генеративный ИИ. Проект создается силами Mad Head Games и Saber Interactive для ПК и консолей.",
+      "telegram_message_id": "4145",
+      "telegram_url": "https://t.me/gamepulse_newss/4145",
+      "telegram_published_at": "2026-12-14T19:02:45.072101+00:00",
+      "threads_id": null,
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/kotorremake.png?w=300"
     }
   ],
-  "updated_at": "2026-12-14T18:47:33.825030+00:00"
+  "updated_at": "2026-12-14T19:02:45.072195+00:00"
 }
