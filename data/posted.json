@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "ede00596714027c3a4827873",
-      "title": "Video Game Spending Dropped 14% This October, Possibly Because Everyone Was Preparing for GTA 6",
-      "url": "https://ign.com/articles/video-game-spending-dropped-14-percent-this-october-possibly-because-everyone-was-preparing-for-gta-6",
-      "source": "IGN",
-      "published_at_source": "2026-11-19T22:20:09+00:00",
-      "score": 11,
-      "event_key": "video game spending decrease October GTA 6",
-      "title_ru": "Расходы на видеоигры в октябре снизились на 14%",
-      "threads_teaser_ru": "Расходы игроков на видеоигры в октябре упали на 14%. Аналитики связывают снижение показателей с ожиданием релиза GTA 6. В отчете Circana отмечается, что падение затронуло как консольный, так и мобильный рынки, несмотря на выходы Call of Duty: Modern Warfare 4 и Gears of War: E-Day.",
-      "telegram_message_id": "2954",
-      "telegram_url": "https://t.me/gamepulse_newss/2954",
-      "telegram_published_at": "2026-11-19T23:32:58.375123+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/18/gta-benefts-1794997452264.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-19T23:32:59.749696+00:00"
-    },
-    {
       "fingerprint": "c67dfd31a7f68b773966c157",
       "title": "Just Eat Reveals Gaming Controller With an Extra Button Just for Ordering Food",
       "url": "https://ign.com/articles/just-eat-reveals-gaming-controller-with-an-extra-button-just-for-ordering-food",
@@ -20496,7 +20479,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/06/10/twdthumb-1781114141314.png?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-14T21:02:57.776093+00:00"
+    },
+    {
+      "fingerprint": "436596c7eb2f2d12fcba2b8d",
+      "title": "Injustice 3: Here’s What Comes in Each Edition",
+      "url": "https://ign.com/articles/injustice-3-where-to-buy",
+      "source": "IGN",
+      "published_at_source": "2026-12-14T20:37:20+00:00",
+      "score": 9,
+      "event_key": "Injustice 3 release date and editions details announcement",
+      "title_ru": "Стали известны подробности изданий Injustice 3 и даты релиза",
+      "threads_teaser_ru": "Injustice 3 выйдет 27 апреля на PS5, Switch 2, Xbox Series X|S и PC. При покупке расширенных изданий ранний доступ откроется 22 апреля. В новом файтинге от NetherRealm Studios противостояние Бэтмена и Супермена продолжится после событий второй части.",
+      "telegram_message_id": "4154",
+      "telegram_url": "https://t.me/gamepulse_newss/4154",
+      "telegram_published_at": "2026-12-14T21:17:09.978183+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/14/untitled-design-2-1797279590185.png?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-14T21:02:57.776195+00:00"
+  "updated_at": "2026-12-14T21:17:09.978277+00:00"
 }
