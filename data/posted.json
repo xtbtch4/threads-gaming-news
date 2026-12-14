@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "2879ae8ee236e794a8d8a88f",
-      "title": "Assassin's Creed Maker Ubisoft Confirms Further Layoffs, With 166 Jobs Lost From 2 Major Studios",
-      "url": "https://ign.com/articles/ubisoft-cuts-166-jobs-assassins-creed",
-      "source": "IGN",
-      "published_at_source": "2026-11-19T15:15:00+00:00",
-      "score": 15,
-      "event_key": "ubisoft layoffs montreal quebec 166 jobs",
-      "title_ru": "Ubisoft сокращает 166 сотрудников в студиях в Монреале и Квебеке",
-      "threads_teaser_ru": "Компания Ubisoft подтвердила сокращение 166 сотрудников в своих ключевых студиях в Монреале и Квебеке из-за изменения производственных потребностей и отмены некоторых проектов.",
-      "telegram_message_id": "2939",
-      "telegram_url": "https://t.me/gamepulse_newss/2939",
-      "telegram_published_at": "2026-11-19T17:17:23.756646+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2021/05/25/assassins-creed-valhalla-1621913022247.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-19T17:17:25.286885+00:00"
-    },
-    {
       "fingerprint": "54d5be6a9492e72d0b213a7f",
       "title": "GTA 6 players are being abducted by aliens and knocked out by Bigfoot",
       "url": "https://eurogamer.net/gta-6-ufo-bigfoot-easter-eggs",
@@ -20497,7 +20480,23 @@
       "threads_id": "disabled",
       "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/ss_3001a026734fa0fe67dbfaf5522e2557fe882583.1920x1080.jpg?w=300",
       "threads_published_at": "2026-12-14T17:16:57.130385+00:00"
+    },
+    {
+      "fingerprint": "08fd23477aa8f399a36d01ce",
+      "title": "The Witcher 4 racks up 1 million wishlists in less than a day after Lady Gaga reveal",
+      "url": "https://eurogamer.net/witcher-4-1-million-wishlists-lady-gaga",
+      "source": "Eurogamer",
+      "published_at_source": "2026-12-13T03:30:00+00:00",
+      "score": 12,
+      "event_key": "witcher-4-1-million-wishlists-lady-gaga",
+      "title_ru": "The Witcher 4 собрал миллион ввишлистов менее чем за сутки",
+      "threads_teaser_ru": "Трейлер The Witcher 4 с участием Lady Gaga помог игре собрать миллион ввишлистов менее чем за сутки. CD Projekt Red также объявила актрису на роль Цири и поделилась другими новостями.",
+      "telegram_message_id": "4139",
+      "telegram_url": "https://t.me/gamepulse_newss/4139",
+      "telegram_published_at": "2026-12-14T17:32:02.920989+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/the-witcher-4-lady-gaga-1183862562.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-14T17:16:57.130471+00:00"
+  "updated_at": "2026-12-14T17:32:02.921088+00:00"
 }
