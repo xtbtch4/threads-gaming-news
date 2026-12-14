@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "32e9985c25b968f4ed277d57",
-      "title": "Ubisoft Creates Generative AI Game Studio Called Motherbrain",
-      "url": "https://ign.com/articles/ubisoft-creates-generative-ai-game-studio-called-motherbrain",
-      "source": "IGN",
-      "published_at_source": "2026-11-19T21:34:57+00:00",
-      "score": 10,
-      "event_key": "Ubisoft creates Motherbrain generative AI game studio",
-      "title_ru": "Ubisoft создала студию Motherbrain для разработки генеративного ИИ",
-      "threads_teaser_ru": "Ubisoft открыла новую студию Motherbrain, которая займется внедрением генеративного ИИ в игры. Команда уже работает над проектом Teammates — шутером, где игроки отдают команды напарникам с помощью голоса.",
-      "telegram_message_id": "2958",
-      "telegram_url": "https://t.me/gamepulse_newss/2958",
-      "telegram_published_at": "2026-11-20T00:46:52.635263+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/19/ubisoft-ai-studio-1795123909618.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-20T00:46:53.980322+00:00"
-    },
-    {
       "fingerprint": "00ebe9d3b860ea0bc7cb51d4",
       "title": "Adventure Awaits: Save on a daring selection of digital games - News - Nintendo Official Site",
       "url": "https://nintendo.com/us/whatsnew/adventure-awaits-save-on-a-daring-selection-of-digital-games",
@@ -20497,7 +20480,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/08/01/elden-ring-dlc-1785613743564.png?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-14T22:02:31.398633+00:00"
+    },
+    {
+      "fingerprint": "d0312892bb47f2ef35a21aee",
+      "title": "Infinity Ward Co-Studio Head Jack O'Hara Talks Call of Duty Live-Service, Remasters, and Much More",
+      "url": "https://ign.com/articles/infinity-ward-co-studio-head-jack-ohara-talks-call-of-duty-live-service-remasters-and-much-more",
+      "source": "IGN",
+      "published_at_source": "2026-12-14T21:04:11+00:00",
+      "score": 11,
+      "event_key": "infinity-ward-jack-ohara-interview-call-of-duty",
+      "title_ru": "Интервью с соруководителем Infinity Ward Джеком О’Харой о развитии серии Call of Duty",
+      "threads_teaser_ru": "Соруководитель Infinity Ward Джек О’Хара рассказал об эволюции контента в Call of Duty, отказе от платных DLC, поддержке франшизы и истории создания культовой карты Shipment.",
+      "telegram_message_id": "4158",
+      "telegram_url": "https://t.me/gamepulse_newss/4158",
+      "telegram_published_at": "2026-12-14T22:17:00.465615+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/10/30/callofduty-mw4-dmz-review-blogroll-1793400702051.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-14T22:02:31.398727+00:00"
+  "updated_at": "2026-12-14T22:17:00.465704+00:00"
 }
