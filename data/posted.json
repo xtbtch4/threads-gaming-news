@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "6897c5e5d1df301fc03681d9",
-      "title": "The New Game That Will Be Pulling Me Away From GTA 6",
-      "url": "https://gamespot.com/articles/the-new-game-that-will-be-pulling-me-away-from-gta-6",
-      "source": "GameSpot",
-      "published_at_source": "2026-11-18T20:22:06+00:00",
-      "score": 6,
-      "event_key": "australia_did_it_release",
-      "title_ru": "Релиз тактической игры Australia Did It",
-      "threads_teaser_ru": "Новая тактическая игра Australia Did It от создателя Nuclear Throne уже доступна. Проект сочетает пошаговую защиту поезда с элементами survivorslike и необычными механиками комбинации юнитов.",
-      "telegram_message_id": "2906",
-      "telegram_url": "https://t.me/gamepulse_newss/2906",
-      "telegram_published_at": "2026-11-19T01:02:40.539256+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/11/australia-did-it.jpeg?w=300",
-      "threads_published_at": "2026-11-19T01:02:42.142861+00:00"
-    },
-    {
       "fingerprint": "8a9dbf2a7188640c419ab417",
       "title": "The Wachowskis Move to Reclaim The Matrix Rights From Skydance",
       "url": "https://ign.com/articles/the-wachowskis-move-to-reclaim-the-matrix-rights-from-skydance",
@@ -20493,7 +20476,23 @@
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/21852109/thrawn_treason_interview_tall.jpg?w=1200&h=675&fit=crop",
       "video_url": "https://video.polygonimages.com/2026/08/star-wars-ahsoka-season-2-teaser-trailer-streaming-january-20-on-disney-1786876555.mp4",
       "threads_published_at": "2026-12-14T03:16:51.914182+00:00"
+    },
+    {
+      "fingerprint": "2e571842e6e1db3dce8ed7f3",
+      "title": "Ubisoft Is Officially Shutting Down Its New Rainbow Six Game in 2027",
+      "url": "https://polygon.com/ubisoft-shutting-down-rainbox-six-mobile-2027",
+      "source": "Polygon",
+      "published_at_source": "2026-12-14T03:23:16+00:00",
+      "score": 14,
+      "event_key": "ubisoft_shutting_down_rainbow_six_mobile_2027",
+      "title_ru": "Ubisoft закрывает Rainbow Six Mobile",
+      "threads_teaser_ru": "Компания Ubisoft объявила о прекращении работы шутера Rainbow Six Mobile для Android и iOS. Игра будет доступна до 15 января 2027 года, а разработчики перейдут к другим проектам.",
+      "telegram_message_id": "4106",
+      "telegram_url": "https://t.me/gamepulse_newss/4106",
+      "telegram_published_at": "2026-12-14T03:32:16.778518+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/r6-mobile.jpg?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-12-14T03:16:51.914315+00:00"
+  "updated_at": "2026-12-14T03:32:16.778602+00:00"
 }
