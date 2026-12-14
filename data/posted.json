@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "99ad7b3c13e5867d3013bfd9",
-      "title": "Burger King Parodies GTA's Heart Stopper Burger With Real-Life, 7-Patty 'HeartWhopper'",
-      "url": "https://ign.com/articles/burger-king-parodies-gtas-heart-stopper-burger-with-real-life-7-patty-heartwhopper",
-      "source": "IGN",
-      "published_at_source": "2026-11-19T09:48:09+00:00",
-      "score": 11,
-      "event_key": "burger-king-heartwhopper-gta-6-launch",
-      "title_ru": "Burger King выпустил реальный бургер HeartWhopper в честь релиза GTA 6",
-      "threads_teaser_ru": "Burger King в Бельгии представил реальный семиэтажный бургер HeartWhopper, вдохновленный культовым фастфудом из серии Grand Theft Auto. Купить его в меню нельзя, но можно выиграть в соцсетях.",
-      "telegram_message_id": "2918",
-      "telegram_url": "https://t.me/gamepulse_newss/2918",
-      "telegram_published_at": "2026-11-19T10:02:15.630756+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/18/burgerkingheartwhopper-1795043229403.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-19T10:02:17.130117+00:00"
-    },
-    {
       "fingerprint": "fe692b387f055a8e4b26d5d1",
       "title": "All Underwater Discoveries In GTA 6 – Kenton’s Treasures Guide",
       "url": "https://gamespot.com/articles/gta-6-underwater-discoveries-kentons-treasures-guide",
@@ -20495,7 +20478,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/s-box-screenshot.jpg?w=1600&h=900&fit=crop",
       "threads_published_at": "2026-12-14T12:02:26.383166+00:00"
+    },
+    {
+      "fingerprint": "81d7b98ff0755d3a8e4ca9db",
+      "title": "Bungie puts Cryo Archive hostilities on ice this week, as PvE comes to the brutal endgame map amidst community resurgence",
+      "url": "https://eurogamer.net/marathon-cryo-archive-pve-expedition",
+      "source": "Eurogamer",
+      "published_at_source": "2026-12-14T12:11:00+00:00",
+      "score": 9,
+      "event_key": "marathon_cryo_archive_pve_expedition_december",
+      "title_ru": "В Marathon добавят PvE-режим Expeditions для карты Cryo Archive",
+      "threads_teaser_ru": "Bungie добавляет PvE-режим Expeditions на карту Cryo Archive в Marathon уже 15 декабря. Нововведение позволит исследовать локацию без привычного PvP-хаоса, а в марте игру ждет масштабное обновление с новой зоной и переработкой прогрессии.",
+      "telegram_message_id": "4118",
+      "telegram_url": "https://t.me/gamepulse_newss/4118",
+      "telegram_published_at": "2026-12-14T12:17:11.916010+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/marathon-cryo-archive-gunfight.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-14T12:02:26.383260+00:00"
+  "updated_at": "2026-12-14T12:17:11.916098+00:00"
 }
