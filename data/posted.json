@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "d1f45a1d239df1c5ddc36816",
-      "title": "GTA 6 Shows Why You Should Never, Ever, Ever Text and Drive (Ever)",
-      "url": "https://polygon.com/gta-6-texting-and-driving",
-      "source": "Polygon",
-      "published_at_source": "2026-11-19T21:00:18+00:00",
-      "score": 9,
-      "event_key": "GTA 6 smartphone driving mechanic explained",
-      "title_ru": "В GTA 6 реализована опасная механика использования смартфона за рулем",
-      "threads_teaser_ru": "В GTA 6 использование смартфона во время вождения стало одной из самых опасных механик. Попытка ответить на сообщение или проверить ленту Snapmatic прямо за рулем почти гарантированно приводит к авариям из-за ограничения обзора и потери управления.",
-      "telegram_message_id": "2961",
-      "telegram_url": "https://t.me/gamepulse_newss/2961",
-      "telegram_published_at": "2026-11-20T01:32:39.114574+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-jason-driving.jpg?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-20T01:32:40.906630+00:00"
-    },
-    {
       "fingerprint": "1c298190b0722efe54f51513",
       "title": "GTA 6 – Become A Professional Thief",
       "url": "https://gamespot.com/videos/gta-6-become-a-professional-thief",
@@ -20497,7 +20480,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/Halo-Firefight-header.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-14T23:02:32.988719+00:00"
+    },
+    {
+      "fingerprint": "323f985e77788e1c2d6d30f5",
+      "title": "'I Don't Like the Community' — Rahul Kohli Says Angry Saros Fans Put Him Off of Acting in Video Games",
+      "url": "https://ign.com/articles/i-dont-like-the-community-rahul-kohli-says-angry-saros-fans-put-him-off-of-acting-in-video-games",
+      "source": "IGN",
+      "published_at_source": "2026-12-14T22:23:01+00:00",
+      "score": 9,
+      "event_key": "Rahul Kohli criticizes gaming community after Saros backlash",
+      "title_ru": "Rahul Kohli раскритиковал токсичность игрового сообщества",
+      "threads_teaser_ru": "Rahul Kohli признался, что не горит желанием возвращаться к актерской работе в видеоиграх после опыта с Saros. Виной тому — токсичное игровое сообщество, которое, по мнению актера, превратило индустрию в «поле битвы».",
+      "telegram_message_id": "4161",
+      "telegram_url": "https://t.me/gamepulse_newss/4161",
+      "telegram_published_at": "2026-12-14T23:17:02.792710+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2025/12/12/sarosthumb-1765509236647.png?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-14T23:02:32.988823+00:00"
+  "updated_at": "2026-12-14T23:17:02.792806+00:00"
 }
