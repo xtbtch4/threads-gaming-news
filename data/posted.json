@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "50387872dda2ddc01e3fe63e",
-      "title": "GTA 6 Players Should Change This One Setting Before Anything Else",
-      "url": "https://polygon.com/gta-6-movement-speed-settings",
-      "source": "Polygon",
-      "published_at_source": "2026-11-19T19:20:17+00:00",
-      "score": 12,
-      "event_key": "GTA 6 movement speed settings guide",
-      "title_ru": "Настройка скорости передвижения персонажей в Grand Theft Auto 6",
-      "threads_teaser_ru": "Если темп передвижения в Grand Theft Auto 6 кажется вам слишком медленным, это можно исправить в настройках. Рассказываем, где найти параметры изменения скорости ходьбы, бега и поведения персонажей во время боя, чтобы сделать геймплей динамичнее.",
-      "telegram_message_id": "2947",
-      "telegram_url": "https://t.me/gamepulse_newss/2947",
-      "telegram_published_at": "2026-11-19T20:17:21.385101+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-jason-with-helmet.jpg?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-19T20:17:23.119227+00:00"
-    },
-    {
       "fingerprint": "bbfdbf9567f57b6aa3924c20",
       "title": "'I’m So F**kin’ Bitter' — Doja Cat Begs Rockstar to Put Her Music on the GTA 6 Soundtrack",
       "url": "https://ign.com/articles/im-so-fkin-bitter-doja-cat-begs-rockstar-to-put-her-music-on-the-gta-6-soundtrack",
@@ -20496,7 +20479,23 @@
       "threads_id": "disabled",
       "image_url": "",
       "threads_published_at": "2026-12-14T19:17:36.060562+00:00"
+    },
+    {
+      "fingerprint": "cb4d3df0e2180600543bfe61",
+      "title": "Professor Layton and the New World of Steam is out now – Nintendo Official News",
+      "url": "https://nintendo.com/us/whatsnew/time-to-put-on-your-puzzle-solving-hat-professor-layton-and-the-new-world-of-steam-is-out-now",
+      "source": "Nintendo",
+      "published_at_source": "2026-12-14T17:00:00+00:00",
+      "score": 15,
+      "event_key": "professor layton and the new world of steam released on nintendo switch 2",
+      "title_ru": "Professor Layton and the New World of Steam вышла на Nintendo Switch 2",
+      "threads_teaser_ru": "Новая часть серии головоломок Professor Layton and the New World of Steam уже доступна на Nintendo Switch 2. Профессор Лейтон и Люк отправляются в город Steam Bison, чтобы раскрыть тайну загадочных происшествий.",
+      "telegram_message_id": "4147",
+      "telegram_url": "https://t.me/gamepulse_newss/4147",
+      "telegram_published_at": "2026-12-14T19:32:33.668617+00:00",
+      "threads_id": null,
+      "image_url": "https://assets.nintendo.com/image/upload/v1643742733/ncom/global/social-share.jpg"
     }
   ],
-  "updated_at": "2026-12-14T19:17:36.060651+00:00"
+  "updated_at": "2026-12-14T19:32:33.668707+00:00"
 }
