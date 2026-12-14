@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "c67dfd31a7f68b773966c157",
-      "title": "Just Eat Reveals Gaming Controller With an Extra Button Just for Ordering Food",
-      "url": "https://ign.com/articles/just-eat-reveals-gaming-controller-with-an-extra-button-just-for-ordering-food",
-      "source": "IGN",
-      "published_at_source": "2026-11-19T21:40:11+00:00",
-      "score": 11,
-      "event_key": "Just Eat reveals gaming controller with food ordering button",
-      "title_ru": "Just Eat представила игровой контроллер с кнопкой для заказа еды",
-      "threads_teaser_ru": "Компания Just Eat представила лимитированный контроллер с отдельной кнопкой «ChEAT» для быстрого заказа еды во время игры. Устройство разыграют в Великобритании, а полноценно его возможности продемонстрируют в ближайшее время на стримах.",
-      "telegram_message_id": "2955",
-      "telegram_url": "https://t.me/gamepulse_newss/2955",
-      "telegram_published_at": "2026-11-19T23:47:21.924632+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/19/justeatcontroller-1795117168397.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-19T23:47:23.394590+00:00"
-    },
-    {
       "fingerprint": "81d7ffd7d526e062eb661e9f",
       "title": "GTA 6 Has Police Departments Across America Begging People Not to Commit Crimes IRL",
       "url": "https://ign.com/articles/gta-6-has-police-departments-across-america-begging-people-not-to-commit-crimes-irl",
@@ -20496,7 +20479,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/14/untitled-design-2-1797279590185.png?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-14T21:17:11.513387+00:00"
+    },
+    {
+      "fingerprint": "72acd8a9137b4e6b35d479c3",
+      "title": "'GTA 6' Fans Are Using Poop Sprays To Pull Off Perfect Robberies",
+      "url": "https://polygon.com/gta-6-poop-manure-heist-robbery-trick-method-where-to-find-tractor",
+      "source": "Polygon",
+      "published_at_source": "2026-12-14T20:48:47+00:00",
+      "score": 8,
+      "event_key": "gta-6-players-use-manure-for-heists",
+      "title_ru": "Игроки GTA 6 используют навоз для идеальных ограблений",
+      "threads_teaser_ru": "Фанаты Grand Theft Auto 6 обнаружили новый эффективный способ грабить банки с помощью тракторов с навозом. NPC в ужасе разбегаются от удобрения, позволяя Jason и Lucia беспрепятственно забирать добычу.",
+      "telegram_message_id": "4155",
+      "telegram_url": "https://t.me/gamepulse_newss/4155",
+      "telegram_published_at": "2026-12-14T21:31:56.728841+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/ambrosia_06.jpg?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-12-14T21:17:11.513474+00:00"
+  "updated_at": "2026-12-14T21:31:56.728939+00:00"
 }
