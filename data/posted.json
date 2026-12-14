@@ -20490,10 +20490,11 @@
       "telegram_message_id": "4110",
       "telegram_url": "https://t.me/gamepulse_newss/4110",
       "telegram_published_at": "2026-12-14T09:32:24.207954+00:00",
-      "threads_id": null,
+      "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/7560755/jaws.jpg?w=1600&h=900&fit=crop",
-      "video_url": "https://video.polygonimages.com/2026/07/nauctis-the-sunken-realm-video-1784303594.mp4"
+      "video_url": "https://video.polygonimages.com/2026/07/nauctis-the-sunken-realm-video-1784303594.mp4",
+      "threads_published_at": "2026-12-14T09:32:25.711170+00:00"
     }
   ],
-  "updated_at": "2026-12-14T09:32:24.208059+00:00"
+  "updated_at": "2026-12-14T09:32:25.711283+00:00"
 }
