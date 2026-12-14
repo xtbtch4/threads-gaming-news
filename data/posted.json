@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "e5d1fcc8a905725e28eb16bb",
-      "title": "GTA 6’s Opening Two Hours Teach You Everything You’ll Ever Need To Know About the Next 100",
-      "url": "https://ign.com/articles/gta-6s-opening-two-hours-teach-you-everything-youll-ever-need-to-know-about-the-next-100",
-      "source": "IGN",
-      "published_at_source": "2026-11-19T14:00:00+00:00",
-      "score": 11,
-      "event_key": "gta-6-preview-opening-hours-ign",
-      "title_ru": "Начальные часы GTA 6 задают тон всей игре",
-      "threads_teaser_ru": "Первые часы GTA 6 предлагают размеренное погружение в жизнь вымышленного штата Леонида, знакомя игроков с глубокими механиками, случайными событиями и влиянием мелких решений на сюжет.",
-      "telegram_message_id": "2931",
-      "telegram_url": "https://t.me/gamepulse_newss/2931",
-      "telegram_published_at": "2026-11-19T14:02:38.338415+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/19/opening-hours-blog-a-1795087788135.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-19T14:02:39.724421+00:00"
-    },
-    {
       "fingerprint": "a7498989305832e67f2643f8",
       "title": "What Happens When You Get 6 Stars In GTA 6?",
       "url": "https://gamespot.com/videos/what-happens-when-you-get-6-stars-in-gta-6",
@@ -20496,7 +20479,24 @@
       "threads_id": "disabled",
       "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/1_7e11e4.jpg?w=300",
       "threads_published_at": "2026-12-14T15:17:28.118383+00:00"
+    },
+    {
+      "fingerprint": "e613a1fe9d3f13560c322fb7",
+      "title": "Baldur’s Gate 3 Dev’s Next RPG Sets Official Gameplay Reveal for 2027",
+      "url": "https://polygon.com/divinity-larian-studios-pax-east-2027-reveal",
+      "source": "Polygon",
+      "published_at_source": "2026-12-14T15:26:16+00:00",
+      "score": 12,
+      "event_key": "divinity gameplay reveal at pax east 2027",
+      "title_ru": "Полноценный показ геймплея нового проекта от авторов Baldur’s Gate 3 состоится в 2027 году",
+      "threads_teaser_ru": "Larian Studios назвала дату первого полноценного показа геймплея своей новой игры Divinity. 90-минутная презентация пройдет на PAX East 2027 в апреле.",
+      "telegram_message_id": "4131",
+      "telegram_url": "https://t.me/gamepulse_newss/4131",
+      "telegram_published_at": "2026-12-14T15:32:25.540490+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/12/divinity-burned-man.JPG?w=1600&h=900&fit=crop",
+      "video_url": "https://video.polygonimages.com/2026/10/divinity-official-reveal-trailer-_-the-game-awards-2025_1080p60-1793219195.mp4"
     }
   ],
-  "updated_at": "2026-12-14T15:17:28.118459+00:00"
+  "updated_at": "2026-12-14T15:32:25.540603+00:00"
 }
