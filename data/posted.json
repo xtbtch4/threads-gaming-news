@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "b1cc5ac157fb468c66dcb95f",
-      "title": "20 Years Ago, Nintendo’s Awkwardly Named Console Defied All Its Biggest Doubters",
-      "url": "https://polygon.com/nintendo-wii-20th-anniversary",
-      "source": "Polygon",
-      "published_at_source": "2026-11-19T12:00:18+00:00",
-      "score": 10,
-      "event_key": "nintendo wii 20th anniversary history market impact",
-      "title_ru": "История консоли Wii от Nintendo",
-      "threads_teaser_ru": "Двадцать лет назад Nintendo выпустила консоль Wii, которая получила странное название, но смогла изменить всю игровую индустрию и привлечь новых игроков.",
-      "telegram_message_id": "2927",
-      "telegram_url": "https://t.me/gamepulse_newss/2927",
-      "telegram_published_at": "2026-11-19T12:46:52.907910+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/02/mario-sports.jpg?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-19T12:46:54.526042+00:00"
-    },
-    {
       "fingerprint": "4650b8354b2400c98fc25fd0",
       "title": "As GTA 6 Skips Discs, GameStop CEO Says Digital-Only 'Has Hurt Consumers' and Retailers",
       "url": "https://ign.com/articles/gamestop-ceo-blasts-digital-only-gta-6-no-disc",
@@ -20496,7 +20479,23 @@
       "threads_id": "disabled",
       "image_url": "https://blog.playstation.com/tachyon/2026/12/d7388f7c89e3f40fe0a6c7cb91fcece36da2f43a.jpg",
       "threads_published_at": "2026-12-14T14:17:24.881710+00:00"
+    },
+    {
+      "fingerprint": "8bb47fa6e362b8a5c77d70a6",
+      "title": "Good News: Final Fantasy 7 Revelation Won’t Be A 200GB Download. Bad News: It’s Much Bigger",
+      "url": "https://gamespot.com/articles/good-news-final-fantasy-7-revelation-wont-be-a-200gb-download-bad-news-its-much-bigger",
+      "source": "GameSpot",
+      "published_at_source": "2026-12-14T06:11:00+00:00",
+      "score": 12,
+      "event_key": "Square Enix reveals Final Fantasy 7 Revelation PC file size",
+      "title_ru": "Final Fantasy 7 Revelation займет на ПК больше 200 ГБ",
+      "threads_teaser_ru": "Издательство Square Enix раскрыло системные требования для ПК-версии Final Fantasy 7 Revelation. Финальная глава трилогии Final Fantasy 7 Remake потребует больше свободного места на диске, чем предполагалось ранее. Ранее ходили слухи о 200 ГБ, но итоговая цифра оказалась выше.",
+      "telegram_message_id": "4127",
+      "telegram_url": "https://t.me/gamepulse_newss/4127",
+      "telegram_published_at": "2026-12-14T14:32:47.999849+00:00",
+      "threads_id": null,
+      "image_url": ""
     }
   ],
-  "updated_at": "2026-12-14T14:17:24.881793+00:00"
+  "updated_at": "2026-12-14T14:32:47.999912+00:00"
 }
