@@ -20493,10 +20493,11 @@
       "telegram_message_id": "4131",
       "telegram_url": "https://t.me/gamepulse_newss/4131",
       "telegram_published_at": "2026-12-14T15:32:25.540490+00:00",
-      "threads_id": null,
+      "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/12/divinity-burned-man.JPG?w=1600&h=900&fit=crop",
-      "video_url": "https://video.polygonimages.com/2026/10/divinity-official-reveal-trailer-_-the-game-awards-2025_1080p60-1793219195.mp4"
+      "video_url": "https://video.polygonimages.com/2026/10/divinity-official-reveal-trailer-_-the-game-awards-2025_1080p60-1793219195.mp4",
+      "threads_published_at": "2026-12-14T15:32:27.224078+00:00"
     }
   ],
-  "updated_at": "2026-12-14T15:32:25.540603+00:00"
+  "updated_at": "2026-12-14T15:32:27.224188+00:00"
 }
