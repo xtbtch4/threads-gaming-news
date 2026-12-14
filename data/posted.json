@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "bc94e413696f1bd5f1fdf6bd",
-      "title": "How Long Does It Take To Beat GTA 6?",
-      "url": "https://polygon.com/gta-6-how-long-to-beat-grand-theft-auto",
-      "source": "Polygon",
-      "published_at_source": "2026-11-19T05:01:18+00:00",
-      "score": 10,
-      "event_key": "GTA 6 estimated main story playtime disclosure",
-      "title_ru": "Стала известна примерная продолжительность прохождения сюжета GTA 6",
-      "threads_teaser_ru": "Журналисты оценили время прохождения сюжетной кампании GTA 6. Даже при самом быстром стиле игры потребуется около 53 часов, а полноценное изучение контента может занять более 100 часов. Новинка от Rockstar обещает стать самой длинной игрой в серии.",
-      "telegram_message_id": "2910",
-      "telegram_url": "https://t.me/gamepulse_newss/2910",
-      "telegram_published_at": "2026-11-19T05:03:11.678615+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/jason_and_lucia_11.jpg?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-19T05:03:13.246960+00:00"
-    },
-    {
       "fingerprint": "bc8a99a32f9a35eb2d7dfe8c",
       "title": "All Cheat Codes in GTA 6",
       "url": "https://polygon.com/gta-6-cheat-codes-list-unlock",
@@ -20493,7 +20476,24 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/escape-from-tarkov-stylised-screen-1.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-14T09:17:07.367910+00:00"
+    },
+    {
+      "fingerprint": "13831a85f8101e1db8a3a380",
+      "title": "Magic's Leaked Nauctis Commander Deck Includes a $200 Reprint",
+      "url": "https://polygon.com/magic-mtg-leaked-nauctis-commander-decks-jaws-reprint-spawn-of-kalekao",
+      "source": "Polygon",
+      "published_at_source": "2026-12-14T09:13:42+00:00",
+      "score": 8,
+      "event_key": "mtg-nauctis-commander-decks-leak-reprint",
+      "title_ru": "Утечка колод Commander для Nauctis раскрыла дорогой перевыпуск в Magic: The Gathering",
+      "threads_teaser_ru": "В сеть утекла информация о колодах Commander для подводного набора Nauctis: The Sunken Realm для Magic: The Gathering. Одной из главных неожиданностей стал перевыпуск редкой и дорогой карты из Secret Lair.",
+      "telegram_message_id": "4110",
+      "telegram_url": "https://t.me/gamepulse_newss/4110",
+      "telegram_published_at": "2026-12-14T09:32:24.207954+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/7560755/jaws.jpg?w=1600&h=900&fit=crop",
+      "video_url": "https://video.polygonimages.com/2026/07/nauctis-the-sunken-realm-video-1784303594.mp4"
     }
   ],
-  "updated_at": "2026-12-14T09:17:07.368010+00:00"
+  "updated_at": "2026-12-14T09:32:24.208059+00:00"
 }
