@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "52a73e9d70c2effeb5cb5939",
-      "title": "All WAiNK Sculptures In GTA 6",
-      "url": "https://gamespot.com/articles/all-waink-sculptures-in-gta-6",
-      "source": "GameSpot",
-      "published_at_source": "2026-11-20T08:59:54+00:00",
-      "score": 10,
-      "event_key": "all waink sculptures locations in gta 6",
-      "title_ru": "Где найти все WAiNK Sculptures в Grand Theft Auto 6",
-      "threads_teaser_ru": "В Grand Theft Auto 6 игроки могут находить и сканировать уникальные WAiNK Sculptures с помощью приложения на телефоне. Узнайте, где именно спрятаны эти объекты в регионе Mariana County.",
-      "telegram_message_id": "2970",
-      "telegram_url": "https://t.me/gamepulse_newss/2970",
-      "telegram_published_at": "2026-11-20T10:02:33.670712+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/11/gta-6-waink-sculptures-guide-.jpg?w=300",
-      "threads_published_at": "2026-11-20T10:02:35.158767+00:00"
-    },
-    {
       "fingerprint": "ebfd9e0f403b53df44939375",
       "title": "Valve are pausing Steam Machine 2TB orders over \"supply constraints,\" though the 512GB model is free of its waitlist",
       "url": "https://rockpapershotgun.com/valve-are-pausing-steam-machine-2tb-orders-over-supply-constraints-though-the-512gb-model-is-free-of-its-waitlist",
@@ -20497,7 +20480,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/14/xfinitywifi-1797291047704.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-15T02:17:57.756720+00:00"
+    },
+    {
+      "fingerprint": "03d0d3eafcd14c650e432d12",
+      "title": "How to unlock Undersea fast travel in Hollow Knight: Silksong",
+      "url": "https://polygon.com/hollow-knight-silksong-seaswimmer-undersea-fast-travel-how-to-unlock",
+      "source": "Polygon",
+      "published_at_source": "2026-12-14T21:10:53+00:00",
+      "score": 6,
+      "event_key": "Hollow Knight: Silksong Sea of Sorrow DLC Seaswimmer fast travel",
+      "title_ru": "Как разблокировать систему быстрого перемещения Seaswimmer в Hollow Knight: Silksong",
+      "threads_teaser_ru": "В Hollow Knight: Silksong вышло дополнение Sea of Sorrow, добавляющее регион Undersea. Рассказываем, как разблокировать бесплатную систему быстрого перемещения Seaswimmer и зачем она нужна вместо платных услуг Boatbug.",
+      "telegram_message_id": "4170",
+      "telegram_url": "https://t.me/gamepulse_newss/4170",
+      "telegram_published_at": "2026-12-15T02:32:33.136472+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/hollow-knight-silksong-undersea-fast-travel-1.jpg?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-12-15T02:17:57.756814+00:00"
+  "updated_at": "2026-12-15T02:32:33.136559+00:00"
 }
