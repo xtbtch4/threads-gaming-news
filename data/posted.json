@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "afff26d40bf3f4f9a6e447be",
-      "title": "GTA 6 Features a Few Cheeky Dexter Easter Eggs",
-      "url": "https://ign.com/articles/gta-6-features-a-few-cheeky-dexter-easter-eggs",
-      "source": "IGN",
-      "published_at_source": "2026-11-19T10:35:00+00:00",
-      "score": 9,
-      "event_key": "GTA 6 players discover Dexter series easter eggs",
-      "title_ru": "В GTA 6 нашли отсылки к сериалу Dexter",
-      "threads_teaser_ru": "Игроки в GTA 6 начали находить в Vice City отсылки к культовому сериалу Dexter. В игре обнаружили здание «Trinity Apartments», квартиру с узнаваемым кондиционером, набор инструментов на крыше и лодку, подозрительно похожую на судно главного героя.",
-      "telegram_message_id": "2963",
-      "telegram_url": "https://t.me/gamepulse_newss/2963",
-      "telegram_published_at": "2026-11-20T04:17:16.863098+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/19/gta-6-dexter-1795102962512.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-20T04:17:18.445475+00:00"
-    },
-    {
       "fingerprint": "daa6bf0b6541383787dd55ca",
       "title": "Steam Makes Strategy RPG Masterpiece Free For a Limited Time",
       "url": "https://polygon.com/free-games-on-steam-november-2026-crusader-kings-3",
@@ -20497,7 +20480,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/14/hunt-for-gollum-smeagol-1-1797279658779.png?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-15T00:02:04.549840+00:00"
+    },
+    {
+      "fingerprint": "3c8a631b597726a85bb8134b",
+      "title": "Epic Games COO Says Making a Game Like GTA 6 Is 'Not Out of Reach' for AI",
+      "url": "https://ign.com/articles/epic-games-coo-says-making-a-game-like-gta-6-is-not-out-of-reach-for-ai",
+      "source": "IGN",
+      "published_at_source": "2026-12-14T16:17:00+00:00",
+      "score": 10,
+      "event_key": "epic games coo daniel vogel AI gta 6",
+      "title_ru": "Epic Games COO считает, что ИИ сможет создать игру уровня GTA 6 за несколько месяцев",
+      "threads_teaser_ru": "Операционный директор Epic Games Дэниел Вогель считает, что ИИ сможет создать игру уровня GTA 6 всего за несколько месяцев. Однако это заявление вызвало споры в индустрии.",
+      "telegram_message_id": "4163",
+      "telegram_url": "https://t.me/gamepulse_newss/4163",
+      "telegram_published_at": "2026-12-15T00:32:04.586389+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/11/23/gta-6-secret-blogroll-1795445757736.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-15T00:02:04.549928+00:00"
+  "updated_at": "2026-12-15T00:32:04.586473+00:00"
 }
