@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "5498d331c56e6d88ac58ebc6",
-      "title": "Akira Kurabayashi, company director at Arika and developer on Street Fighter EX, Tetris 99, Fighting EX Layer and more, has sadly passed away due to heart failure",
-      "url": "https://rockpapershotgun.com/akira-kurabayashi-company-director-at-arika-and-developer-on-street-fighter-ex-tetris-99-fighting-ex-layer-and-more-has-sadly-passed-away-due-to-heart-failure",
-      "source": "Rock Paper Shotgun",
-      "published_at_source": "2026-11-20T13:00:00+00:00",
-      "score": 14,
-      "event_key": "akira_kurabayashi_passed_away_arika",
-      "title_ru": "Ушел из жизни разработчик Street Fighter EX и Tetris 99 Акира Курабаяси",
-      "threads_teaser_ru": "Ушел из жизни Акира Курабаяси — директор Arika и ветеран индустрии, работавший над сериями Street Fighter EX, Fighting EX Layer, а также над Tetris 99 и PAC-MAN 99.",
-      "telegram_message_id": "2981",
-      "telegram_url": "https://t.me/gamepulse_newss/2981",
-      "telegram_published_at": "2026-11-20T13:02:11.678840+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/Kurabayashi.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-20T13:02:13.001543+00:00"
-    },
-    {
       "fingerprint": "1e1e0b5dc9aec50b96c3c42f",
       "title": "Matt Damon Reveals the Surprising Secret Behind 'The Odyssey's Epic Final Battle",
       "url": "https://polygon.com/the-odyssey-matt-damon-final-fight-stunt-team",
@@ -20501,7 +20484,23 @@
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/capcom-characters-key-art.png?w=1200&h=675&fit=crop",
       "video_url": "https://video.polygonimages.com/2026/08/what-does-columbo-have-to-do-with-ace-attorney-1786955085.mp4",
       "threads_published_at": "2026-12-15T12:02:31.814257+00:00"
+    },
+    {
+      "fingerprint": "fad898ff29cac8c5233adb69",
+      "title": "Astro Bot joins the Game Catalog today as we look back at PlayStation Plus in 2026",
+      "url": "https://blog.playstation.com/2026/12/15/astro-bot-joins-the-game-catalog-today-as-we-look-back-at-playstation-plus-in-2026",
+      "source": "PlayStation Blog",
+      "published_at_source": "2026-12-15T12:00:35+00:00",
+      "score": 14,
+      "event_key": "astro-bot-joins-playstation-plus-game-catalog-2026",
+      "title_ru": "Astro Bot пополнил каталог PlayStation Plus",
+      "threads_teaser_ru": "Sony подвела итоги 2026 года для сервиса PlayStation Plus и объявила о добавлении Astro Bot в игровой каталог для подписчиков Extra и Premium. Сколько времени игроки провели в проектах за год?",
+      "telegram_message_id": "4181",
+      "telegram_url": "https://t.me/gamepulse_newss/4181",
+      "telegram_published_at": "2026-12-15T12:17:01.854386+00:00",
+      "threads_id": null,
+      "image_url": "https://blog.playstation.com/tachyon/2026/12/82b24cfd6340a9422e43373988bdbf3ef77618cc.png"
     }
   ],
-  "updated_at": "2026-12-15T12:02:31.814371+00:00"
+  "updated_at": "2026-12-15T12:17:01.854485+00:00"
 }
