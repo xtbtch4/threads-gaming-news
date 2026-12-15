@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "b55b00d6c0850141a0f7bff8",
-      "title": "All GTA 6 Base Jump Locations",
-      "url": "https://gamespot.com/articles/all-gta-6-base-jump-locations",
-      "source": "GameSpot",
-      "published_at_source": "2026-11-19T20:08:32+00:00",
-      "score": 8,
-      "event_key": "Grand Theft Auto 6 base jump challenges introduced",
-      "title_ru": "В Grand Theft Auto 6 появились испытания по бейсджампингу",
-      "threads_teaser_ru": "В Grand Theft Auto 6 вернулись испытания по бейсджампингу. В игре доступно 25 точек для прыжков, расположенных как в Vice City, так и за его пределами. Разбираемся, как правильно пользоваться парашютом, преодолевать воздушные чекпоинты и корректно совершать посадку.",
-      "telegram_message_id": "2967",
-      "telegram_url": "https://t.me/gamepulse_newss/2967",
-      "telegram_published_at": "2026-11-20T05:32:24.653013+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/11/1a1f4b417c47-screenshotUrl-e1795118820422.jpg?w=300",
-      "threads_published_at": "2026-11-20T05:32:25.981558+00:00"
-    },
-    {
       "fingerprint": "27889c458198bde97164c134",
       "title": "All WAiNK Curiosities In GTA 6",
       "url": "https://gamespot.com/articles/all-waink-curiosities-in-gta-6",
@@ -20497,7 +20480,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/wiedzmin-4-headline-steam2.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-15T01:32:49.484189+00:00"
+    },
+    {
+      "fingerprint": "12cbe641e67610123ed100ff",
+      "title": "A year after Doom modding drama spawned a shiny new fork, the source port that underpins tons of popular Doom mods has been archived",
+      "url": "https://rockpapershotgun.com/a-year-after-doom-modding-drama-spawned-a-shiny-new-fork-the-source-port-that-underpins-tons-of-popular-doom-mods-has-been-archived",
+      "source": "Rock Paper Shotgun",
+      "published_at_source": "2026-12-14T16:30:00+00:00",
+      "score": 7,
+      "event_key": "GZDoom source port archived on GitHub after UZDoom fork",
+      "title_ru": "GZDoom отправлен в архив спустя год после появления альтернативного форка UZDoom",
+      "threads_teaser_ru": "GZDoom, долгое время бывший основой для множества модов для Doom, был отправлен в архив спустя год после раскола в сообществе. Его место занял проект UZDoom, который полностью поддерживает функционал предшественника.",
+      "telegram_message_id": "4167",
+      "telegram_url": "https://t.me/gamepulse_newss/4167",
+      "telegram_published_at": "2026-12-15T01:47:43.354210+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/doomscroll-doom-wad-site-01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-15T01:32:49.484304+00:00"
+  "updated_at": "2026-12-15T01:47:43.354323+00:00"
 }
