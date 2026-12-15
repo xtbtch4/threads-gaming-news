@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "f03f83e46f32fcbffd3b329e",
-      "title": "I completed GTA 6's indie game darling pastiche, Tenebrae Lux, and all I got was this lousy sense of accomplishment",
-      "url": "https://eurogamer.net/tenebrae-lux-gta-6-now-playing",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-20T13:21:00+00:00",
-      "score": 10,
-      "event_key": "playing tenea brae lux inside grand theft auto 6",
-      "title_ru": "Прохождение игры-внутри-игры Tenebrae Lux в Grand Theft Auto 6",
-      "threads_teaser_ru": "Внутри Grand Theft Auto 6 можно полностью пройти инди-головоломку Tenebrae Lux от вымышленного разработчика Johannes Zuch. Проект пародирует арт-хиты вроде The Witness.",
-      "telegram_message_id": "2983",
-      "telegram_url": "https://t.me/gamepulse_newss/2983",
-      "telegram_published_at": "2026-11-20T13:32:20.553022+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/Tenebrae-lux-gta.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-20T13:32:22.050922+00:00"
-    },
-    {
       "fingerprint": "7c83af01e8c12d516e984395",
       "title": "'Cousin! We Should Hang Out!' GTA Secret Quests Referencing Roman Bellic Added to Fortnite",
       "url": "https://ign.com/articles/fortnite-secret-gta-quests-roman-bellic",
@@ -20501,7 +20484,24 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/15/chris-pratt-1797335153611.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-15T12:33:13.799377+00:00"
+    },
+    {
+      "fingerprint": "482e3f81329adb5a2a92fbec",
+      "title": "Cast n Chill brings laid-back fishing to PS5 on December 21",
+      "url": "https://blog.playstation.com/2026/12/15/cast-n-chill-brings-laid-back-fishing-to-ps5-on-december-21",
+      "source": "PlayStation Blog",
+      "published_at_source": "2026-12-15T13:00:10+00:00",
+      "score": 10,
+      "event_key": "cast n chill release on ps5 december 21",
+      "title_ru": "Расслабляющая рыбалка Cast n Chill выходит на PS5 в декабре",
+      "threads_teaser_ru": "Уже 21 декабря на PS5 состоится релиз Cast n Chill — медитативной игры о рыбалке в живописных уголках природы. Проект предложит пиксельную графику, покупку снаряжения, собственный домик и локальный кооп.",
+      "telegram_message_id": "4183",
+      "telegram_url": "https://t.me/gamepulse_newss/4183",
+      "telegram_published_at": "2026-12-15T13:17:10.914068+00:00",
+      "threads_id": null,
+      "image_url": "https://blog.playstation.com/tachyon/2026/12/dfb86a4bbf04f5a4a53d44d27e7e1517b21c02dc.png",
+      "video_url": "https://stream.mux.com/IxVR5Wy3ZFNwTiX6S4sVqBC00gn8aKl8Hrw02ZX58vk00c/capped-1080p.mp4?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJzdWIiOiJJeFZSNVd5M1pGTndUaVg2UzRzVnFCQzAwZ244YUtsOEhydzAyWlg1OHZrMDBjIiwiYXVkIjoidiIsImV4cCI6MTc5NzM4MzcyNiwia2lkIjoiNEw1eU9janJWMU5VcVZ6Y1V2SkJuMXdUbTRlVEdHOU1oMDIwMVlrNWp1OU5BIn0.HNQpJaCxF2CRMovrfiA8rvxloeI-n8-omebYij_DlPhyS3Oh17Hh_iiegooYVlLdfapJ5Z2Ehn5MTONNdRzhw1DzSk3L5GwLsDgzadVc0SZAmjnztWQKHZ7DJBXbxf2oKdJk8JGf3_fqx7gxQfcUfTjm75VuuTJ0OHCw6zEvogXNj6Qv96GMnTlUAK1euHVS--5WIdKZZhlc_YXii_saSuQjbh4MFgMjsxGQZwAjblsSxA26X74-OywhT-y6L5nSPeEdKlPHNhvJJP-9ukA7EdwfQzmFjHTwBmtVG2tSAlz8kmlUwbbTk4twp0qTCcgGxACPuYp2rfSElqfbuLDaSg"
     }
   ],
-  "updated_at": "2026-12-15T12:33:13.799462+00:00"
+  "updated_at": "2026-12-15T13:17:10.914170+00:00"
 }
