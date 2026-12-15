@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "19c80a1f24139572c25e821f",
-      "title": "You Can Now Buy the Steam Machine Without a Reservation – But Supplies Are Limited",
-      "url": "https://ign.com/articles/you-can-now-buy-the-steam-machine-without-a-reservation-but-supplies-are-limited",
-      "source": "IGN",
-      "published_at_source": "2026-11-19T22:34:28+00:00",
-      "score": 13,
-      "event_key": "valve steam machine available to purchase without reservation",
-      "title_ru": "Valve открыла свободную продажу Steam Machine на 512GB",
-      "threads_teaser_ru": "Valve сделала версию Steam Machine на 512GB доступной для покупки без предварительной записи. Однако с моделью на 2TB всё иначе: из-за дефицита памяти производство сильно ограничено, а дальнейшие цены и доступность устройств пока остаются под вопросом.",
-      "telegram_message_id": "2972",
-      "telegram_url": "https://t.me/gamepulse_newss/2972",
-      "telegram_published_at": "2026-11-20T10:47:16.803848+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/06/19/steammachine-blogroll-01-1781840311265.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-20T10:47:18.103063+00:00"
-    },
-    {
       "fingerprint": "cb62d786e3484740a54b2ba1",
       "title": "Cyberleek Returns for GTA 6 Launch to Reportedly Release a Near-Complete Xbox Build, Threatens to Release the Game's Executable in Days",
       "url": "https://ign.com/articles/cyberleek-returns-for-gta-6-launch-to-reportedly-release-a-near-complete-xbox-build-threatens-to-release-the-games-executable-in-days",
@@ -20497,7 +20480,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets.nintendo.com/image/upload/v1643742733/ncom/global/social-share.jpg",
       "threads_published_at": "2026-12-15T03:02:34.305364+00:00"
+    },
+    {
+      "fingerprint": "c4f552ffeefd6dc597805ccd",
+      "title": "The Best PC Games Of 2026 According To Metacritic",
+      "url": "https://gamespot.com/articles/the-best-pc-games-of-2026-according-to-metacritic",
+      "source": "GameSpot",
+      "published_at_source": "2026-12-14T17:00:00+00:00",
+      "score": 6,
+      "event_key": "Metacritic best PC games of 2026 list released",
+      "title_ru": "Лучшие игры 2026 года для PC по версии Metacritic",
+      "threads_teaser_ru": "Metacritic представил рейтинг лучших PC-игр 2026 года. В списке — Death Stranding 2: On the Beach, Forza Horizon 6, ремастер The Witcher 3: Wild Hunt и другие проекты. Какие еще игры получили высокие оценки критиков?",
+      "telegram_message_id": "4172",
+      "telegram_url": "https://t.me/gamepulse_newss/4172",
+      "telegram_published_at": "2026-12-15T03:17:46.418037+00:00",
+      "threads_id": null,
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/Best-PC-Games-2026-Metacritic.jpg?w=300"
     }
   ],
-  "updated_at": "2026-12-15T03:02:34.305455+00:00"
+  "updated_at": "2026-12-15T03:17:46.418121+00:00"
 }
