@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "1c298190b0722efe54f51513",
-      "title": "GTA 6 – Become A Professional Thief",
-      "url": "https://gamespot.com/videos/gta-6-become-a-professional-thief",
-      "source": "GameSpot",
-      "published_at_source": "2026-11-19T20:00:00+00:00",
-      "score": 9,
-      "event_key": "guide on how to rob locations in Grand Theft Auto 6",
-      "title_ru": "Опубликован гайд по ограблениям в Grand Theft Auto 6",
-      "threads_teaser_ru": "GameSpot выпустили видеоролик, посвященный механике ограблений в Grand Theft Auto 6. В материале показано, как грабить самые разные объекты — от обычных магазинов до хорошо охраняемых хранилищ, и что именно можно забрать с собой.",
-      "telegram_message_id": "2962",
-      "telegram_url": "https://t.me/gamepulse_newss/2962",
-      "telegram_published_at": "2026-11-20T01:47:23.342906+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/11/GTA6_Robberys_SITE.jpg?w=300",
-      "threads_published_at": "2026-11-20T01:47:24.651083+00:00"
-    },
-    {
       "fingerprint": "afff26d40bf3f4f9a6e447be",
       "title": "GTA 6 Features a Few Cheeky Dexter Easter Eggs",
       "url": "https://ign.com/articles/gta-6-features-a-few-cheeky-dexter-easter-eggs",
@@ -20497,7 +20480,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2025/12/12/sarosthumb-1765509236647.png?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-14T23:17:04.287915+00:00"
+    },
+    {
+      "fingerprint": "98e4fe55a02747e181cad4c3",
+      "title": "The Lord of the Rings Fans React as The Hunt for Gollum Teases a Return to Middle-earth on the Big Screen",
+      "url": "https://ign.com/articles/the-lord-of-the-rings-fans-react-as-the-hunt-for-gollum-teases-a-return-to-middle-earth-on-the-big-screen",
+      "source": "IGN",
+      "published_at_source": "2026-12-14T23:49:59+00:00",
+      "score": 9,
+      "event_key": "the hunt for gollum teaser fan reaction",
+      "title_ru": "Фанаты оценили тизер The Lord of the Rings: The Hunt for Gollum",
+      "threads_teaser_ru": "Вышел первый тизер фильма The Lord of the Rings: The Hunt for Gollum от режиссера Andy Serkis. Фанаты оценили возвращение знакомых героев, практические эффекты орков и образ новой эльфийки в исполнении Anya Taylor-Joy.",
+      "telegram_message_id": "4162",
+      "telegram_url": "https://t.me/gamepulse_newss/4162",
+      "telegram_published_at": "2026-12-15T00:02:03.105305+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/14/hunt-for-gollum-smeagol-1-1797279658779.png?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-14T23:17:04.287998+00:00"
+  "updated_at": "2026-12-15T00:02:03.105367+00:00"
 }
