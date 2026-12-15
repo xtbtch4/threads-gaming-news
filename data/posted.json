@@ -20500,9 +20500,10 @@
       "telegram_message_id": "4194",
       "telegram_url": "https://t.me/gamepulse_newss/4194",
       "telegram_published_at": "2026-12-15T18:17:15.716202+00:00",
-      "threads_id": null,
-      "image_url": "https://assetsio.gnwcdn.com/rayman-legends-retold_0002_cinematic-hero-shot.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+      "threads_id": "disabled",
+      "image_url": "https://assetsio.gnwcdn.com/rayman-legends-retold_0002_cinematic-hero-shot.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "threads_published_at": "2026-12-15T18:17:17.457036+00:00"
     }
   ],
-  "updated_at": "2026-12-15T18:17:15.716303+00:00"
+  "updated_at": "2026-12-15T18:17:17.457131+00:00"
 }
