@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "f0ce65d48cb9b9ce0f4466b4",
-      "title": "GTA 6 Players Are Refusing to Make Use of an Infinite Money Glitch They Say Ruins the Experience",
-      "url": "https://ign.com/articles/gta-6-players-multiple-money-glitches",
-      "source": "IGN",
-      "published_at_source": "2026-11-20T13:27:48+00:00",
-      "score": 11,
-      "event_key": "gta 6 players refusing infinite money glitches",
-      "title_ru": "Игроки GTA 6 отказываются от багов с бесконечными деньгами",
-      "threads_teaser_ru": "Некоторые фанаты GTA 6 находят сложные способы получения бесконечных денег через внутриигровые баги, но игровое сообщество выступает против таких методов, считая, что они портят погружение.",
-      "telegram_message_id": "2986",
-      "telegram_url": "https://t.me/gamepulse_newss/2986",
-      "telegram_published_at": "2026-11-20T14:16:48.083467+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/18/gta-benefts-1794997452264.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-20T14:16:49.494645+00:00"
-    },
-    {
       "fingerprint": "22c69b66df1d058d6b28cda9",
       "title": "Some GTA 6 Players Think Max Weight Jason and Lucia Aren't Big Enough",
       "url": "https://ign.com/articles/some-gta-6-players-think-max-weight-jason-and-lucia-arent-big-enough",
@@ -20502,7 +20485,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/15/gtavi-18-1797337357684.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-15T13:47:33.357691+00:00"
+    },
+    {
+      "fingerprint": "1267e9373b3c5f4d0f269b18",
+      "title": "Larian Sort of Revealed a Divinity Character in Its Latest Video, and Fans Already Want To Know if We Can Romance Them",
+      "url": "https://ign.com/articles/divinity-potential-companion-spotted-concept-art",
+      "source": "IGN",
+      "published_at_source": "2026-12-15T13:19:14+00:00",
+      "score": 13,
+      "event_key": "Larian reveals Divinity character concept in update teaser",
+      "title_ru": "Фанаты Larian обсуждают персонажа, замеченного в тизере Divinity",
+      "threads_teaser_ru": "Larian случайно «засветили» в тизере нового персонажа Divinity, и фанаты уже гадают, станет ли он спутником для романа. Разработчики намекают, что герой действительно важен, а больше подробностей покажут на живой демо-презентации в апреле.",
+      "telegram_message_id": "4186",
+      "telegram_url": "https://t.me/gamepulse_newss/4186",
+      "telegram_published_at": "2026-12-15T14:02:17.793268+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/15/divinity-community-update-screenshot-1797339843532.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-15T13:47:33.357785+00:00"
+  "updated_at": "2026-12-15T14:02:17.793360+00:00"
 }
