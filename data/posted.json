@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "36c07b9734666af94a8e4222",
-      "title": "Battleground Cleaner Simulator Announced for PC",
-      "url": "https://ign.com/articles/battleground-cleaner-simulator-announced-for-pc",
-      "source": "IGN",
-      "published_at_source": "2026-11-20T15:00:00+00:00",
-      "score": 13,
-      "event_key": "battleground cleaner simulator announced for pc",
-      "title_ru": "Анонсирован симулятор уборки средневековых полей сражений Battleground Cleaner Simulator",
-      "threads_teaser_ru": "Анонсирован симулятор уборки Battleground Cleaner Simulator для PC. Игрокам предстоит отмывать кровь и убирать тела после масштабных средневековых сражений и тавернных драк.",
-      "telegram_message_id": "2990",
-      "telegram_url": "https://t.me/gamepulse_newss/2990",
-      "telegram_published_at": "2026-11-20T15:16:58.023578+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/18/battlegroundcleaningsimulator-trailer-blogroll-1794961431746.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-20T15:16:59.337199+00:00"
-    },
-    {
       "fingerprint": "4c256d27e7972601696ccf94",
       "title": "It took me less than an hour to find my first incredibly minor Rockstar easter egg in GTA 6 - but it has some big implications for Leonida",
       "url": "https://eurogamer.net/gta-6-early-game-connection-rockstar-gta-5",
@@ -20502,7 +20485,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/Ciri_qamtuHi.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-15T14:47:13.672851+00:00"
+    },
+    {
+      "fingerprint": "bffd82191d5cc86a2758bb9d",
+      "title": "\"It won't be the last we hear of this\" - As we await a verdict in Rockstar's landmark employment tribunal, we ask what happens next",
+      "url": "https://eurogamer.net/rockstar-tribunal-fired-gta-6-employees-iwgb-verdict-possible-outcomes",
+      "source": "Eurogamer",
+      "published_at_source": "2026-12-15T15:43:10+00:00",
+      "score": 13,
+      "event_key": "Rockstar employees employment tribunal unfair dismissal verdict",
+      "title_ru": "В ожидании вердикта: суд бывших сотрудников против Rockstar по делу о незаконном увольнении",
+      "threads_teaser_ru": "В Глазго завершились слушания по громкому делу против Rockstar. 34 бывших сотрудника обвиняют компанию в незаконном увольнении из-за профсоюзной деятельности, тогда как студия настаивает на нарушении конфиденциальности при разработке GTA 6. Ждем вердикт суда.",
+      "telegram_message_id": "4190",
+      "telegram_url": "https://t.me/gamepulse_newss/4190",
+      "telegram_published_at": "2026-12-15T15:51:33.075673+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/iwgb-rockstar-tribunal.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-15T14:47:13.672941+00:00"
+  "updated_at": "2026-12-15T15:51:33.075774+00:00"
 }
