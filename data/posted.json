@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "95f33655694b5238532696d7",
-      "title": "This Is the One Thing I’ll Never Do Again in GTA 6",
-      "url": "https://ign.com/articles/this-is-the-one-thing-ill-never-do-again-in-gta-6",
-      "source": "IGN",
-      "published_at_source": "2026-11-20T14:00:00+00:00",
-      "score": 9,
-      "event_key": "ign editor regrets animal shooting in gta 6 zoo",
-      "title_ru": "Автор IGN поделился главным сожалением после более чем 100 часов в GTA 6",
-      "threads_teaser_ru": "Автор IGN провел более 100 часов в GTA 6 и рассказал о поступке в зоопарке Vice City, который вызвал у него самое сильное чувство вины за всю игру.",
-      "telegram_message_id": "2988",
-      "telegram_url": "https://t.me/gamepulse_newss/2988",
-      "telegram_published_at": "2026-11-20T14:47:24.391616+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/20/gta-6-chimp2-1795175972425.webp?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-20T14:47:25.854994+00:00"
-    },
-    {
       "fingerprint": "00acb01176f8ae005f1f54d2",
       "title": "Next Week on XBOX: New Games for November 23 to 27",
       "url": "https://news.xbox.com/en-us/2026/11/20/next-week-on-xbox-new-games-for-november-23-to-27",
@@ -20502,7 +20485,23 @@
       "threads_id": "disabled",
       "image_url": "",
       "threads_published_at": "2026-12-15T14:17:25.836100+00:00"
+    },
+    {
+      "fingerprint": "47903b2e6cc948075054ec82",
+      "title": "New Narnia: The Magician's Nephew Trailer Shows Meryl Streep's Aslan Singing Narnia Into Life",
+      "url": "https://ign.com/articles/new-narnia-the-magicians-nephew-trailer-shows-meryl-streeps-aslan-singing-narnia-into-life",
+      "source": "IGN",
+      "published_at_source": "2026-12-15T13:05:54+00:00",
+      "score": 11,
+      "event_key": "netflix_released_new_trailer_for_narnia_the_magicians_nephew",
+      "title_ru": "Netflix показал новый трейлер Narnia: The Magician's Nephew",
+      "threads_teaser_ru": "Netflix опубликовал новый трейлер фильма Narnia: The Magician's Nephew режиссера Греты Гервиг, в котором показали Аслана в исполнении Мерил Стрип и других персонажей.",
+      "telegram_message_id": "4188",
+      "telegram_url": "https://t.me/gamepulse_newss/4188",
+      "telegram_published_at": "2026-12-15T14:32:07.427336+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/15/narnia-main-1797340293609.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-15T14:17:25.836193+00:00"
+  "updated_at": "2026-12-15T14:32:07.427420+00:00"
 }
