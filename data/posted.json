@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "55129c3a389cd916d5c45510",
-      "title": "Playing GTA 6 this weekend? Here's 16 spoiler-free tips for your first playthrough",
-      "url": "https://eurogamer.net/gta-6-spoiler-free-advice",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-20T12:33:10+00:00",
-      "score": 9,
-      "event_key": "GTA 6 gameplay tips guide launch spoiler free",
-      "title_ru": "Полезные советы для прохождения GTA 6 без спойлеров",
-      "threads_teaser_ru": "Начинаете свое приключение в GTA 6? Автор Eurogamer собрал полезные советы для старта в Leonida: от механики банковских счетов и сохранения экипировки в багажнике до поиска скрытого оружия на островах. Разбираемся, как сделать прохождение комфортнее без единого спойлера.",
-      "telegram_message_id": "2980",
-      "telegram_url": "https://t.me/gamepulse_newss/2980",
-      "telegram_published_at": "2026-11-20T12:47:09.897697+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/gta-6-tips-header.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-20T12:47:11.253594+00:00"
-    },
-    {
       "fingerprint": "5498d331c56e6d88ac58ebc6",
       "title": "Akira Kurabayashi, company director at Arika and developer on Street Fighter EX, Tetris 99, Fighting EX Layer and more, has sadly passed away due to heart failure",
       "url": "https://rockpapershotgun.com/akira-kurabayashi-company-director-at-arika-and-developer-on-street-fighter-ex-tetris-99-fighting-ex-layer-and-more-has-sadly-passed-away-due-to-heart-failure",
@@ -20500,7 +20483,24 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/Fortnite-GTA-6.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-15T11:32:27.903526+00:00"
+    },
+    {
+      "fingerprint": "e3d1e8268d2ce1d536ec0ffb",
+      "title": "The Game Awards’ Biggest Reveal Makes Its Original Trilogy Under $10",
+      "url": "https://polygon.com/ace-attorney-trilogy-next-chapter",
+      "source": "Polygon",
+      "published_at_source": "2026-12-15T12:00:17+00:00",
+      "score": 10,
+      "event_key": "ace attorney trilogy on sale after game awards reveal",
+      "title_ru": "Скидки на Phoenix Wright: Ace Attorney Trilogy после анонса Ace Attorney: Next Chapter",
+      "threads_teaser_ru": "После неожиданного анонса Ace Attorney: Next Chapter на The Game Awards классическая трилогия получила большую скидку на основных платформах.",
+      "telegram_message_id": "4180",
+      "telegram_url": "https://t.me/gamepulse_newss/4180",
+      "telegram_published_at": "2026-12-15T12:02:30.404392+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/capcom-characters-key-art.png?w=1200&h=675&fit=crop",
+      "video_url": "https://video.polygonimages.com/2026/08/what-does-columbo-have-to-do-with-ace-attorney-1786955085.mp4"
     }
   ],
-  "updated_at": "2026-12-15T11:32:27.903618+00:00"
+  "updated_at": "2026-12-15T12:02:30.404520+00:00"
 }
