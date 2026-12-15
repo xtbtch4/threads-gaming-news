@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "7c83af01e8c12d516e984395",
-      "title": "'Cousin! We Should Hang Out!' GTA Secret Quests Referencing Roman Bellic Added to Fortnite",
-      "url": "https://ign.com/articles/fortnite-secret-gta-quests-roman-bellic",
-      "source": "IGN",
-      "published_at_source": "2026-11-20T12:54:25+00:00",
-      "score": 9,
-      "event_key": "fortnite_secret_gta_quests_roman_bellic",
-      "title_ru": "В Fortnite добавили секретные задания с отсылками на GTA",
-      "threads_teaser_ru": "В Fortnite стартовали шесть секретных заданий с отсылками к GTA 4 и мемам о Романе Беллике. Игроки могут выполнять поручения от Peely и зарабатывать опыт до 5 декабря.",
-      "telegram_message_id": "2984",
-      "telegram_url": "https://t.me/gamepulse_newss/2984",
-      "telegram_published_at": "2026-11-20T13:46:48.757352+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/20/gtaiv-hero-character-1920x1080-copy-1795175174241.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-20T13:46:50.419002+00:00"
-    },
-    {
       "fingerprint": "2792b5cc6c34d66892f3f4ce",
       "title": "GTA 6 Learned All the Right Lessons From Zelda: Breath of the Wild",
       "url": "https://polygon.com/gta-6leonida-keys-breath-of-the-wild",
@@ -20502,7 +20485,23 @@
       "image_url": "https://blog.playstation.com/tachyon/2026/12/dfb86a4bbf04f5a4a53d44d27e7e1517b21c02dc.png",
       "video_url": "https://stream.mux.com/IxVR5Wy3ZFNwTiX6S4sVqBC00gn8aKl8Hrw02ZX58vk00c/capped-1080p.mp4?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJzdWIiOiJJeFZSNVd5M1pGTndUaVg2UzRzVnFCQzAwZ244YUtsOEhydzAyWlg1OHZrMDBjIiwiYXVkIjoidiIsImV4cCI6MTc5NzM4MzcyNiwia2lkIjoiNEw1eU9janJWMU5VcVZ6Y1V2SkJuMXdUbTRlVEdHOU1oMDIwMVlrNWp1OU5BIn0.HNQpJaCxF2CRMovrfiA8rvxloeI-n8-omebYij_DlPhyS3Oh17Hh_iiegooYVlLdfapJ5Z2Ehn5MTONNdRzhw1DzSk3L5GwLsDgzadVc0SZAmjnztWQKHZ7DJBXbxf2oKdJk8JGf3_fqx7gxQfcUfTjm75VuuTJ0OHCw6zEvogXNj6Qv96GMnTlUAK1euHVS--5WIdKZZhlc_YXii_saSuQjbh4MFgMjsxGQZwAjblsSxA26X74-OywhT-y6L5nSPeEdKlPHNhvJJP-9ukA7EdwfQzmFjHTwBmtVG2tSAlz8kmlUwbbTk4twp0qTCcgGxACPuYp2rfSElqfbuLDaSg",
       "threads_published_at": "2026-12-15T13:17:12.591616+00:00"
+    },
+    {
+      "fingerprint": "38d706719558ab8658258acb",
+      "title": "10 Incredible Fantasy TV Shows That Are 10/10 Masterpieces",
+      "url": "https://polygon.com/10-incredible-fantasy-tv-shows-that-are-masterpieces",
+      "source": "Polygon",
+      "published_at_source": "2026-12-15T13:00:18+00:00",
+      "score": 6,
+      "event_key": "Polygon fantasy TV shows recommendation list",
+      "title_ru": "Polygon составил список из 10 главных фэнтези-сериалов",
+      "threads_teaser_ru": "Издание Polygon выбрало 10 «идеальных» фэнтези-сериалов, которые стоит посмотреть каждому. В списке оказались как признанная классика вроде Game of Thrones и Buffy the Vampire Slayer, так и современные анимационные хиты, такие как The Legend of Vox Machina.",
+      "telegram_message_id": "4184",
+      "telegram_url": "https://t.me/gamepulse_newss/4184",
+      "telegram_published_at": "2026-12-15T13:32:26.325290+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/morgana-bbc-merlin.jpg?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-12-15T13:17:12.591726+00:00"
+  "updated_at": "2026-12-15T13:32:26.325369+00:00"
 }
