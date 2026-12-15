@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "ebfd9e0f403b53df44939375",
-      "title": "Valve are pausing Steam Machine 2TB orders over \"supply constraints,\" though the 512GB model is free of its waitlist",
-      "url": "https://rockpapershotgun.com/valve-are-pausing-steam-machine-2tb-orders-over-supply-constraints-though-the-512gb-model-is-free-of-its-waitlist",
-      "source": "Rock Paper Shotgun",
-      "published_at_source": "2026-11-20T10:05:00+00:00",
-      "score": 14,
-      "event_key": "valve pauses steam machine 2tb orders due to shortages",
-      "title_ru": "Valve приостановила прием заказов на 2TB версию Steam Machine",
-      "threads_teaser_ru": "Valve приостановила прием заказов на 2TB версию Steam Machine из-за дефицита комплектующих, но при этом открыла свободную продажу модели на 512GB. Компания также не исключает повышения цен на устройства в будущем.",
-      "telegram_message_id": "2971",
-      "telegram_url": "https://t.me/gamepulse_newss/2971",
-      "telegram_published_at": "2026-11-20T10:17:02.703870+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/Steam-Machine-review-header.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-20T10:17:04.067946+00:00"
-    },
-    {
       "fingerprint": "19c80a1f24139572c25e821f",
       "title": "You Can Now Buy the Steam Machine Without a Reservation – But Supplies Are Limited",
       "url": "https://ign.com/articles/you-can-now-buy-the-steam-machine-without-a-reservation-but-supplies-are-limited",
@@ -20497,7 +20480,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/hollow-knight-silksong-undersea-fast-travel-1.jpg?w=1600&h=900&fit=crop",
       "threads_published_at": "2026-12-15T02:32:34.634446+00:00"
+    },
+    {
+      "fingerprint": "8b67fcf2cc45776e9cd5645e",
+      "title": "New updates for the Nintendo Classics library of games! – News – Nintendo Official Site",
+      "url": "https://nintendo.com/us/whatsnew/new-updates-for-the-nintendo-classics-library-of-games-dec-2026",
+      "source": "Nintendo",
+      "published_at_source": "2026-12-14T17:00:00+00:00",
+      "score": 14,
+      "event_key": "nintendo_classics_library_update_dec_2026",
+      "title_ru": "Новые игры в библиотеке Nintendo Classics",
+      "threads_teaser_ru": "Подписчики Nintendo Switch Online и Nintendo Switch Online + Expansion Pack получили доступ к трем классическим играм 1994 года для Nintendo Switch и Nintendo Switch 2, включая Mr. Nutz.",
+      "telegram_message_id": "4171",
+      "telegram_url": "https://t.me/gamepulse_newss/4171",
+      "telegram_published_at": "2026-12-15T03:02:32.735053+00:00",
+      "threads_id": null,
+      "image_url": "https://assets.nintendo.com/image/upload/v1643742733/ncom/global/social-share.jpg"
     }
   ],
-  "updated_at": "2026-12-15T02:32:34.634529+00:00"
+  "updated_at": "2026-12-15T03:02:32.735140+00:00"
 }
