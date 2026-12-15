@@ -20494,9 +20494,10 @@
       "telegram_message_id": "4171",
       "telegram_url": "https://t.me/gamepulse_newss/4171",
       "telegram_published_at": "2026-12-15T03:02:32.735053+00:00",
-      "threads_id": null,
-      "image_url": "https://assets.nintendo.com/image/upload/v1643742733/ncom/global/social-share.jpg"
+      "threads_id": "disabled",
+      "image_url": "https://assets.nintendo.com/image/upload/v1643742733/ncom/global/social-share.jpg",
+      "threads_published_at": "2026-12-15T03:02:34.305364+00:00"
     }
   ],
-  "updated_at": "2026-12-15T03:02:32.735140+00:00"
+  "updated_at": "2026-12-15T03:02:34.305455+00:00"
 }
