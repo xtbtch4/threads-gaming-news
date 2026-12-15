@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "5e1eb5280df8d5fa6bfb334a",
-      "title": "How WoW: Forever Is Overhauling Classic WoW’s Infamous PvP Honor Grind",
-      "url": "https://gamespot.com/articles/how-wow-forever-is-overhauling-classic-wows-infamous-pvp-honor-grind",
-      "source": "GameSpot",
-      "published_at_source": "2026-11-19T10:25:00+00:00",
-      "score": 10,
-      "event_key": "wow forever overhauling classic wow pvp honor grind",
-      "title_ru": "WoW: Forever меняет систему PvP Honor Grind в Classic WoW",
-      "threads_teaser_ru": "Проект WoW: Forever от Blizzard привлек огромную аудиторию и преодолел отметку в 15 миллионов созданных персонажей. Теперь разработчики берутся за изменение знаменитой системы PvP Honor Grind в Classic WoW.",
-      "telegram_message_id": "2979",
-      "telegram_url": "https://t.me/gamepulse_newss/2979",
-      "telegram_published_at": "2026-11-20T12:32:12.406431+00:00",
-      "threads_id": "disabled",
-      "image_url": "",
-      "threads_published_at": "2026-11-20T12:32:13.888410+00:00"
-    },
-    {
       "fingerprint": "55129c3a389cd916d5c45510",
       "title": "Playing GTA 6 this weekend? Here's 16 spoiler-free tips for your first playthrough",
       "url": "https://eurogamer.net/gta-6-spoiler-free-advice",
@@ -20500,7 +20483,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/cloud-storage.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-15T11:17:05.214938+00:00"
+    },
+    {
+      "fingerprint": "684a811f0b4bc42a7a1c8b64",
+      "title": "Epic Games CCO claims Grand Theft Auto 6 features are not \"out of reach of AI\" as the Fortnite community rebels against genAI",
+      "url": "https://eurogamer.net/epic-games-cco-grand-theft-auto-6-feature-not-out-of-reach-ai",
+      "source": "Eurogamer",
+      "published_at_source": "2026-12-15T11:28:50+00:00",
+      "score": 11,
+      "event_key": "epic-games-cco-gta-6-features-ai",
+      "title_ru": "В Epic Games считают технологии Grand TheftAuto 6 достижимыми для ИИ",
+      "threads_teaser_ru": "Главный креативный директор Epic Games считает, что технологии Grand Theft Auto 6 вполне достижимы для генеративного ИИ. На фоне этого сообщество Fortnite продолжает выступать против внедрения таких инструментов в игру.",
+      "telegram_message_id": "4179",
+      "telegram_url": "https://t.me/gamepulse_newss/4179",
+      "telegram_published_at": "2026-12-15T11:32:25.918516+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/Fortnite-GTA-6.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-15T11:17:05.215024+00:00"
+  "updated_at": "2026-12-15T11:32:25.918599+00:00"
 }
