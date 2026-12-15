@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "7cad25aa8ad3778360bc38ef",
-      "title": "GTA 6's Full Credits Spark Returning Character Rumor — Are They Really in the Game?",
-      "url": "https://ign.com/articles/gta-6s-full-credits-spark-returning-character-rumor-are-they-really-in-the-game",
-      "source": "IGN",
-      "published_at_source": "2026-11-20T11:27:05+00:00",
-      "score": 11,
-      "event_key": "gta-6-credits-reveal-returning-character-niko-bellic",
-      "title_ru": "Титры GTA 6 подтвердили возвращение персонажа из прошлых частей",
-      "threads_teaser_ru": "Полные титры GTA 6 раскрыли появление культового персонажа из прошлых частей серии. Актер Michael Hollick, озвучивший протагониста GTA 4, указан в списке как исполнитель роли загадочного наемника.",
-      "telegram_message_id": "2977",
-      "telegram_url": "https://t.me/gamepulse_newss/2977",
-      "telegram_published_at": "2026-11-20T12:02:30.353749+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/20/ultimate-edition-grotti-cheetah-04-1795173995841.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-20T12:02:31.802581+00:00"
-    },
-    {
       "fingerprint": "bf9cba9bd18a416120c09b76",
       "title": "Amid a year of layoffs, Ubisoft yank the cover off Motherbrain, their new studio \"focused on AI for gameplay innovation\"",
       "url": "https://rockpapershotgun.com/amid-a-year-of-layoffs-ubisoft-yank-the-cover-off-motherbrain-their-new-studio-focused-on-ai-for-gameplay-innovation",
@@ -20499,7 +20482,24 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/Prisoner's-Vigil.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-15T10:47:30.119535+00:00"
+    },
+    {
+      "fingerprint": "72956d40c071dbc0a9c5d2ff",
+      "title": "60 Years Later, Star Trek’s Submarine Thriller Is Still a Sci-Fi Masterpiece",
+      "url": "https://polygon.com/star-trek-balance-of-terror-60thanniversary",
+      "source": "Polygon",
+      "published_at_source": "2026-12-15T11:00:17+00:00",
+      "score": 8,
+      "event_key": "star trek balance of terror 60th anniversary",
+      "title_ru": "Эпизод \"Balance of Terror\" из Star Trek отмечает 60-летние",
+      "threads_teaser_ru": "Эпизод \"Balance of Terror\" из Star Trek: The Original Series отмечает 60-летние. Серия 1966 года представила ромуланцев и перенесла атмосферу подводного триллера в космос.",
+      "telegram_message_id": "4177",
+      "telegram_url": "https://t.me/gamepulse_newss/4177",
+      "telegram_published_at": "2026-12-15T11:02:20.991357+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/star-trek-the-original-series-balance-of-terror-james-doohan-william-shatner-paul-comi-george-takei-2.jpg?w=1200&h=675&fit=crop",
+      "video_url": "https://video.polygonimages.com/2026/12/frank-alvarez-is-a-gamer-dad-_-shelf-quest-1796313393.mp4"
     }
   ],
-  "updated_at": "2026-12-15T10:47:30.119641+00:00"
+  "updated_at": "2026-12-15T11:02:20.991468+00:00"
 }
