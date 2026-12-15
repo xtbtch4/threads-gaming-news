@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "bf9cba9bd18a416120c09b76",
-      "title": "Amid a year of layoffs, Ubisoft yank the cover off Motherbrain, their new studio \"focused on AI for gameplay innovation\"",
-      "url": "https://rockpapershotgun.com/amid-a-year-of-layoffs-ubisoft-yank-the-cover-off-motherbrain-their-new-studio-focused-on-ai-for-gameplay-innovation",
-      "source": "Rock Paper Shotgun",
-      "published_at_source": "2026-11-20T12:09:30+00:00",
-      "score": 14,
-      "event_key": "ubisoft-announces-motherbrain-ai-studio-layoffs",
-      "title_ru": "Ubisoft анонсировала студию Motherbrain для работы над генеративным ИИ",
-      "threads_teaser_ru": "Ubisoft представила новое дочернее подразделение Motherbrain, которое сосредоточится на генеративном ИИ для игрового процесса. Анонс прозвучал на фоне масштабных сокращений и реструктуризации компании.",
-      "telegram_message_id": "2978",
-      "telegram_url": "https://t.me/gamepulse_newss/2978",
-      "telegram_published_at": "2026-11-20T12:17:13.012003+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/assassins-creed-black-flag-resynced-05.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-20T12:17:14.583920+00:00"
-    },
-    {
       "fingerprint": "5e1eb5280df8d5fa6bfb334a",
       "title": "How WoW: Forever Is Overhauling Classic WoW’s Infamous PvP Honor Grind",
       "url": "https://gamespot.com/articles/how-wow-forever-is-overhauling-classic-wows-infamous-pvp-honor-grind",
@@ -20500,7 +20483,23 @@
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/star-trek-the-original-series-balance-of-terror-james-doohan-william-shatner-paul-comi-george-takei-2.jpg?w=1200&h=675&fit=crop",
       "video_url": "https://video.polygonimages.com/2026/12/frank-alvarez-is-a-gamer-dad-_-shelf-quest-1796313393.mp4",
       "threads_published_at": "2026-12-15T11:02:22.716399+00:00"
+    },
+    {
+      "fingerprint": "9d4400660afd7a7783980078",
+      "title": "Final Fantasy 7 Revelation specs reveal the game needs \"250GB or more\" SSD space, 40GB more than even GTA 6",
+      "url": "https://eurogamer.net/final-fantasy-7-revelation-specs-250gb-or-more-ssd-gta-6",
+      "source": "Eurogamer",
+      "published_at_source": "2026-12-15T11:07:40+00:00",
+      "score": 15,
+      "event_key": "final fantasy 7 revelation pc ssd space requirement",
+      "title_ru": "Final Fantasy 7 Revelation займет на SSD от 250 ГБ",
+      "threads_teaser_ru": "Для установки Final Fantasy 7 Revelation на PC потребуется «250 ГБ или более» свободного места на SSD. Это больше, чем на консолях занимает GTA 6. Релиз игры состоится 8 апреля 2027 года.",
+      "telegram_message_id": "4178",
+      "telegram_url": "https://t.me/gamepulse_newss/4178",
+      "telegram_published_at": "2026-12-15T11:17:03.346234+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/cloud-storage.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-15T11:02:22.716508+00:00"
+  "updated_at": "2026-12-15T11:17:03.346343+00:00"
 }
