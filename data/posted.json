@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "4c256d27e7972601696ccf94",
-      "title": "It took me less than an hour to find my first incredibly minor Rockstar easter egg in GTA 6 - but it has some big implications for Leonida",
-      "url": "https://eurogamer.net/gta-6-early-game-connection-rockstar-gta-5",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-20T15:19:30+00:00",
-      "score": 13,
-      "event_key": "gta-6-contains-easter-egg-referencing-gta-5-character",
-      "title_ru": "В GTA 6 нашли отсылку к персонажу из GTA 5",
-      "threads_teaser_ru": "В GTA 6 обнаружили неожиданную отсылку к персонажу из GTA 5. Внутриигровой журнал раскрывает судьбу старого знакомого спустя примерно 13 лет после событий прошлой части.",
-      "telegram_message_id": "2991",
-      "telegram_url": "https://t.me/gamepulse_newss/2991",
-      "telegram_published_at": "2026-11-20T15:32:28.657169+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/gta-6-easter-egg.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-20T15:32:30.500156+00:00"
-    },
-    {
       "fingerprint": "58b58bcb4529b64f8499b151",
       "title": "These Pokemon Anniversary Fender Guitars Have A Secret Weapon: Game Boy Sounds",
       "url": "https://gamespot.com/articles/these-pokemon-anniversary-fender-guitars-have-a-secret-weapon-game-boy-sounds",
@@ -20502,7 +20485,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/iwgb-rockstar-tribunal.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-15T15:51:34.731031+00:00"
+    },
+    {
+      "fingerprint": "210994db0c5d5a3315841be9",
+      "title": "New York Videogame Critics Circle Reveals Nominees for 16th Annual New York Game Awards",
+      "url": "https://polygon.com/annual-new-york-game-awards-nominees-revealed",
+      "source": "Polygon",
+      "published_at_source": "2026-12-15T16:00:19+00:00",
+      "score": 14,
+      "event_key": "New York Videogame Critics Circle reveals 16th annual awards nominees",
+      "title_ru": "Объявлены номинанты 16-й ежегодной премии New York Game Awards",
+      "threads_teaser_ru": "New York Videogame Critics Circle огласила список претендентов на 16-ю премию New York Game Awards. Лидером по числу номинаций стала Grand Theft Auto 6, а в программу добавили три новые категории. Победителей объявят 19 января 2027 года в ходе церемонии в Манхэттене.",
+      "telegram_message_id": "4191",
+      "telegram_url": "https://t.me/gamepulse_newss/4191",
+      "telegram_published_at": "2026-12-15T16:48:02.149247+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/brian_heder_01.jpg?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-12-15T15:51:34.731115+00:00"
+  "updated_at": "2026-12-15T16:48:02.149354+00:00"
 }
