@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "58b58bcb4529b64f8499b151",
-      "title": "These Pokemon Anniversary Fender Guitars Have A Secret Weapon: Game Boy Sounds",
-      "url": "https://gamespot.com/articles/these-pokemon-anniversary-fender-guitars-have-a-secret-weapon-game-boy-sounds",
-      "source": "GameSpot",
-      "published_at_source": "2026-11-20T15:27:47+00:00",
-      "score": 13,
-      "event_key": "pokemon fender guitars 30th anniversary",
-      "title_ru": "Fender анонсировала гитары в стиле Pokémon с 8-битным звуком",
-      "threads_teaser_ru": "The Pokemon Company и Fender представили электрогитары Stratocaster и Telecaster в стиле Pokemon Red и Pokemon Green. Главная фишка инструментов — переключатель, превращающий звук в 8-битное ретро-аудио в стиле Game Boy.",
-      "telegram_message_id": "2992",
-      "telegram_url": "https://t.me/gamepulse_newss/2992",
-      "telegram_published_at": "2026-11-20T15:47:02.855598+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/11/Pokemon-Fender.jpg?w=300",
-      "threads_published_at": "2026-11-20T15:47:04.378744+00:00"
-    },
-    {
       "fingerprint": "74233f0e978385e9b5c5b7db",
       "title": "You Can Find the 'Bikini Girl' From the GTA 6 Trailer In-Game, With a Nod to All the Fan Theories",
       "url": "https://ign.com/articles/gta-6-bikini-girl-trailer-easter-egg",
@@ -20502,7 +20485,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/brian_heder_01.jpg?w=1600&h=900&fit=crop",
       "threads_published_at": "2026-12-15T16:48:04.129630+00:00"
+    },
+    {
+      "fingerprint": "c7c84ce09fd01c278b2a5f78",
+      "title": "Vampire Survivors' 'Final Update' Is Upcoming Terraria Collaboration Expansion Pack Due Early 2027",
+      "url": "https://ign.com/articles/vampire-survivors-final-update-is-upcoming-terraria-collaboration-expansion-pack-due-early-2027",
+      "source": "IGN",
+      "published_at_source": "2026-12-15T16:02:11+00:00",
+      "score": 15,
+      "event_key": "vampire survivors terraria collaboration and final update announced",
+      "title_ru": "Vampire Survivors получит расширение в стиле Terraria и поддержку модов",
+      "threads_teaser_ru": "Vampire Survivors отмечает пятилетие: в игру добавили поддержку модов и патч 1.17, а на февраль 2027 года запланирован масштабный «Final Update», созданный в сотрудничестве с Terraria.",
+      "telegram_message_id": "4192",
+      "telegram_url": "https://t.me/gamepulse_newss/4192",
+      "telegram_published_at": "2026-12-15T17:03:06.317415+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/15/bruno-coverart-1797350113208.png?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-15T16:48:04.129725+00:00"
+  "updated_at": "2026-12-15T17:03:06.317505+00:00"
 }
