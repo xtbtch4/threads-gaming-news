@@ -20494,9 +20494,10 @@
       "telegram_message_id": "4172",
       "telegram_url": "https://t.me/gamepulse_newss/4172",
       "telegram_published_at": "2026-12-15T03:17:46.418037+00:00",
-      "threads_id": null,
-      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/Best-PC-Games-2026-Metacritic.jpg?w=300"
+      "threads_id": "disabled",
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/Best-PC-Games-2026-Metacritic.jpg?w=300",
+      "threads_published_at": "2026-12-15T03:17:47.924769+00:00"
     }
   ],
-  "updated_at": "2026-12-15T03:17:46.418121+00:00"
+  "updated_at": "2026-12-15T03:17:47.924879+00:00"
 }
