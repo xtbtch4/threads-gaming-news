@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "cbdcbe4f9a7b3db346e9fdca",
-      "title": "All WAiNK Landmarks In GTA 6",
-      "url": "https://gamespot.com/articles/all-waink-landmarks-in-gta-6",
-      "source": "GameSpot",
-      "published_at_source": "2026-11-20T09:02:01+00:00",
-      "score": 10,
-      "event_key": "GTA 6 WAiNK Landmarks locations guide",
-      "title_ru": "В Grand Theft Auto 6 можно найти 31 достопримечательность WAiNK",
-      "threads_teaser_ru": "В Grand Theft Auto 6 спрятано 31 достопримечательность WAiNK. Исследуя штат Leonida, игроки могут столкнуться с трудностями при их поиске: например, некоторые объекты, как Thicc Herbie, сканируются только с определенных точек обзора, удаленных от самих структур.",
-      "telegram_message_id": "2969",
-      "telegram_url": "https://t.me/gamepulse_newss/2969",
-      "telegram_published_at": "2026-11-20T09:47:09.860556+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/11/gta-6-waink-landmarks-guide-.jpg?w=300",
-      "threads_published_at": "2026-11-20T09:47:11.793361+00:00"
-    },
-    {
       "fingerprint": "52a73e9d70c2effeb5cb5939",
       "title": "All WAiNK Sculptures In GTA 6",
       "url": "https://gamespot.com/articles/all-waink-sculptures-in-gta-6",
@@ -20497,7 +20480,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/14/copy-of-blogroll-foot-locker-linkby-holidays-3-1797287445144.png?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-15T02:02:52.045145+00:00"
+    },
+    {
+      "fingerprint": "93decb01017f8f86d74873c3",
+      "title": "Lock in Fast Wireless Internet for Five Years With Xfinity’s Holiday Discounts",
+      "url": "https://ign.com/articles/xfinity-holiday-sale-2026",
+      "source": "IGN",
+      "published_at_source": "2026-12-14T23:50:00+00:00",
+      "score": 6,
+      "event_key": "Xfinity holiday internet discount with five year price lock",
+      "title_ru": "Xfinity предлагает скидки на интернет-тарифы с фиксацией цены на 5 лет",
+      "threads_teaser_ru": "Xfinity запустила праздничную акцию: можно зафиксировать цену на домашний интернет на 5 лет. Тарифы стартуют от $45 в месяц, а при выборе более скоростного плана предоставляют бонус в виде предоплаченной карты на $200 и двухлетней подписки на Peacock Premium.",
+      "telegram_message_id": "4169",
+      "telegram_url": "https://t.me/gamepulse_newss/4169",
+      "telegram_published_at": "2026-12-15T02:17:56.153364+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/14/xfinitywifi-1797291047704.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-15T02:02:52.045239+00:00"
+  "updated_at": "2026-12-15T02:17:56.153453+00:00"
 }
