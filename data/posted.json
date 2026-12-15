@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "f84d61661bfbdda337766c41",
-      "title": "I Spent GTA 6’s Launch Playing A $5 Game That Also Came Out Today, And I Have No Regrets",
-      "url": "https://gamespot.com/articles/i-spent-gta-6s-launch-playing-a-5-game-that-also-came-out-today-and-i-have-no-regrets",
-      "source": "GameSpot",
-      "published_at_source": "2026-11-19T20:23:00+00:00",
-      "score": 8,
-      "event_key": "Devolver Digital releases Volvy's Adventure: Reslimed same day as GTA 6",
-      "title_ru": "Издатель Devolver Digital выпустил игру Volvy’s Adventure: Reslimed в день релиза Grand Theft Auto 6",
-      "threads_teaser_ru": "Пока все обсуждали Grand Theft Auto 6, Devolver Digital выпустили свой новый платформер Volvy’s Adventure: Reslimed. Это игра от авторов Gunbrella, которая выделяется необычной механикой перемещения и стоит всего 5 долларов.",
-      "telegram_message_id": "2966",
-      "telegram_url": "https://t.me/gamepulse_newss/2966",
-      "telegram_published_at": "2026-11-20T05:03:02.213315+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/11/screenshot7-Large.jpeg?w=300",
-      "threads_published_at": "2026-11-20T05:03:03.622747+00:00"
-    },
-    {
       "fingerprint": "b55b00d6c0850141a0f7bff8",
       "title": "All GTA 6 Base Jump Locations",
       "url": "https://gamespot.com/articles/all-gta-6-base-jump-locations",
@@ -20497,7 +20480,23 @@
       "threads_id": "disabled",
       "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/interview_witcher4_ladygaga_v2.jpg?w=300",
       "threads_published_at": "2026-12-15T01:16:59.329957+00:00"
+    },
+    {
+      "fingerprint": "cdcc5ca783946a73bfd666e5",
+      "title": "\"We're not saying our games are Hollywood games\": Witcher 4 devs CD Projekt say their celeb casting tends to be about doing \"larger-than-life\" characters justice",
+      "url": "https://rockpapershotgun.com/were-not-saying-our-games-are-hollywood-games-witcher-4-devs-cd-projekt-say-their-celeb-casting-tends-to-be-about-doing-larger-than-life-characters-justice",
+      "source": "Rock Paper Shotgun",
+      "published_at_source": "2026-12-14T17:45:30+00:00",
+      "score": 7,
+      "event_key": "CD Projekt Red celebrity casting philosophy in games",
+      "title_ru": "CD Projekt Red о привлечении знаменитостей в свои игры",
+      "threads_teaser_ru": "Зачем CD Projekt Red приглашают голливудских звезд в The Witcher 4 и Cyberpunk 2077? Разработчики объяснили свою логику: дело не в желании сделать из игры «голливудское кино», а в поиске идеальных исполнителей для «грандиозных» персонажей.",
+      "telegram_message_id": "4166",
+      "telegram_url": "https://t.me/gamepulse_newss/4166",
+      "telegram_published_at": "2026-12-15T01:32:47.775855+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/wiedzmin-4-headline-steam2.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-15T01:16:59.330038+00:00"
+  "updated_at": "2026-12-15T01:32:47.775950+00:00"
 }
