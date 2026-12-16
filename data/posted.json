@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "cf815f153f702a280f3e8a25",
-      "title": "The Best GTA 6 Easter Eggs We’ve Seen So Far",
-      "url": "https://polygon.com/gta-6-easter-eggs",
-      "source": "Polygon",
-      "published_at_source": "2026-11-20T20:00:28+00:00",
-      "score": 11,
-      "event_key": "best gta 6 easter eggs and pop culture references",
-      "title_ru": "Лучшие пасхалки и отсылки в Grand Theft Auto 6",
-      "threads_teaser_ru": "В Grand Theft Auto 6 обнаружили массу пасхалок: от радиоведущего Weird Al и голоса Jeremy Irons до отсылок к Red Dead Redemption 2, Dexter и культовым фильмам.",
-      "telegram_message_id": "3008",
-      "telegram_url": "https://t.me/gamepulse_newss/3008",
-      "telegram_published_at": "2026-11-20T20:02:25.404552+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/10/gta6jason.JPG?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-20T20:02:26.786089+00:00"
-    },
-    {
       "fingerprint": "d95e28e5a80f72f7d4f3e51e",
       "title": "GTA 6 Players Are Encountering a Mysterious Game Breaking Crash",
       "url": "https://polygon.com/gta-6-crash-ps5-error-code-ce-108255-1",
@@ -20503,7 +20486,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/Cranky-Watermelon.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-16T14:02:48.503054+00:00"
+    },
+    {
+      "fingerprint": "0ca8d6169b074c3be8b4a013",
+      "title": "Exodus Dev Says Demo Feedback Will 'Inform Our Work' in the Final Months Before Launch",
+      "url": "https://ign.com/articles/exodus-dev-says-demo-feedback-will-inform-our-work-in-the-final-months-before-launch",
+      "source": "IGN",
+      "published_at_source": "2026-12-16T13:30:02+00:00",
+      "score": 11,
+      "event_key": "Exodus demo feedback and 1 million wishlists",
+      "title_ru": "Демоверсия Exodus собрала 650 тысяч загрузок",
+      "threads_teaser_ru": "После недавнего релиза демоверсии Exodus от Archetype Studios игра преодолела отметку в 1 млн добавлений в список желаемого. Разработчики сообщили, что 650 тысяч игроков уже опробовали проект, и полученные отзывы помогут при финальной полировке игры перед выходом 7 апреля 2027 года.",
+      "telegram_message_id": "4208",
+      "telegram_url": "https://t.me/gamepulse_newss/4208",
+      "telegram_published_at": "2026-12-16T14:32:47.936109+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/16/ss-e931ee1f3e55d7d6968e164c8ebe2a77119d3517-1920x1080-1797427764880.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-16T14:02:48.503150+00:00"
+  "updated_at": "2026-12-16T14:32:47.936198+00:00"
 }
