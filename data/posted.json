@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "0203f7281ae74513908d0791",
-      "title": "Hot Toys’ Lord Doom Figure Reveals Robert Downey Jr.’s Alternate MCU Look",
-      "url": "https://ign.com/articles/hot-toys-lord-doom-figure-reveals-robert-downey-jrs-alternate-mcu-look",
-      "source": "IGN",
-      "published_at_source": "2026-11-20T18:45:32+00:00",
-      "score": 11,
-      "event_key": "hot-toys-lord-doom-figure-avengers-doomsday",
-      "title_ru": "Hot Toys показала фигурку Lord Doom в альтернативном образе из Avengers: Doomsday",
-      "threads_teaser_ru": "Компания Hot Toys представила коллекционную фигурку Lord Doom по мотивам нереализованного концепт-арт костюма персонажа Роберта Дауни-младшего из фильма Avengers: Doomsday.",
-      "telegram_message_id": "3005",
-      "telegram_url": "https://t.me/gamepulse_newss/3005",
-      "telegram_published_at": "2026-11-20T19:17:11.514760+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/20/mixcollage-20-nov-2026-01-03-pm-9349-1795197835670.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-20T19:17:13.009405+00:00"
-    },
-    {
       "fingerprint": "fde5eae1ecc7b2a7a387f6b9",
       "title": "GTA 6 Display Settings Explained — Our Recommendations for Motion Blur, Brightness Reduction, and More",
       "url": "https://ign.com/articles/gta-6-display-settings-explained-our-recommendations-for-motion-blur-brightness-reduction-and-more",
@@ -20503,7 +20486,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/crusader-kings-3-silk-and-silver-impressions-01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-16T13:02:53.300164+00:00"
+    },
+    {
+      "fingerprint": "8914b81ebc65c2fe8bcd196d",
+      "title": "Grand Theft Auto 6 is no mockery of \"weird Florida\" - it's a loving homage",
+      "url": "https://eurogamer.net/grand-theft-auto-6-weird-florida-loving-homage",
+      "source": "Eurogamer",
+      "published_at_source": "2026-12-16T12:55:30+00:00",
+      "score": 11,
+      "event_key": "Grand Theft Auto 6 atmosphere and Leonida world building",
+      "title_ru": "Grand Theft Auto 6 и феномен «странной Флориды»",
+      "threads_teaser_ru": "Исследование штата Leonida в Grand Theft Auto 6 открывает глубокий взгляд на «странную Флориду». Вместо простых карикатур игра предлагает внимательное изучение необычных судеб и мистических тайн, скрытых среди болот, шахт и маяков.",
+      "telegram_message_id": "4205",
+      "telegram_url": "https://t.me/gamepulse_newss/4205",
+      "telegram_published_at": "2026-12-16T13:17:11.885939+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/gta-6-leonida-1.jpeg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-16T13:02:53.300252+00:00"
+  "updated_at": "2026-12-16T13:17:11.886029+00:00"
 }
