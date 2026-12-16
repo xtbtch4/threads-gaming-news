@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "ffd79e7dfd9849a584248a65",
-      "title": "Echograph Is a Retro-3D Survival Horror Game That’s Equal Parts Resident Evil and Pokemon Snap",
-      "url": "https://ign.com/articles/echograph-is-a-retro-3d-survival-horror-game-thats-equal-parts-resident-evil-and-pokemon-snap",
-      "source": "IGN",
-      "published_at_source": "2026-11-20T19:00:00+00:00",
-      "score": 9,
-      "event_key": "echograph-retro-3d-survival-horror-announcement",
-      "title_ru": "Анонс ретро-хоррора Echograph в стиле классических игр конца 90-х",
-      "threads_teaser_ru": "Новый ретро-хоррор Echograph от Pappy's Pipe Dream сочетает элементы классических игр конца 90-х, включая изометрическое исследование и сражения с духами с помощью камеры от первого лица.",
-      "telegram_message_id": "3013",
-      "telegram_url": "https://t.me/gamepulse_newss/3013",
-      "telegram_published_at": "2026-11-20T21:16:47.965373+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/19/screenshot-combat2-1795122491210.png?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-20T21:16:49.377023+00:00"
-    },
-    {
       "fingerprint": "b79f95fee374480691f107ab",
       "title": "Even the PS5 Pro is \"not powerful enough\" to run GTA 6 at 60FPS or 40FPS, Rockstar says",
       "url": "https://eurogamer.net/ps5-pro-not-powerful-enough-gta-6-60fps",
@@ -20503,7 +20486,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/demi-and-the-fractured-dream_7SfTAnR.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-16T16:16:49.280187+00:00"
+    },
+    {
+      "fingerprint": "8c7e76545c3daec14846b8c3",
+      "title": "Battlefield 6 - Anticheat Metrics - October",
+      "url": "https://ea.com/games/battlefield/battlefield-6/news/battlefield-6-anticheat-metrics-october",
+      "source": "Battlefield Studios / DICE",
+      "published_at_source": "2026-12-16T16:00:00+00:00",
+      "score": 11,
+      "event_key": "battlefield 6 october anticheat metrics report",
+      "title_ru": "Battlefield 6: отчет об античит-системе за октябрь",
+      "threads_teaser_ru": "Команда Battlefield 6 поделилась данными по античиту за октябрь. Система EA Javelin Anti-Cheat заблокировала более 300 тысяч попыток вмешательства в игру, а показатель «зараженных» читерами матчей составил 3,24% к концу месяца.",
+      "telegram_message_id": "4213",
+      "telegram_url": "https://t.me/gamepulse_newss/4213",
+      "telegram_published_at": "2026-12-16T16:47:09.807775+00:00",
+      "threads_id": null,
+      "image_url": "https://drop-assets.ea.com/images/3Komhnsb8nq08xZmeHBi6v/93913303e9cd8ae3270951e1f8a27a6b/CMTY-ACAP-KJ101226-2-EN.jpg?im=AspectCrop=(16,9),xPosition=0.5,yPosition=0.5"
     }
   ],
-  "updated_at": "2026-12-16T16:16:49.280282+00:00"
+  "updated_at": "2026-12-16T16:47:09.807877+00:00"
 }
