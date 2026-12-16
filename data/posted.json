@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "a0a57e3bf83dacd89545df65",
-      "title": "Play GTA 6 In First Person With This Glitch",
-      "url": "https://gamespot.com/videos/play-gta-6-in-first-person-with-this-glitch",
-      "source": "GameSpot",
-      "published_at_source": "2026-11-21T01:00:00+00:00",
-      "score": 6,
-      "event_key": "GTA 6 first person mode glitch discovered",
-      "title_ru": "В GTA 6 обнаружен способ игры от первого лица через глитч",
-      "threads_teaser_ru": "В GTA 6 нашли глитч, позволяющий играть от первого лица. Пользователи уже публикуют видеоинструкции, однако стоит учитывать, что разработчики, вероятно, скоро исправят эту ошибку с помощью патча. Пользуйтесь возможностью, пока это еще актуально.",
-      "telegram_message_id": "3032",
-      "telegram_url": "https://t.me/gamepulse_newss/3032",
-      "telegram_published_at": "2026-11-21T02:02:46.203249+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/11/gta6_first_person_glitch_SITE.jpg?w=300",
-      "threads_published_at": "2026-11-21T02:02:47.589006+00:00"
-    },
-    {
       "fingerprint": "39e99ee7a7107d8b5dfeaeea",
       "title": "How To Play Golf (And Mini-Golf) In GTA 6",
       "url": "https://gamespot.com/articles/how-to-play-golf-and-mini-golf-in-gta-6",
@@ -20502,7 +20485,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/the-truth-behind-the-odyssey-s-stunts.png?w=1200&h=675&fit=crop",
       "threads_published_at": "2026-12-16T22:32:36.826496+00:00"
+    },
+    {
+      "fingerprint": "1d0b6fc360599a77a01d8ea3",
+      "title": "Mega Man: Dual Override launches April 23 on PS5 & PS4",
+      "url": "https://blog.playstation.com/2026/12/16/mega-man-dual-override-launches-april-23-on-ps5-ps4",
+      "source": "PlayStation Blog",
+      "published_at_source": "2026-12-16T22:31:16+00:00",
+      "score": 12,
+      "event_key": "mega-man-dual-override-release-date-announced-ps5-ps4",
+      "title_ru": "Анонсирована дата релиза Mega Man: Dual Override",
+      "threads_teaser_ru": "Игра Mega Man: Dual Override выйдет на PS5 и PS4 23 апреля 2027 года. Авторы представили новых боссов, включая Build Men и Sand Woman, а также открыли предзаказы стандартного и расширенного изданий.",
+      "telegram_message_id": "4232",
+      "telegram_url": "https://t.me/gamepulse_newss/4232",
+      "telegram_published_at": "2026-12-16T22:46:44.651796+00:00",
+      "threads_id": null,
+      "image_url": "https://blog.playstation.com/tachyon/2026/12/d9e35bc9edc89fbdda6ff483a1324025b01bfed1-scaled.jpg"
     }
   ],
-  "updated_at": "2026-12-16T22:32:36.826581+00:00"
+  "updated_at": "2026-12-16T22:46:44.651878+00:00"
 }
