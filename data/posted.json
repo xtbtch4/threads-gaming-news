@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "26afdff43cb32b5f209d4b25",
-      "title": "Image Comics Reveals We're Taking Everyone Down With Us Prequel In Good Hands With Bad Company",
-      "url": "https://ign.com/articles/image-comics-reveals-were-taking-everyone-down-with-us-prequel-in-good-hands-with-bad-company",
-      "source": "IGN",
-      "published_at_source": "2026-11-20T17:00:00+00:00",
-      "score": 11,
-      "event_key": "image comics announces were taking everyone down with us prequel",
-      "title_ru": "Image Comics анонсировала приквел We're Taking Everyone Down With Us под названием In Good Hands With Bad Company",
-      "threads_teaser_ru": "Image Comics анонсировала приквел In Good Hands With Bad Company во вселенной We're Taking Everyone Down With Us. Создатели оригинала Matthew Rosenberg и Stefano Landini воссоединяются для работы над специальным выпуском.",
-      "telegram_message_id": "3003",
-      "telegram_url": "https://t.me/gamepulse_newss/3003",
-      "telegram_published_at": "2026-11-20T18:47:10.484725+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/19/mixcollage-19-nov-2026-04-00-pm-1715-1795122018900.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-20T18:47:12.005253+00:00"
-    },
-    {
       "fingerprint": "03f3a1dd270bb2ec5cc01dd3",
       "title": "GTA 6’s Auto-Drive Feature Is Easy To Miss But Extremely Handy",
       "url": "https://gamespot.com/articles/gta-6s-auto-drive-feature-is-easy-to-miss-but-extremely-handy",
@@ -20503,7 +20486,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/path-of-exile-2-release-date.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-16T12:32:07.249445+00:00"
+    },
+    {
+      "fingerprint": "c234e90b23fbe8753b7b5b9e",
+      "title": "Remedy Didn’t Want Control Resonant To Look Like Yet Another Open-World New York Game",
+      "url": "https://gamespot.com/articles/remedy-didnt-want-control-resonant-to-look-like-yet-another-open-world-new-york-game",
+      "source": "GameSpot",
+      "published_at_source": "2026-12-16T12:03:40+00:00",
+      "score": 11,
+      "event_key": "Remedy Entertainment discusses Control Resonant Manhattan design process",
+      "title_ru": "Remedy Entertainment о создании уникального Манхэттена в Control Resonant",
+      "threads_teaser_ru": "Как Remedy Entertainment удалось сделать Манхэттен в Control Resonant не похожим на сотни других игровых локаций? Разработчики рассказали, почему отказались от поиска нового архитектурного стиля в пользу паранормальных искажений реальности.",
+      "telegram_message_id": "4203",
+      "telegram_url": "https://t.me/gamepulse_newss/4203",
+      "telegram_published_at": "2026-12-16T12:47:28.146239+00:00",
+      "threads_id": null,
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/Control-Resonant-4.jpg?w=300"
     }
   ],
-  "updated_at": "2026-12-16T12:32:07.249526+00:00"
+  "updated_at": "2026-12-16T12:47:28.146324+00:00"
 }
