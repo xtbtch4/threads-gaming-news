@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "1c86f35766f9c3e01ea01c3f",
-      "title": "GTA 6's No-Nonsense Cops Are Scaring Players Into Actually Following the Law",
-      "url": "https://ign.com/articles/gta-6-new-wanted-system-difficulty",
-      "source": "IGN",
-      "published_at_source": "2026-11-20T16:14:14+00:00",
-      "score": 10,
-      "event_key": "gta 6 strict police wanted system changes player behavior",
-      "title_ru": "Новая полиция в GTA 6 заставляет игроков соблюдать законы",
-      "threads_teaser_ru": "Новая полиция в GTA 6 оказалась настолько суровой, что игроки массово бросились соблюдать ПДД и избегать преступлений. Новая система розыска требует менять внешность, транспорт и опасаться даже камер.",
-      "telegram_message_id": "3010",
-      "telegram_url": "https://t.me/gamepulse_newss/3010",
-      "telegram_published_at": "2026-11-20T20:32:38.926844+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/18/gtavi-missions-1794996224895.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-20T20:32:40.849840+00:00"
-    },
-    {
       "fingerprint": "66f8f6f967838fbcc9cf5a23",
       "title": "After taking seven years to make Persona 6 and four years to make Persona 5, Atlus promises future games will come quicker",
       "url": "https://eurogamer.net/persona-6-games-come-quicker-atlus",
@@ -20503,7 +20486,23 @@
       "threads_id": "disabled",
       "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/11_297f0a.jpg?w=300",
       "threads_published_at": "2026-12-16T15:17:29.796259+00:00"
+    },
+    {
+      "fingerprint": "1311ae3406971e8ea7b699f9",
+      "title": "A Giant Sphere Could Arrive Right By Super Nintendo World",
+      "url": "https://gamespot.com/articles/a-giant-sphere-could-arrive-right-by-super-nintendo-world",
+      "source": "GameSpot",
+      "published_at_source": "2026-12-16T14:24:49+00:00",
+      "score": 12,
+      "event_key": "Sphere Entertainment plans new venue near Epic Universe",
+      "title_ru": "Рядом с парком Epic Universe может появиться новая Sphere",
+      "threads_teaser_ru": "Владельцы Sphere Entertainment планируют построить новую площадку рядом с парком Epic Universe, где находится Super Nintendo World. Проект должен соответствовать масштабам арены в Лас-Вегасе и вмещать около 18 000 зрителей.",
+      "telegram_message_id": "4210",
+      "telegram_url": "https://t.me/gamepulse_newss/4210",
+      "telegram_published_at": "2026-12-16T15:32:20.591166+00:00",
+      "threads_id": null,
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/FloridaSphere.png?w=300"
     }
   ],
-  "updated_at": "2026-12-16T15:17:29.796336+00:00"
+  "updated_at": "2026-12-16T15:32:20.591254+00:00"
 }
