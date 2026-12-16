@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "038e2378b47364784979f53d",
-      "title": "Actor Who Plays Mandy in GTA 6 Excitedly Speaks Out After Character Goes Viral",
-      "url": "https://ign.com/articles/actor-who-plays-mandy-in-gta-6-excitedly-speaks-out-after-character-goes-viral",
-      "source": "IGN",
-      "published_at_source": "2026-11-20T23:31:35+00:00",
-      "score": 11,
-      "event_key": "Lexie Shoaibi speaks out about Mandy role in GTA 6",
-      "title_ru": "Актриса, сыгравшая Mandy в GTA 6, прокомментировала вирусную популярность своей героини",
-      "threads_teaser_ru": "Актриса Лекси Шоаиби рассказала о своей роли Mandy в GTA 6 после того, как ее персонаж стал вирусным в сети. Игроки заметили в доме героини странные детали и заподозрили ее в серийных убийствах.",
-      "telegram_message_id": "3024",
-      "telegram_url": "https://t.me/gamepulse_newss/3024",
-      "telegram_published_at": "2026-11-21T00:02:40.295353+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/20/mandy-actress-speaks-out-gta6-1795216516675.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-21T00:02:41.756779+00:00"
-    },
-    {
       "fingerprint": "cd6ca7f133eee0ebfa8403ad",
       "title": "13 arrested in Shanghai as police crackdown on bootleg Final Fantasy 7 Tifa figurine operation",
       "url": "https://eurogamer.net/final-fantasy-7-bootleg-tifa-figurine-china-13-arrested",
@@ -20503,7 +20486,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets.nintendo.com/image/upload/v1643742733/ncom/global/social-share.jpg",
       "threads_published_at": "2026-12-16T19:32:48.781502+00:00"
+    },
+    {
+      "fingerprint": "32a854805966e49902010f47",
+      "title": "Achievement Unlocked: The Story Behind Fiesta Online on XBOX",
+      "url": "https://news.xbox.com/en-us/2026/12/16/achievement-unlocked-the-story-behind-fiesta-online",
+      "source": "Xbox Wire",
+      "published_at_source": "2026-12-16T17:30:00+00:00",
+      "score": 12,
+      "event_key": "fiesta online launched on xbox game preview",
+      "title_ru": "Fiesta Online вышла на XBOX",
+      "threads_teaser_ru": "Культовая MMORPG Fiesta Online добралась до XBOX по программе Game Preview. Разработчики адаптировали управление под геймпад и добавили поддержку разрешения до 4K.",
+      "telegram_message_id": "4224",
+      "telegram_url": "https://t.me/gamepulse_newss/4224",
+      "telegram_published_at": "2026-12-16T19:47:06.492268+00:00",
+      "threads_id": null,
+      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Snipe-thumb-f44aac699745eab9a1ac.jpg"
     }
   ],
-  "updated_at": "2026-12-16T19:32:48.781578+00:00"
+  "updated_at": "2026-12-16T19:47:06.492350+00:00"
 }
