@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "fedd835d1e43acd32ce50135",
-      "title": "Best Guns In GTA 6 And All Guns To Buy",
-      "url": "https://gamespot.com/articles/best-guns-in-gta-6-and-all-guns-to-buy",
-      "source": "GameSpot",
-      "published_at_source": "2026-11-20T20:43:34+00:00",
-      "score": 6,
-      "event_key": "GTA 6 standard weapons and recommendations overview",
-      "title_ru": "Полный список стандартного оружия в GTA 6",
-      "threads_teaser_ru": "Изучаем арсенал GTA 6: в игре представлено 34 вида стандартного оружия. Разбираемся, какие модели лучше всего подходят для первых этапов прохождения в Leonida и чем различаются классы вооружения, от пистолетов до снайперских винтовок.",
-      "telegram_message_id": "3034",
-      "telegram_url": "https://t.me/gamepulse_newss/3034",
-      "telegram_published_at": "2026-11-21T03:02:54.888890+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/11/Jason_Duval_05.0kxp6enhvzqka.jpg?w=300",
-      "threads_published_at": "2026-11-21T03:02:56.438346+00:00"
-    },
-    {
       "fingerprint": "3b93ddcc4eb78bc174654eef",
       "title": "Don’t Blink: These Are The Fastest Cars In GTA 6",
       "url": "https://gamespot.com/articles/dont-blink-these-are-the-fastest-cars-in-gta-6",
@@ -20502,7 +20485,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/16/jvscamdusternoname-1797459166137.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-16T23:32:34.574824+00:00"
+    },
+    {
+      "fingerprint": "ea17382513a8c737c6633432",
+      "title": "Tainted Grail: A King Foretold is the final entry in the Skyrim-esque RPG series, upping the Wyrdness by making its open world a more vertical climbing challenge",
+      "url": "https://rockpapershotgun.com/tainted-grail-a-king-foretold-is-the-final-entry-in-the-skyrim-esque-rpg-series-upping-the-wyrdness-by-making-its-open-world-a-more-vertical-climbing-challenge",
+      "source": "Rock Paper Shotgun",
+      "published_at_source": "2026-12-16T13:30:00+00:00",
+      "score": 9,
+      "event_key": "Questline announces Tainted Grail: A King Foretold sequel",
+      "title_ru": "Анонсирована Tainted Grail: A King Foretold — продолжение RPG в мире Wyrdness",
+      "threads_teaser_ru": "Студия Questline анонсировала Tainted Grail: A King Foretold — сиквел, выросший из идеи для DLC. Главная особенность новинки — акцент на вертикальный геймплей с использованием крюка-кошки и крыльев для перемещения по парящим в небе островам.",
+      "telegram_message_id": "4234",
+      "telegram_url": "https://t.me/gamepulse_newss/4234",
+      "telegram_published_at": "2026-12-16T23:47:19.012423+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/tainted-grail-a-king-foretold.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-16T23:32:34.574912+00:00"
+  "updated_at": "2026-12-16T23:47:19.012510+00:00"
 }
