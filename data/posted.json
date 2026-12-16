@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "1e7391d562ef447146b46601",
-      "title": "GTA 6 is officially the biggest entertainment launch of all time, selling 32.5 million pre-sale copies and a bonkers $3.79 billion in its first day",
-      "url": "https://eurogamer.net/gta-6-biggest-entertainment-launch",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-20T20:00:40+00:00",
-      "score": 9,
-      "event_key": "gta 6 biggest entertainment launch record sales",
-      "title_ru": "GTA 6 показала крупнейший запуск в истории индустрии развлечений",
-      "threads_teaser_ru": "Релиз GTA 6 побил все исторические рекорды индустрии развлечений: игра собрала 3,79 миллиарда долларов за первый день продаж и разошлась тиражом в 32,5 миллиона копий по предзаказам на PS5 и Xbox Series X/S.",
-      "telegram_message_id": "3027",
-      "telegram_url": "https://t.me/gamepulse_newss/3027",
-      "telegram_published_at": "2026-11-21T00:47:08.451174+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/gta-6-headline-launch-gallery-4.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-21T00:47:09.895787+00:00"
-    },
-    {
       "fingerprint": "58c04619df6f88740054fce0",
       "title": "The Official Lord of the Rings Pizza Cutter Drops to a New Low Price at Amazon",
       "url": "https://ign.com/articles/the-official-lord-of-the-rings-pizza-cutter-drops-to-a-new-low-price-at-amazon-black-friday-2026",
@@ -20503,7 +20486,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/11/05/rulesetsthumb-1793902309981.png?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-16T20:17:32.581985+00:00"
+    },
+    {
+      "fingerprint": "11119c5a1848d3e80eb13061",
+      "title": "GTA 6 Has Already Been Beaten in Under 24 Hours",
+      "url": "https://ign.com/articles/gta-6-speedrun-world-record-any-percent",
+      "source": "IGN",
+      "published_at_source": "2026-12-16T18:10:55+00:00",
+      "score": 11,
+      "event_key": "GTA 6 first sub 24 hours world record speedrun",
+      "title_ru": "Спидраннер установил первый мировой рекорд в GTA 6 менее чем за 24 часа",
+      "threads_teaser_ru": "В GTA 6 зафиксирован первый мировой рекорд прохождения в категории Any%: стример English_Ben справился с игрой за 21 час и 38 минут. Спидраннеры уже начали находить способы пропуска диалогов и целых игровых событий, однако сообщество пока только изучает маршруты.",
+      "telegram_message_id": "4227",
+      "telegram_url": "https://t.me/gamepulse_newss/4227",
+      "telegram_published_at": "2026-12-16T20:32:22.689331+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/11/27/vintage-vice-city-pack-vapid-stanier-02-1795782728767.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-16T20:17:32.582077+00:00"
+  "updated_at": "2026-12-16T20:32:22.689429+00:00"
 }
