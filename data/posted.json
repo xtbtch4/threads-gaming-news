@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "a0c016f370e1c3e722fd016b",
-      "title": "When did he KNOW he was Gandalf?",
-      "url": "https://polygon.com/video/when-did-he-know-he-was-gandalf",
-      "source": "Polygon",
-      "published_at_source": "2026-11-20T20:02:19+00:00",
-      "score": 8,
-      "event_key": "daniel weyman learns character is gandalf in rings of power",
-      "title_ru": "Актер The Rings of Power рассказал, когда узнал, что играет Gandalf",
-      "threads_teaser_ru": "Звезда сериала The Rings of Power Даниэль Вейман рассказал, в какой момент второго сезона наконец-то выяснил правду о своем персонаже и понял, что играет Gandalf.",
-      "telegram_message_id": "3018",
-      "telegram_url": "https://t.me/gamepulse_newss/3018",
-      "telegram_published_at": "2026-11-20T22:32:31.096725+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/when-did-he-know-he-was-gandalf.png?w=1200&h=675&fit=crop",
-      "threads_published_at": "2026-11-20T22:32:32.533076+00:00"
-    },
-    {
       "fingerprint": "6204ab698849e8888cde95d1",
       "title": "This Had My Jaw On The Floor | GTA 6",
       "url": "https://gamespot.com/videos/this-had-my-jaw-on-the-floor-gta-6",
@@ -20503,7 +20486,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/15/lookback-lookforward-gta6-blogroll-1797342625891.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-16T18:02:54.839957+00:00"
+    },
+    {
+      "fingerprint": "e3399be85a80f95d864144dc",
+      "title": "Lego Officially Reveals Marvel and Star Wars Collab",
+      "url": "https://polygon.com/lego-ideas-marvel-star-wars-collab-vote",
+      "source": "Polygon",
+      "published_at_source": "2026-12-16T18:15:29+00:00",
+      "score": 14,
+      "event_key": "lego_ideas_marvel_star_wars_collaboration_vote",
+      "title_ru": "Lego анонсировала коллаборацию Marvel и Star Wars",
+      "threads_teaser_ru": "Lego Ideas объявила финалистов фанатского голосования Hope Assembles Fan Vote, в рамках которого объединяются вселенные Marvel и Star Wars. Победители могут получить официальный релиз в виде наборов Lego.",
+      "telegram_message_id": "4218",
+      "telegram_url": "https://t.me/gamepulse_newss/4218",
+      "telegram_published_at": "2026-12-16T18:17:41.828261+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/lego-star-wars-marvel-1080.jpg?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-12-16T18:02:54.840049+00:00"
+  "updated_at": "2026-12-16T18:17:41.828357+00:00"
 }
