@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "03f3a1dd270bb2ec5cc01dd3",
-      "title": "GTA 6’s Auto-Drive Feature Is Easy To Miss But Extremely Handy",
-      "url": "https://gamespot.com/articles/gta-6s-auto-drive-feature-is-easy-to-miss-but-extremely-handy",
-      "source": "GameSpot",
-      "published_at_source": "2026-11-20T18:30:40+00:00",
-      "score": 12,
-      "event_key": "gta-6-auto-drive-feature-guide",
-      "title_ru": "Функция автопилота в GTA 6",
-      "threads_teaser_ru": "В GTA 6 есть удобная функция автопилота для поездок на машине или лодке по метке на карте. Рассказываем, как ее активировать и на что она способна.",
-      "telegram_message_id": "3004",
-      "telegram_url": "https://t.me/gamepulse_newss/3004",
-      "telegram_published_at": "2026-11-20T19:02:31.684086+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/11/Grand-Theft-Auto-VI_20261031144152_-Large.jpeg?w=300",
-      "threads_published_at": "2026-11-20T19:02:33.003540+00:00"
-    },
-    {
       "fingerprint": "0203f7281ae74513908d0791",
       "title": "Hot Toys’ Lord Doom Figure Reveals Robert Downey Jr.’s Alternate MCU Look",
       "url": "https://ign.com/articles/hot-toys-lord-doom-figure-reveals-robert-downey-jrs-alternate-mcu-look",
@@ -20503,7 +20486,23 @@
       "threads_id": "disabled",
       "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/Control-Resonant-4.jpg?w=300",
       "threads_published_at": "2026-12-16T12:47:29.690889+00:00"
+    },
+    {
+      "fingerprint": "00e56b9b130feedd499abc4a",
+      "title": "Crusader Kings 3 update rewrites Silk & Silver events that the game's director used AI to slap together, but it'll take more than that to earn back my trust",
+      "url": "https://rockpapershotgun.com/crusader-kings-3-update-rewrites-silk-silver-events-that-the-games-director-used-ai-to-slap-together-but-itll-take-more-than-that-to-earn-back-my-trust",
+      "source": "Rock Paper Shotgun",
+      "published_at_source": "2026-12-16T13:00:00+00:00",
+      "score": 14,
+      "event_key": "crusader-kings-3-silk-silver-ai-text-update",
+      "title_ru": "Paradox выпустила обновление для Crusader Kings 3, заменяющее тексты с использованием генеративного ИИ",
+      "threads_teaser_ru": "Вышло обновление для Crusader Kings 3, которое убирает созданные с помощью ИИ тексты из дополнения Silk & Silver. Но локализации на другие языки появятся только в январе.",
+      "telegram_message_id": "4204",
+      "telegram_url": "https://t.me/gamepulse_newss/4204",
+      "telegram_published_at": "2026-12-16T13:02:51.828920+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/crusader-kings-3-silk-and-silver-impressions-01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-16T12:47:29.690975+00:00"
+  "updated_at": "2026-12-16T13:02:51.828999+00:00"
 }
