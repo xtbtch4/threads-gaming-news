@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "16dc1ac2c4e039d5e5330b76",
-      "title": "Jensen Huang Allegedly Threatened Nvidia Workers and Told Employee He Would Rip Off the Top of Their Head and 'Pee on Your Brain'",
-      "url": "https://ign.com/articles/jensen-huang-verbal-abuse-allegations",
-      "source": "IGN",
-      "published_at_source": "2026-11-20T22:06:55+00:00",
-      "score": 9,
-      "event_key": "jensen huang nvidia workplace abuse allegations 2026",
-      "title_ru": "Бывшего главы Nvidia обвинили в угрозах и оскорблениях сотрудников",
-      "threads_teaser_ru": "Бывший глава Nvidia Jensen Huang годами угрожал сотрудникам и унижал их, утверждает The New York Times. Жалобы работников приводили к крупным компенсациям, но у экс-руководителя остаются сторонники.",
-      "telegram_message_id": "3021",
-      "telegram_url": "https://t.me/gamepulse_newss/3021",
-      "telegram_published_at": "2026-11-20T23:17:21.879391+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/20/jensen-1795211332386.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-20T23:17:23.908810+00:00"
-    },
-    {
       "fingerprint": "0bbc41a79b76ea75ae5c6669",
       "title": "The Thermaltake LGCS GeForce RTX 5070 Gaming PC Drops to $1,500 Shipped for Black Friday",
       "url": "https://ign.com/articles/thermaltake-rtx-5070-gaming-pc-deal-november-2026",
@@ -20503,7 +20486,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/20260528120351-01KSQ41K7ZKNVSKWSAHS6ZYS3X.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-16T18:47:00.835760+00:00"
+    },
+    {
+      "fingerprint": "2a6217495808e226025b83a4",
+      "title": "The Playdate is being restocked, relaunched and, unlike most hardware, reducing its price, while getting eight new games in 'Season Zero'",
+      "url": "https://rockpapershotgun.com/the-playdate-is-being-restocked-relaunched-and-unlike-most-hardware-reducing-its-price-while-getting-eight-new-games-in-season-zero",
+      "source": "Rock Paper Shotgun",
+      "published_at_source": "2026-12-16T19:00:00+00:00",
+      "score": 14,
+      "event_key": "Playdate price reduction and Season Zero games update",
+      "title_ru": "Портативная консоль Playdate снижает цену и меняет формат библиотеки игр",
+      "threads_teaser_ru": "Playdate снова в продаже, но с важными изменениями: цена снижена до $199, а стандартный комплект из 24 игр заменен на «Season Zero» из семи проектов. Разработчики также пообещали, что работают над одной из самых частых просьб пользователей — подсветкой экрана.",
+      "telegram_message_id": "4221",
+      "telegram_url": "https://t.me/gamepulse_newss/4221",
+      "telegram_published_at": "2026-12-16T19:03:24.375556+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/Playdate_UFCmPqb.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-16T18:47:00.835854+00:00"
+  "updated_at": "2026-12-16T19:03:24.375668+00:00"
 }
