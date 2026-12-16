@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "ffdb27993ba47b47cde103e8",
-      "title": "Star Wars: Galactic Racer studio \"didn't dream\" Biddy Blas would be as popular as he is",
-      "url": "https://eurogamer.net/biddy-blas-star-wars-galactic-racer-viral-scrib-doon",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-20T15:54:10+00:00",
-      "score": 8,
-      "event_key": "Star Wars: Galactic Racer Biddy Blas popularity growth",
-      "title_ru": "Разработчики Star Wars: Galactic Racer не ожидали такой популярности Biddy Blas",
-      "threads_teaser_ru": "Второстепенный герой Biddy Blas из Star Wars: Galactic Racer неожиданно для разработчиков из Fuse Games стал вирусной звездой. Фанаты полюбили его за харизматичность и необычные диалоги, а нарративный дизайнер игры рассказала, как создавался этот «хаотичный гоблин».",
-      "telegram_message_id": "3026",
-      "telegram_url": "https://t.me/gamepulse_newss/3026",
-      "telegram_published_at": "2026-11-21T00:32:47.353334+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/biddy-blas-(1).jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-21T00:32:48.744571+00:00"
-    },
-    {
       "fingerprint": "1e7391d562ef447146b46601",
       "title": "GTA 6 is officially the biggest entertainment launch of all time, selling 32.5 million pre-sale copies and a bonkers $3.79 billion in its first day",
       "url": "https://eurogamer.net/gta-6-biggest-entertainment-launch",
@@ -20503,7 +20486,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/09/29/assets-2026-06-1780857686-3b-hce-energy-sword-no-logo-3840x2180-1790710842204.png?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-16T20:02:52.719531+00:00"
+    },
+    {
+      "fingerprint": "e0cbba1d3e8e64cf77fcc1bd",
+      "title": "World of Warcraft Forever's Hardcore Mode Launches February 4",
+      "url": "https://ign.com/articles/world-of-warcraft-forevers-hardcore-mode-launches-february-4",
+      "source": "IGN",
+      "published_at_source": "2026-12-16T18:45:07+00:00",
+      "score": 11,
+      "event_key": "World of Warcraft Forever Hardcore mode launch date",
+      "title_ru": "Режим Hardcore появится в World of Warcraft Forever 4 февраля",
+      "threads_teaser_ru": "Blizzard официально подтвердила дату выхода режима Hardcore для World of Warcraft Forever. Помимо классической механики «одной жизни», игрокам предложат специальный режим Self-Found с ограничениями на любую торговлю.",
+      "telegram_message_id": "4226",
+      "telegram_url": "https://t.me/gamepulse_newss/4226",
+      "telegram_published_at": "2026-12-16T20:17:31.065154+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/11/05/rulesetsthumb-1793902309981.png?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-16T20:02:52.719623+00:00"
+  "updated_at": "2026-12-16T20:17:31.065248+00:00"
 }
