@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "067742e1727cc749d8420b05",
-      "title": "Who is Johannes Zuch supposed to be in GTA 6?",
-      "url": "https://polygon.com/gta-6-tenebrae-lux-jonathan-blow",
-      "source": "Polygon",
-      "published_at_source": "2026-11-20T22:00:17+00:00",
-      "score": 12,
-      "event_key": "gta 6 includes tenebrae lux parody of jonathan blow",
-      "title_ru": "GTA 6 содержит пародию на артхаусные игры и разработчика Jonathan Blow",
-      "threads_teaser_ru": "В Grand Theft Auto 6 нашли полноценную играбельную пародию на артхаусные игры и разработчика Jonathan Blow под названием Tenebrae Lux.",
-      "telegram_message_id": "3016",
-      "telegram_url": "https://t.me/gamepulse_newss/3016",
-      "telegram_published_at": "2026-11-20T22:02:13.515074+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-tenebrae-lux-puzzle.jpg?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-20T22:02:14.993745+00:00"
-    },
-    {
       "fingerprint": "14ac96fdeac948402bc3d626",
       "title": "Satoru Gojo's English Voice Actor Didn't Realize These Wild Lines He Recorded Were for GTA 6",
       "url": "https://ign.com/articles/satoru-gojos-english-voice-actor-didnt-realize-these-wild-lines-he-recorded-were-for-gta-6",
@@ -20503,7 +20486,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/09/dokev-1796834307103.png?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-16T17:17:21.199331+00:00"
+    },
+    {
+      "fingerprint": "20d5a24bfecc124e85cf57d4",
+      "title": "11 years later, Star Citizen spin-off Squadron 42 gets a release date, but it's struggling to hide its age",
+      "url": "https://eurogamer.net/star-citizen-squadron-42-release-date-hollywood-actors",
+      "source": "Eurogamer",
+      "published_at_source": "2026-12-16T16:56:40+00:00",
+      "score": 13,
+      "event_key": "Squadron 42 release date announced by Cloud Imperium Games",
+      "title_ru": "Cloud Imperium Games объявила дату релиза Squadron 42",
+      "threads_teaser_ru": "Стала известна дата релиза многострадального спин-оффа Star Citizen — Squadron 42. Проект, анонсированный больше десяти лет назад, выйдет 30 июня 2027 года. Актерский состав впечатляет, но журналисты отмечают, что визуально игра рискует выглядеть устаревшей.",
+      "telegram_message_id": "4216",
+      "telegram_url": "https://t.me/gamepulse_newss/4216",
+      "telegram_published_at": "2026-12-16T17:47:43.269484+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/squadron42-star-citizen.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-16T17:17:21.199420+00:00"
+  "updated_at": "2026-12-16T17:47:43.269580+00:00"
 }
