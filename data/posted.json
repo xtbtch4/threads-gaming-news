@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "815fbf83d441ca3eb6d3bec5",
-      "title": "GTA 6 Players React After Exclusive Shops Greet Non-Ultimate Edition Buyers With Locked Doors",
-      "url": "https://ign.com/articles/gta-6-players-react-after-exclusive-shops-greet-non-ultimate-edition-buyers-with-locked-doors",
-      "source": "IGN",
-      "published_at_source": "2026-11-20T22:19:52+00:00",
-      "score": 13,
-      "event_key": "gta 6 ultimate edition stores locked for standard buyers",
-      "title_ru": "Игроки GTA 6 критикуют эксклюзивные магазины для владельцев Ultimate Edition",
-      "threads_teaser_ru": "Владельцы стандартного издания GTA 6 обнаружили, что двери эксклюзивных магазинов для обладателей Ultimate Edition физически закрыты перед ними, что вызвало недовольство в сети.",
-      "telegram_message_id": "3020",
-      "telegram_url": "https://t.me/gamepulse_newss/3020",
-      "telegram_published_at": "2026-11-20T23:02:26.159794+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/18/g-blog-12-1794995262221.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-20T23:02:27.485003+00:00"
-    },
-    {
       "fingerprint": "16dc1ac2c4e039d5e5330b76",
       "title": "Jensen Huang Allegedly Threatened Nvidia Workers and Told Employee He Would Rip Off the Top of Their Head and 'Pee on Your Brain'",
       "url": "https://ign.com/articles/jensen-huang-verbal-abuse-allegations",
@@ -20503,7 +20486,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/squadron-42_BFBpAcF.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-16T18:32:22.608939+00:00"
+    },
+    {
+      "fingerprint": "e5c08f3bedbdc8eacda720a3",
+      "title": "Pragmata has sold over 3 million copies so far, continuing Capcom's generational hot streak",
+      "url": "https://eurogamer.net/pragmata-sold-over-3-million-capcom",
+      "source": "Eurogamer",
+      "published_at_source": "2026-12-16T18:27:00+00:00",
+      "score": 13,
+      "event_key": "pragmata_sales_exceed_3_million_copies",
+      "title_ru": "Продажи Pragmata превысили 3 миллиона копий",
+      "threads_teaser_ru": "Тираж экшен-адвенчуры Pragmata от Capcom превысил 3 миллиона копий с апрельского релиза 2026 года. Игра показала отличный старт и продолжила уверенно продаваться благодаря наградам и промокампаниям.",
+      "telegram_message_id": "4220",
+      "telegram_url": "https://t.me/gamepulse_newss/4220",
+      "telegram_published_at": "2026-12-16T18:46:59.292380+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/20260528120351-01KSQ41K7ZKNVSKWSAHS6ZYS3X.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-16T18:32:22.609016+00:00"
+  "updated_at": "2026-12-16T18:46:59.292470+00:00"
 }
