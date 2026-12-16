@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "92e8ac1b19540f3a3810fd87",
-      "title": "GTA 6 Doesn't Officially Have First-Person, but You Can Force It to — Here's How to Do It",
-      "url": "https://ign.com/articles/gta-6-doesnt-officially-have-first-person-but-you-can-force-it-to-heres-how-to-do-it",
-      "source": "IGN",
-      "published_at_source": "2026-11-20T16:38:18+00:00",
-      "score": 12,
-      "event_key": "players find method to force first person in gta 6",
-      "title_ru": "Игроки нашли способ принудительно включить вид от первого лица в GTA 6",
-      "threads_teaser_ru": "Хотя в GTA 6 нет официального режима от первого лица, игроки нашли способ принудительно его включить на PS5 и Xbox Series X/S. Метод работает до перезагрузки сохранения, но имеет баги.",
-      "telegram_message_id": "2999",
-      "telegram_url": "https://t.me/gamepulse_newss/2999",
-      "telegram_published_at": "2026-11-20T17:47:20.614326+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/20/screenshot-2026-11-20-163743-1795192684888.png?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-20T17:47:22.621912+00:00"
-    },
-    {
       "fingerprint": "a53b41b7220656281427d6ff",
       "title": "Shadowheart Baldur's Gate 3 Prequel Novel Revealed",
       "url": "https://ign.com/articles/shadowheart-baldurs-gate-3-prequel-novel-revealed",
@@ -20503,7 +20486,23 @@
       "threads_id": "disabled",
       "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/hero-image-c6b89a714b5939cfa91c.jpg",
       "threads_published_at": "2026-12-16T10:17:30.288995+00:00"
+    },
+    {
+      "fingerprint": "4da94c600a05b149961b29d1",
+      "title": "An AI Mod Fixed Oblivion Remastered's PC Performance. Why Didn't Bethesda?",
+      "url": "https://ign.com/articles/an-ai-mod-fixed-oblivion-remastereds-pc-performance-why-didnt-bethesda",
+      "source": "IGN",
+      "published_at_source": "2026-12-15T20:20:58+00:00",
+      "score": 11,
+      "event_key": "fan created AI mod for The Elder Scrolls IV: Oblivion Remastered",
+      "title_ru": "Энтузиаст улучшил производительность The Elder Scrolls IV: Oblivion Remastered с помощью ИИ",
+      "threads_teaser_ru": "Пользователь создал патч для The Elder Scrolls IV: Oblivion Remastered с помощью ИИ Claude, повысив производительность игры до 35%. Официальных обновлений от Bethesda нет уже полтора года, и эксперты Digital Foundry подтвердили, что фанатское решение работает на удивление эффективно.",
+      "telegram_message_id": "4199",
+      "telegram_url": "https://t.me/gamepulse_newss/4199",
+      "telegram_published_at": "2026-12-16T10:32:39.836731+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2025/04/25/oblivion-remastered-op-ed-blogroll-1745589159142.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-16T10:17:30.289081+00:00"
+  "updated_at": "2026-12-16T10:32:39.836832+00:00"
 }
