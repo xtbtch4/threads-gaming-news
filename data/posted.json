@@ -20500,9 +20500,10 @@
       "telegram_message_id": "4214",
       "telegram_url": "https://t.me/gamepulse_newss/4214",
       "telegram_published_at": "2026-12-16T17:02:39.788734+00:00",
-      "threads_id": null,
-      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/Squadron-42.jpg?w=300"
+      "threads_id": "disabled",
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/Squadron-42.jpg?w=300",
+      "threads_published_at": "2026-12-16T17:02:41.655754+00:00"
     }
   ],
-  "updated_at": "2026-12-16T17:02:39.788833+00:00"
+  "updated_at": "2026-12-16T17:02:41.655854+00:00"
 }
