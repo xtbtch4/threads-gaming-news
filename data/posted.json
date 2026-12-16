@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "9bd18f13276e16721ad8d44e",
-      "title": "GTA 6 Players Have Already Discovered an Infinite Money Glitch",
-      "url": "https://polygon.com/gta-6-infinite-money-glitch",
-      "source": "Polygon",
-      "published_at_source": "2026-11-20T17:08:25+00:00",
-      "score": 12,
-      "event_key": "Grand Theft Auto 6 infinite money exploits discovered",
-      "title_ru": "В Grand Theft Auto 6 обнаружили способы быстрой «фарма» денег",
-      "threads_teaser_ru": "В сети распространяются эксплойты для быстрого заработка в Grand Theft Auto 6. Игроки нашли способы «фармить» контрабанду и мгновенно обновлять лут в магазинах. Сообщество разделилось: одни используют баги, другие предпочитают честное прохождение, чтобы не портить экономику игры.",
-      "telegram_message_id": "2997",
-      "telegram_url": "https://t.me/gamepulse_newss/2997",
-      "telegram_published_at": "2026-11-20T17:18:10.040696+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/gta-6-jasopn-lucia-bank-robbery.jpg?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-20T17:18:11.535429+00:00"
-    },
-    {
       "fingerprint": "9ef9a9d1d6592924d915150d",
       "title": "The One Thing About GTA 6's Ending to Know Before You Get Too Far In",
       "url": "https://polygon.com/gta-6-ending-explained-rob-nelson",
@@ -20503,7 +20486,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets.nintendo.com/image/upload/v1643742733/ncom/global/social-share.jpg",
       "threads_published_at": "2026-12-15T19:17:35.920648+00:00"
+    },
+    {
+      "fingerprint": "2fd7c81f8df4c99fc2b0b993",
+      "title": "Genshin Impact Dev Explains Why Snezhnaya’s Railway Isn’t Designed For Fast Travel",
+      "url": "https://gamespot.com/articles/genshin-impact-dev-explains-why-snezhnayas-railway-isnt-designed-for-fast-travel",
+      "source": "GameSpot",
+      "published_at_source": "2026-12-16T04:00:00+00:00",
+      "score": 15,
+      "event_key": "genshin_impact_snezhnaya_railway_fast_travel_explanation",
+      "title_ru": "Разработчики Genshin Impact объяснили устройство железной дороги в Snezhnaya",
+      "threads_teaser_ru": "Разработчики Genshin Impact рассказали, почему новая железная дорога в Snezhnaya не заменяет быстрое перемещение, а создана для неспешного любования зимними пейзажами и изучения огромного региона.",
+      "telegram_message_id": "4197",
+      "telegram_url": "https://t.me/gamepulse_newss/4197",
+      "telegram_published_at": "2026-12-16T04:32:04.471583+00:00",
+      "threads_id": null,
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/latest.jpg?w=300"
     }
   ],
-  "updated_at": "2026-12-15T19:17:35.920732+00:00"
+  "updated_at": "2026-12-16T04:32:04.471678+00:00"
 }
