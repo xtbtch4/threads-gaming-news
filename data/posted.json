@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "cd6ca7f133eee0ebfa8403ad",
-      "title": "13 arrested in Shanghai as police crackdown on bootleg Final Fantasy 7 Tifa figurine operation",
-      "url": "https://eurogamer.net/final-fantasy-7-bootleg-tifa-figurine-china-13-arrested",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-20T16:39:30+00:00",
-      "score": 8,
-      "event_key": "Shanghai police arrests bootleg Final Fantasy 7 Tifa figurine",
-      "title_ru": "В Шанхае арестовали 13 человек за продажу поддельных фигурок Tifa из Final Fantasy 7",
-      "threads_teaser_ru": "Полиция Шанхая пресекла деятельность по производству контрафактных фигурок Tifa из Final Fantasy 7. В ходе операции было изъято продукции на 300 000 долларов, а 13 подозреваемых задержаны по подозрению в нарушении авторских прав на официальный мерч Square Enix.",
-      "telegram_message_id": "3025",
-      "telegram_url": "https://t.me/gamepulse_newss/3025",
-      "telegram_published_at": "2026-11-21T00:17:07.984231+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/ff7-remake-intergrade-xbox-3.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-21T00:17:09.391453+00:00"
-    },
-    {
       "fingerprint": "ffdb27993ba47b47cde103e8",
       "title": "Star Wars: Galactic Racer studio \"didn't dream\" Biddy Blas would be as popular as he is",
       "url": "https://eurogamer.net/biddy-blas-star-wars-galactic-racer-viral-scrib-doon",
@@ -20503,7 +20486,23 @@
       "threads_id": "disabled",
       "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Snipe-thumb-f44aac699745eab9a1ac.jpg",
       "threads_published_at": "2026-12-16T19:47:08.115855+00:00"
+    },
+    {
+      "fingerprint": "72ec04bf24deabdc7acdff11",
+      "title": "Ex-Bungie Creative Lead Returns to Halo Under Activision's Methodical Games",
+      "url": "https://ign.com/articles/ex-bungie-creative-lead-returns-to-halo-under-activisions-methodical-games",
+      "source": "IGN",
+      "published_at_source": "2026-12-16T19:40:50+00:00",
+      "score": 11,
+      "event_key": "CJ Cowan joins Methodical Games for future Halo title",
+      "title_ru": "Бывший креативный лидер Bungie присоединился к новой студии Methodical Games для работы над Halo",
+      "threads_teaser_ru": "Франшиза Halo переходит под крыло новой студии Activision — Methodical Games. К команде уже присоединился ветеран Bungie Си-Джей Коуэн в качестве директора по нарративному дизайну. Станет ли это началом перезагрузки серии?",
+      "telegram_message_id": "4225",
+      "telegram_url": "https://t.me/gamepulse_newss/4225",
+      "telegram_published_at": "2026-12-16T20:02:51.145297+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/09/29/assets-2026-06-1780857686-3b-hce-energy-sword-no-logo-3840x2180-1790710842204.png?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-16T19:47:08.115945+00:00"
+  "updated_at": "2026-12-16T20:02:51.145395+00:00"
 }
