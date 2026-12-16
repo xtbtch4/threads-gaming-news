@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "0928a22bde1ebf28dcc00403",
-      "title": "Sexyy Red Had the Best Response to Her Viral GTA 6 Moment With Jason",
-      "url": "https://ign.com/articles/sexyy-red-had-the-best-response-to-her-viral-gta-6-moment-with-jason",
-      "source": "IGN",
-      "published_at_source": "2026-11-20T20:47:54+00:00",
-      "score": 8,
-      "event_key": "sexxy red responds to viral gta 6 cameo moment",
-      "title_ru": "Sexyy Red ответила на вирусный момент с ее участием в GTA 6",
-      "threads_teaser_ru": "Рэперша Sexyy Red отреагировала на вирусный ролик со стримером IShowSpeed, который прошел ее миссию-камео в GTA 6, где ее героиня танцует с Jason.",
-      "telegram_message_id": "3015",
-      "telegram_url": "https://t.me/gamepulse_newss/3015",
-      "telegram_published_at": "2026-11-20T21:46:40.589433+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/20/sexyyred-cameo-gta6-1795205750675.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-20T21:46:41.991776+00:00"
-    },
-    {
       "fingerprint": "067742e1727cc749d8420b05",
       "title": "Who is Johannes Zuch supposed to be in GTA 6?",
       "url": "https://polygon.com/gta-6-tenebrae-lux-jonathan-blow",
@@ -20503,7 +20486,23 @@
       "threads_id": "disabled",
       "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/Squadron-42.jpg?w=300",
       "threads_published_at": "2026-12-16T17:02:41.655754+00:00"
+    },
+    {
+      "fingerprint": "a94fa0c0489262b064c96ca0",
+      "title": "DokeV Gets New Gameplay Trailer With Soccer, Baseball, and Water Gun Combat, Coming 2028",
+      "url": "https://ign.com/articles/dokev-new-gameplay-trailer-release-window",
+      "source": "IGN",
+      "published_at_source": "2026-12-16T16:48:15+00:00",
+      "score": 15,
+      "event_key": "Pearl Abyss announces 2028 release date for DokeV",
+      "title_ru": "Релиз DokeV перенесли на 2028 год, показан новый геймплей",
+      "threads_teaser_ru": "Студия Pearl Abyss поделилась свежими кадрами DokeV и анонсировала окно релиза — игра выйдет в 2028 году. В новом видео показали мини-игры, включая футбол и бейсбол, а также способы передвижения по открытому миру, от скейтов до альпак.",
+      "telegram_message_id": "4215",
+      "telegram_url": "https://t.me/gamepulse_newss/4215",
+      "telegram_published_at": "2026-12-16T17:17:19.579133+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/09/dokev-1796834307103.png?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-16T17:02:41.655854+00:00"
+  "updated_at": "2026-12-16T17:17:19.579222+00:00"
 }
