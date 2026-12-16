@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "4627560284aaca44ca4c1093",
-      "title": "Nvidia's latest graphics card driver appears to be unnecessarily writing to PC SSDs, something that's dumb, annoying and definitely warrants reverting",
-      "url": "https://rockpapershotgun.com/nvidias-latest-graphics-card-driver-appears-to-be-unnecessarily-writing-to-pc-ssds-something-thats-dumb-annoying-and-definitely-warrants-reverting",
-      "source": "Rock Paper Shotgun",
-      "published_at_source": "2026-11-20T16:04:10+00:00",
-      "score": 7,
-      "event_key": "nvidia geforce driver 621.24 ssd excessive writing issue",
-      "title_ru": "Драйвер Nvidia GeForce 621.24 может избыточно записывать данные на SSD",
-      "threads_teaser_ru": "Пользователи сообщают о проблеме с новым драйвером Nvidia GeForce 621.24: он может записывать до 30 ГБ данных в час на SSD. Разбираемся, как проверить активность накопителя и стоит ли откатываться на предыдущую версию ПО.",
-      "telegram_message_id": "3029",
-      "telegram_url": "https://t.me/gamepulse_newss/3029",
-      "telegram_published_at": "2026-11-21T01:17:16.062697+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/nvidia-dlss-4-5-ray-reconstruction-announced-01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-21T01:17:17.336918+00:00"
-    },
-    {
       "fingerprint": "b4401828a0c874498b3b0731",
       "title": "The Witcher 4 Gets Official Update on Physical Release",
       "url": "https://polygon.com/the-witcher-4-physical-release-cd-projekt-red-ps5",
@@ -20503,7 +20486,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/08/steelseriesarctisgamebuds-1796752989992.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-16T21:17:45.358139+00:00"
+    },
+    {
+      "fingerprint": "abd47186472e8efb24c40efa",
+      "title": "It’s the Most Plunder-ful Time in Sea of Thieves: Season 22",
+      "url": "https://news.xbox.com/en-us/2026/12/16/its-the-most-plunder-ful-time-in-sea-of-thieves-season-22",
+      "source": "Xbox Wire",
+      "published_at_source": "2026-12-16T17:00:00+00:00",
+      "score": 11,
+      "event_key": "Sea of Thieves Season 22 Festival of Giving launch",
+      "title_ru": "В Sea of Thieves стартует 22-й сезон и праздничные мероприятия",
+      "threads_teaser_ru": "В 22-м сезоне Sea of Thieves стартует праздничный ивент Festival of Giving. Игроков ждут ежедневные испытания, возвращение режима Last Ship Standing, новые косметические награды и будущие ивенты 2027 года, включая Great Ancient Coin Caper.",
+      "telegram_message_id": "4229",
+      "telegram_url": "https://t.me/gamepulse_newss/4229",
+      "telegram_published_at": "2026-12-16T21:47:14.922532+00:00",
+      "threads_id": null,
+      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/FestivalOfGiving_2024_1080p-45c81c1795aa6d6d87d1.jpg"
     }
   ],
-  "updated_at": "2026-12-16T21:17:45.358228+00:00"
+  "updated_at": "2026-12-16T21:47:14.922628+00:00"
 }
