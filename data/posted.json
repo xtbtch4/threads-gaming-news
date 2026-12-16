@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "dd4204bca5c156985d5c054f",
-      "title": "Total War: Warhammer 40,000 breaks the game into star system mini-campaigns, each with their own stories and objectives",
-      "url": "https://eurogamer.net/total-war-warhammer-40000-campaign-space-marines",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-20T12:12:10+00:00",
-      "score": 7,
-      "event_key": "Total War: Warhammer 40,000 features star system mini-campaigns",
-      "title_ru": "Total War: Warhammer 40,000 разделит игру на мини-кампании",
-      "threads_teaser_ru": "Разработчики Total War: Warhammer 40,000 объяснили, почему игра разделена на мини-кампании по звездным системам: так проще передать масштаб галактики и создать уникальные истории для каждого региона. Оказалось, потеря целого отряда Space Marines — это критическая катастрофа.",
-      "telegram_message_id": "3031",
-      "telegram_url": "https://t.me/gamepulse_newss/3031",
-      "telegram_published_at": "2026-11-21T01:47:44.310673+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/total-war-warhammer-40k-space-marine.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-21T01:47:45.552534+00:00"
-    },
-    {
       "fingerprint": "a0a57e3bf83dacd89545df65",
       "title": "Play GTA 6 In First Person With This Glitch",
       "url": "https://gamespot.com/videos/play-gta-6-in-first-person-with-this-glitch",
@@ -20502,7 +20485,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/09/critical-role-campaign-4-cast-picture.jpg?w=1600&h=900&fit=crop",
       "threads_published_at": "2026-12-16T22:17:18.659300+00:00"
+    },
+    {
+      "fingerprint": "72070461cdd59435782dc146",
+      "title": "The truth behind The Odyssey's stunts",
+      "url": "https://polygon.com/video/the-truth-behind-the-odyssey-s-stunts",
+      "source": "Polygon",
+      "published_at_source": "2026-12-16T20:21:08+00:00",
+      "score": 10,
+      "event_key": "matt damon john leguizamo discuss the odyssey stunts",
+      "title_ru": "Matt Damon и John Leguizamo рассказали о съемках трюков для The Odyssey",
+      "threads_teaser_ru": "Matt Damon и John Leguizamo раскрыли подробности создания трюков для фильма The Odyssey режиссера Christopher Nolan. Актеры рассказали, как именно проходила работа над самыми запоминающимися сценами картины.",
+      "telegram_message_id": "4231",
+      "telegram_url": "https://t.me/gamepulse_newss/4231",
+      "telegram_published_at": "2026-12-16T22:32:35.485512+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/the-truth-behind-the-odyssey-s-stunts.png?w=1200&h=675&fit=crop"
     }
   ],
-  "updated_at": "2026-12-16T22:17:18.659392+00:00"
+  "updated_at": "2026-12-16T22:32:35.485598+00:00"
 }
