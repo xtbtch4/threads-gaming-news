@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "a53b41b7220656281427d6ff",
-      "title": "Shadowheart Baldur's Gate 3 Prequel Novel Revealed",
-      "url": "https://ign.com/articles/shadowheart-baldurs-gate-3-prequel-novel-revealed",
-      "source": "IGN",
-      "published_at_source": "2026-11-20T17:30:33+00:00",
-      "score": 13,
-      "event_key": "shadowheart_baldurs_gate_3_prequel_novel_announced",
-      "title_ru": "Анонсирован роман-приквел Baldur's Gate 3 о Shadowheart",
-      "threads_teaser_ru": "Издательство Penguin Random House анонсировало официальный роман-приквел Baldur's Gate 3, посвященный Shadowheart. Книгу за авторством Таши Сури выпустят 8 июня 2027 года, а ее сюжет расскажет о расследовании загадочного убийства в Верхнем городе.",
-      "telegram_message_id": "3000",
-      "telegram_url": "https://t.me/gamepulse_newss/3000",
-      "telegram_published_at": "2026-11-20T18:02:43.701803+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/20/shadowheart-book-bg3-announced-ign-1795194442338.png?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-20T18:02:45.117017+00:00"
-    },
-    {
       "fingerprint": "264da8990c38418921902881",
       "title": "GTA 6 Players Agree That Jason's Stash Needs a Major Tweak",
       "url": "https://ign.com/articles/gta-6-players-agree-that-jasons-stash-needs-a-major-tweak",
@@ -20503,7 +20486,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2025/04/25/oblivion-remastered-op-ed-blogroll-1745589159142.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-16T10:32:41.492867+00:00"
+    },
+    {
+      "fingerprint": "b9a8402b5139c0ab9709816c",
+      "title": "All DC Comics Characters Officially Confirmed in Injustice 3 (So Far)",
+      "url": "https://polygon.com/injustice-3-character-list-cameos",
+      "source": "Polygon",
+      "published_at_source": "2026-12-16T12:00:18+00:00",
+      "score": 14,
+      "event_key": "injustice 3 announced at the game awards 2026",
+      "title_ru": "Анонсирована Injustice 3",
+      "threads_teaser_ru": "На The Game Awards 2026 анонсировали Injustice 3 с релизом 27 апреля 2027 года. В игре появятся новые и вернувшиеся персонажи DC, включая Static, Batwoman и Джона Константина.",
+      "telegram_message_id": "4200",
+      "telegram_url": "https://t.me/gamepulse_newss/4200",
+      "telegram_published_at": "2026-12-16T12:02:25.793549+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/injustice-3-batman-special-move.jpg?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-12-16T10:32:41.492963+00:00"
+  "updated_at": "2026-12-16T12:02:25.793627+00:00"
 }
