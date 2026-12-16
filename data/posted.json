@@ -20499,9 +20499,10 @@
       "telegram_message_id": "4230",
       "telegram_url": "https://t.me/gamepulse_newss/4230",
       "telegram_published_at": "2026-12-16T22:17:17.164228+00:00",
-      "threads_id": null,
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/09/critical-role-campaign-4-cast-picture.jpg?w=1600&h=900&fit=crop"
+      "threads_id": "disabled",
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/09/critical-role-campaign-4-cast-picture.jpg?w=1600&h=900&fit=crop",
+      "threads_published_at": "2026-12-16T22:17:18.659300+00:00"
     }
   ],
-  "updated_at": "2026-12-16T22:17:17.164325+00:00"
+  "updated_at": "2026-12-16T22:17:18.659392+00:00"
 }
