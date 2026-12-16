@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "9ef9a9d1d6592924d915150d",
-      "title": "The One Thing About GTA 6's Ending to Know Before You Get Too Far In",
-      "url": "https://polygon.com/gta-6-ending-explained-rob-nelson",
-      "source": "Polygon",
-      "published_at_source": "2026-11-20T17:01:20+00:00",
-      "score": 12,
-      "event_key": "gta-6-multiple-endings-and-choices-revealed",
-      "title_ru": "Rockstar рассказала о множестве концовках в Grand Theft Auto 6",
-      "threads_teaser_ru": "В Grand Theft Auto 6 будет несколько концовок, зависящих от ваших решений, отношений персонажей, криминального профиля и даже сбережений. Разработчики пояснили, что финал подстраивается под стиль прохождения.",
-      "telegram_message_id": "2998",
-      "telegram_url": "https://t.me/gamepulse_newss/2998",
-      "telegram_published_at": "2026-11-20T17:32:12.348211+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/jason_and_lucia_08.jpg?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-20T17:32:13.820948+00:00"
-    },
-    {
       "fingerprint": "92e8ac1b19540f3a3810fd87",
       "title": "GTA 6 Doesn't Officially Have First-Person, but You Can Force It to — Here's How to Do It",
       "url": "https://ign.com/articles/gta-6-doesnt-officially-have-first-person-but-you-can-force-it-to-heres-how-to-do-it",
@@ -20503,7 +20486,23 @@
       "threads_id": "disabled",
       "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/latest.jpg?w=300",
       "threads_published_at": "2026-12-16T04:32:05.979416+00:00"
+    },
+    {
+      "fingerprint": "da099a0cf43c4f31b6cb2666",
+      "title": "Warriors of the Nile 2 – A Crash Course in Egyptian Tactics",
+      "url": "https://news.xbox.com/en-us/2026/12/15/warriors-of-the-nile-2-a-crash-course-in-egyptian-tactics",
+      "source": "Xbox Wire",
+      "published_at_source": "2026-12-15T23:00:00+00:00",
+      "score": 11,
+      "event_key": "Warriors of the Nile 2 release on Xbox and PC",
+      "title_ru": "Roguelite-стратегия Warriors of the Nile 2 вышла на Xbox и PC",
+      "threads_teaser_ru": "Динамичный roguelite-стратегия Warriors of the Nile 2 уже доступна на Xbox и PC. В игре нет масштабных армий — только три бойца и небольшие арены, где каждый шаг и выбор прокачки влияют на исход боя с бесконечными волнами врагов.",
+      "telegram_message_id": "4198",
+      "telegram_url": "https://t.me/gamepulse_newss/4198",
+      "telegram_published_at": "2026-12-16T10:17:28.631186+00:00",
+      "threads_id": null,
+      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/hero-image-c6b89a714b5939cfa91c.jpg"
     }
   ],
-  "updated_at": "2026-12-16T04:32:05.979506+00:00"
+  "updated_at": "2026-12-16T10:17:28.631274+00:00"
 }
