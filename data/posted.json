@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "b6a8457012121b33daff6cb7",
-      "title": "GTA 6 credits actually include 'Florida Joker', the viral internet personality who once demanded $10 million from Rockstar Games",
-      "url": "https://eurogamer.net/gta-6-credits-florida-joker-rockstar",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-20T18:23:50+00:00",
-      "score": 13,
-      "event_key": "florida_joker_in_gta_6_credits",
-      "title_ru": "Lawrence Sullivan из сети попал в титры GTA 6",
-      "threads_teaser_ru": "Скандальный интернет-персонаж Lawrence Sullivan, известный как «Florida Joker», официально появился в титрах GTA 6 после прошлых требований миллионов от разработчиков.",
-      "telegram_message_id": "3002",
-      "telegram_url": "https://t.me/gamepulse_newss/3002",
-      "telegram_published_at": "2026-11-20T18:32:47.772402+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/gta-6-trailer-florida-joker.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-20T18:32:49.150573+00:00"
-    },
-    {
       "fingerprint": "26afdff43cb32b5f209d4b25",
       "title": "Image Comics Reveals We're Taking Everyone Down With Us Prequel In Good Hands With Bad Company",
       "url": "https://ign.com/articles/image-comics-reveals-were-taking-everyone-down-with-us-prequel-in-good-hands-with-bad-company",
@@ -20503,7 +20486,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/16/gta-6-real-dimez-1797418518258.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-16T12:17:04.294301+00:00"
+    },
+    {
+      "fingerprint": "f33f4c3bc3d9e9cdcb3aa487",
+      "title": "Following a big 1.0 launch, Grinding Gear are tweaking Path of Exile 2's flawed Shadow and Duelist classes and rebalancing the oddball Conqueror's League strategy mode",
+      "url": "https://rockpapershotgun.com/following-a-big-10-launch-grinding-gear-are-tweaking-path-of-exile-2s-flawed-shadow-and-duelist-classes-and-rebalancing-the-oddball-conquerors-league-strategy-mode",
+      "source": "Rock Paper Shotgun",
+      "published_at_source": "2026-12-16T12:30:00+00:00",
+      "score": 14,
+      "event_key": "Grinding Gear updates Path of Exile 2 balance classes and league",
+      "title_ru": "Grinding Gear готовит обновление для Path of Exile 2",
+      "threads_teaser_ru": "Спустя неделю после релиза 1.0, разработчики Path of Exile 2 анонсировали изменения баланса. Правки коснутся классов Shadow и Duelist, а также режима Conqueror's League, где разработчики упрощают механику сражений и снижают затраты золота.",
+      "telegram_message_id": "4202",
+      "telegram_url": "https://t.me/gamepulse_newss/4202",
+      "telegram_published_at": "2026-12-16T12:32:05.489966+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/path-of-exile-2-release-date.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-16T12:17:04.294394+00:00"
+  "updated_at": "2026-12-16T12:32:05.490056+00:00"
 }
