@@ -1,24 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "b4401828a0c874498b3b0731",
-      "title": "The Witcher 4 Gets Official Update on Physical Release",
-      "url": "https://polygon.com/the-witcher-4-physical-release-cd-projekt-red-ps5",
-      "source": "Polygon",
-      "published_at_source": "2026-11-21T01:28:17+00:00",
-      "score": 12,
-      "event_key": "cd_projekt_red_the_witcher_4_physical_release_2028",
-      "title_ru": "CD Projekt Red выпустит коробочное издание The Witcher 4",
-      "threads_teaser_ru": "CD Projekt Red планирует выпустить коробочное издание The Witcher 4 в 2028 году, несмотря на планы Sony прекратить производство дисков для PlayStation. Появится ли сам диск в коробке?",
-      "telegram_message_id": "3030",
-      "telegram_url": "https://t.me/gamepulse_newss/3030",
-      "telegram_published_at": "2026-11-21T01:31:54.411083+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/ciri-witcher-4.png?w=1600&h=900&fit=crop",
-      "video_url": "https://video.polygonimages.com/2026/11/pio-ep11-v2-1793888604.mp4",
-      "threads_published_at": "2026-11-21T01:31:55.588471+00:00"
-    },
-    {
       "fingerprint": "dd4204bca5c156985d5c054f",
       "title": "Total War: Warhammer 40,000 breaks the game into star system mini-campaigns, each with their own stories and objectives",
       "url": "https://eurogamer.net/total-war-warhammer-40000-campaign-space-marines",
@@ -20503,7 +20485,23 @@
       "threads_id": "disabled",
       "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/FestivalOfGiving_2024_1080p-45c81c1795aa6d6d87d1.jpg",
       "threads_published_at": "2026-12-16T21:47:16.305012+00:00"
+    },
+    {
+      "fingerprint": "a97eec72196f086317a245d8",
+      "title": "Exclusive: Critical Role Campaign 4 Reveals Unseen Concept Art",
+      "url": "https://polygon.com/critical-role-campaign-4-exclusive-concept-art-spoilers",
+      "source": "Polygon",
+      "published_at_source": "2026-12-16T21:31:18+00:00",
+      "score": 10,
+      "event_key": "Critical Role Campaign 4 Araman concept art reveal",
+      "title_ru": "Critical Role показал концепт-арты мира Campaign 4",
+      "threads_teaser_ru": "Звезда Critical Role Aabria Iyengar впервые показала эксклюзивные концепт-арты четвертой кампании. Изображения демонстрируют локации мира Aramán: регион Kahad, ставший полем битвы с богами, и загадочный ночной город Venatus.",
+      "telegram_message_id": "4230",
+      "telegram_url": "https://t.me/gamepulse_newss/4230",
+      "telegram_published_at": "2026-12-16T22:17:17.164228+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/09/critical-role-campaign-4-cast-picture.jpg?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-12-16T21:47:16.305108+00:00"
+  "updated_at": "2026-12-16T22:17:17.164325+00:00"
 }
