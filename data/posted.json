@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "264da8990c38418921902881",
-      "title": "GTA 6 Players Agree That Jason's Stash Needs a Major Tweak",
-      "url": "https://ign.com/articles/gta-6-players-agree-that-jasons-stash-needs-a-major-tweak",
-      "source": "IGN",
-      "published_at_source": "2026-11-20T17:15:44+00:00",
-      "score": 13,
-      "event_key": "gta 6 players want rockstar games to fix jasons stash ui",
-      "title_ru": "Игроки GTA 6 просят Rockstar Games исправить интерфейс тайника Джейсона",
-      "threads_teaser_ru": "Игроки GTA 6 жалуются на неудобный интерфейс тайника Джейсона, где сложно выбрать точную сумму денег из-за резкого скачка счетчика. Сообщество просит Rockstar Games исправить проблему.",
-      "telegram_message_id": "3001",
-      "telegram_url": "https://t.me/gamepulse_newss/3001",
-      "telegram_published_at": "2026-11-20T18:16:46.109018+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/20/gta-6-jasons-stash-1795194400431.png?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-20T18:16:47.611991+00:00"
-    },
-    {
       "fingerprint": "b6a8457012121b33daff6cb7",
       "title": "GTA 6 credits actually include 'Florida Joker', the viral internet personality who once demanded $10 million from Rockstar Games",
       "url": "https://eurogamer.net/gta-6-credits-florida-joker-rockstar",
@@ -20503,7 +20486,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/injustice-3-batman-special-move.jpg?w=1600&h=900&fit=crop",
       "threads_published_at": "2026-12-16T12:02:27.669855+00:00"
+    },
+    {
+      "fingerprint": "228335e05dae6e621a728dff",
+      "title": "Rockstar Releases GTA 6's NSFW Real Dimez Song With a Fun Easter Egg That Makes One Version of the Lyrics Official Canon",
+      "url": "https://ign.com/articles/gta-6-real-dimez-song-released-easter-egg-jason-credits",
+      "source": "IGN",
+      "published_at_source": "2026-12-16T11:29:36+00:00",
+      "score": 13,
+      "event_key": "rockstar_releases_gta_6_real_dimez_song",
+      "title_ru": "Rockstar выпустила песню Real Dimez из GTA 6 с отсылкой к Джейсону в титрах",
+      "threads_teaser_ru": "Rockstar выпустила на Apple Music трек Real Dimez из GTA 6. В титрах официального релиза обнаружилась забавная отсылка к Джейсону, который в ходе одного из побочных заданий помогал группе выбрать текст песни.",
+      "telegram_message_id": "4201",
+      "telegram_url": "https://t.me/gamepulse_newss/4201",
+      "telegram_published_at": "2026-12-16T12:17:02.445612+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/16/gta-6-real-dimez-1797418518258.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-16T12:02:27.669942+00:00"
+  "updated_at": "2026-12-16T12:17:02.445707+00:00"
 }
