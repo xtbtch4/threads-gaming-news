@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "1286969dcca5678e8c99884c",
-      "title": "Public-access television is born anew in NIGHT EYE TV, a digital goggle box filled with art game curios",
-      "url": "https://rockpapershotgun.com/public-access-television-is-born-anew-in-night-eye-tv-a-digital-goggle-box-filled-with-art-game-curios",
-      "source": "Rock Paper Shotgun",
-      "published_at_source": "2026-11-21T21:27:20+00:00",
-      "score": 8,
-      "event_key": "night eye tv digital public access art games platform launch",
-      "title_ru": "Анонс NIGHT EYE TV: цифровое телевидение для необычных инди-игр",
-      "threads_teaser_ru": "Запущен проект NIGHT EYE TV, воссоздающий формат телевидения общественного доступа для необычных и экспериментальных видеоигр. Платформа предлагает виртуальный телевизор с каналами-клипами, а в будущем планирует стать магазином.",
-      "telegram_message_id": "3073",
-      "telegram_url": "https://t.me/gamepulse_newss/3073",
-      "telegram_published_at": "2026-11-21T21:33:00.167147+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/nighteye-tv.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-21T21:33:01.541986+00:00"
-    },
-    {
       "fingerprint": "cbb170ad6f444f94ae3b1bba",
       "title": "GTA 6 Players Are Obsessed With Finding IRL Florida in Vice City",
       "url": "https://polygon.com/gta-6-players-irl-vice-city-locations",
@@ -20500,7 +20483,23 @@
       "threads_id": "disabled",
       "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/STHSpecialShow-497a1fc4842c4f87c93f.jpg",
       "threads_published_at": "2026-12-17T17:32:18.843938+00:00"
+    },
+    {
+      "fingerprint": "a12b94bdbd6fd753a7121a95",
+      "title": "GTA 6's Lucia Caminos shows us there is no one way to be Latina",
+      "url": "https://eurogamer.net/gta-6-lucia-caminos-no-one-way-to-be-latina",
+      "source": "Eurogamer",
+      "published_at_source": "2026-12-17T13:29:40+00:00",
+      "score": 12,
+      "event_key": "lucia_caminos_representation_in_gta_6",
+      "title_ru": "Как Grand Theft Auto 6 раскрывает образ Lucia Caminos",
+      "threads_teaser_ru": "Героиня Grand Theft Auto 6 по имени Lucia Caminos стала важным примером многогранного и глубокого представления латиноамериканских персонажей в видеоиграх.",
+      "telegram_message_id": "4273",
+      "telegram_url": "https://t.me/gamepulse_newss/4273",
+      "telegram_published_at": "2026-12-17T17:47:03.755156+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/gta-6-tips-header.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-17T17:32:18.844023+00:00"
+  "updated_at": "2026-12-17T17:47:03.755244+00:00"
 }
