@@ -1,24 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "f84ada5b08ea23810768bdd6",
-      "title": "29 years later, Homer’s Best ‘The Simpsons’ Quote is Still Pure Genius",
-      "url": "https://polygon.com/the-simpsons-best-homer-quote",
-      "source": "Polygon",
-      "published_at_source": "2026-11-22T09:00:17+00:00",
-      "score": 5,
-      "event_key": "Homer Simpson best quote The Simpsons analysis",
-      "title_ru": "Лучшая цитата Гомера Симпсона по версии авторов The Simpsons",
-      "threads_teaser_ru": "В истории The Simpsons насчитываются сотни культовых фраз Гомера, но авторы сериала и критики часто выделяют одну конкретную цитату из 8-го сезона как самую правдивую и точную. Рассказываем, что это за фраза и почему ей отдали почетное место в финале эпизода.",
-      "telegram_message_id": "3086",
-      "telegram_url": "https://t.me/gamepulse_newss/3086",
-      "telegram_published_at": "2026-11-22T10:47:09.085366+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/6058959/homer-simpson.0.jpg?w=1200&h=675&fit=crop",
-      "video_url": "https://video.polygonimages.com/2026/11/polygongta6review-1795006393.mp4",
-      "threads_published_at": "2026-11-22T10:47:10.416232+00:00"
-    },
-    {
       "fingerprint": "56bf3a0063323f2fb5c2ac8f",
       "title": "GTA 6 player gets 30-day PSN ban for sharing in-game nudist photo with a friend",
       "url": "https://eurogamer.net/gta-6-psn-ban-nude-photos-nudist-resort",
@@ -20500,7 +20482,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta6-take-steroids-decline-decision-1.jpg?w=1600&h=900&fit=crop",
       "threads_published_at": "2026-12-17T20:46:36.377905+00:00"
+    },
+    {
+      "fingerprint": "d44b1227dfb85d6036fc18e1",
+      "title": "PBA Pro Bowling 2027 is Here – These are the Biggest Changes Since 2026",
+      "url": "https://news.xbox.com/en-us/2026/12/17/pba-pro-bowling-2027-is-here",
+      "source": "Xbox Wire",
+      "published_at_source": "2026-12-17T21:00:00+00:00",
+      "score": 11,
+      "event_key": "pba_pro_bowling_2027_released_xbox_windows",
+      "title_ru": "Состоялся релиз PBA Pro Bowling 2027",
+      "threads_teaser_ru": "Игра PBA Pro Bowling 2027 уже доступна на XBOX Series X|S и Windows. Новинка предлагает расширенный сетевой режим, глубокую кастомизацию мячей, новые стили бросков, арены и профессиональных игроков.",
+      "telegram_message_id": "4286",
+      "telegram_url": "https://t.me/gamepulse_newss/4286",
+      "telegram_published_at": "2026-12-17T21:02:09.743887+00:00",
+      "threads_id": null,
+      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/XBOX-Wire-Hero-Image-2-06c93af1045f65b9e9cd.jpg"
     }
   ],
-  "updated_at": "2026-12-17T20:46:36.377988+00:00"
+  "updated_at": "2026-12-17T21:02:09.743973+00:00"
 }
