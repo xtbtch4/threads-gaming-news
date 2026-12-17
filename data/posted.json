@@ -20498,10 +20498,11 @@
       "telegram_message_id": "4256",
       "telegram_url": "https://t.me/gamepulse_newss/4256",
       "telegram_published_at": "2026-12-17T09:47:03.342936+00:00",
-      "threads_id": null,
+      "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/star-wars-starfighter-ryan-gosling.jpeg?w=1600&h=900&fit=crop",
-      "video_url": "https://video.polygonimages.com/2026/12/star-wars-starfighter-teaser-1797496464.mp4"
+      "video_url": "https://video.polygonimages.com/2026/12/star-wars-starfighter-teaser-1797496464.mp4",
+      "threads_published_at": "2026-12-17T09:47:04.769460+00:00"
     }
   ],
-  "updated_at": "2026-12-17T09:47:03.343047+00:00"
+  "updated_at": "2026-12-17T09:47:04.769546+00:00"
 }
