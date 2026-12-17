@@ -1,24 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "7ce970fabe4e024741b389b7",
-      "title": "Darkest Dungeon 2 DLC's New Mode Is Very Different From The Base Game",
-      "url": "https://polygon.com/darkest-dungeon-2-the-butchers-asylum",
-      "source": "Polygon",
-      "published_at_source": "2026-11-21T16:31:42+00:00",
-      "score": 10,
-      "event_key": "darkest dungeon 2 the butchers asylum dlc announcement",
-      "title_ru": "Анонсировано дополнение The Butcher's Asylum для Darkest Dungeon 2",
-      "threads_teaser_ru": "Для Darkest Dungeon 2 анонсировано дополнение The Butcher's Asylum с новым режимом гладиаторских боев, драфтом героев и механикой арены.",
-      "telegram_message_id": "3062",
-      "telegram_url": "https://t.me/gamepulse_newss/3062",
-      "telegram_published_at": "2026-11-21T16:47:11.266561+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/darkest-dungeons-2-dlc.png?w=1600&h=900&fit=crop",
-      "video_url": "https://video.polygonimages.com/2026/11/darkest-dungeon-ii-the-butcher-s-asylum-gameplay-trailer-1795277091.mp4",
-      "threads_published_at": "2026-11-21T16:47:12.667147+00:00"
-    },
-    {
       "fingerprint": "6973f7d9f1c0ea5717e07bfe",
       "title": "The Galadriel love story we never saw...",
       "url": "https://polygon.com/video/the-galadriel-love-story-we-never-saw",
@@ -20502,7 +20484,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/Screenshot-2026-12-17-114459.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-17T12:32:08.602735+00:00"
+    },
+    {
+      "fingerprint": "0a277b1538a97abb431e4c78",
+      "title": "Methodical Games, the new Halo stewards, hire a Bungie veteran of 13 years to lead new game's story, as Halo Studios sees leadership shake-up",
+      "url": "https://eurogamer.net/halo-methodical-games-cj-cowan-veteran",
+      "source": "Eurogamer",
+      "published_at_source": "2026-12-17T13:16:30+00:00",
+      "score": 15,
+      "event_key": "CJ Cowan joins Methodical Games as narrative design director",
+      "title_ru": "Ветеран Bungie возглавил нарратив новой Halo от Methodical Games",
+      "threads_teaser_ru": "Ветеран Bungie CJ Cowan присоединился к Methodical Games в качестве директора по нарративному дизайну новой игры во вселенной Halo. Тем временем в Halo Studios также произошли кадровые перестановки: компанию покинул её руководитель Pierre Hintze.",
+      "telegram_message_id": "4262",
+      "telegram_url": "https://t.me/gamepulse_newss/4262",
+      "telegram_published_at": "2026-12-17T14:02:46.976525+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/Halo-2-header.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-17T12:32:08.602833+00:00"
+  "updated_at": "2026-12-17T14:02:46.976627+00:00"
 }
