@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "875bffa2f1c8366f4e0088f9",
-      "title": "GTA 6 is crashing on some PS5s with error CE-108255-1 - here's what you can try",
-      "url": "https://eurogamer.net/gta-6-ps5-crashing-ce-108255-1-error-fix",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-21T15:03:50+00:00",
-      "score": 13,
-      "event_key": "gta 6 ps5 crashing ce 108255 1 error",
-      "title_ru": "Grand Theft Auto 6 вызывает сбои на PS5 с ошибкой CE-108255-1",
-      "threads_teaser_ru": "Некоторые игроки Grand Theft Auto 6 на PS5 и Xbox Series X сталкиваются с вылетами и ошибкой CE-108255-1, мешающими прохождению сюжета. Стандартные способы решения пока не помогают.",
-      "telegram_message_id": "3057",
-      "telegram_url": "https://t.me/gamepulse_newss/3057",
-      "telegram_published_at": "2026-11-21T15:16:50.117970+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/Screenshot-2026-11-21-at-14.55.00.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-21T15:16:51.540065+00:00"
-    },
-    {
       "fingerprint": "1ae0cc5f5f2176f258941984",
       "title": "What is Jeffrey Wright REALLY like?",
       "url": "https://polygon.com/video/what-is-jeffrey-wright-really-like",
@@ -20502,7 +20485,23 @@
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/star-wars-starfighter-ryan-gosling.jpeg?w=1600&h=900&fit=crop",
       "video_url": "https://video.polygonimages.com/2026/12/star-wars-starfighter-teaser-1797496464.mp4",
       "threads_published_at": "2026-12-17T09:47:04.769460+00:00"
+    },
+    {
+      "fingerprint": "df18e5899af732e1c5136452",
+      "title": "Avoid sloppy unofficial GTA 6 ports, Nexus Mods advise those keen to add their own twists to Rockstar's crimsim as foundations for modding the real deal are laid",
+      "url": "https://rockpapershotgun.com/avoid-sloppy-unofficial-gta-6-ports-nexus-mods-advise-those-keen-to-add-their-own-twists-to-rockstars-crimsim-as-foundations-for-modding-the-real-deal-are-laid",
+      "source": "Rock Paper Shotgun",
+      "published_at_source": "2026-12-17T10:26:00+00:00",
+      "score": 11,
+      "event_key": "nexus mods launches gta 6 page warns against unofficial ports",
+      "title_ru": "Nexus Mods открыли страницу для GTA 6 и предупредили об опасности неофициальных портов",
+      "threads_teaser_ru": "На Nexus Mods появилась страница для GTA 6, но администрация просит не скачивать неофициальные порты, созданные на основе утечек. Вся поддержка сайта будет сфокусирована только на официальной PC-версии игры, которая всё ещё не имеет даты релиза.",
+      "telegram_message_id": "4257",
+      "telegram_url": "https://t.me/gamepulse_newss/4257",
+      "telegram_published_at": "2026-12-17T10:47:42.742475+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/Jason_and_Lucia_10.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-17T09:47:04.769546+00:00"
+  "updated_at": "2026-12-17T10:47:42.742564+00:00"
 }
