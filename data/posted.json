@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "f3ddfd91354a47320ed7e5b1",
-      "title": "Nintendo’s Long History with GTA Seems to Have Met Its End",
-      "url": "https://polygon.com/switchboard-nintendo-switch-2-gta-6-rockstar",
-      "source": "Polygon",
-      "published_at_source": "2026-11-21T13:00:17+00:00",
-      "score": 14,
-      "event_key": "rockstar_games_history_with_nintendo_consoles_and_gta",
-      "title_ru": "Polygon: отношения Rockstar и Nintendo изменились",
-      "threads_teaser_ru": "Почему у Rockstar есть порты Red Dead Redemption и L.A. Noire на Nintendo, но нет главных игр серии Grand Theft Auto? Разбираем историю отношений студии с платформами Nintendo.",
-      "telegram_message_id": "3050",
-      "telegram_url": "https://t.me/gamepulse_newss/3050",
-      "telegram_published_at": "2026-11-21T13:17:02.256947+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/gta-3-switch.jpg?w=1200&h=675&fit=crop",
-      "threads_published_at": "2026-11-21T13:17:03.789931+00:00"
-    },
-    {
       "fingerprint": "f10d2add8f57dc7447151c99",
       "title": "GTA 6 Players Are Running Into NPCs Who Fight Back So Hard You Probably Should Just Leave Them Alone",
       "url": "https://ign.com/articles/gta-6-players-are-running-into-npcs-who-fight-back-so-hard-you-probably-should-just-leave-them-alone",
@@ -20501,7 +20484,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/patrick-stewart-1-121526-9a4ef8d176b04d2a9df56049ef5ece40.jpg?w=1200&h=675&fit=crop",
       "threads_published_at": "2026-12-17T04:17:33.714075+00:00"
+    },
+    {
+      "fingerprint": "abea6130c2927b0133871235",
+      "title": "Halo Studios Boss Pierre Hintze Exits Developer Amid Franchise Shake-Ups",
+      "url": "https://ign.com/articles/halo-studios-boss-pierre-hintze-exits-developer-amidst-franchise-shake-ups",
+      "source": "IGN",
+      "published_at_source": "2026-12-16T22:28:07+00:00",
+      "score": 6,
+      "event_key": "Halo Studios head Pierre Hintze exits company",
+      "title_ru": "Глава Halo Studios Пьер Хинце покинул компанию",
+      "threads_teaser_ru": "В Halo Studios сменилось руководство: компанию покинул Пьер Хинце, занимавший пост главы с 2018 года. Его заменят Дэймон Конн и Анджела Хессион. Также стало известно, что к разработке новой игры в серии Halo присоединился ветеран Bungie Си Джей Коуэн.",
+      "telegram_message_id": "4250",
+      "telegram_url": "https://t.me/gamepulse_newss/4250",
+      "telegram_published_at": "2026-12-17T04:32:27.259326+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/09/25/halooo-1790360640056.jpeg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-17T04:17:33.714173+00:00"
+  "updated_at": "2026-12-17T04:32:27.259424+00:00"
 }
