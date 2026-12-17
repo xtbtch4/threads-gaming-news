@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "3ffd22ee8343c0f7ff61781f",
-      "title": "Fallout-Themed AriZona Iced Tea Gets Black Friday Discount, Including New 'Apocalyptic Orange' Flavor",
-      "url": "https://ign.com/articles/fallout-themed-arizona-iced-tea-gets-black-friday-discount-2026",
-      "source": "IGN",
-      "published_at_source": "2026-11-20T22:08:55+00:00",
-      "score": 5,
-      "event_key": "Fallout themed AriZona Iced Tea Black Friday discount",
-      "title_ru": "Fallout-тематический чай AriZona получил скидку в рамках Black Friday",
-      "threads_teaser_ru": "Fallout-тематический чай AriZona получил скидки на распродаже Black Friday. В линейку вошли три классических вкуса и новая версия «Apocalyptic Orange». Упаковки украшены артами с героями сериала от Amazon, а сами напитки теперь стоят ближе к стандартной цене бренда.",
-      "telegram_message_id": "3038",
-      "telegram_url": "https://t.me/gamepulse_newss/3038",
-      "telegram_published_at": "2026-11-21T04:02:48.123336+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/20/falloutarizona-2-1795210680262.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-21T04:02:49.926242+00:00"
-    },
-    {
       "fingerprint": "bbddbaae0bff26a4a9e19a53",
       "title": "Vote now for 2026's RPS 100: Reader Edition",
       "url": "https://rockpapershotgun.com/vote-now-for-2026s-rps-100-reader-edition",
@@ -20502,7 +20485,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/09/15/wowoo-1789495563832.png?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-17T00:47:22.022737+00:00"
+    },
+    {
+      "fingerprint": "6a8b38af8b3f14a4c61928da",
+      "title": "These $12 Roller Blade Style Caster Wheels Are a Big Upgrade For Your Gaming Chair",
+      "url": "https://ign.com/articles/roller-blade-style-gaming-chair-caster-wheels-deal-december-2026",
+      "source": "IGN",
+      "published_at_source": "2026-12-17T00:35:00+00:00",
+      "score": 9,
+      "event_key": "discount on OLLVAN roller blade style gaming chair wheels",
+      "title_ru": "Скидка на роликовые колеса для игровых кресел",
+      "threads_teaser_ru": "Пользователи игровых кресел могут заменить стандартные колеса на более тихие и плавные аналоги в стиле роликовых коньков. На Amazon появилась скидка на комплект OLLVAN, делающая апгрейд значительно дешевле фирменных решений популярных брендов.",
+      "telegram_message_id": "4238",
+      "telegram_url": "https://t.me/gamepulse_newss/4238",
+      "telegram_published_at": "2026-12-17T01:02:46.594105+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/16/ollvancasters-1797461924293.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-17T00:47:22.022828+00:00"
+  "updated_at": "2026-12-17T01:02:46.594199+00:00"
 }
