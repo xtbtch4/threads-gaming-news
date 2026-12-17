@@ -1,24 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "14935b22f31391e09ab9d7cb",
-      "title": "Christopher Nolan's The Odyssey Built a 36-Foot Cyclops Puppet and Hauled It Up a Mountain",
-      "url": "https://polygon.com/the-odyssey-cyclops-puppet-practical-effects",
-      "source": "Polygon",
-      "published_at_source": "2026-11-22T17:00:19+00:00",
-      "score": 10,
-      "event_key": "Christopher Nolan The Odyssey Cyclops puppet creation",
-      "title_ru": "Для фильма The Odyssey Кристофера Нолана создали 36-футовую марионетку циклопа",
-      "threads_teaser_ru": "Команда фильма The Odyssey Кристофера Нолана рассказала, как доставляла 36-футовую марионетку циклопа в горную пещеру. Из-за смены локации съемок авторам пришлось отказаться от сложной аниматроники в пользу упрощенной конструкции, которая реагировала на манипуляции как единое целое.",
-      "telegram_message_id": "3093",
-      "telegram_url": "https://t.me/gamepulse_newss/3093",
-      "telegram_published_at": "2026-11-22T17:03:14.392051+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/cyclops.jpg?w=1200&h=675&fit=crop",
-      "video_url": "https://video.polygonimages.com/2026/11/nolan_odyssey-1794858230.mp4",
-      "threads_published_at": "2026-11-22T17:03:15.915564+00:00"
-    },
-    {
       "fingerprint": "c7c6871b8a8aa665fa3b76a0",
       "title": "GTA 6’s Worst Feature Needs to Be Patched ASAP",
       "url": "https://polygon.com/gta-6-stash-box-atm-money",
@@ -20498,7 +20480,23 @@
       "threads_id": "disabled",
       "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Madden-2026-89f5e16ac30ee043e891.jpg",
       "threads_published_at": "2026-12-17T22:32:15.895984+00:00"
+    },
+    {
+      "fingerprint": "845dac4e37f31357f69723b2",
+      "title": "After Resident Evil’s Huge Success, Its Producer’s Next Gaming Movie Has New Life",
+      "url": "https://gamespot.com/articles/after-resident-evils-huge-success-its-producers-next-gaming-movie-has-new-life",
+      "source": "GameSpot",
+      "published_at_source": "2026-12-17T12:39:00+00:00",
+      "score": 8,
+      "event_key": "producer next gaming movie gets new life after resident evil success",
+      "title_ru": "Новый фильм продюсера Resident Evil получил развитие",
+      "threads_teaser_ru": "После огромного успеха фильма Resident Evil новый игровой проект его продюсера получил второе дыхание. Ранее он работал над экранизациями A Minecraft Movie и Until Dawn.",
+      "telegram_message_id": "4293",
+      "telegram_url": "https://t.me/gamepulse_newss/4293",
+      "telegram_published_at": "2026-12-17T22:46:55.494560+00:00",
+      "threads_id": null,
+      "image_url": ""
     }
   ],
-  "updated_at": "2026-12-17T22:32:15.896079+00:00"
+  "updated_at": "2026-12-17T22:46:55.494642+00:00"
 }
