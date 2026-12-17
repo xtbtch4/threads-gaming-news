@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "460ca552b2cd93829f3d8fa0",
-      "title": "GTA 6 Could Actually Lose at Least 3 Game Awards Categories",
-      "url": "https://polygon.com/gta-6-goty-game-awards-sweep",
-      "source": "Polygon",
-      "published_at_source": "2026-11-22T15:00:18+00:00",
-      "score": 14,
-      "event_key": "gta 6 game awards predictions 2026",
-      "title_ru": "Grand Theft Auto 6 может уступить в некоторых номинациях на The Game Awards",
-      "threads_teaser_ru": "Grand Theft Auto 6 считается главным фаворитом на The Game Awards и может победить в шести номинациях, но эксперты считают, что игра вряд ли заберет абсолютно все награды.",
-      "telegram_message_id": "3090",
-      "telegram_url": "https://t.me/gamepulse_newss/3090",
-      "telegram_published_at": "2026-11-22T15:02:40.385796+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/jason_and_lucia_14-2.jpg?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-22T15:02:42.178554+00:00"
-    },
-    {
       "fingerprint": "97b71e14cbe0b16aff374f99",
       "title": "GTA 6 Parody In Binding of Isaac Used AI Without Creator's Knowledge",
       "url": "https://polygon.com/gta-6-parody-binding-of-isaac-ai-use",
@@ -20499,7 +20482,23 @@
       "threads_id": "disabled",
       "image_url": "https://res.cloudinary.com/dewzjk72j/image/authenticated/s--fkn8V_sP--/c_lfill,w_1200,h_630/f_auto:image,q_auto/v1/cms/RTSV_LS_SlumberMill02.png-b488cdd61b43d7c7d37822ad5e3612b4",
       "threads_published_at": "2026-12-17T21:47:01.918164+00:00"
+    },
+    {
+      "fingerprint": "050314818cd3c33ed1638974",
+      "title": "Inspired by Red Dead Redemption 2, CD Projekt Built a Team Just to Make Side Content in The Witcher 4",
+      "url": "https://ign.com/articles/inspired-by-red-dead-redemption-2-the-witcher-4-side-content",
+      "source": "IGN",
+      "published_at_source": "2026-12-17T16:45:45+00:00",
+      "score": 8,
+      "event_key": "cd projekt red created dedicated side content team for the witcher 4",
+      "title_ru": "CD Projekt Red создала отдельную команду для побочного контента в The Witcher 4 под влиянием Red Dead Redemption 2",
+      "threads_teaser_ru": "Вдохновившись Red Dead Redemption 2, студия CD Projekt Red сформировала отдельную команду для создания побочного контента в The Witcher 4, чтобы сделать исследование мира более органичным.",
+      "telegram_message_id": "4290",
+      "telegram_url": "https://t.me/gamepulse_newss/4290",
+      "telegram_published_at": "2026-12-17T22:02:40.661782+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/17/ss-437540cf4ea0035d10614c90fade34233132dcb1-1920x1080-1797525899261.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-17T21:47:01.918255+00:00"
+  "updated_at": "2026-12-17T22:02:40.661889+00:00"
 }
