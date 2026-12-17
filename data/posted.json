@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "7c82bd716a66140bb4f29f22",
-      "title": "The Nitro Deck 2 for the Nintendo Switch 2 Is Getting a Black Friday Discount at Amazon",
-      "url": "https://ign.com/articles/nitro-deck-2-controller-deal-black-friday-2026",
-      "source": "IGN",
-      "published_at_source": "2026-11-21T06:07:53+00:00",
-      "score": 6,
-      "event_key": "Nitro Deck 2 Nintendo Switch 2 Amazon discount",
-      "title_ru": "Nitro Deck 2 для Nintendo Switch 2 получил скидку на Amazon",
-      "threads_teaser_ru": "Nitro Deck 2 для Nintendo Switch 2 подешевел в рамках распродажи на Amazon. Устройство получило ряд улучшений по сравнению с оригиналом, включая сменные элементы управления и обратную совместимость с первыми моделями Switch, а также возможность работы с ПК и мобильными устройствами.",
-      "telegram_message_id": "3044",
-      "telegram_url": "https://t.me/gamepulse_newss/3044",
-      "telegram_published_at": "2026-11-21T07:03:13.139221+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/08/20/untitled-design-3-1787246765494.png?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-21T07:03:14.489744+00:00"
-    },
-    {
       "fingerprint": "ebb00fe8f83912e2e45d06c1",
       "title": "What we've been playing - \"It's slow, it's awkward, it's weird, and it's hard\"",
       "url": "https://eurogamer.net/what-weve-been-playing-its-slow-its-awkward-its-weird-and-its-hard",
@@ -20500,7 +20483,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/splitgate-2_rEx1ydF.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-17T02:32:43.661998+00:00"
+    },
+    {
+      "fingerprint": "9d529e31ee124ad0bcd25be6",
+      "title": "Star Wars: Knights of The Old Republic Remake does not use AI, \"only humans,\" says developer",
+      "url": "https://eurogamer.net/star-wars-knights-of-the-old-republic-remake-no-ai",
+      "source": "Eurogamer",
+      "published_at_source": "2026-12-15T03:19:00+00:00",
+      "score": 8,
+      "event_key": "Star Wars: Knights of The Old Republic Remake generative AI denial",
+      "title_ru": "Разработчики Star Wars: Knights of The Old Republic Remake отказались от использования нейросетей",
+      "threads_teaser_ru": "Авторы ремейка Star Wars: Knights of The Old Republic заверили, что при разработке игры не используется генеративный ИИ. Это касается всех аспектов: от создания ассетов и графики до написания программного кода.",
+      "telegram_message_id": "4244",
+      "telegram_url": "https://t.me/gamepulse_newss/4244",
+      "telegram_published_at": "2026-12-17T02:47:15.708506+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/kotor-remake-hk-47-screen-1.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-17T02:32:43.662089+00:00"
+  "updated_at": "2026-12-17T02:47:15.708595+00:00"
 }
