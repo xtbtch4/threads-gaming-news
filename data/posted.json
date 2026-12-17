@@ -1,24 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "ca5259af1361f3bd2f9aca3b",
-      "title": "GTA 6 has the audacity to include an in-game physical disc",
-      "url": "https://polygon.com/gta-6-physical-disc-spoof-game",
-      "source": "Polygon",
-      "published_at_source": "2026-11-19T17:00:00+00:00",
-      "score": 5,
-      "event_key": "GTA 6 includes Tenebrae Lux physical disc joke",
-      "title_ru": "В GTA 6 высмеяли отсутствие физических дисков",
-      "threads_teaser_ru": "В GTA 6 нашли ироничный момент, высмеивающий отказ от физических носителей. Пока игроки спорят об удобстве цифровых версий, Rockstar Games показывают в сюжетной сцене то, что в реальности теперь стало почти невозможным — обмен дисками между друзьями.",
-      "telegram_message_id": "3042",
-      "telegram_url": "https://t.me/gamepulse_newss/3042",
-      "telegram_published_at": "2026-11-21T05:17:27.988532+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-gt-6-cal-and-jaosn-playing-games-2.jpeg?w=1600&h=900&fit=crop",
-      "video_url": "https://video.polygonimages.com/2026/11/polygongta6review-1795006393.mp4",
-      "threads_published_at": "2026-11-21T05:17:29.422549+00:00"
-    },
-    {
       "fingerprint": "f3fcac867b21d96012c71400",
       "title": "How a $6 Beer in GTA 6 Sent Me Into a Spiral of Crime and Anxiety",
       "url": "https://ign.com/articles/how-a-6-beer-in-gta-6-sent-me-into-a-spiral-of-crime-and-anxiety",
@@ -20501,7 +20483,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/08/15/doomthumb-1786767136045.png?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-17T02:02:44.863113+00:00"
+    },
+    {
+      "fingerprint": "0261d45fef0486d36d55a13a",
+      "title": "How to Build an XBOX Controller With XBOX Design Lab",
+      "url": "https://news.xbox.com/en-us/2026/12/16/xbox-design-lab-how-to-build-controller-2026",
+      "source": "Xbox Wire",
+      "published_at_source": "2026-12-16T15:00:00+00:00",
+      "score": 8,
+      "event_key": "updated xbox design lab guide controller customization",
+      "title_ru": "Гайд по кастомизации контроллеров в XBOX Design Lab",
+      "threads_teaser_ru": "Как создать уникальный геймпад в XBOX Design Lab? Xbox выпустила обновленный гайд: от выбора модели до 3D-печати адаптивных стиков. Рассказываем о доступных опциях, тематических коллекциях по играм вроде Gears of War: E-Day и новых аксессуарах для Elite Series 2.",
+      "telegram_message_id": "4242",
+      "telegram_url": "https://t.me/gamepulse_newss/4242",
+      "telegram_published_at": "2026-12-17T02:17:42.413083+00:00",
+      "threads_id": null,
+      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2024/11/Design-Lab-Hero-7fbc189ced7ed758ce7b.jpg"
     }
   ],
-  "updated_at": "2026-12-17T02:02:44.863210+00:00"
+  "updated_at": "2026-12-17T02:17:42.413176+00:00"
 }
