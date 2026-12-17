@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "f4deebf60928d55e20d81f21",
-      "title": "GTA 6 Triggers Busiest Traffic Day in Comcast History",
-      "url": "https://ign.com/articles/gta-6-triggers-busiest-traffic-day-in-comcast-history",
-      "source": "IGN",
-      "published_at_source": "2026-11-20T15:30:00+00:00",
-      "score": 8,
-      "event_key": "GTA 6 launch triggers record traffic on Comcast network",
-      "title_ru": "Запуск GTA 6 вызвал рекордный рост интернет-трафика в сети Comcast",
-      "threads_teaser_ru": "Релиз GTA 6 стал самым масштабным событием в истории провайдера Comcast. 18 ноября нагрузка на сеть была настолько высока, что 24% всего интернет-трафика в пиковые часы пришлось исключительно на скачивание и запуск игры.",
-      "telegram_message_id": "3080",
-      "telegram_url": "https://t.me/gamepulse_newss/3080",
-      "telegram_published_at": "2026-11-22T05:16:59.121243+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/19/early-weapons1-1795092418085.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-22T05:17:00.378994+00:00"
-    },
-    {
       "fingerprint": "02fd05d0c4af8e5bc0109c52",
       "title": "These Piranha Plant Slippers Double as Mario-themed Decor When You Put Them Away",
       "url": "https://ign.com/articles/piranha-plant-slippers-amazon-black-friday-deal-2026",
@@ -20501,7 +20484,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/Iorveth-witcher-4.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-17T19:17:23.831952+00:00"
+    },
+    {
+      "fingerprint": "ceece316a009e1a8c5842927",
+      "title": "Fell & Sell’s Console Release Brings Player-Driven Updates and More",
+      "url": "https://news.xbox.com/en-us/2026/12/17/fell-sells-console-release",
+      "source": "Xbox Wire",
+      "published_at_source": "2026-12-17T19:30:00+00:00",
+      "score": 14,
+      "event_key": "fell-and-sell-console-release-xbox",
+      "title_ru": "Консольный релиз Fell & Sell привносит обновления на основе отзывов игроков",
+      "threads_teaser_ru": "На консолях XBOX Series X|S вышла игра Fell & Sell, объединяющая сражения в подземельях и управление магазином легендарного лута. Как декор интерьера влияет на боевые характеристики персонажа?",
+      "telegram_message_id": "4280",
+      "telegram_url": "https://t.me/gamepulse_newss/4280",
+      "telegram_published_at": "2026-12-17T19:32:16.192929+00:00",
+      "threads_id": null,
+      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Hero-Image-3e71a860e4b3642ce08e.jpg"
     }
   ],
-  "updated_at": "2026-12-17T19:17:23.832045+00:00"
+  "updated_at": "2026-12-17T19:32:16.193012+00:00"
 }
