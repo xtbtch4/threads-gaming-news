@@ -20498,9 +20498,10 @@
       "telegram_message_id": "4265",
       "telegram_url": "https://t.me/gamepulse_newss/4265",
       "telegram_published_at": "2026-12-17T15:32:44.241103+00:00",
-      "threads_id": null,
-      "image_url": "https://assetsio.gnwcdn.com/gamemaker-logo-01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+      "threads_id": "disabled",
+      "image_url": "https://assetsio.gnwcdn.com/gamemaker-logo-01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "threads_published_at": "2026-12-17T15:32:45.962850+00:00"
     }
   ],
-  "updated_at": "2026-12-17T15:32:44.241187+00:00"
+  "updated_at": "2026-12-17T15:32:45.962965+00:00"
 }
