@@ -20496,9 +20496,10 @@
       "telegram_message_id": "4286",
       "telegram_url": "https://t.me/gamepulse_newss/4286",
       "telegram_published_at": "2026-12-17T21:02:09.743887+00:00",
-      "threads_id": null,
-      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/XBOX-Wire-Hero-Image-2-06c93af1045f65b9e9cd.jpg"
+      "threads_id": "disabled",
+      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/XBOX-Wire-Hero-Image-2-06c93af1045f65b9e9cd.jpg",
+      "threads_published_at": "2026-12-17T21:02:11.457019+00:00"
     }
   ],
-  "updated_at": "2026-12-17T21:02:09.743973+00:00"
+  "updated_at": "2026-12-17T21:02:11.457114+00:00"
 }
