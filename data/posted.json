@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "21d83a0bd0a98f3a311b4096",
-      "title": "Where to find the bowling alley safe code in GTA 6",
-      "url": "https://polygon.com/gta-6-kingpin-bowling-alley-safe-code-location-grand-theft-auto",
-      "source": "Polygon",
-      "published_at_source": "2026-11-21T16:07:42+00:00",
-      "score": 8,
-      "event_key": "finding kingpin bowling alley safe code in grand theft auto 6",
-      "title_ru": "Как найти код от сейфа в Kingpin Bowling Alley в Grand Theft Auto 6",
-      "threads_teaser_ru": "Ищете код от сейфа в Kingpin Bowling Alley в Grand Theft Auto 6? Его можно найти в локации Brooks Boatworks или ввести самостоятельно — комбинация цифр уже известна.",
-      "telegram_message_id": "3064",
-      "telegram_url": "https://t.me/gamepulse_newss/3064",
-      "telegram_published_at": "2026-11-21T17:17:29.927571+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/gta-6-bowling-alley-safe-code-header.jpg?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-21T17:17:31.641866+00:00"
-    },
-    {
       "fingerprint": "0738f31ffdf9bf1dee51da84",
       "title": "Unannounced Nioh 3 Complete Edition has been rated in Korea",
       "url": "https://eurogamer.net/nioh-3-complete-edition-rated-korea",
@@ -20501,7 +20484,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/17/vintage-vice-city-pack-exclusive-looks-04-1797513615540.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-17T14:47:20.447367+00:00"
+    },
+    {
+      "fingerprint": "8f3146786f14e45c0b225ad1",
+      "title": "An inside look at how PS5 is tested for quality and reliability",
+      "url": "https://blog.playstation.com/2026/12/17/an-inside-look-at-how-ps5-is-tested-for-quality-and-reliability",
+      "source": "PlayStation Blog",
+      "published_at_source": "2026-12-17T13:00:05+00:00",
+      "score": 12,
+      "event_key": "Sony showcases PS5 hardware quality and reliability testing process",
+      "title_ru": "Sony показала процесс тестирования PS5 на надежность",
+      "threads_teaser_ru": "Как проверяют надежность PS5? Sony открыла доступ на завод SGMO в Кисарадзу, чтобы показать суровые условия, в которых тестируют консоль и DualSense: от заморозки и жары до падений и испытаний пылью. Разбираемся, как компания имитирует годы использования устройства за короткий срок.",
+      "telegram_message_id": "4264",
+      "telegram_url": "https://t.me/gamepulse_newss/4264",
+      "telegram_published_at": "2026-12-17T15:17:44.096524+00:00",
+      "threads_id": null,
+      "image_url": "https://blog.playstation.com/tachyon/2048/12/e820e61006a90a3d25b6287bca1133a70f17f9a6.png"
     }
   ],
-  "updated_at": "2026-12-17T14:47:20.447468+00:00"
+  "updated_at": "2026-12-17T15:17:44.096619+00:00"
 }
