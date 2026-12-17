@@ -1,24 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "c7c6871b8a8aa665fa3b76a0",
-      "title": "GTA 6’s Worst Feature Needs to Be Patched ASAP",
-      "url": "https://polygon.com/gta-6-stash-box-atm-money",
-      "source": "Polygon",
-      "published_at_source": "2026-11-22T16:30:17+00:00",
-      "score": 10,
-      "event_key": "GTA 6 players criticize stash box and ATM UI",
-      "title_ru": "Игроки критикуют систему работы с финансами в GTA 6",
-      "threads_teaser_ru": "Система финансовых операций в GTA 6 вызывает вопросы у игроков. Пользователи жалуются на неудобный интерфейс банкоматов и тайников, который затрудняет точный ввод сумм для депозитов и снятия наличных. Разбираемся, в чем именно заключается проблема.",
-      "telegram_message_id": "3094",
-      "telegram_url": "https://t.me/gamepulse_newss/3094",
-      "telegram_published_at": "2026-11-22T17:17:14.780615+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/gta6-3.jpg?w=1600&h=900&fit=crop",
-      "video_url": "https://video.polygonimages.com/2026/11/polygongta6review-1795006393.mp4",
-      "threads_published_at": "2026-11-22T17:17:16.005163+00:00"
-    },
-    {
       "fingerprint": "745d52e184c28da6a6b78266",
       "title": "Six Years Too Late, Next-Gen Finally Arrives with GTA 6",
       "url": "https://polygon.com/patch-notes-gta-6-next-gen",
@@ -20497,7 +20479,23 @@
       "threads_id": "disabled",
       "image_url": "",
       "threads_published_at": "2026-12-17T22:46:56.886950+00:00"
+    },
+    {
+      "fingerprint": "1dd0e52d038a11dcd3f6d8e3",
+      "title": "Rockstar Teams Up With Sideshow for GTA 6 Collectibles, RSVP List Now Open",
+      "url": "https://ign.com/articles/rockstar-teams-up-with-sideshow-for-gta-6-collectibles-rsvp-list-now-open",
+      "source": "IGN",
+      "published_at_source": "2026-12-17T22:14:34+00:00",
+      "score": 13,
+      "event_key": "rockstar_sideshow_gta_6_collectibles_partnership",
+      "title_ru": "Rockstar анонсировала партнерство с Sideshow для выпуска коллекционных предметов по GTA 6",
+      "threads_teaser_ru": "Rockstar Games объединилась с компанией Sideshow для создания новой загадочной линейки коллекционных предметов по GTA 6. Список предварительной регистрации уже открыт, хотя детали релиза пока держатся в секрете.",
+      "telegram_message_id": "4294",
+      "telegram_url": "https://t.me/gamepulse_newss/4294",
+      "telegram_published_at": "2026-12-17T23:02:26.222948+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/17/rockstarsideshow-1797544833075.png?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-17T22:46:56.887042+00:00"
+  "updated_at": "2026-12-17T23:02:26.223036+00:00"
 }
