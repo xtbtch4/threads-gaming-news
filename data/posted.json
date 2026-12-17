@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "0f23e66a96a0e5ddac2f24dd",
-      "title": "Phasmophobia's next update lets you ask ghosts to throw things and it's out next week",
-      "url": "https://eurogamer.net/phasmophobia-resonance-update-release-date-dowsing-rods-unity-6",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-21T15:56:10+00:00",
-      "score": 11,
-      "event_key": "phasmophobia resonance update release date unity 6",
-      "title_ru": "Обновление Resonance для Phasmophobia выйдет 24 ноября",
-      "threads_teaser_ru": "Обновление Resonance для Phasmophobia принесет движок Unity 6, новые инструменты вроде лозоискателей, улучшенные звуковые датчики и поддержку Xbox Play Anywhere уже 24 ноября.",
-      "telegram_message_id": "3059",
-      "telegram_url": "https://t.me/gamepulse_newss/3059",
-      "telegram_published_at": "2026-11-21T16:02:45.136733+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/unnamed_6vaP0JC.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-21T16:02:46.616926+00:00"
-    },
-    {
       "fingerprint": "3933c7b4c58983bb6a8c5449",
       "title": "GTA 6's Impact on Steam and Roblox After Record-Breaking Launch Revealed",
       "url": "https://polygon.com/gta-6-impact-on-steam-roblox",
@@ -20502,7 +20485,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/16/pokemon-flowing-fists-1797455864026.png?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-17T11:02:31.848011+00:00"
+    },
+    {
+      "fingerprint": "377da8424d1e795261e85f4a",
+      "title": "Denis Villeneuve Explains Why Robert Pattinson Is His Perfect Bond",
+      "url": "https://ign.com/articles/why-robert-pattinson-is-james-bond-denis-villeneuve",
+      "source": "IGN",
+      "published_at_source": "2026-12-17T10:56:04+00:00",
+      "score": 11,
+      "event_key": "Denis Villeneuve casts Robert Pattinson as James Bond",
+      "title_ru": "Дени Вильнёв объяснил выбор Роберта Паттинсона на роль Джеймса Бонда",
+      "threads_teaser_ru": "Дени Вильнёв раскрыл, почему Роберт Паттинсон идеально подходит на роль Джеймса Бонда. Режиссер оценил его «дикий» и опасный типаж, отметив, что актер не боится погружаться в мрачные и непредсказуемые образы.",
+      "telegram_message_id": "4259",
+      "telegram_url": "https://t.me/gamepulse_newss/4259",
+      "telegram_published_at": "2026-12-17T11:32:37.085347+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/11/17/robert-pattinson-bond-1794872211564-1794954686723.png?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-17T11:02:31.848112+00:00"
+  "updated_at": "2026-12-17T11:32:37.085451+00:00"
 }
