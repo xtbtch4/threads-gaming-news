@@ -20499,9 +20499,10 @@
       "telegram_message_id": "4240",
       "telegram_url": "https://t.me/gamepulse_newss/4240",
       "telegram_published_at": "2026-12-17T01:47:41.697502+00:00",
-      "threads_id": null,
-      "image_url": "https://assetsio.gnwcdn.com/Battle-for-the-Grid.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+      "threads_id": "disabled",
+      "image_url": "https://assetsio.gnwcdn.com/Battle-for-the-Grid.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "threads_published_at": "2026-12-17T01:47:43.209745+00:00"
     }
   ],
-  "updated_at": "2026-12-17T01:47:41.697588+00:00"
+  "updated_at": "2026-12-17T01:47:43.209834+00:00"
 }
