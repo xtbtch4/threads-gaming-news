@@ -20497,9 +20497,10 @@
       "telegram_message_id": "4271",
       "telegram_url": "https://t.me/gamepulse_newss/4271",
       "telegram_published_at": "2026-12-17T17:17:09.785673+00:00",
-      "threads_id": null,
-      "image_url": "https://assetsio.gnwcdn.com/vampire-survivors-final-update-trailer-grab-2.jpeg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+      "threads_id": "disabled",
+      "image_url": "https://assetsio.gnwcdn.com/vampire-survivors-final-update-trailer-grab-2.jpeg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "threads_published_at": "2026-12-17T17:17:11.360027+00:00"
     }
   ],
-  "updated_at": "2026-12-17T17:17:09.785777+00:00"
+  "updated_at": "2026-12-17T17:17:11.360112+00:00"
 }
