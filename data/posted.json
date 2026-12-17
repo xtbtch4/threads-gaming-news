@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "9d2635536c51ebc730d14873",
-      "title": "GTA 6’s Weirdest Cow Shows Why You Should Pause the Story Early To Explore Its Vast Map",
-      "url": "https://ign.com/articles/gta-6s-weirdest-cow-shows-why-you-should-pause-the-story-early-to-explore-its-vast-map",
-      "source": "IGN",
-      "published_at_source": "2026-11-21T13:30:00+00:00",
-      "score": 11,
-      "event_key": "gta-6-early-open-world-exploration-preview",
-      "title_ru": "Исследование открытого мира в GTA 6",
-      "threads_teaser_ru": "Раннее исследование карты в GTA 6 позволяет найти необычные случайные события и проработанные детали за пределами стартовой локации, не дожидаясь продвижения по сюжету.",
-      "telegram_message_id": "3053",
-      "telegram_url": "https://t.me/gamepulse_newss/3053",
-      "telegram_published_at": "2026-11-21T14:02:47.647906+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/20/gta-6-cow-story-blogroll-1795184902367.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-21T14:02:49.344230+00:00"
-    },
-    {
       "fingerprint": "0f21358d7f3ae38e77f58d2c",
       "title": "GTA 6 has a 99 Metascore from critics, but players are review bombing it",
       "url": "https://eurogamer.net/gta-6-review-bombed-metacritic-user-score",
@@ -20501,7 +20484,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/16/untitled-design-1797447070039.png?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-17T05:02:39.925968+00:00"
+    },
+    {
+      "fingerprint": "7100a08ceef2b635e4324783",
+      "title": "'Avengers: Doomsday' Post-Credits Scene Officially Sets Up 'Avengers: Secret Wars'",
+      "url": "https://polygon.com/avengers-doomsday-post-credits-scene-avengers-secret-wars",
+      "source": "Polygon",
+      "published_at_source": "2026-12-17T07:00:17+00:00",
+      "score": 6,
+      "event_key": "Avengers Doomsday post-credits scene sets up Avengers Secret Wars",
+      "title_ru": "Сцена после титров в Avengers: Doomsday готовит почву для Avengers: Secret Wars",
+      "threads_teaser_ru": "Фильм Avengers: Doomsday уже в прокате. В материале разбираем, кому посвящена сцена после титров, что за загадочные существа появляются в финале и как эта сцена напрямую связана с сюжетом будущего блокбастера Avengers: Secret Wars.",
+      "telegram_message_id": "4253",
+      "telegram_url": "https://t.me/gamepulse_newss/4253",
+      "telegram_published_at": "2026-12-17T07:02:23.541358+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/avengers-doomsday-doctor-doom.jpeg?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-12-17T05:02:39.926050+00:00"
+  "updated_at": "2026-12-17T07:02:23.541436+00:00"
 }
