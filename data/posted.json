@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "0f21358d7f3ae38e77f58d2c",
-      "title": "GTA 6 has a 99 Metascore from critics, but players are review bombing it",
-      "url": "https://eurogamer.net/gta-6-review-bombed-metacritic-user-score",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-21T14:19:40+00:00",
-      "score": 7,
-      "event_key": "gta 6 review bombed on metacritic user score",
-      "title_ru": "Grand Theft Auto 6 столкнулась с обзором бомбящих игроков на Metacritic",
-      "threads_teaser_ru": "Несмотря на 99 баллов от критиков на Metacritic, пользовательский рейтинг Grand Theft Auto 6 упал до 5.6 из 10. Игроки критикуют проект за 30 FPS на консолях, спорный сюжет и технические проблемы.",
-      "telegram_message_id": "3054",
-      "telegram_url": "https://t.me/gamepulse_newss/3054",
-      "telegram_published_at": "2026-11-21T14:32:27.294226+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/GTA-6-Radio-Station-Hosts-Tracks-Header.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-21T14:32:28.639776+00:00"
-    },
-    {
       "fingerprint": "089491597390617fafe255eb",
       "title": "LEGO Insiders Weekend Is Live: Free Gifts with Purchase, Exclusive Discounts, and More",
       "url": "https://ign.com/articles/lego-insiders-weekend-is-live-free-gifts-with-purchase-exclusive-discounts-and-more",
@@ -20501,7 +20484,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/avengers-doomsday-doctor-doom.jpeg?w=1600&h=900&fit=crop",
       "threads_published_at": "2026-12-17T07:02:24.873283+00:00"
+    },
+    {
+      "fingerprint": "2818c9999e3b9d9ebf627945",
+      "title": "Bungie Veteran Officially Joins New Halo Studio",
+      "url": "https://polygon.com/new-halo-game-studio-methodical-games",
+      "source": "Polygon",
+      "published_at_source": "2026-12-16T23:06:21+00:00",
+      "score": 5,
+      "event_key": "CJ Cowan joins Methodical Games to develop next Halo game",
+      "title_ru": "Ветеран Bungie присоединился к новой студии по разработке Halo",
+      "threads_teaser_ru": "Над следующей игрой серии Halo будет работать ветеран Bungie. CJ Cowan, приложивший руку к классическим частям франшизы и Destiny, занял должность директора по нарративному дизайну в Methodical Games.",
+      "telegram_message_id": "4254",
+      "telegram_url": "https://t.me/gamepulse_newss/4254",
+      "telegram_published_at": "2026-12-17T07:17:26.836293+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/assets_2026_06_1780857686_3b-hce_energy_sword_no_logo_3840x2180.png?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-12-17T07:02:24.873372+00:00"
+  "updated_at": "2026-12-17T07:17:26.836379+00:00"
 }
