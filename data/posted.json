@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "f10d2add8f57dc7447151c99",
-      "title": "GTA 6 Players Are Running Into NPCs Who Fight Back So Hard You Probably Should Just Leave Them Alone",
-      "url": "https://ign.com/articles/gta-6-players-are-running-into-npcs-who-fight-back-so-hard-you-probably-should-just-leave-them-alone",
-      "source": "IGN",
-      "published_at_source": "2026-11-21T12:17:40+00:00",
-      "score": 11,
-      "event_key": "gta 6 players encounter aggressive surviving npcs",
-      "title_ru": "Игроки GTA 6 сталкиваются с NPC, которые дают жесткий отпор",
-      "threads_teaser_ru": "В GTA 6 игроки массово сталкиваются с NPC, которые умеют давать жесткий отпор. Они выдерживают удары, преследуют обидчиков после ранений и даже телепортируются.",
-      "telegram_message_id": "3051",
-      "telegram_url": "https://t.me/gamepulse_newss/3051",
-      "telegram_published_at": "2026-11-21T13:33:12.877751+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/21/gtavi-56-1795263173286.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-21T13:33:14.291448+00:00"
-    },
-    {
       "fingerprint": "82ce519ed325d3d25aa025ad",
       "title": "The Hunger Games: Sunrise on the Reaping Ending Explained and the Cardinal Sin of Prequels",
       "url": "https://ign.com/articles/the-hunger-games-sunrise-on-the-reaping-ending-explained-and-the-cardinal-sin-of-prequels",
@@ -20501,7 +20484,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/09/25/halooo-1790360640056.jpeg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-17T04:32:28.690488+00:00"
+    },
+    {
+      "fingerprint": "d8ac2127670125e6616ae3ee",
+      "title": "The Ultra-Slim Baseus Blade 20,000mAh 100W Power Bank Drops to $39.49 With Delivery Before Christmas",
+      "url": "https://ign.com/articles/baseus-blade-slim-power-bank-deal-december-2026",
+      "source": "IGN",
+      "published_at_source": "2026-12-16T20:15:00+00:00",
+      "score": 6,
+      "event_key": "Baseus Blade 20000mAh power bank discount Amazon",
+      "title_ru": "Baseus Blade 20,000mAh 100W подешевел до $39.49",
+      "threads_teaser_ru": "На Amazon снизили цену на внешний аккумулятор Baseus Blade 20,000mAh. По промокоду устройство можно забрать за $39.49. Узнали, подходит ли он для зарядки Steam Deck и Xbox ROG Ally X, а также можно ли брать его с собой в самолет.",
+      "telegram_message_id": "4251",
+      "telegram_url": "https://t.me/gamepulse_newss/4251",
+      "telegram_published_at": "2026-12-17T04:47:26.372553+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/16/baseuseblade-1797450554317.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-17T04:32:28.690581+00:00"
+  "updated_at": "2026-12-17T04:47:26.372637+00:00"
 }
