@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "4884d315b3ffa73b7c73572b",
-      "title": "GTA 6 Players Keep Discovering Ridiculous New Ways To Steal Money",
-      "url": "https://polygon.com/gta-6-players-ridiculous-ways-to-steal-money",
-      "source": "Polygon",
-      "published_at_source": "2026-11-22T14:36:30+00:00",
-      "score": 12,
-      "event_key": "GTA 6 players discover ATM theft using tow truck",
-      "title_ru": "Игроки в GTA 6 нашли необычный способ кражи денег с помощью эвакуатора",
-      "threads_teaser_ru": "Пользователи Grand Theft Auto 6 делятся необычными способами заработка в открытом мире игры. Выяснилось, что при наличии эвакуатора можно буквально вырвать банкомат из стены, утащить его в безопасное место и вскрыть ради содержимого.",
-      "telegram_message_id": "3089",
-      "telegram_url": "https://t.me/gamepulse_newss/3089",
-      "telegram_published_at": "2026-11-22T14:47:17.055141+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/raul_bautista_landscape.jpg?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-22T14:47:18.607611+00:00"
-    },
-    {
       "fingerprint": "460ca552b2cd93829f3d8fa0",
       "title": "GTA 6 Could Actually Lose at Least 3 Game Awards Categories",
       "url": "https://polygon.com/gta-6-goty-game-awards-sweep",
@@ -20499,7 +20482,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/11/06/pathofexile2areturntooriathacts5and6trailer-ign-blogroll-1794004065810.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-17T21:32:03.113379+00:00"
+    },
+    {
+      "fingerprint": "b059fdaab75c104b5d865553",
+      "title": "Inside the Vault – Hideouts Public Test Server",
+      "url": "https://fallout.bethesda.net/en-US/news/inside-the-vault-hideouts-public-test-server",
+      "source": "Bethesda",
+      "published_at_source": "2026-12-17T00:00:00+00:00",
+      "score": 9,
+      "event_key": "fallout_76_hideouts_pts_update",
+      "title_ru": "Fallout 76: тестирование обновления Hideouts на PTS",
+      "threads_teaser_ru": "В Fallout 76 началось тестирование функции Hideouts на PTS. Игроков ждут новые испытания с четырьмя уровнями сложности, опасный соперник The Drifter и множество уникальных наград.",
+      "telegram_message_id": "4289",
+      "telegram_url": "https://t.me/gamepulse_newss/4289",
+      "telegram_published_at": "2026-12-17T21:47:00.444338+00:00",
+      "threads_id": null,
+      "image_url": "https://res.cloudinary.com/dewzjk72j/image/authenticated/s--fkn8V_sP--/c_lfill,w_1200,h_630/f_auto:image,q_auto/v1/cms/RTSV_LS_SlumberMill02.png-b488cdd61b43d7c7d37822ad5e3612b4"
     }
   ],
-  "updated_at": "2026-12-17T21:32:03.113476+00:00"
+  "updated_at": "2026-12-17T21:47:00.444420+00:00"
 }
