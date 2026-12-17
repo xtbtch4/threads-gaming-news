@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "d8becda20840efced54d45b5",
-      "title": "46 Years Later, the Most Influential Thriller of All Time Is Officially Free on YouTube",
-      "url": "https://polygon.com/friday-the-13th-youtube-watch-free-november-2026",
-      "source": "Polygon",
-      "published_at_source": "2026-11-22T04:00:17+00:00",
-      "score": 10,
-      "event_key": "original Friday the 13th film available free on YouTube",
-      "title_ru": "Оригинальный фильм Friday the 13th стал доступен бесплатно на YouTube",
-      "threads_teaser_ru": "Фильм Friday the 13th 1980 года теперь доступен для бесплатного просмотра на YouTube. Картина, задавшая стандарты жанра слэшер благодаря практическим эффектам Тома Савини и необычной истории антагониста, по-прежнему считается эталоном для поклонников хорроров.",
-      "telegram_message_id": "3079",
-      "telegram_url": "https://t.me/gamepulse_newss/3079",
-      "telegram_published_at": "2026-11-22T04:17:18.362256+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/m8dfrth_ec020.jpg?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-22T04:17:20.140003+00:00"
-    },
-    {
       "fingerprint": "f4deebf60928d55e20d81f21",
       "title": "GTA 6 Triggers Busiest Traffic Day in Comcast History",
       "url": "https://ign.com/articles/gta-6-triggers-busiest-traffic-day-in-comcast-history",
@@ -20501,7 +20484,23 @@
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/jason2.JPG?w=1600&h=900&fit=crop",
       "video_url": "https://video.polygonimages.com/2026/12/lexie-shoaibi-gta-6-interview-1796895015.mp4",
       "threads_published_at": "2026-12-17T19:03:01.146729+00:00"
+    },
+    {
+      "fingerprint": "3df1ced2ec0fc8d18d9d8228",
+      "title": "After being snubbed in The Witcher 3, CD Projekt Red is doing Iorveth justice and making him a key character in The Witcher 4",
+      "url": "https://eurogamer.net/the-witcher-4-iorveth-returns-cd-projekt-red",
+      "source": "Eurogamer",
+      "published_at_source": "2026-12-17T12:39:30+00:00",
+      "score": 10,
+      "event_key": "Iorveth return in The Witcher 4 revealed",
+      "title_ru": "Iorveth вернется в The Witcher 4",
+      "threads_teaser_ru": "В The Witcher 4 вернется один из самых ожидаемых персонажей из The Witcher 2: Assassins of Kings — эльфийский лидер Iorveth. Разработчики из CD Projekt Red объяснили, что он идеально вписывается в сюжетную линию, разворачивающуюся в королевстве Cintra.",
+      "telegram_message_id": "4279",
+      "telegram_url": "https://t.me/gamepulse_newss/4279",
+      "telegram_published_at": "2026-12-17T19:17:22.395383+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/Iorveth-witcher-4.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-17T19:03:01.146853+00:00"
+  "updated_at": "2026-12-17T19:17:22.395466+00:00"
 }
