@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "5dcdffe021b3650849552fb0",
-      "title": "Darkest Dungeon 2's next bit of DLC is a short run, combat focused gauntlet where you must do everything in your power to please the audience",
-      "url": "https://rockpapershotgun.com/darkest-dungeon-2s-next-bit-of-dlc-is-a-short-run-combat-focused-gauntlet-where-you-must-do-everything-in-your-power-to-please-the-audience",
-      "source": "Rock Paper Shotgun",
-      "published_at_source": "2026-11-21T16:53:00+00:00",
-      "score": 12,
-      "event_key": "Red Hook Studios announces The Butcher's Asylum DLC",
-      "title_ru": "Анонсировано DLC The Butcher's Asylum для Darkest Dungeon 2",
-      "threads_teaser_ru": "Red Hook Studios анонсировала новое DLC для Darkest Dungeon 2 — гладиаторский режим The Butcher's Asylum. Игроков ждут короткие боевые забеги, новый персонаж The Ringmaster и необычная механика взаимодействия с публикой на арене.",
-      "telegram_message_id": "3069",
-      "telegram_url": "https://t.me/gamepulse_newss/3069",
-      "telegram_published_at": "2026-11-21T19:17:41.391127+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/darkest-dungeon-2-butchers-asylum.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-21T19:17:42.741101+00:00"
-    },
-    {
       "fingerprint": "d37aa21acb9d15d139a90f2f",
       "title": "Eldritch Empathy is a Papers Please-esque roguelite about diagnosing cosmic horror creatures and trying not to lose your marbles as you do",
       "url": "https://rockpapershotgun.com/eldritch-empathy-is-a-papers-please-esque-roguelite-about-diagnosing-cosmic-horror-creatures-and-trying-not-to-lose-your-marbles-as-you-do",
@@ -20500,7 +20483,23 @@
       "threads_id": "disabled",
       "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/FY26-Social-FPD_12-16-2026_1920x1080-bf9992a018d943591a31.jpg",
       "threads_published_at": "2026-12-17T16:17:16.741469+00:00"
+    },
+    {
+      "fingerprint": "a831d6a4f970b771081598c6",
+      "title": "China’s GTA 6 Ban Expands After Taiwan Flag Controversy",
+      "url": "https://gamespot.com/articles/china-gta-6-ban-expands-after-taiwan-flag-controversy",
+      "source": "GameSpot",
+      "published_at_source": "2026-12-17T16:36:54+00:00",
+      "score": 12,
+      "event_key": "china-gta-6-livestream-ban-taiwan-flag",
+      "title_ru": "В Китае расширили запрет на стримы GTA 6 после скандала с флагом Тайваня",
+      "threads_teaser_ru": "Крупные платформы Bilibili и Douyin ввели запрет на стримы GTA 6 после скандала с флагом Тайваня в игре. Из-за отсутствия китайского флага и жалоб на Weibo трансляции попали под жесткие ограничения.",
+      "telegram_message_id": "4269",
+      "telegram_url": "https://t.me/gamepulse_newss/4269",
+      "telegram_published_at": "2026-12-17T16:47:15.374240+00:00",
+      "threads_id": null,
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/1a284d0865d55-screenshotUrl.jpg?w=300"
     }
   ],
-  "updated_at": "2026-12-17T16:17:16.741553+00:00"
+  "updated_at": "2026-12-17T16:47:15.374330+00:00"
 }
