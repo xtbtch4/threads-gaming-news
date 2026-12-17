@@ -20498,9 +20498,10 @@
       "telegram_message_id": "4281",
       "telegram_url": "https://t.me/gamepulse_newss/4281",
       "telegram_published_at": "2026-12-17T19:47:44.129633+00:00",
-      "threads_id": null,
-      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/Gameplay_FPSJet_Thumb3-1.jpg?w=300"
+      "threads_id": "disabled",
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/Gameplay_FPSJet_Thumb3-1.jpg?w=300",
+      "threads_published_at": "2026-12-17T19:47:45.988875+00:00"
     }
   ],
-  "updated_at": "2026-12-17T19:47:44.129725+00:00"
+  "updated_at": "2026-12-17T19:47:45.988972+00:00"
 }
