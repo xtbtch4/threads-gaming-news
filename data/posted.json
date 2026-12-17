@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "02fd05d0c4af8e5bc0109c52",
-      "title": "These Piranha Plant Slippers Double as Mario-themed Decor When You Put Them Away",
-      "url": "https://ign.com/articles/piranha-plant-slippers-amazon-black-friday-deal-2026",
-      "source": "IGN",
-      "published_at_source": "2026-11-22T05:08:36+00:00",
-      "score": 7,
-      "event_key": "Piranha Plant slippers Amazon Black Friday sale discount",
-      "title_ru": "Тапочки в стиле Piranha Plant из Super Mario участвуют в распродаже Amazon Black Friday",
-      "threads_teaser_ru": "Тапочки в стиле Piranha Plant из Super Mario продаются со скидкой на Amazon в рамках Black Friday. Их главная особенность — они превращаются в декоративную фигурку, если поставить их в специальную подставку-трубу. Важный нюанс: модель доступна только в одном размере.",
-      "telegram_message_id": "3081",
-      "telegram_url": "https://t.me/gamepulse_newss/3081",
-      "telegram_published_at": "2026-11-22T06:03:01.596033+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/22/ign-headline-template-2026-9-2-1795323508266.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-22T06:03:03.027182+00:00"
-    },
-    {
       "fingerprint": "92844ce3473f7bd7c3fa1ed4",
       "title": "The Cosmere RPG Core Rulebook for The Stormlight Archive Is 50% Off Today",
       "url": "https://ign.com/articles/the-cosmere-rpg-core-rulebook-for-the-stormlight-archive-is-50-off-for-black-friday-2026",
@@ -20501,7 +20484,23 @@
       "threads_id": "disabled",
       "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Hero-Image-3e71a860e4b3642ce08e.jpg",
       "threads_published_at": "2026-12-17T19:32:17.903851+00:00"
+    },
+    {
+      "fingerprint": "d2c7d3021894c7e9aa4c0c56",
+      "title": "First Person Fighter Jet Gameplay In GTA 6",
+      "url": "https://gamespot.com/videos/first-person-fighter-jet-gameplay-in-gta-6",
+      "source": "GameSpot",
+      "published_at_source": "2026-12-17T18:00:00+00:00",
+      "score": 9,
+      "event_key": "GTA 6 fighter jet gameplay footage revealed",
+      "title_ru": "Геймплей полетов на истребителе в GTA 6",
+      "threads_teaser_ru": "GameSpot показали геймплей полетов на истребителе в GTA 6. В ролике, записанном до выхода патча, можно увидеть воздушный бой от первого лица над Vice City и процесс уклонения от ракет. Показываем, как выглядит авиация в игре.",
+      "telegram_message_id": "4281",
+      "telegram_url": "https://t.me/gamepulse_newss/4281",
+      "telegram_published_at": "2026-12-17T19:47:44.129633+00:00",
+      "threads_id": null,
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/Gameplay_FPSJet_Thumb3-1.jpg?w=300"
     }
   ],
-  "updated_at": "2026-12-17T19:32:17.903934+00:00"
+  "updated_at": "2026-12-17T19:47:44.129725+00:00"
 }
