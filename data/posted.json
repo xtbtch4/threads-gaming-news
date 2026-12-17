@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "0419c94bedf2afab51a28a31",
-      "title": "How Rockstar Made Every NPC Feel Alive in GTA 6",
-      "url": "https://ign.com/articles/how-rockstar-made-every-npc-feel-alive-in-gta-6",
-      "source": "IGN",
-      "published_at_source": "2026-11-21T11:54:24+00:00",
-      "score": 11,
-      "event_key": "rockstar_detailed_npc_design_and_behavior_in_gta_6",
-      "title_ru": "Как Rockstar оживила NPC в GTA 6",
-      "threads_teaser_ru": "Разработчики из Rockstar Games рассказали, как создавали живой и детализированный мир GTA 6 с помощью проработанных предысторий NPC, уникальных тел и новой физики.",
-      "telegram_message_id": "3049",
-      "telegram_url": "https://t.me/gamepulse_newss/3049",
-      "telegram_published_at": "2026-11-21T12:02:18.981126+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/19/illegal-ops1-1795093051042.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-21T12:02:20.282045+00:00"
-    },
-    {
       "fingerprint": "f3ddfd91354a47320ed7e5b1",
       "title": "Nintendo’s Long History with GTA Seems to Have Met Its End",
       "url": "https://polygon.com/switchboard-nintendo-switch-2-gta-6-rockstar",
@@ -20501,7 +20484,23 @@
       "threads_id": "disabled",
       "image_url": "",
       "threads_published_at": "2026-12-17T04:02:36.495259+00:00"
+    },
+    {
+      "fingerprint": "fab4ccd37eecd5eeb8cbb2dd",
+      "title": "'Avengers: Doomsday' May Not Have Been Patrick Stewart’s Final Role After All",
+      "url": "https://polygon.com/avengers-doomsday-may-not-have-been-patrick-stewarts-final-role-after-all",
+      "source": "Polygon",
+      "published_at_source": "2026-12-17T03:00:27+00:00",
+      "score": 6,
+      "event_key": "patrick-stewart-final-role-ted-animated-series-vs-avengers-doomsday",
+      "title_ru": "Последней ролью Patrick Stewart может быть не Avengers: Doomsday",
+      "threads_teaser_ru": "СМИ пересмотрели информацию о последней роли Sir Patrick Stewart. Несмотря на то, что многие считали таковой фильм Avengers: Doomsday, актер также успел записать голос для анимационного сериала Ted: The Animated Series на Peacock незадолго до своей кончины.",
+      "telegram_message_id": "4249",
+      "telegram_url": "https://t.me/gamepulse_newss/4249",
+      "telegram_published_at": "2026-12-17T04:17:32.136376+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/patrick-stewart-1-121526-9a4ef8d176b04d2a9df56049ef5ece40.jpg?w=1200&h=675&fit=crop"
     }
   ],
-  "updated_at": "2026-12-17T04:02:36.495364+00:00"
+  "updated_at": "2026-12-17T04:17:32.136590+00:00"
 }
