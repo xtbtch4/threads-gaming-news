@@ -20497,9 +20497,10 @@
       "telegram_message_id": "4242",
       "telegram_url": "https://t.me/gamepulse_newss/4242",
       "telegram_published_at": "2026-12-17T02:17:42.413083+00:00",
-      "threads_id": null,
-      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2024/11/Design-Lab-Hero-7fbc189ced7ed758ce7b.jpg"
+      "threads_id": "disabled",
+      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2024/11/Design-Lab-Hero-7fbc189ced7ed758ce7b.jpg",
+      "threads_published_at": "2026-12-17T02:17:44.029051+00:00"
     }
   ],
-  "updated_at": "2026-12-17T02:17:42.413176+00:00"
+  "updated_at": "2026-12-17T02:17:44.029155+00:00"
 }
