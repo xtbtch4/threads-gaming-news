@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "30f96a074dfa619860ef91cd",
-      "title": "Furry Community Divided by GTA 6 Parody",
-      "url": "https://ign.com/articles/furry-community-divided-by-gta-6-parody",
-      "source": "IGN",
-      "published_at_source": "2026-11-19T11:46:00+00:00",
-      "score": 6,
-      "event_key": "GTA 6 satirical depiction of furry community controversy",
-      "title_ru": "GTA 6 разделило сообщество фурри",
-      "threads_teaser_ru": "В GTA 6 появилась сатирическая линия, в которой фурри объявлены вне закона, а полиция и охотники могут на них нападать. Сообщество разделилось: одни опасаются, что игра провоцирует реальную агрессию, другие же видят в этом лишь привычный для серии юмор над современной культурой.",
-      "telegram_message_id": "3040",
-      "telegram_url": "https://t.me/gamepulse_newss/3040",
-      "telegram_published_at": "2026-11-21T04:47:23.287088+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/19/gta6-furries-blogroll-1795117217714.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-21T04:47:25.107699+00:00"
-    },
-    {
       "fingerprint": "1f8bbf49e82dc30e01d18692",
       "title": "9 Calvin and Hobbes Comics from the 1990s that Prove Bill Watterson is a Genius",
       "url": "https://polygon.com/9-perfect-calvin-and-hobbes-1990s-comics",
@@ -20502,7 +20485,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/until-dawn-2-screen-chicken-1.jpeg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-17T01:32:47.341030+00:00"
+    },
+    {
+      "fingerprint": "90a3e014bf722a910118dee7",
+      "title": "Power Rangers fighting game specialists nWay are closing down after 15 years, and all their multiplayer projects are going down with them",
+      "url": "https://rockpapershotgun.com/power-rangers-fighting-game-specialists-nway-are-closing-down-after-15-years-and-all-their-multiplayer-projects-are-going-down-with-them",
+      "source": "Rock Paper Shotgun",
+      "published_at_source": "2026-12-16T11:00:00+00:00",
+      "score": 9,
+      "event_key": "nWay studio closing down after 15 years",
+      "title_ru": "Студия nWay закрывается спустя 15 лет работы",
+      "threads_teaser_ru": "Студия nWay, известная по играм Power Rangers: Battle for the Grid и Power Rangers: Legacy Wars, закрывается после 15 лет работы. Все многопользовательские сервисы компании будут отключены 31 декабря.",
+      "telegram_message_id": "4240",
+      "telegram_url": "https://t.me/gamepulse_newss/4240",
+      "telegram_published_at": "2026-12-17T01:47:41.697502+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/Battle-for-the-Grid.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-17T01:32:47.341115+00:00"
+  "updated_at": "2026-12-17T01:47:41.697588+00:00"
 }
