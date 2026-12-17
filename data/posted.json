@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "f3fcac867b21d96012c71400",
-      "title": "How a $6 Beer in GTA 6 Sent Me Into a Spiral of Crime and Anxiety",
-      "url": "https://ign.com/articles/how-a-6-beer-in-gta-6-sent-me-into-a-spiral-of-crime-and-anxiety",
-      "source": "IGN",
-      "published_at_source": "2026-11-21T06:00:00+00:00",
-      "score": 9,
-      "event_key": "gta-6-beer-relationship-mechanics-ign",
-      "title_ru": "Как покупка пива в GTA 6 довела игрока до преступления",
-      "threads_teaser_ru": "Попытка купить пиво для Lucia в GTA 6 обернулась для игрока паникой, поиском денег и чуть не привела к вооруженному ограблению из-за страха испортить отношения между персонажами.",
-      "telegram_message_id": "3043",
-      "telegram_url": "https://t.me/gamepulse_newss/3043",
-      "telegram_published_at": "2026-11-21T06:02:11.758227+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/20/1a1f9e1ef3b55-screenshoturl-1-1795194452766.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-21T06:02:13.180947+00:00"
-    },
-    {
       "fingerprint": "7c82bd716a66140bb4f29f22",
       "title": "The Nitro Deck 2 for the Nintendo Switch 2 Is Getting a Black Friday Discount at Amazon",
       "url": "https://ign.com/articles/nitro-deck-2-controller-deal-black-friday-2026",
@@ -20500,7 +20483,23 @@
       "threads_id": "disabled",
       "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2024/11/Design-Lab-Hero-7fbc189ced7ed758ce7b.jpg",
       "threads_published_at": "2026-12-17T02:17:44.029051+00:00"
+    },
+    {
+      "fingerprint": "766eadd1f9c18590a33e41be",
+      "title": "\"No live service\": After years of hubristic decisions, Splitgate's devs will be keeping their next game small",
+      "url": "https://rockpapershotgun.com/no-live-service-after-years-of-hubristic-decisions-splitgates-devs-will-be-keeping-their-next-game-small",
+      "source": "Rock Paper Shotgun",
+      "published_at_source": "2026-12-16T10:29:30+00:00",
+      "score": 8,
+      "event_key": "1047 games moves away from live service model",
+      "title_ru": "Студия 1047 Games отказалась от модели live-service после череды неудач",
+      "threads_teaser_ru": "Авторы Splitgate и Empulse из 1047 Games признали ошибки прошлых лет и сменили стратегию развития. Студия сократила штат и пообещала больше не делать игры-сервисы, сосредоточившись на небольших инди-проектах, которые не потребуют постоянных вложений.",
+      "telegram_message_id": "4243",
+      "telegram_url": "https://t.me/gamepulse_newss/4243",
+      "telegram_published_at": "2026-12-17T02:32:42.162430+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/splitgate-2_rEx1ydF.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-17T02:17:44.029155+00:00"
+  "updated_at": "2026-12-17T02:32:42.162541+00:00"
 }
