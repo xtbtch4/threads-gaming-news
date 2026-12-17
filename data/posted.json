@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "a52f40c9d9794686ff231f86",
-      "title": "GTA 6's strong and silent Jason was inspired by Steve McQueen and former Army Rangers, says Rockstar",
-      "url": "https://eurogamer.net/gta-6-jason-steve-mcqueen-army-rangers",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-22T16:11:00+00:00",
-      "score": 15,
-      "event_key": "rockstar inspired jason personality steve mcqueen army rangers",
-      "title_ru": "Rockstar рассказала об источниках вдохновения для характера Джейсона в GTA 6",
-      "threads_teaser_ru": "Разработчики GTA 6 рассказали, почему Джейсон Дюваль так немногословен. Его образ создавался под влиянием Стива Маккуина и реальных армейских ветеранов.",
-      "telegram_message_id": "3092",
-      "telegram_url": "https://t.me/gamepulse_newss/3092",
-      "telegram_published_at": "2026-11-22T16:17:07.162203+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/GTA_6_Mission_List_5.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-22T16:17:08.494150+00:00"
-    },
-    {
       "fingerprint": "14935b22f31391e09ab9d7cb",
       "title": "Christopher Nolan's The Odyssey Built a 36-Foot Cyclops Puppet and Hauled It Up a Mountain",
       "url": "https://polygon.com/the-odyssey-cyclops-puppet-practical-effects",
@@ -20498,7 +20481,23 @@
       "threads_id": "disabled",
       "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/w4.png?w=300",
       "threads_published_at": "2026-12-17T22:16:42.079618+00:00"
+    },
+    {
+      "fingerprint": "d8a654d407cd53946cbf1dfb",
+      "title": "How to Buy a Digital Game as a Gift This Holiday",
+      "url": "https://news.xbox.com/en-us/2026/12/17/xbox-digital-game-gift-gifting-holiday-2026",
+      "source": "Xbox Wire",
+      "published_at_source": "2026-12-17T15:00:00+00:00",
+      "score": 8,
+      "event_key": "xbox_digital_game_gifting_holiday_2026",
+      "title_ru": "Как дарить цифровые игры на Xbox и Windows в праздничном сезоне 2026 года",
+      "threads_teaser_ru": "Xbox Wire напомнил о способах дарения цифровых игр, дополнений и подписок на консолях, ПК и в веб-версиях магазинов в праздничном сезоне 2026 года.",
+      "telegram_message_id": "4292",
+      "telegram_url": "https://t.me/gamepulse_newss/4292",
+      "telegram_published_at": "2026-12-17T22:32:14.440188+00:00",
+      "threads_id": null,
+      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Madden-2026-89f5e16ac30ee043e891.jpg"
     }
   ],
-  "updated_at": "2026-12-17T22:16:42.079712+00:00"
+  "updated_at": "2026-12-17T22:32:14.440301+00:00"
 }
