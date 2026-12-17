@@ -20498,9 +20498,10 @@
       "telegram_message_id": "4249",
       "telegram_url": "https://t.me/gamepulse_newss/4249",
       "telegram_published_at": "2026-12-17T04:17:32.136376+00:00",
-      "threads_id": null,
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/patrick-stewart-1-121526-9a4ef8d176b04d2a9df56049ef5ece40.jpg?w=1200&h=675&fit=crop"
+      "threads_id": "disabled",
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/patrick-stewart-1-121526-9a4ef8d176b04d2a9df56049ef5ece40.jpg?w=1200&h=675&fit=crop",
+      "threads_published_at": "2026-12-17T04:17:33.714075+00:00"
     }
   ],
-  "updated_at": "2026-12-17T04:17:32.136590+00:00"
+  "updated_at": "2026-12-17T04:17:33.714173+00:00"
 }
