@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "0738f31ffdf9bf1dee51da84",
-      "title": "Unannounced Nioh 3 Complete Edition has been rated in Korea",
-      "url": "https://eurogamer.net/nioh-3-complete-edition-rated-korea",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-21T17:19:50+00:00",
-      "score": 13,
-      "event_key": "nioh-3-complete-edition-rated-korea",
-      "title_ru": "В Корее возрастной рейтинг получил неанонсированный Nioh 3 Complete Edition",
-      "threads_teaser_ru": "В Корее заметили возрастной рейтинг для неанонсированного издания Nioh 3 Complete Edition. Проект получил отметку 19+ из-за сцен насилия, хотя Koei Tecmo еще не объявляла о релизе сборника.",
-      "telegram_message_id": "3065",
-      "telegram_url": "https://t.me/gamepulse_newss/3065",
-      "telegram_published_at": "2026-11-21T17:32:13.051048+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/Screenshot-2026-11-21-at-17.11.47.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-21T17:32:14.681657+00:00"
-    },
-    {
       "fingerprint": "706f4de071f074d1e236fc85",
       "title": "D&D Publisher Officially Hands Record-Breaking AI Settlement Money to Authors",
       "url": "https://polygon.com/dnd-dungeons-dragons-authors-get-settlement-money-wizards-of-the-coast",
@@ -20501,7 +20484,23 @@
       "threads_id": "disabled",
       "image_url": "https://blog.playstation.com/tachyon/2048/12/e820e61006a90a3d25b6287bca1133a70f17f9a6.png",
       "threads_published_at": "2026-12-17T15:17:45.645021+00:00"
+    },
+    {
+      "fingerprint": "f61deacff885a7927b363472",
+      "title": "Undertale and Spelunky engine builders GameMaker lay off staff, citing need to \"change our business model\"",
+      "url": "https://rockpapershotgun.com/undertale-and-spelunky-engine-builders-gamemaker-lay-off-staff-citing-need-to-change-our-business-model",
+      "source": "Rock Paper Shotgun",
+      "published_at_source": "2026-12-17T15:31:10+00:00",
+      "score": 14,
+      "event_key": "GameMaker developer YoYoGames announces staff layoffs and business model restructuring",
+      "title_ru": "Разработчики движка GameMaker объявили о сокращениях штата",
+      "threads_teaser_ru": "Авторы движка GameMaker, на базе которого созданы Undertale и Spelunky, объявили о сокращении штата. В компании объяснили это необходимостью изменить бизнес-модель, но подчеркнули, что продолжат развивать движок без внедрения генеративного ИИ.",
+      "telegram_message_id": "4265",
+      "telegram_url": "https://t.me/gamepulse_newss/4265",
+      "telegram_published_at": "2026-12-17T15:32:44.241103+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/gamemaker-logo-01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-17T15:17:45.645108+00:00"
+  "updated_at": "2026-12-17T15:32:44.241187+00:00"
 }
