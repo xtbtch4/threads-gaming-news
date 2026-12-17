@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "56bf3a0063323f2fb5c2ac8f",
-      "title": "GTA 6 player gets 30-day PSN ban for sharing in-game nudist photo with a friend",
-      "url": "https://eurogamer.net/gta-6-psn-ban-nude-photos-nudist-resort",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-22T11:22:10+00:00",
-      "score": 15,
-      "event_key": "gta-6-player-psn-ban-nudist-photo",
-      "title_ru": "Игрок GTA 6 получил бан в PSN за внутриигровое фото из нудистского курорта",
-      "threads_teaser_ru": "Один из игроков Grand Theft Auto 6 получил 30-дневный бан в PSN за отправку другу внутриигрового фото из нудистского курорта через личные сообщения платформы.",
-      "telegram_message_id": "3087",
-      "telegram_url": "https://t.me/gamepulse_newss/3087",
-      "telegram_published_at": "2026-11-22T11:32:16.376670+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/gta-6-rockstar-art-jason-and-lucia-sitting-together.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-22T11:32:18.128758+00:00"
-    },
-    {
       "fingerprint": "8336af43fb7eee6b012626d7",
       "title": "GTA 6 Makes It Nearly Impossible to Play Without Killing Anyone",
       "url": "https://polygon.com/gta-6-no-kill-playthrough-fail",
@@ -20499,7 +20482,23 @@
       "threads_id": "disabled",
       "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/XBOX-Wire-Hero-Image-2-06c93af1045f65b9e9cd.jpg",
       "threads_published_at": "2026-12-17T21:02:11.457019+00:00"
+    },
+    {
+      "fingerprint": "67226a3d4690bdade9d2481d",
+      "title": "Avengers: Doomsday - What That Perplexing Final Scene Means for Secret Wars",
+      "url": "https://ign.com/articles/avengers-doomsday-final-scene-tony-stark-secret-wars",
+      "source": "IGN",
+      "published_at_source": "2026-12-17T20:45:28+00:00",
+      "score": 9,
+      "event_key": "avengers doomsday final scene tony stark secret wars",
+      "title_ru": "Финал фильма Avengers: Doomsday и судьба Tony Stark в Secret Wars",
+      "threads_teaser_ru": "Концовка Avengers: Doomsday раскрыла возвращение Роберта Дауни-младшего к роли Tony Stark из альтернативной вселенной. Как этот выживший повлияет на события Secret Wars?",
+      "telegram_message_id": "4287",
+      "telegram_url": "https://t.me/gamepulse_newss/4287",
+      "telegram_published_at": "2026-12-17T21:17:32.943147+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/17/doomsday-blogroll-12-1797540000179.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-17T21:02:11.457114+00:00"
+  "updated_at": "2026-12-17T21:17:32.943253+00:00"
 }
