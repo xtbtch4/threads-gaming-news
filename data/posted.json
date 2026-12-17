@@ -1,24 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "706f4de071f074d1e236fc85",
-      "title": "D&D Publisher Officially Hands Record-Breaking AI Settlement Money to Authors",
-      "url": "https://polygon.com/dnd-dungeons-dragons-authors-get-settlement-money-wizards-of-the-coast",
-      "source": "Polygon",
-      "published_at_source": "2026-11-21T15:59:00+00:00",
-      "score": 8,
-      "event_key": "Wizards of the Coast distributes Anthropic settlement to authors",
-      "title_ru": "Wizards of the Coast передаст авторам Dungeons & Dragons выплаты по иску к Anthropic",
-      "threads_teaser_ru": "Wizards of the Coast отказались от своей доли компенсации в 1,5-миллиардном иске против Anthropic. Издатель Dungeons & Dragons решил передать все причитающиеся деньги авторам, которые работали над созданием вселенных игры, вместо того чтобы оставить средства себе.",
-      "telegram_message_id": "3066",
-      "telegram_url": "https://t.me/gamepulse_newss/3066",
-      "telegram_published_at": "2026-11-21T17:47:13.767896+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/dungeons-dragons-world-of-warcraft-bronze-dragons.jpg?w=1600&h=900&fit=crop",
-      "video_url": "https://video.polygonimages.com/2026/09/does-anyone-know-what-ai-in-games-looks-like-1788276044.mp4",
-      "threads_published_at": "2026-11-21T17:47:15.139086+00:00"
-    },
-    {
       "fingerprint": "d97fbe195fdfb9169408de12",
       "title": "\"Everyone agrees it's more fun this way\": Toby Fox won't tell his team how Deltarune ends until they've built enough of it",
       "url": "https://rockpapershotgun.com/everyone-agrees-its-more-fun-this-way-toby-fox-wont-tell-his-team-how-deltarune-ends-until-theyve-built-enough-of-it",
@@ -20501,7 +20483,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/gamemaker-logo-01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-17T15:32:45.962850+00:00"
+    },
+    {
+      "fingerprint": "f24ec95a6f310d566bd4b16c",
+      "title": "Tune in to the Metroid Ravenous Direct on Jan. 7 at 6 a.m. PST - News - Nintendo Official Site",
+      "url": "https://nintendo.com/us/whatsnew/tune-in-to-the-metroid-ravenous-direct-on-jan-7-at-6am-pt",
+      "source": "Nintendo",
+      "published_at_source": "2026-12-15T17:00:00+00:00",
+      "score": 12,
+      "event_key": "nintendo announces metroid ravenous direct event date",
+      "title_ru": "Nintendo анонсировала презентацию Metroid Ravenous",
+      "threads_teaser_ru": "Nintendo проведет 15-минутную трансляцию Metroid Ravenous Direct 7 января. В новой игре Самус Аран предстоит выживать на загадочной луне, используя способности для поглощения врагов, чтобы не стать их обедом.",
+      "telegram_message_id": "4266",
+      "telegram_url": "https://t.me/gamepulse_newss/4266",
+      "telegram_published_at": "2026-12-17T15:47:52.196975+00:00",
+      "threads_id": null,
+      "image_url": "https://assets.nintendo.com/image/upload/v1643742733/ncom/global/social-share.jpg"
     }
   ],
-  "updated_at": "2026-12-17T15:32:45.962965+00:00"
+  "updated_at": "2026-12-17T15:47:52.197068+00:00"
 }
