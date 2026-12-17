@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "fba77dfbc1516eb3d7fcd3d5",
-      "title": "GTA 6 Officially Includes Unreleased Song From Music Legend D'Angelo",
-      "url": "https://polygon.com/gta-6-dangelo-song-rockstar-games-radio",
-      "source": "Polygon",
-      "published_at_source": "2026-11-21T15:53:57+00:00",
-      "score": 10,
-      "event_key": "gta-6-unreleased-dangelo-song-kamikazi-radio",
-      "title_ru": "В саундтреке GTA 6 обнаружили неизданную песню D'Angelo",
-      "threads_teaser_ru": "Игроки обнаружили в масштабном саундтреке GTA 6 неизданную песню покойного музыканта D'Angelo. Официальный трек под названием \"Kamikazi\" звучит на одной из радиостанций игры.",
-      "telegram_message_id": "3061",
-      "telegram_url": "https://t.me/gamepulse_newss/3061",
-      "telegram_published_at": "2026-11-21T16:31:59.999107+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/vintage_vice_city_pack_exclusive_looks_01-1.jpg?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-21T16:32:01.626214+00:00"
-    },
-    {
       "fingerprint": "7ce970fabe4e024741b389b7",
       "title": "Darkest Dungeon 2 DLC's New Mode Is Very Different From The Base Game",
       "url": "https://polygon.com/darkest-dungeon-2-the-butchers-asylum",
@@ -20502,7 +20485,23 @@
       "threads_id": "disabled",
       "image_url": "https://blog.playstation.com/tachyon/2026/12/64bb26d35d2539ae69bd543db377cb6d7d81dd63.jpg",
       "threads_published_at": "2026-12-17T12:17:12.157077+00:00"
+    },
+    {
+      "fingerprint": "eca3fde45193015c40a46e52",
+      "title": "The Long Dark 2's new fire system is a cut above most survival games, and I already adore it even though it's going to get me killed",
+      "url": "https://rockpapershotgun.com/the-long-dark-2s-new-fire-system-is-a-cut-above-most-survival-games-and-i-already-adore-it-even-though-its-going-to-get-me-killed",
+      "source": "Rock Paper Shotgun",
+      "published_at_source": "2026-12-17T12:30:00+00:00",
+      "score": 14,
+      "event_key": "blackfrost the long dark 2 fire system trailer steam early access 2027",
+      "title_ru": "Разработчики Blackfrost: The Long Dark 2 показали игровой процесс и механику костров",
+      "threads_teaser_ru": "Разработчики Blackfrost: The Long Dark 2 показали 20-минутный ролик, посвященный детальной механике создания и поддержания огня, а также новой локации Columbia Basin.",
+      "telegram_message_id": "4261",
+      "telegram_url": "https://t.me/gamepulse_newss/4261",
+      "telegram_published_at": "2026-12-17T12:32:07.050146+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/Screenshot-2026-12-17-114459.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-17T12:17:12.157161+00:00"
+  "updated_at": "2026-12-17T12:32:07.050252+00:00"
 }
