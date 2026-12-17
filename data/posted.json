@@ -1,24 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "9bd0411ff1546a99bcf83eba",
-      "title": "Star Wars' New Jedi Order Era is Officially Moving Forward",
-      "url": "https://polygon.com/star-wars-new-jedi-order-era-update",
-      "source": "Polygon",
-      "published_at_source": "2026-11-21T22:18:17+00:00",
-      "score": 8,
-      "event_key": "Disney continues development of New Jedi Order and Filoni films",
-      "title_ru": "Disney продолжает работу над фильмами Star Wars: New Jedi Order и проектом Дэйва Филони",
-      "threads_teaser_ru": "Disney не отказывается от планов на новые фильмы по «Звездным войнам». Стало известно, что Star Wars: New Jedi Order и безымянный проект Дэйва Филони все еще находятся в разработке, несмотря на смену сценаристов и отсутствие громких анонсов.",
-      "telegram_message_id": "3075",
-      "telegram_url": "https://t.me/gamepulse_newss/3075",
-      "telegram_published_at": "2026-11-21T22:32:34.593385+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/19812990/rey_finn_poe_in_star_wars_9_rise_of_skywalker_desert_wayfinder_scene.jpg?w=1600&h=900&fit=crop",
-      "video_url": "https://video.polygonimages.com/2026/08/the-best-star-wars-comics-explained-1788185377.mp4",
-      "threads_published_at": "2026-11-21T22:32:35.817589+00:00"
-    },
-    {
       "fingerprint": "cf73b23a8e7f178aa11f32e7",
       "title": "The Ecovacs Deebot T90 Pro Omni Robot Vacuum Delivers Incredible 30,000Pa Suction and More High-End Features for $549 During Black Friday",
       "url": "https://ign.com/articles/the-ecovacs-deebot-t90-pro-omni-robot-vacuum-delivers-incredible-30000pa-suction-and-more-high-end-features-for-549-during-black-friday",
@@ -20501,7 +20483,23 @@
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/05/screenshot-2026-05-06-at-3-53-56-pm.jpg?w=1600&h=900&fit=crop",
       "video_url": "https://video.polygonimages.com/2026/12/pio-ep17-tgas-aftermath-v3-1797449812.mp4",
       "threads_published_at": "2026-12-17T18:02:50.414368+00:00"
+    },
+    {
+      "fingerprint": "cb120bc842ad4a958f03fd2c",
+      "title": "GTA 6 Trading Cards Are Arriving December 18, With Limited Stock at IGN Store",
+      "url": "https://ign.com/articles/grand-theft-auto-6-panini-trading-cards-where-to-buy",
+      "source": "IGN",
+      "published_at_source": "2026-12-17T17:00:00+00:00",
+      "score": 11,
+      "event_key": "gta-6-panini-trading-cards-ign-store-december-18",
+      "title_ru": "Коллекционные карточки GTA 6 от Panini поступят в продажу 18 декабря",
+      "threads_teaser_ru": "Официальная коллекция карточек GTA 6: Sports Trading Card Collection от Rockstar Games и Panini поступит в продажу в IGN Store 18 декабря. Покупателей ждут коробки с наборами редких карточек.",
+      "telegram_message_id": "4275",
+      "telegram_url": "https://t.me/gamepulse_newss/4275",
+      "telegram_published_at": "2026-12-17T18:17:40.353500+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/16/gta-6-trading-card-where-to-buy-1797413840266.png?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-17T18:02:50.414477+00:00"
+  "updated_at": "2026-12-17T18:17:40.353588+00:00"
 }
