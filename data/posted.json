@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "9a92e8a00a14d01f6ca8ee3a",
-      "title": "Gather the crew for a little multiplayer mayhem! – News – Nintendo Official Site",
-      "url": "https://nintendo.com/us/whatsnew/gather-the-crew-for-a-little-multiplayer-mayhem",
-      "source": "Nintendo",
-      "published_at_source": "2026-11-22T17:00:00+00:00",
-      "score": 11,
-      "event_key": "nintendo switch multiplayer holiday games lineup",
-      "title_ru": "Подборка многопользовательских игр для Nintendo Switch и Nintendo Switch 2",
-      "threads_teaser_ru": "Nintendo предложила подборку игр для праздников на Nintendo Switch и Nintendo Switch 2, в которые можно играть всей семьей на одной системе.",
-      "telegram_message_id": "3096",
-      "telegram_url": "https://t.me/gamepulse_newss/3096",
-      "telegram_published_at": "2026-11-22T18:47:09.621780+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets.nintendo.com/image/upload/v1643742733/ncom/global/social-share.jpg",
-      "threads_published_at": "2026-11-22T18:47:11.694690+00:00"
-    },
-    {
       "fingerprint": "7ce5456e7e0b2b3fff2a11ab",
       "title": "Rockstar Says Jason's Viral Personality in GTA 6 Comes From Steve McQueen and Real-Life Veterans",
       "url": "https://ign.com/articles/rockstar-says-jasons-viral-personality-in-gta-6-comes-from-steve-mcqueen-and-real-life-veterans",
@@ -20496,7 +20479,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2023/05/11/crusaderkings3toursandtournamentslaunchtrailer-ign-blogroll1-1683824738072.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-17T23:17:16.231164+00:00"
+    },
+    {
+      "fingerprint": "ab4a81dc336c90ada1081478",
+      "title": "Roblox Giftsplosion Returns With Free Avatar Items Until the End of December",
+      "url": "https://ign.com/articles/roblox-giftsplosion-returns-with-free-avatar-items-until-the-end-of-december",
+      "source": "IGN",
+      "published_at_source": "2026-12-17T22:16:22+00:00",
+      "score": 9,
+      "event_key": "roblox giftsplosion event returns december 2026",
+      "title_ru": "В Roblox возвращается праздничное событие Giftsplosion",
+      "threads_teaser_ru": "В Roblox началось праздничное событие Giftsplosion с бесплатными предметами для аватаров и возможностью обмениваться подарками. Ивент продлится до 31 декабря.",
+      "telegram_message_id": "4296",
+      "telegram_url": "https://t.me/gamepulse_newss/4296",
+      "telegram_published_at": "2026-12-17T23:32:07.370127+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/17/holiday-kv-16x9-1-1797539428945.png?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-17T23:17:16.231253+00:00"
+  "updated_at": "2026-12-17T23:32:07.370228+00:00"
 }
