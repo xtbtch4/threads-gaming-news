@@ -1,24 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "97b71e14cbe0b16aff374f99",
-      "title": "GTA 6 Parody In Binding of Isaac Used AI Without Creator's Knowledge",
-      "url": "https://polygon.com/gta-6-parody-binding-of-isaac-ai-use",
-      "source": "Polygon",
-      "published_at_source": "2026-11-22T15:29:47+00:00",
-      "score": 12,
-      "event_key": "binding-of-isaac-repentance-plus-ai-music-controversy",
-      "title_ru": "GTA 6-пародия в The Binding of Isaac использовала ИИ без ведома автора",
-      "threads_teaser_ru": "В свежем обновлении The Binding of Isaac: Repentance Plus обнаружили музыку, созданную с помощью нейросетей для пародии на GTA 6. Создатель игры Эдмунд Макмиллен заявил, что ничего об этом не знал.",
-      "telegram_message_id": "3091",
-      "telegram_url": "https://t.me/gamepulse_newss/3091",
-      "telegram_published_at": "2026-11-22T15:32:28.274159+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/binding-of-isaac-repentance-cropped-1.jpg?w=1600&h=900&fit=crop",
-      "video_url": "https://video.polygonimages.com/2026/11/polygongta6review-1795006393.mp4",
-      "threads_published_at": "2026-11-22T15:32:29.933122+00:00"
-    },
-    {
       "fingerprint": "a52f40c9d9794686ff231f86",
       "title": "GTA 6's strong and silent Jason was inspired by Steve McQueen and former Army Rangers, says Rockstar",
       "url": "https://eurogamer.net/gta-6-jason-steve-mcqueen-army-rangers",
@@ -20499,7 +20481,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/17/ss-437540cf4ea0035d10614c90fade34233132dcb1-1920x1080-1797525899261.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-17T22:02:42.092811+00:00"
+    },
+    {
+      "fingerprint": "246992f6f1eb83c28e7b9243",
+      "title": "Witcher 4 Dev “In Awe” Of GTA 6, Won’t Try To Replicate It",
+      "url": "https://gamespot.com/articles/witcher-4-dev-in-awe-of-gta-6-wont-try-to-replicate-it",
+      "source": "GameSpot",
+      "published_at_source": "2026-12-17T16:19:16+00:00",
+      "score": 8,
+      "event_key": "witcher 4 developers comment on gta 6 scale",
+      "title_ru": "Разработчики The Witcher 4 восхищаются GTA 6, но не будут её копировать",
+      "threads_teaser_ru": "Создатели The Witcher 4 высказались о Grand Theft Auto 6. Разработчики восхищаются масштабом игры Rockstar Games, но не планируют копировать её подход, делая ставку на собственные приоритеты.",
+      "telegram_message_id": "4291",
+      "telegram_url": "https://t.me/gamepulse_newss/4291",
+      "telegram_published_at": "2026-12-17T22:16:40.631319+00:00",
+      "threads_id": null,
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/w4.png?w=300"
     }
   ],
-  "updated_at": "2026-12-17T22:02:42.092896+00:00"
+  "updated_at": "2026-12-17T22:16:40.631398+00:00"
 }
