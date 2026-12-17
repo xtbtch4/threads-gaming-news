@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "8336af43fb7eee6b012626d7",
-      "title": "GTA 6 Makes It Nearly Impossible to Play Without Killing Anyone",
-      "url": "https://polygon.com/gta-6-no-kill-playthrough-fail",
-      "source": "Polygon",
-      "published_at_source": "2026-11-22T13:00:17+00:00",
-      "score": 12,
-      "event_key": "journalist attempts pacifist playthrough in Grand Theft Auto 6",
-      "title_ru": "Попытка пройти Grand Theft Auto 6 без убийств",
-      "threads_teaser_ru": "Журналист попытался пройти Grand Theft Auto 6 без убийств, но эксперимент быстро провалился из-за особенностей игрового процесса, сложностей с управлением транспортом и неизбежных столкновений.",
-      "telegram_message_id": "3088",
-      "telegram_url": "https://t.me/gamepulse_newss/3088",
-      "telegram_published_at": "2026-11-22T13:02:13.263468+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/jasonrob.jpg?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-22T13:02:14.594912+00:00"
-    },
-    {
       "fingerprint": "4884d315b3ffa73b7c73572b",
       "title": "GTA 6 Players Keep Discovering Ridiculous New Ways To Steal Money",
       "url": "https://polygon.com/gta-6-players-ridiculous-ways-to-steal-money",
@@ -20499,7 +20482,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/17/doomsday-blogroll-12-1797540000179.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-17T21:17:34.398193+00:00"
+    },
+    {
+      "fingerprint": "586853fed8bd3ff7e1ccc5f0",
+      "title": "World First Path of Exile 2 Level 100 Character Comes After 92 Hours of Grinding and Hundreds of Exalted Orbs",
+      "url": "https://ign.com/articles/world-first-path-of-exile-2-level-100-character-comes-after-92-hours-of-grinding-and-hundreds-of-exalted-orbs",
+      "source": "IGN",
+      "published_at_source": "2026-12-17T16:46:01+00:00",
+      "score": 8,
+      "event_key": "first_path_of_exile_2_level_100_character",
+      "title_ru": "В Path of Exile 2 появился первый персонаж максимального уровня",
+      "threads_teaser_ru": "Меньше чем за неделю в Path of Exile 2 появился первый игрок максимального уровня. Потратив более 90 часов на прокачку, он решил пожертвовать своим персонажем ради уникального бонуса для всей лиги.",
+      "telegram_message_id": "4288",
+      "telegram_url": "https://t.me/gamepulse_newss/4288",
+      "telegram_published_at": "2026-12-17T21:32:01.460150+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/11/06/pathofexile2areturntooriathacts5and6trailer-ign-blogroll-1794004065810.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-17T21:17:34.398286+00:00"
+  "updated_at": "2026-12-17T21:32:01.460272+00:00"
 }
