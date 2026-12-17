@@ -20499,9 +20499,10 @@
       "telegram_message_id": "4239",
       "telegram_url": "https://t.me/gamepulse_newss/4239",
       "telegram_published_at": "2026-12-17T01:32:44.628042+00:00",
-      "threads_id": null,
-      "image_url": "https://assetsio.gnwcdn.com/until-dawn-2-screen-chicken-1.jpeg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+      "threads_id": "disabled",
+      "image_url": "https://assetsio.gnwcdn.com/until-dawn-2-screen-chicken-1.jpeg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "threads_published_at": "2026-12-17T01:32:47.341030+00:00"
     }
   ],
-  "updated_at": "2026-12-17T01:32:44.628143+00:00"
+  "updated_at": "2026-12-17T01:32:47.341115+00:00"
 }
