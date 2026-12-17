@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "bbddbaae0bff26a4a9e19a53",
-      "title": "Vote now for 2026's RPS 100: Reader Edition",
-      "url": "https://rockpapershotgun.com/vote-now-for-2026s-rps-100-reader-edition",
-      "source": "Rock Paper Shotgun",
-      "published_at_source": "2026-11-20T13:59:50+00:00",
-      "score": 5,
-      "event_key": "Rock Paper Shotgun RPS 100 Reader Edition voting",
-      "title_ru": "Читатели Rock Paper Shotgun могут проголосовать за лучшие игры для PC",
-      "threads_teaser_ru": "Rock Paper Shotgun открыли голосование за лучшие игры на PC: читатели могут выбрать 10 фаворитов. Редакция снова будет суммировать баллы внутри игровых серий для разнообразия списка. Успеть проголосовать нужно до 6 декабря.",
-      "telegram_message_id": "3039",
-      "telegram_url": "https://t.me/gamepulse_newss/3039",
-      "telegram_published_at": "2026-11-21T04:17:12.908683+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/RPS-100-Readers_Edition_Render_AW.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-21T04:17:14.168659+00:00"
-    },
-    {
       "fingerprint": "30f96a074dfa619860ef91cd",
       "title": "Furry Community Divided by GTA 6 Parody",
       "url": "https://ign.com/articles/furry-community-divided-by-gta-6-parody",
@@ -20502,7 +20485,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/16/ollvancasters-1797461924293.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-17T01:02:48.210918+00:00"
+    },
+    {
+      "fingerprint": "f2406b7adbe6f5a03593ac55",
+      "title": "Until Dawn 2 isn't going to run at 60fps even on PS5 Pro, though it should at least look better",
+      "url": "https://eurogamer.net/until-dawn-2-frame-rate-graphics-modes-ps5-pro",
+      "source": "Eurogamer",
+      "published_at_source": "2026-12-16T11:23:40+00:00",
+      "score": 9,
+      "event_key": "Until Dawn 2 30fps limit PS5 PS5 Pro",
+      "title_ru": "Until Dawn 2 будет работать при 30 FPS на PS5 и PS5 Pro",
+      "threads_teaser_ru": "Until Dawn 2 ограничат 30 FPS на всех версиях PS5. Несмотря на отсутствие режима производительности, владельцы PS5 Pro получат улучшенную графику благодаря PSSR и трассировке лучей. Релиз хоррора от студии Firesprite состоится 28 января.",
+      "telegram_message_id": "4239",
+      "telegram_url": "https://t.me/gamepulse_newss/4239",
+      "telegram_published_at": "2026-12-17T01:32:44.628042+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/until-dawn-2-screen-chicken-1.jpeg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-17T01:02:48.211010+00:00"
+  "updated_at": "2026-12-17T01:32:44.628143+00:00"
 }
