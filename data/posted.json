@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "d5cad2b297454febd66b3888",
-      "title": "Blizzard wants to \"get rid\" of best-in-slot items in World of Warcraft: Forever by introducing situationally strong gear",
-      "url": "https://eurogamer.net/world-of-warcraft-forever-developers-best-in-slot-podcast",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-20T09:46:30+00:00",
-      "score": 6,
-      "event_key": "World of Warcraft Forever developers challenge best in slot itemization",
-      "title_ru": "Разработчики World of Warcraft: Forever планируют отказаться от системы best-in-slot предметов",
-      "threads_teaser_ru": "В World of Warcraft: Forever решили пересмотреть классическую концепцию BIS-экипировки. Разработчики внедряют систему ситуативных бонусов, завязанных на типах врагов и биомах рейда Barrow Deeps, чтобы игрокам приходилось менять снаряжение под конкретных боссов.",
-      "telegram_message_id": "3037",
-      "telegram_url": "https://t.me/gamepulse_newss/3037",
-      "telegram_published_at": "2026-11-21T03:49:39.648851+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/world-of-warcraft-onyxia-lair-jpg.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-21T03:49:41.151158+00:00"
-    },
-    {
       "fingerprint": "3ffd22ee8343c0f7ff61781f",
       "title": "Fallout-Themed AriZona Iced Tea Gets Black Friday Discount, Including New 'Apocalyptic Orange' Flavor",
       "url": "https://ign.com/articles/fallout-themed-arizona-iced-tea-gets-black-friday-discount-2026",
@@ -20502,7 +20485,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/16/msiclaw8blue-1797460548829.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-17T00:17:42.435868+00:00"
+    },
+    {
+      "fingerprint": "b3a5199f0a467424cf46109e",
+      "title": "Blizzard Nerfs WoW Forever Raids and Acknowledges Skyrocketing Consumable Costs",
+      "url": "https://ign.com/articles/blizzard-nerfs-wow-forever-raids-and-acknowledges-skyrocketing-consumable-costs",
+      "source": "IGN",
+      "published_at_source": "2026-12-16T23:18:41+00:00",
+      "score": 9,
+      "event_key": "Blizzard nerfs World of Warcraft Forever raids and consumables",
+      "title_ru": "Blizzard ослабит рейды в World of Warcraft Forever и планирует изменить систему расходуемых предметов",
+      "threads_teaser_ru": "Blizzard признала проблему высокой стоимости расходников в World of Warcraft Forever и начала ослаблять рейды. Разработчики планируют подробнее обсудить систему использования предметов в январском подкасте, пока же снижают сложность Hyjal Summit и Barrow Deeps.",
+      "telegram_message_id": "4237",
+      "telegram_url": "https://t.me/gamepulse_newss/4237",
+      "telegram_published_at": "2026-12-17T00:47:20.361361+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/09/15/wowoo-1789495563832.png?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-17T00:17:42.435955+00:00"
+  "updated_at": "2026-12-17T00:47:20.361459+00:00"
 }
