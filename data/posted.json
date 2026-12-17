@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "077cf197dbb52de134e2970e",
-      "title": "5 Years Later, 'Yellowjackets' Officially Solves One of Its Last Huge Mysteries",
-      "url": "https://polygon.com/yellowjackets-season-4-plane-crash-location",
-      "source": "Polygon",
-      "published_at_source": "2026-11-21T11:00:18+00:00",
-      "score": 8,
-      "event_key": "yellowjackets-season-4-reveals-plane-crash-location",
-      "title_ru": "Yellowjackets раскрывает одно из главных мест крушения самолета",
-      "threads_teaser_ru": "Четвертый сезон сериала Yellowjackets официально раскрыл точное примерное место, где потерпел крушение самолет с футбольтной командой.",
-      "telegram_message_id": "3048",
-      "telegram_url": "https://t.me/gamepulse_newss/3048",
-      "telegram_published_at": "2026-11-21T11:02:33.914699+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/yellowjackets_s4_ds_0413_0673_rt.jpg?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-21T11:02:35.385869+00:00"
-    },
-    {
       "fingerprint": "0419c94bedf2afab51a28a31",
       "title": "How Rockstar Made Every NPC Feel Alive in GTA 6",
       "url": "https://ign.com/articles/how-rockstar-made-every-npc-feel-alive-in-gta-6",
@@ -20501,7 +20484,23 @@
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/104tournament1_umactuallys11_social_kateelliott-3.jpg?w=1600&h=900&fit=crop",
       "video_url": "https://video.polygonimages.com/2026/12/pio-ep17-tgas-aftermath-v3-1797449812.mp4",
       "threads_published_at": "2026-12-17T03:47:35.885336+00:00"
+    },
+    {
+      "fingerprint": "0a703ab11dd69b5d50c72070",
+      "title": "Halo 2 And 3 Veteran Returns To Franchise For Next Game As Halo Studios Boss Leaves",
+      "url": "https://gamespot.com/articles/halo-2-and-3-veteran-returns-to-franchise-for-next-game-as-halo-studios-boss-leaves",
+      "source": "GameSpot",
+      "published_at_source": "2026-12-16T11:37:00+00:00",
+      "score": 7,
+      "event_key": "veteran bungie developer returns to halo franchise",
+      "title_ru": "Ветеран Bungie возвращается к работе над франшизой Halo",
+      "threads_teaser_ru": "Разработчик, стоявший за сюжетами Halo 2 и Halo 3, снова в деле. Ветеран Bungie возвращается в серию на фоне перестановок в руководстве Halo Studios. Что известно о его новом назначении?",
+      "telegram_message_id": "4248",
+      "telegram_url": "https://t.me/gamepulse_newss/4248",
+      "telegram_published_at": "2026-12-17T04:02:35.033604+00:00",
+      "threads_id": null,
+      "image_url": ""
     }
   ],
-  "updated_at": "2026-12-17T03:47:35.885475+00:00"
+  "updated_at": "2026-12-17T04:02:35.033693+00:00"
 }
