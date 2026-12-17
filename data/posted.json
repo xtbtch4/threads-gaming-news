@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "745d52e184c28da6a6b78266",
-      "title": "Six Years Too Late, Next-Gen Finally Arrives with GTA 6",
-      "url": "https://polygon.com/patch-notes-gta-6-next-gen",
-      "source": "Polygon",
-      "published_at_source": "2026-11-22T18:00:18+00:00",
-      "score": 11,
-      "event_key": "gta-6-next-gen-consoles-release-polygon",
-      "title_ru": "GTA 6 и новое поколение консолей",
-      "threads_teaser_ru": "Grand Theft Auto 6 стала главным технологическим скачком для текущего поколения консолей PS5 и Xbox Series X, заставив многих игроков наконец обновить железоспустя шесть лет.",
-      "telegram_message_id": "3095",
-      "telegram_url": "https://t.me/gamepulse_newss/3095",
-      "telegram_published_at": "2026-11-22T18:02:45.185713+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/vice_city_13-1.jpg?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-22T18:02:46.947083+00:00"
-    },
-    {
       "fingerprint": "9a92e8a00a14d01f6ca8ee3a",
       "title": "Gather the crew for a little multiplayer mayhem! – News – Nintendo Official Site",
       "url": "https://nintendo.com/us/whatsnew/gather-the-crew-for-a-little-multiplayer-mayhem",
@@ -20496,7 +20479,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/17/rockstarsideshow-1797544833075.png?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-17T23:02:27.876854+00:00"
+    },
+    {
+      "fingerprint": "35842b2af7427a9348a073f6",
+      "title": "Paradox Reportedly Tells Employees 'AI is Mandatory' After Crusader Kings 3 DLC Controversy",
+      "url": "https://ign.com/articles/paradox-reportedly-tells-employees-ai-is-mandatory-after-crusader-kings-3-dlc-controversy",
+      "source": "IGN",
+      "published_at_source": "2026-12-17T22:46:03+00:00",
+      "score": 11,
+      "event_key": "paradox makes generative ai mandatory for employees",
+      "title_ru": "Paradox объявила использование генеративного ИИ обязательным для сотрудников",
+      "threads_teaser_ru": "После скандала с DLC для Crusader Kings 3 компания Paradox объявила использование генеративного ИИ обязательным для сотрудников. Отказ от технологии может повлиять на оценку эффективности работы.",
+      "telegram_message_id": "4295",
+      "telegram_url": "https://t.me/gamepulse_newss/4295",
+      "telegram_published_at": "2026-12-17T23:17:14.758743+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2023/05/11/crusaderkings3toursandtournamentslaunchtrailer-ign-blogroll1-1683824738072.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-17T23:02:27.876941+00:00"
+  "updated_at": "2026-12-17T23:17:14.758834+00:00"
 }
