@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "3b93ddcc4eb78bc174654eef",
-      "title": "Don’t Blink: These Are The Fastest Cars In GTA 6",
-      "url": "https://gamespot.com/articles/dont-blink-these-are-the-fastest-cars-in-gta-6",
-      "source": "GameSpot",
-      "published_at_source": "2026-11-20T19:52:58+00:00",
-      "score": 6,
-      "event_key": "fastest cars in GTA 6 stock speed ranking",
-      "title_ru": "Самые быстрые автомобили в GTA 6: список по умолчанию",
-      "threads_teaser_ru": "Составили рейтинг самых быстрых автомобилей в GTA 6. Лидером стал Truffade Thrax, обошедший конкурентов по заводским характеристикам скорости. Разбираемся, какие еще машины стоит искать в штате Leonida, если вы цените максимальный разгон.",
-      "telegram_message_id": "3035",
-      "telegram_url": "https://t.me/gamepulse_newss/3035",
-      "telegram_published_at": "2026-11-21T03:17:33.011096+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/11/1a1fa4f321856-screenshotUrl.jpg?w=300",
-      "threads_published_at": "2026-11-21T03:17:34.785768+00:00"
-    },
-    {
       "fingerprint": "905c21e3ac280ed5b9b50ec4",
       "title": "Cheeky Malware Linked To Popular Gacha Game Cracks City Security",
       "url": "https://gamespot.com/articles/cheeky-malware-linked-to-popular-gacha-game-cracks-city-security",
@@ -20502,7 +20485,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/tainted-grail-a-king-foretold.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-16T23:47:20.415057+00:00"
+    },
+    {
+      "fingerprint": "dc59b965291763c5e3e4f83b",
+      "title": "Channing Tatum Has One Requirement for Inde Navarrette’s Rogue",
+      "url": "https://ign.com/articles/channing-tatum-has-one-requirement-for-inde-navarrettes-rogue",
+      "source": "IGN",
+      "published_at_source": "2026-12-16T23:45:06+00:00",
+      "score": 13,
+      "event_key": "channing_tatum_comments_on_inde_navarrette_rogue_casting",
+      "title_ru": "Ченнинг Татум высказался о роли Rogue в перезапуске X-Men",
+      "threads_teaser_ru": "Ченнинг Татум поделился ожиданиями от роли Rogue в исполнении Inde Navarrette в грядущем фильме Marvel X-Men.",
+      "telegram_message_id": "4235",
+      "telegram_url": "https://t.me/gamepulse_newss/4235",
+      "telegram_published_at": "2026-12-17T00:02:58.674278+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/16/channing-tatum-inde-navarrette-rogue-1797464620942.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-16T23:47:20.415139+00:00"
+  "updated_at": "2026-12-17T00:02:58.674339+00:00"
 }
