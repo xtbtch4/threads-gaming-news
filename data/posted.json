@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "6a8beb523ea8748beb247085",
-      "title": "GTA 6 Looks So Good That Real Photos and Videos Are Being Mistaken as Screenshots From the Game",
-      "url": "https://ign.com/articles/gta-6-looks-so-good-that-real-photos-and-videos-are-being-mistaken-as-screenshots-from-the-game",
-      "source": "IGN",
-      "published_at_source": "2026-11-23T22:43:02+00:00",
-      "score": 10,
-      "event_key": "gta 6 graphics mistaken for real life",
-      "title_ru": "Реальные фото и видео начали путать со скриншотами из GTA 6 из-за их реалистичности",
-      "threads_teaser_ru": "Реальные фотографии и видеоролики в соцсетях начали массово путать со скриншотами из GTA 6 из-за невероятной реалистичности графики и особенностей освещения в игре.",
-      "telegram_message_id": "3144",
-      "telegram_url": "https://t.me/gamepulse_newss/3144",
-      "telegram_published_at": "2026-11-24T02:47:13.956918+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/19/gtfm-oo-1795100688369.png?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-24T02:47:15.439456+00:00"
-    },
-    {
       "fingerprint": "8442f7030561d285b97547f0",
       "title": "GTA 6 Players Are Upset Its New Train Can Actually Be Stopped After Spending 13 Years With the Unstoppable GTA 5 Train",
       "url": "https://ign.com/articles/gta-6-players-are-upset-its-new-train-can-actually-be-stopped-after-spending-13-years-with-the-unstoppable-gta-5-train",
@@ -20502,7 +20485,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/15/lookback-lookforward-god-of-war-laufey-blogroll-1797336876923.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-18T18:17:09.769001+00:00"
+    },
+    {
+      "fingerprint": "0ef9ea2541ed827875530820",
+      "title": "007 First Light Studio Embraces AI For Workflows, But Stresses Importance Of “Humanity” In Making Games",
+      "url": "https://gamespot.com/articles/007-first-light-studio-embraces-ai-for-workflows-but-stresses-importance-of-humanity-in-making-games",
+      "source": "GameSpot",
+      "published_at_source": "2026-12-18T16:40:02+00:00",
+      "score": 9,
+      "event_key": "io interactive embraces ai for workflows in game development",
+      "title_ru": "IO Interactive оценила роль искусственного интеллекта в создании игр",
+      "threads_teaser_ru": "Глава IO Interactive Хакан Абрак заявил, что студия изучает возможности искусственного интеллекта для улучшения рабочих процессов. При этом игра 007 First Light была создана полностью без использования ИИ.",
+      "telegram_message_id": "4344",
+      "telegram_url": "https://t.me/gamepulse_newss/4344",
+      "telegram_published_at": "2026-12-18T18:32:05.659630+00:00",
+      "threads_id": null,
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/firstlightbond.jpg?w=300"
     }
   ],
-  "updated_at": "2026-12-18T18:17:09.769093+00:00"
+  "updated_at": "2026-12-18T18:32:05.659722+00:00"
 }
