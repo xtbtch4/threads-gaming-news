@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "d5dc006471f0011c48b3b0e4",
-      "title": "Save Up to $1,100 Off the 2026 65\" Hisense UR8 RGB Mini-LED Ultimate Gaming TVs for Black Friday",
-      "url": "https://ign.com/articles/hisense-ur8-rgb-mini-led-tv-deal-black-friday-sale-2026",
-      "source": "IGN",
-      "published_at_source": "2026-11-24T00:35:00+00:00",
-      "score": 6,
-      "event_key": "hisense ur8 rgb mini-led tv black friday discount",
-      "title_ru": "Скидки на Hisense UR8 RGB Mini-LED TV в рамках распродажи Black Friday",
-      "threads_teaser_ru": "В период распродажи Black Friday телевизоры Hisense UR8 RGB Mini-LED получили значительные скидки в Best Buy. Модель на 65 дюймов упала в цене до $899.99, а версия на 75 дюймов — до $1,399.99.",
-      "telegram_message_id": "3161",
-      "telegram_url": "https://t.me/gamepulse_newss/3161",
-      "telegram_published_at": "2026-11-24T07:02:29.741012+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/23/hisenseur8-1795478035035.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-24T07:02:31.130217+00:00"
-    },
-    {
       "fingerprint": "d254648f92b23ffcba08fc3f",
       "title": "GTA 6 Is So Unstoppable It's Even Made Nickelback Go Viral",
       "url": "https://polygon.com/gta-6-nickelback-cover",
@@ -20502,7 +20485,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/07/samsungp9512-1796666771929.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-18T22:47:13.361721+00:00"
+    },
+    {
+      "fingerprint": "8912d4aa188ad67df1c4d034",
+      "title": "Dumpster Gang on PC: “Trash Talking” With Creators of the Viral Raccoon Game",
+      "url": "https://news.xbox.com/en-us/2026/12/18/dumpster-gang-on-pc",
+      "source": "Xbox Wire",
+      "published_at_source": "2026-12-18T23:00:00+00:00",
+      "score": 12,
+      "event_key": "dumpster_gang_released_on_pc_and_game_pass",
+      "title_ru": "Dumpster Gang выходит на PC",
+      "threads_teaser_ru": "Новая кооперативная игра Dumpster Gang вышла на PC и в PC Game Pass. Проект от студии Coyote House Games позволяет собраться компанией до четырех человек и сыграть за проказливых енотов, грабящих дома.",
+      "telegram_message_id": "4361",
+      "telegram_url": "https://t.me/gamepulse_newss/4361",
+      "telegram_published_at": "2026-12-18T23:02:45.732993+00:00",
+      "threads_id": null,
+      "image_url": "https://news.xbox.com/en-us/wp-content/uploads/sites/2/2026/12/Hero-Image-Dumpster-Gang-4555d48aa3dfaa0ff1db.jpg"
     }
   ],
-  "updated_at": "2026-12-18T22:47:13.361815+00:00"
+  "updated_at": "2026-12-18T23:02:45.733084+00:00"
 }
