@@ -20493,10 +20493,11 @@
       "telegram_message_id": "4309",
       "telegram_url": "https://t.me/gamepulse_newss/4309",
       "telegram_published_at": "2026-12-18T06:32:40.713148+00:00",
-      "threads_id": null,
+      "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/25237368/astarion1.png?w=1600&h=900&fit=crop",
-      "video_url": "https://video.polygonimages.com/2026/07/save-85-on-marvels-midnight-suns-on-steam-1783718003.mp4"
+      "video_url": "https://video.polygonimages.com/2026/07/save-85-on-marvels-midnight-suns-on-steam-1783718003.mp4",
+      "threads_published_at": "2026-12-18T06:32:42.245479+00:00"
     }
   ],
-  "updated_at": "2026-12-18T06:32:40.713254+00:00"
+  "updated_at": "2026-12-18T06:32:42.245595+00:00"
 }
