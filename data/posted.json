@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "435fe07e19c57ca5ba33f792",
-      "title": "GTA 6's T-shirts Are True Works of Art",
-      "url": "https://polygon.com/gta-6-t-shirts",
-      "source": "Polygon",
-      "published_at_source": "2026-11-22T20:30:17+00:00",
-      "score": 12,
-      "event_key": "fashion and t-shirts role in grand theft auto 6 gameplay",
-      "title_ru": "Дизайн одежды и коллекционирование футболок в Grand Theft Auto 6",
-      "threads_teaser_ru": "В Grand Theft Auto 6 одежда помогает скрываться от полиции: стражи порядка узнают игрока по наряду. Исследуя магазины и гаражные распродажи, можно собрать уникальную коллекцию футболок.",
-      "telegram_message_id": "3099",
-      "telegram_url": "https://t.me/gamepulse_newss/3099",
-      "telegram_published_at": "2026-11-22T20:32:05.108544+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/jason-gator.png?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-22T20:32:06.509464+00:00"
-    },
-    {
       "fingerprint": "0ac8f0889aa06137e56fd8f5",
       "title": "Rockstar Says Darts Were Cut From GTA 6 Because It Didn't Have 'Unlimited Money or Time' to Make It 'Feel Proper'",
       "url": "https://ign.com/articles/rockstar-says-darts-were-cut-from-gta-6-because-it-didnt-have-unlimited-money-or-time-to-make-it-feel-proper",
@@ -20496,7 +20479,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/01/21/yakuzathumb-1769023031133.png?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-18T00:02:33.503667+00:00"
+    },
+    {
+      "fingerprint": "3f80bcd7ea4bbaf1d6ccaacf",
+      "title": "The Crunchyroll Year End Sale Gives You Ad-Free Access to Hundreds of Animes Starting at $4/Month",
+      "url": "https://ign.com/articles/crunchyroll-year-end-sale-2026",
+      "source": "IGN",
+      "published_at_source": "2026-12-17T23:30:00+00:00",
+      "score": 8,
+      "event_key": "crunchyroll_year_end_sale_winter_2027",
+      "title_ru": "Crunchyroll запустила праздничную распродажу подписок со скидками до 60%",
+      "threads_teaser_ru": "Сервис Crunchyroll запустил праздничную распродажу со скидками до 60% на четырехмесячные подписки всех уровней. Акция продлится до 4 января и совпала с анонсом линейки аниме на зимний сезон 2027 года.",
+      "telegram_message_id": "4299",
+      "telegram_url": "https://t.me/gamepulse_newss/4299",
+      "telegram_published_at": "2026-12-18T00:17:04.704769+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/17/sololeveling-1797547014512.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-18T00:02:33.503754+00:00"
+  "updated_at": "2026-12-18T00:17:04.704854+00:00"
 }
