@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "566fdc5a1a76fb0b3e2f4fcc",
-      "title": "Deltarune Chapter 6 is playable \"from the beginning to the end,\" Toby Fox says, but the RPG's final part has \"only just started\"",
-      "url": "https://eurogamer.net/deltarune-chapter-6-playable-toby-fox",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-23T20:04:50+00:00",
-      "score": 10,
-      "event_key": "deltarune chapter 6 and 7 development update by toby fox",
-      "title_ru": "Toby Fox рассказал о статусе разработки Deltarune Chapter 6 и Chapter 7",
-      "threads_teaser_ru": "Toby Fox поделился новостями о производстве финала Deltarune. Шестая глава уже проходится от начала до конца, а работа над седьмой только стартовала. Подробности о статусе разработки игры на платформах Mac, Nintendo Switch, Nintendo Switch 2, PC, PS4 и PS5.",
-      "telegram_message_id": "3146",
-      "telegram_url": "https://t.me/gamepulse_newss/3146",
-      "telegram_published_at": "2026-11-24T03:16:54.086905+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/deltarune-characters.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-24T03:16:55.585929+00:00"
-    },
-    {
       "fingerprint": "96176afa55c6eba31600a167",
       "title": "Activision calls Banjo-Kazooie one of its \"iconic gaming franchises,\" raising hopes for long-awaited new game",
       "url": "https://eurogamer.net/activision-banjo-kazooie-iconic-gaming-franchise",
@@ -20502,7 +20485,24 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/vampire-crawlers-header.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-18T18:48:10.240107+00:00"
+    },
+    {
+      "fingerprint": "a63f2572ebac13a5be111484",
+      "title": "Dune 3’s Guild Navigator Explained: How Prescience Works and Why It Looks So Weird",
+      "url": "https://polygon.com/dune-3-prescience-guild-navigator-explainer",
+      "source": "Polygon",
+      "published_at_source": "2026-12-18T19:00:19+00:00",
+      "score": 8,
+      "event_key": "Dune: Part Three Guild Navigator prescience explanation",
+      "title_ru": "Что такое «Guild Navigator» и пророческий дар в фильме Dune: Part Three",
+      "threads_teaser_ru": "В Dune: Part Three против Пола Атрейдеса назревает заговор с участием Guild Navigator. Разбираемся, как работает дар предвидения в мире Фрэнка Герберта, почему навигаторы Spacing Guild выглядят как мутанты и как именно они блокируют способности императора.",
+      "telegram_message_id": "4346",
+      "telegram_url": "https://t.me/gamepulse_newss/4346",
+      "telegram_published_at": "2026-12-18T19:03:14.243023+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/alia-anya-talyor-joy-sits-next-to-paul-atreides-timothee-chalamet-in-dune-part-3.jpeg?w=1600&h=900&fit=crop",
+      "video_url": "https://video.polygonimages.com/2026/10/dune-part-three-final-trailer-1793120916.mp4"
     }
   ],
-  "updated_at": "2026-12-18T18:48:10.240184+00:00"
+  "updated_at": "2026-12-18T19:03:14.243095+00:00"
 }
