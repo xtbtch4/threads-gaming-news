@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "76d7c1558275a6af0068213a",
-      "title": "Dawn of War 4's newest trailer teases the appearance of a fan-favourite character in the game's post-launch DLC",
-      "url": "https://eurogamer.net/dawn-of-war-4-trailer-vashtorr-chaos-tease",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-23T17:06:40+00:00",
-      "score": 15,
-      "event_key": "dawn of war 4 vashtorr trailer aftermath dlc",
-      "title_ru": "В новом трейлере Dawn of War 4 намекнули на появление популярного персонажа в DLC",
-      "threads_teaser_ru": "В свежем трейлере Dawn of War 4 фанаты заметили намек на появление популярного злодея Vashtorr the Arkifane в первом пострелизном DLC Aftermath.",
-      "telegram_message_id": "3125",
-      "telegram_url": "https://t.me/gamepulse_newss/3125",
-      "telegram_published_at": "2026-11-23T18:03:02.996412+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/Warhammer-40%2C000_-Dawn-of-War-4---Official-Announcement-Trailer-_-gamescom-2025-0-16-screenshot.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-23T18:03:05.128394+00:00"
-    },
-    {
       "fingerprint": "fa557fbb9c60b34b79c8cb2f",
       "title": "Poker Face Fans Get Devastating Official Update",
       "url": "https://polygon.com/poker-face-tv-show-reboot-dead-rian-johnson",
@@ -20500,7 +20483,23 @@
       "threads_id": "disabled",
       "image_url": "https://blog.playstation.com/tachyon/2026/12/217962b1b559142a0ba172a76a43309cc1688558.jpg",
       "threads_published_at": "2026-12-18T13:32:23.981800+00:00"
+    },
+    {
+      "fingerprint": "9f5613fad7efccb4f3dd3529",
+      "title": "Sony Boss Officially Confirms the PS6 Is Not a Priority",
+      "url": "https://polygon.com/sony-playstation-6-not-priority-ceo",
+      "source": "Polygon",
+      "published_at_source": "2026-12-18T13:45:21+00:00",
+      "score": 12,
+      "event_key": "sony-ceo-says-ps6-not-a-priority",
+      "title_ru": "Sony: PS6 пока не является приоритетом компании",
+      "threads_teaser_ru": "Генеральный директор Sony Хироки Тотоки заявил, что компания пока не планирует агрессивно переходить на следующее поколение консолей. Продажи PlayStation 5 превысили 100 миллионов устройств, и спрос остается стабильным.",
+      "telegram_message_id": "4325",
+      "telegram_url": "https://t.me/gamepulse_newss/4325",
+      "telegram_published_at": "2026-12-18T13:46:50.644477+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/c568cfbd5d3e9b5dc1c099420ca32d5d56d0256e.jpg?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-12-18T13:32:23.981896+00:00"
+  "updated_at": "2026-12-18T13:46:50.644578+00:00"
 }
