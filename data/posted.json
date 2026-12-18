@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "abdd82bb5390979fd854b4d4",
-      "title": "Forget the Lighthouse, GTA 6’s Best Minigame Is a Full-Blown Zombie Shooter That Will Take You Hours To Beat",
-      "url": "https://ign.com/articles/forget-the-lighthouse-gta-6s-best-minigame-is-a-full-blown-zombie-shooter-that-will-take-you-hours-to-beat",
-      "source": "IGN",
-      "published_at_source": "2026-11-22T17:30:00+00:00",
-      "score": 7,
-      "event_key": "GTA 6 features playable minigames on JoySystem console",
-      "title_ru": "В GTA 6 обнаружили полноценный зомби-шутер внутри игровой консоли",
-      "threads_teaser_ru": "Внутри Grand Theft Auto 6 есть собственная консоль JoySystem с полноценными играми. Самая примечательная из них — зомби-шутер Street Trash 3: Dezombifier, на прохождение которого может уйти несколько часов.",
-      "telegram_message_id": "3105",
-      "telegram_url": "https://t.me/gamepulse_newss/3105",
-      "telegram_published_at": "2026-11-22T22:47:05.557566+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/22/gta-6-console-blogroll-1795364248773.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-22T22:47:06.900214+00:00"
-    },
-    {
       "fingerprint": "29907eb57c2ef0492fd89081",
       "title": "Save $400 on Ecovacs' Flagship Robot Vacuum, the Deebot X12S OmniCyclone, for Black Friday",
       "url": "https://ign.com/articles/ecovacs-deebot-x12s-omnicyclone-black-friday-2026",
@@ -20497,7 +20480,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2025/02/26/ps5console-1740609475402.jpeg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-18T01:32:26.724826+00:00"
+    },
+    {
+      "fingerprint": "e9ebd5240387bf395b4680fa",
+      "title": "World of Warcraft: Forever's raids have been made significantly easier after the vast majority of players couldn't handle them",
+      "url": "https://eurogamer.net/world-of-warcraft-forever-raids-nerfed",
+      "source": "Eurogamer",
+      "published_at_source": "2026-12-17T10:38:40+00:00",
+      "score": 7,
+      "event_key": "world of warcraft forever raids nerfed due to difficulty",
+      "title_ru": "В World of Warcraft: Forever ослабили рейдовых боссов из-за высокой сложности",
+      "threads_teaser_ru": "Разработчики World of Warcraft: Forever существенно снизили здоровье и урон всех боссов в рейдах Barrow Deeps и Hyjal Summit, а также в Onyxia's lair. Статистика показала, что ранее лишь около 1,3 процента попыток прохождения Mount Hyjal заканчивались успехом.",
+      "telegram_message_id": "4305",
+      "telegram_url": "https://t.me/gamepulse_newss/4305",
+      "telegram_published_at": "2026-12-18T02:17:01.297147+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/world-of-warcraft-forever-dwarf-shaman-jpg.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-18T01:32:26.724896+00:00"
+  "updated_at": "2026-12-18T02:17:01.297239+00:00"
 }
