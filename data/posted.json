@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "fa557fbb9c60b34b79c8cb2f",
-      "title": "Poker Face Fans Get Devastating Official Update",
-      "url": "https://polygon.com/poker-face-tv-show-reboot-dead-rian-johnson",
-      "source": "Polygon",
-      "published_at_source": "2026-11-23T17:20:21+00:00",
-      "score": 14,
-      "event_key": "poker face reboot cancelled by rian johnson",
-      "title_ru": "Запланированный перезапуск Poker Face отменен",
-      "threads_teaser_ru": "Стало известно, что запланированный перезапуск сериала Poker Face с Питером Динклэйджем в главной роли больше не находится в разработке. Создатель шоу Райан Джонсон рассказал о судьбе проекта.",
-      "telegram_message_id": "3126",
-      "telegram_url": "https://t.me/gamepulse_newss/3126",
-      "telegram_published_at": "2026-11-23T18:16:54.163312+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/poker-face-natasha-lyonne.jpg?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-23T18:16:56.408764+00:00"
-    },
-    {
       "fingerprint": "872ab25044c8880b0489f2ff",
       "title": "GTA 6 Vice City Pre-Order DLC Now Available for All, With One Catch",
       "url": "https://polygon.com/gta-6-vice-city-pre-order-dlc-availble-to-purchase",
@@ -20500,7 +20483,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/c568cfbd5d3e9b5dc1c099420ca32d5d56d0256e.jpg?w=1600&h=900&fit=crop",
       "threads_published_at": "2026-12-18T13:46:52.467296+00:00"
+    },
+    {
+      "fingerprint": "8abc0817c0ac49dc563d7eaf",
+      "title": "'Competition Keeps You Sharp' — IO Interactive CEO Reacts to GTA 6's Game Awards Sweep",
+      "url": "https://ign.com/articles/competition-keeps-you-sharp-io-interactive-ceo-reacts-to-gta-6s-game-awards-sweep",
+      "source": "IGN",
+      "published_at_source": "2026-12-18T14:00:00+00:00",
+      "score": 13,
+      "event_key": "io interactive CEO reacts to gta 6 TGA success and 007 first light sequel",
+      "title_ru": "Глава IO Interactive высказался о триумфе GTA 6 на The Game Awards",
+      "threads_teaser_ru": "Глава IO Interactive поделился мыслями о триумфе GTA 6 на The Game Awards и успехе 007: First Light. Игра получила множество наград и номинаций, а Amazon уже запустила в разработку сиквел.",
+      "telegram_message_id": "4326",
+      "telegram_url": "https://t.me/gamepulse_newss/4326",
+      "telegram_published_at": "2026-12-18T14:02:41.785623+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/10/28/jason-and-lucia-01-1793212840753.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-18T13:46:52.467374+00:00"
+  "updated_at": "2026-12-18T14:02:41.785719+00:00"
 }
