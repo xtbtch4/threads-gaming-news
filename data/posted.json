@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "403a63fefc7f704867f4215b",
-      "title": "GTA 6 Is Getting Review Bombed in Zelda vs. GTA Troll War",
-      "url": "https://polygon.com/gta-6-review-bombed-legend-of-zelda",
-      "source": "Polygon",
-      "published_at_source": "2026-11-23T00:45:43+00:00",
-      "score": 7,
-      "event_key": "review bombing war between GTA 6 and Zelda fans",
-      "title_ru": "GTA 6 и The Legend of Zelda: Ocarina of Time стали объектами ревью-бомбинга на Metacritic",
-      "threads_teaser_ru": "Пользователи Metacritic устроили «войну оценок» между фанатами Grand Theft Auto 6 и The Legend of Zelda: Ocarina of Time. В пылу конфликта досталось даже классической Soulcalibur, а рейтинг нового хита Rockstar Games просел до 5,6 баллов.",
-      "telegram_message_id": "3110",
-      "telegram_url": "https://t.me/gamepulse_newss/3110",
-      "telegram_published_at": "2026-11-23T00:47:07.248244+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/lucia_caminos_07.jpg?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-23T00:47:08.611940+00:00"
-    },
-    {
       "fingerprint": "44a47817d1cc4ba2ab049d6d",
       "title": "Amazon and Target Launch '3 for 2' Sales on Books, Box Sets, and Vinyl for Black Friday",
       "url": "https://ign.com/articles/black-friday-buy-2-get-1-free-deal-on-books-and-music-2026",
@@ -20497,7 +20480,24 @@
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/25237368/astarion1.png?w=1600&h=900&fit=crop",
       "video_url": "https://video.polygonimages.com/2026/07/save-85-on-marvels-midnight-suns-on-steam-1783718003.mp4",
       "threads_published_at": "2026-12-18T06:32:42.245479+00:00"
+    },
+    {
+      "fingerprint": "e73ef69e7010b77e9b62403c",
+      "title": "HBO's Harry Potter Series Officially Gives Dolly Parton, Prince and David Bowie a Place in Hogwarts",
+      "url": "https://polygon.com/harry-potter-tv-show-dolly-parton-prince-david-bowie-hogwarts",
+      "source": "Polygon",
+      "published_at_source": "2026-12-17T18:58:30+00:00",
+      "score": 5,
+      "event_key": "HBO Harry Potter series pop culture cameos",
+      "title_ru": "В сериале Harry Potter от HBO появятся Dolly Parton, Prince и David Bowie",
+      "threads_teaser_ru": "В сериале Harry Potter от HBO появятся отсылки к культовым музыкантам 90-х. Шоураннеры сделали Dolly Parton, Prince и David Bowie частью магической вселенной, разместив постеры и бюсты с ними в различных локациях Хогвартса и Косого переулка.",
+      "telegram_message_id": "4310",
+      "telegram_url": "https://t.me/gamepulse_newss/4310",
+      "telegram_published_at": "2026-12-18T06:47:31.913623+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/dominic-mclaughlin.jpg?w=1600&h=900&fit=crop",
+      "video_url": "https://video.polygonimages.com/2026/03/harry-potter-and-the-philosopher-s-stone-official-teaser-hbo-max-1774529124.mp4"
     }
   ],
-  "updated_at": "2026-12-18T06:32:42.245595+00:00"
+  "updated_at": "2026-12-18T06:47:31.913731+00:00"
 }
