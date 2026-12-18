@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "0cbd2473e37335d809a581a3",
-      "title": "'GTA 6' Bombshell: Husband Melts Down After Wife Hid Her Role In Game For Years",
-      "url": "https://polygon.com/gta-6-amber-wallin-comedian-instagram-npc-voice-actor-husband-secret",
-      "source": "Polygon",
-      "published_at_source": "2026-11-22T19:32:30+00:00",
-      "score": 10,
-      "event_key": "Amber Wallin reveals secret role as GTA 6 voice actor",
-      "title_ru": "Актриса озвучки GTA 6 два года скрывала свою работу от мужа",
-      "threads_teaser_ru": "Комик Эмбер Уоллин два года скрывала от собственного мужа, что озвучила нескольких NPC в GTA 6. Узнал он об этом только после релиза игры — и реакция была запечатлена на видео, которое пара выложила в соцсети.",
-      "telegram_message_id": "3098",
-      "telegram_url": "https://t.me/gamepulse_newss/3098",
-      "telegram_published_at": "2026-11-22T19:47:30.903264+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-jason-and-lucia-motorcycles.jpg?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-22T19:47:32.133764+00:00"
-    },
-    {
       "fingerprint": "435fe07e19c57ca5ba33f792",
       "title": "GTA 6's T-shirts Are True Works of Art",
       "url": "https://polygon.com/gta-6-t-shirts",
@@ -20496,7 +20479,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/17/avengers-doomsday-cast-poster-thumb-1797543740213.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-17T23:46:39.069610+00:00"
+    },
+    {
+      "fingerprint": "0b1e2a478324d79c24119652",
+      "title": "'I Don't Pander to Them' — RGG Boss Masayoshi Yokoyama Sparks Backlash Over Comments About Female Yakuza Fans",
+      "url": "https://ign.com/articles/i-dont-pander-to-them-rgg-boss-masayoshi-yokoyama-sparks-backlash-over-comments-about-female-yakuza-fans",
+      "source": "IGN",
+      "published_at_source": "2026-12-17T23:22:50+00:00",
+      "score": 9,
+      "event_key": "masayoshi-yokoyama-backlash-over-female-yakuza-fans-comments",
+      "title_ru": "Глава Ryu Ga Gotoku Studio вызвал споры высказываниями о женской аудитории Yakuza",
+      "threads_teaser_ru": "Глава Ryu Ga Gotoku Studios Масаёси Ёкояма подвергся критике в сети из-за высказываний о женской аудитории серии Yakuza, несмотря на то что женщины составляют почти 40% игроков.",
+      "telegram_message_id": "4298",
+      "telegram_url": "https://t.me/gamepulse_newss/4298",
+      "telegram_published_at": "2026-12-18T00:02:31.773463+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/01/21/yakuzathumb-1769023031133.png?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-17T23:46:39.069699+00:00"
+  "updated_at": "2026-12-18T00:02:31.773551+00:00"
 }
