@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "8a8665cdcdbe1d329d05e3ab",
-      "title": "The Bose QuietComfort Noise Canceling Headphone in Petal Pink Drop to a Mere $125 for Black Friday",
-      "url": "https://ign.com/articles/pink-bose-quietcomfort-noise-canceling-headphone-deal-november-2026",
-      "source": "IGN",
-      "published_at_source": "2026-11-22T22:45:00+00:00",
-      "score": 11,
-      "event_key": "bose quietcomfort price drop amazon black friday 2026",
-      "title_ru": "Наушники Bose QuietComfort подешевели до $125 на Amazon",
-      "threads_teaser_ru": "Беспроводные наушники Bose QuietComfort в расцветке Petal Pink упали в цене до $124.88 на Amazon в рамках распродажи Black Friday. Это рекордно низкая стоимость для новых устройств.",
-      "telegram_message_id": "3112",
-      "telegram_url": "https://t.me/gamepulse_newss/3112",
-      "telegram_published_at": "2026-11-23T01:16:54.137658+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/22/bosequietcomfortpink-1795387147603.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-23T01:16:55.400621+00:00"
-    },
-    {
       "fingerprint": "76706166ff57daf4ad4ebe28",
       "title": "Robert Pattinson's Forgotten Dark Fantasy Thriller Proves He's a Perfect James Bond",
       "url": "https://polygon.com/the-lighthouse-robert-pattinson-james-bond",
@@ -20498,7 +20481,24 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/Dave-the-Diver-(Godzilla).png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-18T08:02:50.415332+00:00"
+    },
+    {
+      "fingerprint": "e6aa08f533384593c8dd662d",
+      "title": "'Dune 3' Glossary: Gholas, Face Dancers, and Stone Burners Explained",
+      "url": "https://polygon.com/dune-3-glossary-ghola-face-dancer-bene-tleilax-stone-burner",
+      "source": "Polygon",
+      "published_at_source": "2026-12-18T09:01:17+00:00",
+      "score": 6,
+      "event_key": "dune_part_three_glossary_terms_explained",
+      "title_ru": "Глоссарий по Dune: Part Three: что нужно знать о терминах и фракциях",
+      "threads_teaser_ru": "Разбор терминов из Dune: Part Three объясняет происхождение клонов gholas, шпионов Face Dancers и разрушительного оружия stone burner, которые играют ключевую роль в сюжете фильма Дени Вильнева.",
+      "telegram_message_id": "4312",
+      "telegram_url": "https://t.me/gamepulse_newss/4312",
+      "telegram_published_at": "2026-12-18T09:02:33.644195+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/scytale-robert-pattinson-in-dune-part-3.jpeg?w=1600&h=900&fit=crop",
+      "video_url": "https://video.polygonimages.com/2026/10/dune-part-three-final-trailer-1793120916.mp4"
     }
   ],
-  "updated_at": "2026-12-18T08:02:50.415421+00:00"
+  "updated_at": "2026-12-18T09:02:33.644301+00:00"
 }
