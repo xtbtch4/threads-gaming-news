@@ -1,24 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "a7c65c8d6aa105fb0cf991bb",
-      "title": "25 Years Later, Dragon Quest’s Island-Hopping Epic Gets Better in Every Port",
-      "url": "https://polygon.com/dragon-quest-7-25th-anniversary",
-      "source": "Polygon",
-      "published_at_source": "2026-11-22T23:00:17+00:00",
-      "score": 8,
-      "event_key": "Dragon Quest 7 history and modernization across ports",
-      "title_ru": "Dragon Quest 7: 25-летняя история игры и её улучшения в переизданиях",
-      "threads_teaser_ru": "Dragon Quest 7 прошла долгий путь за 25 лет: от противоречивого старта на PS1 до современных переизданий. Как разработчики превратили «медленную» классику в актуальное приключение с новыми механиками, визуальным стилем и комфортом для игрока.",
-      "telegram_message_id": "3107",
-      "telegram_url": "https://t.me/gamepulse_newss/3107",
-      "telegram_published_at": "2026-11-22T23:47:20.748205+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/25325704/dragon_quest_slime_green.jpg?w=1600&h=900&fit=crop",
-      "video_url": "https://video.polygonimages.com/2026/07/dragon-quest-vii-reimagined-launch-trailer-ps5-games-1783011809.mp4",
-      "threads_published_at": "2026-11-22T23:47:22.102569+00:00"
-    },
-    {
       "fingerprint": "91816613d5322df1641a6def",
       "title": "GTA 6 Dev Honors Late Mother With In-Game Memorial That Players Can Visit",
       "url": "https://ign.com/articles/gta-6-dev-honors-late-mother-with-in-game-memorial-that-players-can-visit",
@@ -20497,7 +20479,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/Screenshot-2026-12-17-162049.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-18T02:33:35.365511+00:00"
+    },
+    {
+      "fingerprint": "a507bae68802c23c5085220f",
+      "title": "I’ve Stopped Robbing Banks In GTA 6 To Become A Dressmaker, And You Can Too Now That It’s Cheaper Than Ever",
+      "url": "https://gamespot.com/articles/ive-stopped-robbing-banks-in-gta-6-to-become-a-dressmaker-and-you-can-too-now-that-its-cheaper-than-ever",
+      "source": "GameSpot",
+      "published_at_source": "2026-12-17T15:00:00+00:00",
+      "score": 6,
+      "event_key": "Dressmaker indie game discount on Fanatical",
+      "title_ru": "Инди-игра Dressmaker получила скидку на Fanatical",
+      "threads_teaser_ru": "Инди-симулятор портного Dressmaker, получивший высокие оценки критиков за творческую составляющую, продается на Fanatical с 27% скидкой. За $11 можно не только управлять ателье, но и создавать наряды, вдохновленные героями любимых видеоигр.",
+      "telegram_message_id": "4307",
+      "telegram_url": "https://t.me/gamepulse_newss/4307",
+      "telegram_published_at": "2026-12-18T02:47:05.715656+00:00",
+      "threads_id": null,
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/fanatical-dressmaker-deal.jpg?w=300"
     }
   ],
-  "updated_at": "2026-12-18T02:33:35.365596+00:00"
+  "updated_at": "2026-12-18T02:47:05.715751+00:00"
 }
