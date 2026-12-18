@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "d0a6467a0c795c7c81db3615",
-      "title": "GTA 6 Praised for Its Accurate Portrayal of Felon Rehabilitation",
-      "url": "https://ign.com/articles/gta-6-praised-for-its-accurate-portrayal-of-felon-rehabilitation",
-      "source": "IGN",
-      "published_at_source": "2026-11-23T22:25:46+00:00",
-      "score": 8,
-      "event_key": "gta 6 praised for accurate felon rehabilitation portrayal",
-      "title_ru": "GTA 6 хвалят за реалистичное изображение реабилитации бывших заключенных",
-      "threads_teaser_ru": "Игроки и специалисты высоко оценили GTA 6 за точное отражение проблем реабилитации бывших заключенных и порочного круга судебной системы.",
-      "telegram_message_id": "3152",
-      "telegram_url": "https://t.me/gamepulse_newss/3152",
-      "telegram_published_at": "2026-11-24T04:46:38.033780+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/23/gta-6-lucia-explosion-1795467537268.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-24T04:46:39.499124+00:00"
-    },
-    {
       "fingerprint": "4ce7c59a30e840188e0300ca",
       "title": "GTA 6's Waink App Can Unlock New Hairstyles and Makeup",
       "url": "https://ign.com/articles/gta-6-waink-app-unlock-hairstyles-makeup",
@@ -20503,7 +20486,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/JUDAS---Geoff-Plays-Ken-Levine's-New-Game-in-Boston-0-6-screenshot.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-18T20:32:20.826099+00:00"
+    },
+    {
+      "fingerprint": "2f2e0d8c3019407b858e87a8",
+      "title": "Fans Split as The Witcher 4 Doubles Down on Witcher Schools, Despite Book Author Andrzej Sapkowski Retconning Them",
+      "url": "https://ign.com/articles/fans-split-as-the-witcher-4-doubles-down-on-witcher-schools",
+      "source": "IGN",
+      "published_at_source": "2026-12-18T15:51:35+00:00",
+      "score": 8,
+      "event_key": "The Witcher 4 continues expanding on Witcher schools lore",
+      "title_ru": "The Witcher 4 продолжит развивать концепцию ведьмачьих школ, несмотря на позицию Анджея Сапковского",
+      "threads_teaser_ru": "CD Projekt Red продолжат развивать ведьмачьи школы в The Witcher 4, игнорируя позицию Анджея Сапковского. Автор книг считает эту концепцию ошибкой, но студия делает её важным элементом мира. В игре появится персонаж из Школы Грифона, роль которого исполнил Трэвис Фиммел.",
+      "telegram_message_id": "4352",
+      "telegram_url": "https://t.me/gamepulse_newss/4352",
+      "telegram_published_at": "2026-12-18T20:47:31.920491+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/11/witcher-4-zayin-1796996273036.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-18T20:32:20.826199+00:00"
+  "updated_at": "2026-12-18T20:47:31.920603+00:00"
 }
