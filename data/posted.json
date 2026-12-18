@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "0ac8f0889aa06137e56fd8f5",
-      "title": "Rockstar Says Darts Were Cut From GTA 6 Because It Didn't Have 'Unlimited Money or Time' to Make It 'Feel Proper'",
-      "url": "https://ign.com/articles/rockstar-says-darts-were-cut-from-gta-6-because-it-didnt-have-unlimited-money-or-time-to-make-it-feel-proper",
-      "source": "IGN",
-      "published_at_source": "2026-11-22T20:37:59+00:00",
-      "score": 13,
-      "event_key": "darts cut from gta 6 due to resource limits",
-      "title_ru": "Rockstar объяснила вырезку дартса из GTA 6",
-      "threads_teaser_ru": "Разработчики GTA 6 объяснили, почему фанатам не стоит ждать дартс и боулинг в игре. В Rockstar Games признались, что у команды просто не хватило ресурсов на качественную реализацию.",
-      "telegram_message_id": "3100",
-      "telegram_url": "https://t.me/gamepulse_newss/3100",
-      "telegram_published_at": "2026-11-22T21:02:40.736184+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/20/ultimate-edition-wyman-car-collection-01-1795168394633.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-22T21:02:42.099418+00:00"
-    },
-    {
       "fingerprint": "f7f2e089cf618c20879f9ce1",
       "title": "Sorry, Vice City, but You’re the Most Boring Part of GTA 6",
       "url": "https://polygon.com/gta-6-vice-city-boring",
@@ -20496,7 +20479,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/17/sololeveling-1797547014512.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-18T00:17:06.394992+00:00"
+    },
+    {
+      "fingerprint": "e800365af996b43dd13a9ed1",
+      "title": "GTA 6 And Zelda Basically Carried The US Gaming Industry Through November",
+      "url": "https://gamespot.com/articles/gta-6-and-zelda-basically-carried-the-us-gaming-industry-through-november",
+      "source": "GameSpot",
+      "published_at_source": "2026-12-17T06:00:00+00:00",
+      "score": 8,
+      "event_key": "gta 6 and zelda carried us gaming industry november",
+      "title_ru": "GTA 6 и Zelda поддержали игровую индустрию США в ноябре",
+      "threads_teaser_ru": "Новые данные от Circana показали, какую роль сыграли Grand Theft Auto 6 и проект серии Zelda для игровой индустрии США в ноябре.",
+      "telegram_message_id": "4300",
+      "telegram_url": "https://t.me/gamepulse_newss/4300",
+      "telegram_published_at": "2026-12-18T00:32:52.467169+00:00",
+      "threads_id": null,
+      "image_url": ""
     }
   ],
-  "updated_at": "2026-12-18T00:17:06.395080+00:00"
+  "updated_at": "2026-12-18T00:32:52.467268+00:00"
 }
