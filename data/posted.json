@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "7ddbdbbc96a3c942f2ad884e",
-      "title": "Can You Romance Vicki In GTA 6?",
-      "url": "https://gamespot.com/articles/can-you-romance-vicki-in-gta-6",
-      "source": "GameSpot",
-      "published_at_source": "2026-11-24T00:02:32+00:00",
-      "score": 12,
-      "event_key": "vicki_romance_availability_in_gta_6",
-      "title_ru": "Можно ли завести роман с Vicki в GTA 6?",
-      "threads_teaser_ru": "Игроки интересуются второстепенными персонажами Grand Theft Auto 6, такими как Vicki, с которой герои сталкиваются во второй главе. Узнайте, можно ли завести с ней роман и увидеть скрытую сцену в клубе.",
-      "telegram_message_id": "3139",
-      "telegram_url": "https://t.me/gamepulse_newss/3139",
-      "telegram_published_at": "2026-11-24T01:17:18.367486+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/11/9uy4bx7jyzlh1-e1795478260126.jpg?w=300",
-      "threads_published_at": "2026-11-24T01:17:20.189231+00:00"
-    },
-    {
       "fingerprint": "a574514d3244317a5eeefdd8",
       "title": "Nintendo Switch Online + Expansion Pack November Update – News – Nintendo Official Site",
       "url": "https://nintendo.com/us/whatsnew/a-storm-is-brewing-heres-the-latest-update-for-nintendo-switch-online-expansion-pack-members",
@@ -20501,7 +20484,23 @@
       "threads_id": "disabled",
       "image_url": "https://res.cloudinary.com/dewzjk72j/image/authenticated/s--9kp7GDXD--/c_lfill,w_1200,h_630/f_auto:image,q_auto/v1/cms/FO76_Terminal_Message_EndYear_Letter_16x9-EN-02-1.jpg-9e436613dd9c6a7b5671df6ac4c6ed1b",
       "threads_published_at": "2026-12-18T17:02:50.295163+00:00"
+    },
+    {
+      "fingerprint": "3d08bfe0942e04053ae3e181",
+      "title": "3.5 Ounces of Fun: The Making of the XBOX Nano Controller",
+      "url": "https://news.xbox.com/en-us/2026/12/18/xbox-nano-controller-making-of",
+      "source": "Xbox Wire",
+      "published_at_source": "2026-12-18T17:00:00+00:00",
+      "score": 12,
+      "event_key": "xbox nano controller making of and release",
+      "title_ru": "История создания XBOX Nano Controller",
+      "threads_teaser_ru": "Ведущий дизайнер Райан Уитакер рассказал о создании компактного XBOX Nano Controller. Устройство весом 3.5 унции разработано для портативности и привлечения новой аудитории.",
+      "telegram_message_id": "4339",
+      "telegram_url": "https://t.me/gamepulse_newss/4339",
+      "telegram_published_at": "2026-12-18T17:17:12.022382+00:00",
+      "threads_id": null,
+      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Nano-Hero-a748c3dd5d5c1ea35d35.jpg"
     }
   ],
-  "updated_at": "2026-12-18T17:02:50.295252+00:00"
+  "updated_at": "2026-12-18T17:17:12.022468+00:00"
 }
