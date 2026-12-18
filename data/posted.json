@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "d23052415732ed2db013f345",
-      "title": "GTA 6 Players Are Convinced Rockstar Painted a Fake Tunnel Just to Trick Them Into a Looney Tunes-Style Crash",
-      "url": "https://ign.com/articles/gta-6-players-are-convinced-rockstar-painted-a-fake-tunnel-just-to-trick-them-into-a-looney-tunes-style-crash",
-      "source": "IGN",
-      "published_at_source": "2026-11-23T23:03:36+00:00",
-      "score": 11,
-      "event_key": "GTA 6 players crashing into fake tunnel mural",
-      "title_ru": "Игроки в GTA 6 попадают в «Looney Tunes-аварии» из-за реалистичного мурала",
-      "threads_teaser_ru": "В GTA 6 игроки массово врезаются в стену в Vice City, принимая нарисованный на ней туннель за настоящий проезд. Похоже, Rockstar Games решили добавить в игру шутку в стиле мультфильмов Looney Tunes.",
-      "telegram_message_id": "3141",
-      "telegram_url": "https://t.me/gamepulse_newss/3141",
-      "telegram_published_at": "2026-11-24T02:02:58.627722+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/23/gta-6-secret-blogroll-1795445757736.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-24T02:02:59.993094+00:00"
-    },
-    {
       "fingerprint": "ec833c8825efd198bc03f2b6",
       "title": "Undisclosed AI-generated music pulled from The Binding of Isaac Repentance+ update, as attempt to get satirical on GTA 6 launch day goes awry",
       "url": "https://rockpapershotgun.com/undisclosed-ai-generated-music-pulled-from-the-binding-of-isaac-repentance-update-as-attempt-to-get-satirical-on-gta-6-launch-day-goes-awry",
@@ -20502,7 +20485,23 @@
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2024/10/ps5-pro-games-list.jpg?w=1600&h=900&fit=crop",
       "video_url": "https://video.polygonimages.com/2026/09/pio-episode-2-final-1788303679.mp4",
       "threads_published_at": "2026-12-18T17:32:27.666066+00:00"
+    },
+    {
+      "fingerprint": "c671c268185a2c0a8b545502",
+      "title": "007 First Light Devs Rank Bond Villians",
+      "url": "https://gamespot.com/videos/007-first-light-devs-rank-bond-villians",
+      "source": "GameSpot",
+      "published_at_source": "2026-12-18T16:00:00+00:00",
+      "score": 11,
+      "event_key": "developers of 007 First Light rank James Bond villains",
+      "title_ru": "Разработчики 007 First Light оценили злодеев из франшизы James Bond",
+      "threads_teaser_ru": "Разработчики 007 First Light приняли участие в необычном рейтинге. Аудио-директор и ведущий сценарист игры обсудили злодеев из франшизы James Bond и расставили их по уровням. Кто из антагонистов оказался в топе, а кто попал в нижние строчки?",
+      "telegram_message_id": "4341",
+      "telegram_url": "https://t.me/gamepulse_newss/4341",
+      "telegram_published_at": "2026-12-18T17:47:06.850888+00:00",
+      "threads_id": null,
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/interview_iointeractive_bondvillian_tierlist_v3.jpg?w=300"
     }
   ],
-  "updated_at": "2026-12-18T17:32:27.666173+00:00"
+  "updated_at": "2026-12-18T17:47:06.850974+00:00"
 }
