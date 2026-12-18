@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "4ddf5a68c5712aee3cf0dab4",
-      "title": "T-Mobile Is Offering $1,200 Off Discount on the Apple iPhone Duo Foldable Smartphone for Black Friday",
-      "url": "https://ign.com/articles/t-mobiles-apple-iphone-duo-black-friday-deal",
-      "source": "IGN",
-      "published_at_source": "2026-11-23T22:20:00+00:00",
-      "score": 7,
-      "event_key": "t mobile black friday discount iphone duo",
-      "title_ru": "T-Mobile предлагает скидку $1200 на iPhone Duo в рамках акции Black Friday",
-      "threads_teaser_ru": "T-Mobile запустила акцию Black Friday со скидкой $1200 на первый складной смартфон iPhone Duo. Чтобы получить предложение, нужно подключить тариф T-Mix Loaded и выполнить условия акции.",
-      "telegram_message_id": "3158",
-      "telegram_url": "https://t.me/gamepulse_newss/3158",
-      "telegram_published_at": "2026-11-24T06:17:27.323015+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/19/appleiphoneduo2-1795122654179.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-24T06:17:28.911891+00:00"
-    },
-    {
       "fingerprint": "70d2ba2adcc7a9ea968468b0",
       "title": "Nvidia makes stunning decision to reinstate Jensen Huang as CEO",
       "url": "https://eurogamer.net/nvidia-jensen-huang-ceo-reinstated-affair",
@@ -20502,7 +20485,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/18/avengersdoomsday-blogroll-04-1797629431665.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-18T22:02:34.881433+00:00"
+    },
+    {
+      "fingerprint": "7473c8bde61901d63b9e0ac4",
+      "title": "Score This HSA-Eligible OSIM Massage Chair for Half Off",
+      "url": "https://ign.com/articles/score-this-hsa-eligible-osim-massage-chair-for-half-off",
+      "source": "IGN",
+      "published_at_source": "2026-12-18T21:25:00+00:00",
+      "score": 7,
+      "event_key": "osim-udeluxe-max-massage-chair-half-off-sale",
+      "title_ru": "Массажное кресло uDeluxe Max от OSIM продается со скидкой 50%",
+      "threads_teaser_ru": "Массажное кресло uDeluxe Max от OSIM получило скидку 50%. Модель оснащена функциями нулевой гравитации, подогревом, технологией V-Hand и подходит для оплаты через HSA/FSA.",
+      "telegram_message_id": "4358",
+      "telegram_url": "https://t.me/gamepulse_newss/4358",
+      "telegram_published_at": "2026-12-18T22:17:04.786353+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/18/osimdeluxemax-1797625174197.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-18T22:02:34.881522+00:00"
+  "updated_at": "2026-12-18T22:17:04.786438+00:00"
 }
