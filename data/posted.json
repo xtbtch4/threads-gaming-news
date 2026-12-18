@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "61492150d98b762895d2a558",
-      "title": "D'Angelo's Estate Speaks Out After Late Artist's Unreleased Song, Kamikaze, Discovered in GTA 6",
-      "url": "https://ign.com/articles/dangelos-estate-speaks-out-after-late-artists-unreleased-song-kamikaze-discovered-in-gta-6",
-      "source": "IGN",
-      "published_at_source": "2026-11-23T19:56:31+00:00",
-      "score": 13,
-      "event_key": "dangelo_kamikaze_song_discovered_in_gta_6",
-      "title_ru": "Наследие D’Angelo прокомментировало появление трека в GTA 6",
-      "threads_teaser_ru": "В саундтреке GTA 6 обнаружили неизданную песню покойного музыканта D’Angelo под названием Kamikaze. Наследники артиста подтвердили выход трека, созданного еще в 2024 году.",
-      "telegram_message_id": "3129",
-      "telegram_url": "https://t.me/gamepulse_newss/3129",
-      "telegram_published_at": "2026-11-23T21:32:33.361545+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/18/gta6-review-blogroll-1794996674466.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-23T21:32:35.007354+00:00"
-    },
-    {
       "fingerprint": "91059500d8f27c2f8ee2fa32",
       "title": "How to Play Grand Theft Auto VI in the Cloud and with Remote Play",
       "url": "https://news.xbox.com/en-us/2026/11/23/grand-theft-auto-vi-xbox-cloud-and-remote-play",
@@ -20501,7 +20484,23 @@
       "image_url": "https://blog.playstation.com/tachyon/2026/12/127d59167de0c84e9a50093fb64a0099ca113d4a.jpg",
       "video_url": "https://stream.mux.com/7801pbnIEwO1XAraVfCGNMT81jVJptRrJ3LNMkovNP9Y/capped-1080p.mp4?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJzdWIiOiI3ODAxcGJuSUV3TzFYQXJhVmZDR05NVDgxalZKcHRSckozTE5Na292TlA5WSIsImF1ZCI6InYiLCJleHAiOjE3OTc2NDc0ODUsImtpZCI6IjRMNXlPY2pyVjFOVXFWemNVdkpCbjF3VG00ZVRHRzlNaDAyMDFZazVqdTlOQSJ9.hoYDUTnGNcKfwOKfV515KSxcApm0FxSDRSqmBORUAZ7pZ85poy868dsRGeg74eqGzn9ldt9CAZam5srdMjyZ6BENXTJ4kv3o-LkY7YdJv5wfmYzzZY6vi6OaOPfNuVm8kN70T4PPs3P6iFHG3pDU9s03XY4EPhGH2Fu4tT_Wui3_LeobSUTXKJ7qPpu7XYLpMy68i5ls7BQ8Ypucob0C6aCEMV6eIxYfF4BL3QE0D7QkHjjWC1cQ7vGbeoG-kwnjvEmIL7Hbv_9W2qgcwch17-rLpErWPzmRdZoaa4I39Yyetq5NsALmHGW1nGfoaRvts0sSfqRZAxMO9ynRatsjpg",
       "threads_published_at": "2026-12-18T14:32:40.287383+00:00"
+    },
+    {
+      "fingerprint": "36b38afc1388078fa5bf9768",
+      "title": "PS1 classic RPG Alundra finally hits PC as a cynical cash-in mired in accusations of generative AI use and creative theft",
+      "url": "https://rockpapershotgun.com/ps1-classic-rpg-alundra-finally-hits-pc-as-a-cynical-cash-in-mired-in-accusations-of-generative-ai-use-and-creative-theft",
+      "source": "Rock Paper Shotgun",
+      "published_at_source": "2026-12-18T13:28:00+00:00",
+      "score": 12,
+      "event_key": "alundra_pc_port_ai_accusations_steam",
+      "title_ru": "Классическая игра Alundra вышла на ПК на фоне обвинений в использовании нейросетей",
+      "threads_teaser_ru": "Классика PS1 под названием Alundra добралась до ПК, но релиз обернулся скандалом из-за багов, обвинений в генерации графики нейросетями и вопросов к авторам порта.",
+      "telegram_message_id": "4329",
+      "telegram_url": "https://t.me/gamepulse_newss/4329",
+      "telegram_published_at": "2026-12-18T14:47:20.703087+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/ss_0b0dbcb1c7f1cf7dfeb98716e3ef92d42ac3b95b.1920x1080.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-18T14:32:40.287481+00:00"
+  "updated_at": "2026-12-18T14:47:20.703203+00:00"
 }
