@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "91816613d5322df1641a6def",
-      "title": "GTA 6 Dev Honors Late Mother With In-Game Memorial That Players Can Visit",
-      "url": "https://ign.com/articles/gta-6-dev-honors-late-mother-with-in-game-memorial-that-players-can-visit",
-      "source": "IGN",
-      "published_at_source": "2026-11-22T23:23:53+00:00",
-      "score": 9,
-      "event_key": "gta-6-developers-in-game-memorial-loved-ones",
-      "title_ru": "Разработчик GTA 6 почтил память матери внутриигровым мемориалом",
-      "threads_teaser_ru": "В GTA 6 обнаружили трогательный мемориал в регионе Leonida: разработчики Rockstar Games увековечили там память своих ушедших близких, включая мать Matt Green и родственников Terrance Radcliff.",
-      "telegram_message_id": "3108",
-      "telegram_url": "https://t.me/gamepulse_newss/3108",
-      "telegram_published_at": "2026-11-23T00:02:28.475133+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/22/gta-6-memorial-1795389611043.png?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-23T00:02:29.744511+00:00"
-    },
-    {
       "fingerprint": "54c39123701d5268d03edab1",
       "title": "Go on a trip with Dave and Beezlebub for a sick boss fight in GTA 6",
       "url": "https://polygon.com/gta-6-hell-event-port-hellhorn-circles-of-hell-hellspawn-comshot",
@@ -20496,7 +20479,23 @@
       "threads_id": "disabled",
       "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/fanatical-dressmaker-deal.jpg?w=300",
       "threads_published_at": "2026-12-18T02:47:07.205989+00:00"
+    },
+    {
+      "fingerprint": "39f6eedf8860b8ed21319f32",
+      "title": "New indie FPS Standard Procedures combines the grit of Rainbow Six with the physics-driven silliness of Big Walk",
+      "url": "https://rockpapershotgun.com/new-indie-fps-standard-procedures-combines-the-grit-of-rainbow-six-with-the-physics-driven-silliness-of-big-walk",
+      "source": "Rock Paper Shotgun",
+      "published_at_source": "2026-12-17T11:00:00+00:00",
+      "score": 6,
+      "event_key": "release of indie tactical fps Standard Procedures on Steam",
+      "title_ru": "Тактический шутер Standard Procedures вышел в Steam",
+      "threads_teaser_ru": "Вышел тактический шутер Standard Procedures: смесь атмосферы Rainbow Six, специфического управления и физического безумия. Игру хвалят за глубокую проработку уровней, но предупреждают: для комфортной игры жизненно необходима слаженная команда.",
+      "telegram_message_id": "4308",
+      "telegram_url": "https://t.me/gamepulse_newss/4308",
+      "telegram_published_at": "2026-12-18T03:02:44.177172+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/standard-procedures.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-18T02:47:07.206075+00:00"
+  "updated_at": "2026-12-18T03:02:44.177273+00:00"
 }
