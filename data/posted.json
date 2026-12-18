@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "70635b75ed60abcf4c73cfd6",
-      "title": "Sea of Remnants: Set Sail for the Dawnbreaker Closed Beta on XBOX Series X",
-      "url": "https://news.xbox.com/en-us/2026/11/23/sea-of-remnants-set-sail-for-the-dawnbreaker-closed-beta-on-xbox-series-x",
-      "source": "Xbox Wire",
-      "published_at_source": "2026-11-23T19:00:00+00:00",
-      "score": 11,
-      "event_key": "sea of remnants dawnbreaker closed beta xbox series x",
-      "title_ru": "Закрытое бета-тестирование Dawnbreaker для Sea of Remnants на XBOX Series X",
-      "threads_teaser_ru": "Для Sea of Remnants анонсировано закрытое бета-тестирование Dawnbreaker на XBOX Series X. Оно начнется 3 декабря для участников XBOX Insiders и предложит новые регионы, корабли и контент.",
-      "telegram_message_id": "3143",
-      "telegram_url": "https://t.me/gamepulse_newss/3143",
-      "telegram_published_at": "2026-11-24T02:32:10.229434+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/11/Sea-of-Remnants-Closed-Beta-Cover-Image-3b4f66ba999143ae3db8.jpg",
-      "threads_published_at": "2026-11-24T02:32:11.637156+00:00"
-    },
-    {
       "fingerprint": "6a8beb523ea8748beb247085",
       "title": "GTA 6 Looks So Good That Real Photos and Videos Are Being Mistaken as Screenshots From the Game",
       "url": "https://ign.com/articles/gta-6-looks-so-good-that-real-photos-and-videos-are-being-mistaken-as-screenshots-from-the-game",
@@ -20502,7 +20485,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/17/cyberpunknightcitystoriesannouncementtrailer-ign-blogroll-1797516076017.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-18T18:02:38.968829+00:00"
+    },
+    {
+      "fingerprint": "7c745f9f079dc801996efd14",
+      "title": "Without Kratos, God of War Laufey Is a Bold, Exciting Opportunity to Expand His Universe",
+      "url": "https://ign.com/articles/without-kratos-god-of-war-laufey-is-a-bold-exciting-opportunity-to-expand-his-universe",
+      "source": "IGN",
+      "published_at_source": "2026-12-18T18:00:00+00:00",
+      "score": 9,
+      "event_key": "god of war laufey announcement santa monica studio 2027",
+      "title_ru": "Анонс God of War Laufey",
+      "threads_teaser_ru": "Анонс God of War Laufey от Santa Monica Studio перенесет игроков в 2027 год и позволит взглянуть на вселенную без Kratos. Главной героиней станет Faye, а события развернутся в загадочном мире The Everywhen.",
+      "telegram_message_id": "4343",
+      "telegram_url": "https://t.me/gamepulse_newss/4343",
+      "telegram_published_at": "2026-12-18T18:17:08.168085+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/15/lookback-lookforward-god-of-war-laufey-blogroll-1797336876923.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-18T18:02:38.968919+00:00"
+  "updated_at": "2026-12-18T18:17:08.168168+00:00"
 }
