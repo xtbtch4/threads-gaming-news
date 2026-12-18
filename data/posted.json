@@ -20498,9 +20498,10 @@
       "telegram_message_id": "4337",
       "telegram_url": "https://t.me/gamepulse_newss/4337",
       "telegram_published_at": "2026-12-18T16:47:21.323834+00:00",
-      "threads_id": null,
-      "image_url": "https://assetsio.gnwcdn.com/falling-frontier-2.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+      "threads_id": "disabled",
+      "image_url": "https://assetsio.gnwcdn.com/falling-frontier-2.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "threads_published_at": "2026-12-18T16:47:22.820551+00:00"
     }
   ],
-  "updated_at": "2026-12-18T16:47:21.323932+00:00"
+  "updated_at": "2026-12-18T16:47:22.820641+00:00"
 }
