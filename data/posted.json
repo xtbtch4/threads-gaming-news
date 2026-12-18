@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "10f5e3ca3b0ff550c9133a8b",
-      "title": "25 Years Later, GTA 3 Is Still the Most Fascinating Open-World Experiment",
-      "url": "https://polygon.com/gta-3-retrospective-rockstar-games",
-      "source": "Polygon",
-      "published_at_source": "2026-11-24T00:35:58+00:00",
-      "score": 12,
-      "event_key": "grand theft auto 3 open world retrospective rockstar",
-      "title_ru": "Ретроспектива Grand Theft Auto 3",
-      "threads_teaser_ru": "Игра Grand Theft Auto 3 навсегда изменила индустрию и заставила PlayStation 2 работать на пределе возможностей. Как создавался культовый открытый мир Liberty City и почему проект стал важным культурным феноменом.",
-      "telegram_message_id": "3138",
-      "telegram_url": "https://t.me/gamepulse_newss/3138",
-      "telegram_published_at": "2026-11-24T00:47:05.091155+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/gta-3-4.jpg?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-24T00:47:06.363255+00:00"
-    },
-    {
       "fingerprint": "7ddbdbbc96a3c942f2ad884e",
       "title": "Can You Romance Vicki In GTA 6?",
       "url": "https://gamespot.com/articles/can-you-romance-vicki-in-gta-6",
@@ -20501,7 +20484,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/falling-frontier-2.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-18T16:47:22.820551+00:00"
+    },
+    {
+      "fingerprint": "19fe382674ca8ac81c4adb24",
+      "title": "Fallout 76: Letter From the Directors – 2026 Recap",
+      "url": "https://fallout.bethesda.net/en-US/news/fallout-76-letter-from-the-directors-2026-recap",
+      "source": "Bethesda",
+      "published_at_source": "2026-12-18T00:00:00+00:00",
+      "score": 13,
+      "event_key": "fallout 76 2026 year recap and updates",
+      "title_ru": "Итоги 2026 года в Fallout 76",
+      "threads_teaser_ru": "Авторы Fallout 76 подвели итоги 2026 года и поделились планами на будущее. В игре прошло множество обновлений, включая «The Backwoods!», осенний контент со Slasher, декабрьский релиз World Pets и охоту за головами в Skyline Valley.",
+      "telegram_message_id": "4338",
+      "telegram_url": "https://t.me/gamepulse_newss/4338",
+      "telegram_published_at": "2026-12-18T17:02:48.590229+00:00",
+      "threads_id": null,
+      "image_url": "https://res.cloudinary.com/dewzjk72j/image/authenticated/s--9kp7GDXD--/c_lfill,w_1200,h_630/f_auto:image,q_auto/v1/cms/FO76_Terminal_Message_EndYear_Letter_16x9-EN-02-1.jpg-9e436613dd9c6a7b5671df6ac4c6ed1b"
     }
   ],
-  "updated_at": "2026-12-18T16:47:22.820641+00:00"
+  "updated_at": "2026-12-18T17:02:48.590314+00:00"
 }
