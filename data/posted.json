@@ -20496,9 +20496,10 @@
       "telegram_message_id": "4314",
       "telegram_url": "https://t.me/gamepulse_newss/4314",
       "telegram_published_at": "2026-12-18T10:02:24.759060+00:00",
-      "threads_id": null,
-      "image_url": "https://assets-prd.ignimgs.com/2026/12/17/gta-6-car-1797505820480.jpg?width=1280&format=jpg&auto=webp&quality=80"
+      "threads_id": "disabled",
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/17/gta-6-car-1797505820480.jpg?width=1280&format=jpg&auto=webp&quality=80",
+      "threads_published_at": "2026-12-18T10:02:26.239669+00:00"
     }
   ],
-  "updated_at": "2026-12-18T10:02:24.759141+00:00"
+  "updated_at": "2026-12-18T10:02:26.239759+00:00"
 }
