@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "76706166ff57daf4ad4ebe28",
-      "title": "Robert Pattinson's Forgotten Dark Fantasy Thriller Proves He's a Perfect James Bond",
-      "url": "https://polygon.com/the-lighthouse-robert-pattinson-james-bond",
-      "source": "Polygon",
-      "published_at_source": "2026-11-23T03:00:27+00:00",
-      "score": 6,
-      "event_key": "Robert Pattinson James Bond casting discussion The Lighthouse",
-      "title_ru": "Фильм The Lighthouse как аргумент в пользу Роберта Паттинсона на роль James Bond",
-      "threads_teaser_ru": "Спор о том, подходит ли Роберт Паттинсон на роль нового James Bond, продолжается. Аргументом «за» выступает фильм The Lighthouse: именно в этой картине актер показал способность к глубокому перевоплощению, развеяв стереотипы о своей карьере.",
-      "telegram_message_id": "3113",
-      "telegram_url": "https://t.me/gamepulse_newss/3113",
-      "telegram_published_at": "2026-11-23T03:16:59.608093+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/robert-pattinson-in-tenet.jpeg?w=1200&h=675&fit=crop",
-      "threads_published_at": "2026-11-23T03:17:00.988832+00:00"
-    },
-    {
       "fingerprint": "34ba5c4128485481aa1fe3bf",
       "title": "34 Years Later, the Best 'Far Side' Quote Will Still Leave You Speechless",
       "url": "https://polygon.com/best-far-side-quote",
@@ -20499,7 +20482,23 @@
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/scytale-robert-pattinson-in-dune-part-3.jpeg?w=1600&h=900&fit=crop",
       "video_url": "https://video.polygonimages.com/2026/10/dune-part-three-final-trailer-1793120916.mp4",
       "threads_published_at": "2026-12-18T09:02:35.332341+00:00"
+    },
+    {
+      "fingerprint": "eabc2844894afeaf58db3352",
+      "title": "Guild Wars 3's fourth and final playable species has been revealed, and it's an entirely new addition to the series",
+      "url": "https://eurogamer.net/guild-wars-3-fourth-species-revealed-vahti",
+      "source": "Eurogamer",
+      "published_at_source": "2026-12-18T09:17:10+00:00",
+      "score": 15,
+      "event_key": "guild wars 3 fourth playable species vahti revealed",
+      "title_ru": "В Guild Wars 3 анонсировали четвертую и последнюю расу на релизе",
+      "threads_teaser_ru": "Разработчики Guild Wars 3 раскрыли четвертую и последнюю играбельную расу на релизе — ей стала совершенно новая для серии раса Vahti, происходящая от магических духов Орра.",
+      "telegram_message_id": "4313",
+      "telegram_url": "https://t.me/gamepulse_newss/4313",
+      "telegram_published_at": "2026-12-18T09:32:37.183744+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/guild-wars-3-vahti.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-18T09:02:35.332445+00:00"
+  "updated_at": "2026-12-18T09:32:37.183843+00:00"
 }
