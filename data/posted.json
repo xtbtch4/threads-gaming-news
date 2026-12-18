@@ -20494,10 +20494,11 @@
       "telegram_message_id": "4310",
       "telegram_url": "https://t.me/gamepulse_newss/4310",
       "telegram_published_at": "2026-12-18T06:47:31.913623+00:00",
-      "threads_id": null,
+      "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/dominic-mclaughlin.jpg?w=1600&h=900&fit=crop",
-      "video_url": "https://video.polygonimages.com/2026/03/harry-potter-and-the-philosopher-s-stone-official-teaser-hbo-max-1774529124.mp4"
+      "video_url": "https://video.polygonimages.com/2026/03/harry-potter-and-the-philosopher-s-stone-official-teaser-hbo-max-1774529124.mp4",
+      "threads_published_at": "2026-12-18T06:47:33.336680+00:00"
     }
   ],
-  "updated_at": "2026-12-18T06:47:31.913731+00:00"
+  "updated_at": "2026-12-18T06:47:33.336787+00:00"
 }
