@@ -20499,10 +20499,11 @@
       "telegram_message_id": "4346",
       "telegram_url": "https://t.me/gamepulse_newss/4346",
       "telegram_published_at": "2026-12-18T19:03:14.243023+00:00",
-      "threads_id": null,
+      "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/alia-anya-talyor-joy-sits-next-to-paul-atreides-timothee-chalamet-in-dune-part-3.jpeg?w=1600&h=900&fit=crop",
-      "video_url": "https://video.polygonimages.com/2026/10/dune-part-three-final-trailer-1793120916.mp4"
+      "video_url": "https://video.polygonimages.com/2026/10/dune-part-three-final-trailer-1793120916.mp4",
+      "threads_published_at": "2026-12-18T19:03:15.657952+00:00"
     }
   ],
-  "updated_at": "2026-12-18T19:03:14.243095+00:00"
+  "updated_at": "2026-12-18T19:03:15.658078+00:00"
 }
