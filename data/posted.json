@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "8442f7030561d285b97547f0",
-      "title": "GTA 6 Players Are Upset Its New Train Can Actually Be Stopped After Spending 13 Years With the Unstoppable GTA 5 Train",
-      "url": "https://ign.com/articles/gta-6-players-are-upset-its-new-train-can-actually-be-stopped-after-spending-13-years-with-the-unstoppable-gta-5-train",
-      "source": "IGN",
-      "published_at_source": "2026-11-23T22:10:23+00:00",
-      "score": 10,
-      "event_key": "gta-6-train-can-be-stopped",
-      "title_ru": "Игроки GTA 6 расстроены тем, что новый поезд можно остановить",
-      "threads_teaser_ru": "В GTA 6 игроки обнаружили неожиданную деталь: новый поезд в Leonida можно легко остановить с помощью техники или преград. Это разочаровало фанатов, привыкших за 13 лет к непобедимому составу из GTA 5.",
-      "telegram_message_id": "3145",
-      "telegram_url": "https://t.me/gamepulse_newss/3145",
-      "telegram_published_at": "2026-11-24T03:02:30.343104+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/23/gta-6-train-1795470147994.png?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-24T03:02:31.855062+00:00"
-    },
-    {
       "fingerprint": "566fdc5a1a76fb0b3e2f4fcc",
       "title": "Deltarune Chapter 6 is playable \"from the beginning to the end,\" Toby Fox says, but the RPG's final part has \"only just started\"",
       "url": "https://eurogamer.net/deltarune-chapter-6-playable-toby-fox",
@@ -20502,7 +20485,23 @@
       "threads_id": "disabled",
       "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/firstlightbond.jpg?w=300",
       "threads_published_at": "2026-12-18T18:32:07.094994+00:00"
+    },
+    {
+      "fingerprint": "83745fcf09e37b5de0f7892f",
+      "title": "Happy Holidays - Vampire Survivors maker releases a surprise party game about throwing rocks at friends, and it's free for a short time",
+      "url": "https://eurogamer.net/vampire-survivors-party-game-free",
+      "source": "Eurogamer",
+      "published_at_source": "2026-12-18T18:36:00+00:00",
+      "score": 11,
+      "event_key": "poncle releases free party game vampire party on steam",
+      "title_ru": "Разработчики Vampire Survivors выпустили бесплатную пати-игру Vampire Party",
+      "threads_teaser_ru": "Студия poncle выпустила Vampire Party — хаотичную пати-игру для четырех человек в стиле классических проектов прошлого. До 20 декабря ее можно получить бесплатно в Steam.",
+      "telegram_message_id": "4345",
+      "telegram_url": "https://t.me/gamepulse_newss/4345",
+      "telegram_published_at": "2026-12-18T18:48:08.768355+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/vampire-crawlers-header.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-18T18:32:07.095082+00:00"
+  "updated_at": "2026-12-18T18:48:08.768459+00:00"
 }
