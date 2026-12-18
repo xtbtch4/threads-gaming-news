@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "50ab134b7b54179a5c644add",
-      "title": "In GTA 6, Cars Are Way, Way More Than Just Getaway Wheels",
-      "url": "https://ign.com/articles/in-gta-6-cars-are-way-way-more-than-just-getaway-wheels",
-      "source": "IGN",
-      "published_at_source": "2026-11-22T13:30:00+00:00",
-      "score": 8,
-      "event_key": "GTA 6 vehicle systems and mobile base mechanics",
-      "title_ru": "В GTA 6 личный автомобиль стал мобильной базой для игрока",
-      "threads_teaser_ru": "В GTA 6 личный автомобиль — это не просто средство передвижения, а полноценная мобильная база. В багажнике теперь хранятся дополнительные пушки, награбленная добыча и даже сменная одежда, которая помогает сбросить хвост полиции.",
-      "telegram_message_id": "3102",
-      "telegram_url": "https://t.me/gamepulse_newss/3102",
-      "telegram_published_at": "2026-11-22T21:47:22.681379+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/21/gta-6-car-op-ed-blogroll-1795266423380.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-22T21:47:24.067102+00:00"
-    },
-    {
       "fingerprint": "51f23c22ef932c7fae0f9021",
       "title": "How to steal the BF Bandito in GTA 6",
       "url": "https://polygon.com/gta-6-bf-bandito-steal-how-to-moses-grand-theft-auto",
@@ -20496,7 +20479,23 @@
       "threads_id": "disabled",
       "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/gta-6-bunny-pajamas-lucia-freddie-bunker-.jpg?w=300",
       "threads_published_at": "2026-12-18T00:46:59.590730+00:00"
+    },
+    {
+      "fingerprint": "25692eb1a70817d51aecc6fc",
+      "title": "EA Holiday Games 2026: Play Together This Winter",
+      "url": "https://ea.com/news/ea-holidays-2026",
+      "source": "Electronic Arts",
+      "published_at_source": "2026-12-17T17:00:00+00:00",
+      "score": 7,
+      "event_key": "ea_holiday_games_2026_lineup_announcement",
+      "title_ru": "Electronic Arts представила подборку игр на зимние праздники 2026 года",
+      "threads_teaser_ru": "Electronic Arts поделилась праздничной подборкой игр на зиму 2026 года. В нее вошли спортивные новинки вроде EA SPORTS FC™ 27 и EA SPORTS™ NHL 27, масштабный шутер Battlefield 6, а также возвращение классики в сборнике EA Classics.",
+      "telegram_message_id": "4302",
+      "telegram_url": "https://t.me/gamepulse_newss/4302",
+      "telegram_published_at": "2026-12-18T01:02:44.726995+00:00",
+      "threads_id": null,
+      "image_url": "https://drop-assets.ea.com/images/6qo2ZUKvxlXgXrPO8n4o2E/9ceb83ff3ae577054a2225d067fc73c6/EA_News_Holiday_Thumb.png?im=AspectCrop=(16,9),xPosition=0.52578125,yPosition=0.5"
     }
   ],
-  "updated_at": "2026-12-18T00:46:59.590821+00:00"
+  "updated_at": "2026-12-18T01:02:44.727099+00:00"
 }
