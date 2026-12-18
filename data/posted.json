@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "60e8fa0f8a3cb23e182d145e",
-      "title": "GTA 6 Streams Hit With Indiscriminate Copyright Claims by Reggaeton Artist",
-      "url": "https://polygon.com/gta-6-streamers-copyright-claim-frank-el-santo",
-      "source": "Polygon",
-      "published_at_source": "2026-11-23T11:01:11+00:00",
-      "score": 10,
-      "event_key": "gta 6 youtube streams copyright claims frank el santo",
-      "title_ru": "Стримы GTA 6 на YouTube пострадали от массовых жалоб из-за колумбийского музыканта",
-      "threads_teaser_ru": "Трансляции GTA 6 на YouTube неожиданно получили множество страйков из-за колумбийского музыканта Frank El Santo. Его игровой стрим привел к сбою системы и массовым жалобам на других контент-мейкеров.",
-      "telegram_message_id": "3119",
-      "telegram_url": "https://t.me/gamepulse_newss/3119",
-      "telegram_published_at": "2026-11-23T11:02:30.432917+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/ultimate_edition_vice_city_style_04.jpg?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-23T11:02:31.934563+00:00"
-    },
-    {
       "fingerprint": "547a46bfa5f48d31df29903e",
       "title": "The Best Car To Register First In GTA 6",
       "url": "https://gamespot.com/articles/gta-6-best-car-moses-registration",
@@ -20500,7 +20483,23 @@
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/jumanji-open-world.jpg?w=1600&h=900&fit=crop",
       "video_url": "https://video.polygonimages.com/2026/12/jumanji-open-world-final-trailer-1797591031.mp4",
       "threads_published_at": "2026-12-18T11:46:59.766015+00:00"
+    },
+    {
+      "fingerprint": "87379f42544d349e718543e1",
+      "title": "Clair Obscur Fans Swear They’ve Figured Out the Expedition 33 Sequel",
+      "url": "https://polygon.com/clair-obscur-expedition-33-sequel-fan-theories-everything-we-know-sandfall-next-game",
+      "source": "Polygon",
+      "published_at_source": "2026-12-18T12:00:17+00:00",
+      "score": 12,
+      "event_key": "fans_theorize_about_clair_obscur_sequel_and_sandfall_future_game",
+      "title_ru": "Фанаты строят теории о возможном продолжении Clair Obscur: Expedition 33",
+      "threads_teaser_ru": "Фанаты Clair Obscur: Expedition 33 строят теории о следующей игре студии Sandfall Interactive, опираясь на намеки разработчиков, трейлер концертного тура и упоминания снов.",
+      "telegram_message_id": "4319",
+      "telegram_url": "https://t.me/gamepulse_newss/4319",
+      "telegram_published_at": "2026-12-18T12:02:19.988100+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/12/expedition-33-verso-build.jpg?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-12-18T11:46:59.766103+00:00"
+  "updated_at": "2026-12-18T12:02:19.988179+00:00"
 }
