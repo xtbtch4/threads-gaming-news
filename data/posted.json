@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "cff2ee3947fc8e13352c8f48",
-      "title": "Think you know games? That we liked? This year? Then join the RPS Advent Calendar Guessing Game 2026",
-      "url": "https://rockpapershotgun.com/rps-advent-calendar-guessing-game-2026",
-      "source": "Rock Paper Shotgun",
-      "published_at_source": "2026-11-23T18:01:10+00:00",
-      "score": 6,
-      "event_key": "rps advent calendar guessing game 2026 launched",
-      "title_ru": "Стартовал традиционный конкурс прогнозов RPS Advent Calendar Guessing Game 2026",
-      "threads_teaser_ru": "Читатели Rock Paper Shotgun могут принять участие в традиционном конкурсе прогнозов Advent Calendar Guessing Game 2026 и попытаться угадать лучшие игры года ради подписок на RPS Supporter.",
-      "telegram_message_id": "3164",
-      "telegram_url": "https://t.me/gamepulse_newss/3164",
-      "telegram_published_at": "2026-11-24T07:47:09.313077+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/2026-Advent-Calendar-Guessing-Game-header.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-24T07:47:11.352640+00:00"
-    },
-    {
       "fingerprint": "e89b497e48a3db36197149d2",
       "title": "Finally, some former Valorant and Sky devs have answered the call for a Peak-style platformer about throwing a cat through a hole in spacetime",
       "url": "https://rockpapershotgun.com/finally-some-former-valorant-and-sky-devs-have-answered-the-call-for-a-peak-style-platformer-about-throwing-a-cat-through-a-hole-in-spacetime",
@@ -20502,7 +20485,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/07/31/gettyimages-2186493403-1785487186283.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-18T23:32:44.021136+00:00"
+    },
+    {
+      "fingerprint": "fb0775a6e44e89cc4b2494c6",
+      "title": "Dune Awakening Is Better Than Ever, And You Can Now Get The Entire Survival Experience At Its Lowest Price",
+      "url": "https://gamespot.com/articles/dune-awakening-is-better-than-ever-and-you-can-now-get-the-entire-survival-experience-at-its-lowest-price",
+      "source": "GameSpot",
+      "published_at_source": "2026-12-18T15:00:00+00:00",
+      "score": 6,
+      "event_key": "dune awakening lowest price fanatical discount",
+      "title_ru": "Скидки на Dune: Awakening в магазине Fanatical",
+      "threads_teaser_ru": "Dune: Awakening и все дополнения к ней получили рекордные скидки в магазине Fanatical. Полное издание Ultimate Edition отдают за $48.59, а стандартную версию — за $22.49.",
+      "telegram_message_id": "4364",
+      "telegram_url": "https://t.me/gamepulse_newss/4364",
+      "telegram_published_at": "2026-12-18T23:46:57.771833+00:00",
+      "threads_id": null,
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/fanatical-dune-awakening-all-dlc-deal.jpg?w=300"
     }
   ],
-  "updated_at": "2026-12-18T23:32:44.021232+00:00"
+  "updated_at": "2026-12-18T23:46:57.771932+00:00"
 }
