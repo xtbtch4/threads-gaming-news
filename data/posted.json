@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "736be9840cde8de711ad1273",
-      "title": "God of War Laufey's Faye actor jumps from games to live-action, as Amazon casts Deborah Ann Woll in upcoming series",
-      "url": "https://eurogamer.net/god-of-war-laufey-faye-amazon-series",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-23T18:09:50+00:00",
-      "score": 8,
-      "event_key": "deborah ann woll to reprise faye role in amazon god of war series",
-      "title_ru": "Deborah Ann Woll сыграет Faye в сериале God of War от Amazon",
-      "threads_teaser_ru": "Deborah Ann Woll вернется к роли Faye в предстоящем сериале God of War от Amazon Prime Video. К ней присоединятся Dave Bautista, Callum Vinson, Mandy Patinkin, Ólafur Darri Ólafsson и Alastair Duncan.",
-      "telegram_message_id": "3156",
-      "telegram_url": "https://t.me/gamepulse_newss/3156",
-      "telegram_published_at": "2026-11-24T05:47:02.846469+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/Faye-holds-a-mythical-sword-in-new-God-of-War-game-from-Sony-Santa-Monica.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-24T05:47:05.032454+00:00"
-    },
-    {
       "fingerprint": "eb55b4257f3f090cd373c361",
       "title": "Where to find the Port Gellhorn serial killer in GTA 6",
       "url": "https://polygon.com/gta-6-port-gellhorn-missing-tourists-where-to-find-serial-killer",
@@ -20502,7 +20485,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/18/appleairpodspromax2-1797620372621.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-18T21:32:16.804976+00:00"
+    },
+    {
+      "fingerprint": "1407259fb398211f45a04678",
+      "title": "Sonic the Hedgehog was the secret ingredient behind 2026’s wildest arcade game",
+      "url": "https://polygon.com/denshattack-concept-art",
+      "source": "Polygon",
+      "published_at_source": "2026-12-18T17:00:18+00:00",
+      "score": 7,
+      "event_key": "denshattack-development-history-polygon",
+      "title_ru": "Как Sonic the Hedgehog помог создать аркаду Denshattack!",
+      "threads_teaser_ru": "Создатели аркады Denshattack! рассказали о сложностях питчинга необычной игры, где поезда ведут себя как скейтборды. Помочь издателям понять концепт помогло неожиданное сравнение.",
+      "telegram_message_id": "4356",
+      "telegram_url": "https://t.me/gamepulse_newss/4356",
+      "telegram_published_at": "2026-12-18T21:46:56.031892+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/denshv2.jpg?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-12-18T21:32:16.805060+00:00"
+  "updated_at": "2026-12-18T21:46:56.031979+00:00"
 }
