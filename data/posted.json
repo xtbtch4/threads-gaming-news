@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "d50e5f2b512489a5795e5d09",
-      "title": "Activision patents AI voice system that learns from in-game chat and creates audio for NPCs who can even speak in place of you",
-      "url": "https://eurogamer.net/activision-ai-voice-chat-npc-patent",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-23T09:27:50+00:00",
-      "score": 11,
-      "event_key": "activision-ai-voice-chat-npc-patent",
-      "title_ru": "Activision запатентовала систему на базе ИИ для обучения NPC по голосовому чату игроков",
-      "threads_teaser_ru": "Activision подала патент на ИИ-систему, которая записывает и анализирует голосовой чат игроков в ключевые моменты матчей, чтобы обучать NPC естественной речи и заменять стандартные реплики.",
-      "telegram_message_id": "3118",
-      "telegram_url": "https://t.me/gamepulse_newss/3118",
-      "telegram_published_at": "2026-11-23T09:32:16.424902+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/modern-warfare-4-beta-shot-crop-2.jpeg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-23T09:32:18.236568+00:00"
-    },
-    {
       "fingerprint": "60e8fa0f8a3cb23e182d145e",
       "title": "GTA 6 Streams Hit With Indiscriminate Copyright Claims by Reggaeton Artist",
       "url": "https://polygon.com/gta-6-streamers-copyright-claim-frank-el-santo",
@@ -20499,7 +20482,24 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/Denshattack-Rhythm-Showdown.jpeg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-18T11:32:55.381203+00:00"
+    },
+    {
+      "fingerprint": "31432c0a9e87558f93efaa3a",
+      "title": "Jumanji: Open World Officially Drops Final Trailer Before Its Big Cinema Debut",
+      "url": "https://polygon.com/jumanji-open-world-final-trailer-release-cinema",
+      "source": "Polygon",
+      "published_at_source": "2026-12-18T11:32:26+00:00",
+      "score": 10,
+      "event_key": "jumanji open world final trailer release",
+      "title_ru": "Финальный трейлер фильма Jumanji: Open World",
+      "threads_teaser_ru": "Состоялся релиз финального трейлера фильма Jumanji: Open World, завершающего современную трилогию франшизы. Картина выйдет в прокат 25 декабря 2026 года.",
+      "telegram_message_id": "4318",
+      "telegram_url": "https://t.me/gamepulse_newss/4318",
+      "telegram_published_at": "2026-12-18T11:46:57.951086+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/jumanji-open-world.jpg?w=1600&h=900&fit=crop",
+      "video_url": "https://video.polygonimages.com/2026/12/jumanji-open-world-final-trailer-1797591031.mp4"
     }
   ],
-  "updated_at": "2026-12-18T11:32:55.381308+00:00"
+  "updated_at": "2026-12-18T11:46:57.951147+00:00"
 }
