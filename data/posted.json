@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "bde6435585eae53688e25a15",
-      "title": "Deborah Ann Woll Reprising Role As God Of War’s Faye In Prime Video’s TV Show",
-      "url": "https://gamespot.com/articles/deborah-ann-woll-reprising-role-as-god-of-wars-faye-in-prime-videos-tv-show",
-      "source": "GameSpot",
-      "published_at_source": "2026-11-23T18:07:54+00:00",
-      "score": 12,
-      "event_key": "Deborah Ann Woll to star in Prime Video God of War show",
-      "title_ru": "Дебора Анк Уолл повторит роль Faye в сериале God of War от Prime Video",
-      "threads_teaser_ru": "Стал известен актерский состав сериала God of War от Prime Video. К роли Faye вернется Дебора Анк Уолл, а Кратоса сыграет Дейв Батиста. Также в шоу появятся Олафур Дарри Олафссон в роли Тора и другие известные актеры.",
-      "telegram_message_id": "3135",
-      "telegram_url": "https://t.me/gamepulse_newss/3135",
-      "telegram_published_at": "2026-11-24T00:02:33.722797+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/11/Faye.png?w=300",
-      "threads_published_at": "2026-11-24T00:02:35.629942+00:00"
-    },
-    {
       "fingerprint": "c80e47bf6932d6711af90286",
       "title": "Call of Duty's Player Count Dropped by Over 40% Following GTA 6's Release, According to Analysts",
       "url": "https://ign.com/articles/call-of-dutys-player-count-dropped-by-over-40-following-gta-6s-release-according-to-analysts",
@@ -20501,7 +20484,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets1.ignimgs.com/2019/06/10/e32019-bethesda-doom-eternal-screenshot-46-1560133178369.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-18T16:02:39.374070+00:00"
+    },
+    {
+      "fingerprint": "985a0e400d2c8ae722d463f0",
+      "title": "After flying high this year, the first four missions of Ace Combat 8 are free to play in a new demo",
+      "url": "https://eurogamer.net/ace-combat-8-demo-first-four-missions-free",
+      "source": "Eurogamer",
+      "published_at_source": "2026-12-18T16:09:50+00:00",
+      "score": 11,
+      "event_key": "ace-combat-8-demo-first-four-missions-released",
+      "title_ru": "Бесплатная демоверсия Ace Combat 8",
+      "threads_teaser_ru": "Разработчики выпустили бесплатную демоверсию Ace Combat 8, включающую первые четыре миссии игры. Это произошло после того, как тираж проекта превысил миллион копий по всему миру.",
+      "telegram_message_id": "4335",
+      "telegram_url": "https://t.me/gamepulse_newss/4335",
+      "telegram_published_at": "2026-12-18T16:16:48.927360+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/ace-combat-8_mcMTaoQ.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-18T16:02:39.374160+00:00"
+  "updated_at": "2026-12-18T16:16:48.927424+00:00"
 }
