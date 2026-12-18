@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "cf2adf182d69b5edbf0e30e9",
-      "title": "Every Playable Video Game in GTA 6, Ranked Worst to Best",
-      "url": "https://polygon.com/gta-6-playable-video-games-ranked",
-      "source": "Polygon",
-      "published_at_source": "2026-11-23T21:04:57+00:00",
-      "score": 8,
-      "event_key": "polygon ranked playable video games inside grand theft auto 6",
-      "title_ru": "Игровые авторитеты: рейтинг видеоигр внутри Grand Theft Auto 6",
-      "threads_teaser_ru": "Внутри открытого мира Grand Theft Auto 6 игроки могут опробовать четыре полноценные видеоигры. Издание Polygon оценило их от худшей к лучшей — от аркадных тиров до сатирических артхаусных головоломок.",
-      "telegram_message_id": "3155",
-      "telegram_url": "https://t.me/gamepulse_newss/3155",
-      "telegram_published_at": "2026-11-24T05:32:26.693383+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-lucia-arcade-cabinet.jpg?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-24T05:32:28.414548+00:00"
-    },
-    {
       "fingerprint": "736be9840cde8de711ad1273",
       "title": "God of War Laufey's Faye actor jumps from games to live-action, as Amazon casts Deborah Ann Woll in upcoming series",
       "url": "https://eurogamer.net/god-of-war-laufey-faye-amazon-series",
@@ -20502,7 +20485,23 @@
       "threads_id": "disabled",
       "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/GTA5.jpg?w=300",
       "threads_published_at": "2026-12-18T21:17:46.977498+00:00"
+    },
+    {
+      "fingerprint": "6dbeeb6b8d48b9c48fc8d052",
+      "title": "The Apple AirPods Max 2 Noise Canceling Headphones Drops to Its Lowest Price Ever",
+      "url": "https://ign.com/articles/apple-airpods-max-2-noise-canceling-headphones-deal-december-2026",
+      "source": "IGN",
+      "published_at_source": "2026-12-18T20:25:00+00:00",
+      "score": 11,
+      "event_key": "apple airpods max 2 price drop december 2026",
+      "title_ru": "Apple AirPods Max 2 подешевели до минимальной цены",
+      "threads_teaser_ru": "Наушники Apple AirPods Max 2 продаются со скидкой 150 долларов — по самой низкой цене с момента релиза в марте 2026 года. Сколько теперь стоят премиальные наушники с чипом H2?",
+      "telegram_message_id": "4355",
+      "telegram_url": "https://t.me/gamepulse_newss/4355",
+      "telegram_published_at": "2026-12-18T21:32:15.145493+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/18/appleairpodspromax2-1797620372621.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-18T21:17:46.977582+00:00"
+  "updated_at": "2026-12-18T21:32:15.145540+00:00"
 }
