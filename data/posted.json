@@ -20498,9 +20498,10 @@
       "telegram_message_id": "4334",
       "telegram_url": "https://t.me/gamepulse_newss/4334",
       "telegram_published_at": "2026-12-18T16:02:37.820994+00:00",
-      "threads_id": null,
-      "image_url": "https://assets1.ignimgs.com/2019/06/10/e32019-bethesda-doom-eternal-screenshot-46-1560133178369.jpg?width=1280&format=jpg&auto=webp&quality=80"
+      "threads_id": "disabled",
+      "image_url": "https://assets1.ignimgs.com/2019/06/10/e32019-bethesda-doom-eternal-screenshot-46-1560133178369.jpg?width=1280&format=jpg&auto=webp&quality=80",
+      "threads_published_at": "2026-12-18T16:02:39.374070+00:00"
     }
   ],
-  "updated_at": "2026-12-18T16:02:37.821083+00:00"
+  "updated_at": "2026-12-18T16:02:39.374160+00:00"
 }
