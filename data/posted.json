@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "58ba5b2321fd12b26510fff5",
-      "title": "Robbing Banks is a Blast, But I Wish There Were More Houses to Repair in GTA 6",
-      "url": "https://ign.com/articles/robbing-banks-is-a-blast-but-i-wish-there-were-more-houses-to-repair-in-gta-6",
-      "source": "IGN",
-      "published_at_source": "2026-11-23T06:50:14+00:00",
-      "score": 9,
-      "event_key": "ign author wishes for more home repair activities in gta 6",
-      "title_ru": "Ремонт домов в Grand Theft Auto 6",
-      "threads_teaser_ru": "Автор IGN поделился впечатлениями от первых часов в Grand Theft Auto 6. Помимо ограблений и исследования Vice City, в начале игры можно заняться ремонтом дома Джейсона, но подобных активностей хотелось бы больше.",
-      "telegram_message_id": "3116",
-      "telegram_url": "https://t.me/gamepulse_newss/3116",
-      "telegram_published_at": "2026-11-23T07:02:40.906136+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/23/gta6-roofrepair-blogroll-1795414510325.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-23T07:02:42.425572+00:00"
-    },
-    {
       "fingerprint": "38b80a64f53f64fb2b0f0bd6",
       "title": "Naughty Dog Dev: GTA 6 Appears to Him as ‘as a Bugatti Veyron Would to a Nervous Victorian Child’",
       "url": "https://ign.com/articles/naughty-dog-dev-gta-6-appears-to-him-as-as-a-bugatti-veyron-would-to-a-nervous-victorian-child",
@@ -20499,7 +20482,23 @@
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/palworld.jpg?w=1600&h=900&fit=crop",
       "video_url": "https://video.polygonimages.com/2026/07/palworld-1-0-official-launch-trailer-pocketpair-palworld-1080p-1783607231.mp4",
       "threads_published_at": "2026-12-18T10:47:25.817976+00:00"
+    },
+    {
+      "fingerprint": "563f5da513cedc23e4645c4d",
+      "title": "When to Take a Bathroom Break During 'Dune: Part Three'",
+      "url": "https://polygon.com/dune-part-three-pee-break-guide",
+      "source": "Polygon",
+      "published_at_source": "2026-12-18T11:01:18+00:00",
+      "score": 8,
+      "event_key": "polygon_published_bathroom_break_guide_for_dune_part_three",
+      "title_ru": "Гид по туалетным паузам для Dune: Part Three",
+      "threads_teaser_ru": "Фильм Dune: Part Three идет 2 часа 30 минут, и авторы материала выделили три подходящих момента для краткого перерыва на туалет, чтобы не пропустить важные сюжетные повороты.",
+      "telegram_message_id": "4316",
+      "telegram_url": "https://t.me/gamepulse_newss/4316",
+      "telegram_published_at": "2026-12-18T11:02:40.795193+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/dune.jpeg?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-12-18T10:47:25.818079+00:00"
+  "updated_at": "2026-12-18T11:02:40.795289+00:00"
 }
