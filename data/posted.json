@@ -20499,9 +20499,10 @@
       "telegram_message_id": "4343",
       "telegram_url": "https://t.me/gamepulse_newss/4343",
       "telegram_published_at": "2026-12-18T18:17:08.168085+00:00",
-      "threads_id": null,
-      "image_url": "https://assets-prd.ignimgs.com/2026/12/15/lookback-lookforward-god-of-war-laufey-blogroll-1797336876923.jpg?width=1280&format=jpg&auto=webp&quality=80"
+      "threads_id": "disabled",
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/15/lookback-lookforward-god-of-war-laufey-blogroll-1797336876923.jpg?width=1280&format=jpg&auto=webp&quality=80",
+      "threads_published_at": "2026-12-18T18:17:09.769001+00:00"
     }
   ],
-  "updated_at": "2026-12-18T18:17:08.168168+00:00"
+  "updated_at": "2026-12-18T18:17:09.769093+00:00"
 }
