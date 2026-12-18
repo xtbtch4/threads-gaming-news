@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "d75204b011ee927ff49d7892",
-      "title": "28 years later, grizzled XCOM-style WW2 tactics game Soldiers at War gets a fresh tour of duty on modern PCs",
-      "url": "https://rockpapershotgun.com/28-years-later-grizzled-xcom-style-ww2-tactics-game-soldiers-at-war-gets-a-fresh-tour-of-duty-on-modern-pcs",
-      "source": "Rock Paper Shotgun",
-      "published_at_source": "2026-11-23T18:10:20+00:00",
-      "score": 6,
-      "event_key": "soldiers-at-war-released-on-modern-pcs-by-sneg",
-      "title_ru": "Классическая пошаговая стратегия Soldiers at War вышла на современных ПК",
-      "threads_teaser_ru": "Известная пошаговая стратегия Soldiers at War получила вторую жизнь на современных ПК благодаря издателю SNEG. Игра обзавелась поддержкой актуальных ОС Windows, достижений и облачных сохранений.",
-      "telegram_message_id": "3163",
-      "telegram_url": "https://t.me/gamepulse_newss/3163",
-      "telegram_published_at": "2026-11-24T07:32:36.628242+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/soldiers-at-war.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-24T07:32:38.076990+00:00"
-    },
-    {
       "fingerprint": "cff2ee3947fc8e13352c8f48",
       "title": "Think you know games? That we liked? This year? Then join the RPS Advent Calendar Guessing Game 2026",
       "url": "https://rockpapershotgun.com/rps-advent-calendar-guessing-game-2026",
@@ -20502,7 +20485,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/18/dune-part-3-china-1797631734580.png?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-18T23:16:42.703442+00:00"
+    },
+    {
+      "fingerprint": "cc5810539cc09129f1038169",
+      "title": "Physical Media Sales Are the Highest They've Been in Years Amid PlayStation's Decision to Kill Discs in 2028",
+      "url": "https://ign.com/articles/physical-media-sales-are-the-highest-theyve-been-in-years-amid-playstations-decision-to-kill-discs-in-2028",
+      "source": "IGN",
+      "published_at_source": "2026-12-18T22:41:12+00:00",
+      "score": 8,
+      "event_key": "physical_media_sales_rise_amid_sony_disc_ban",
+      "title_ru": "Продажи физических носителей растут на фоне планов Sony отказаться от дисков",
+      "threads_teaser_ru": "Продажи винила, CD и DVD бьют рекорды, но игровая индустрия движется в обратном направлении. На фоне растущего интереса к физическим носителям Sony готовится полностью отказаться от дисков к 2028 году.",
+      "telegram_message_id": "4363",
+      "telegram_url": "https://t.me/gamepulse_newss/4363",
+      "telegram_published_at": "2026-12-18T23:32:42.421871+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/07/31/gettyimages-2186493403-1785487186283.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-18T23:16:42.703527+00:00"
+  "updated_at": "2026-12-18T23:32:42.421970+00:00"
 }
