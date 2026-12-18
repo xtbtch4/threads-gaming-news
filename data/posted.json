@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "731713c12975af9867f0dc79",
-      "title": "American Psycho Reboot Is 'Not Happening,' Director Says",
-      "url": "https://polygon.com/american-psycho-reboot-movie-update-luca-guadagnino",
-      "source": "Polygon",
-      "published_at_source": "2026-11-22T18:09:46+00:00",
-      "score": 7,
-      "event_key": "Luca Guadagnino American Psycho reboot project canceled",
-      "title_ru": "Режиссер Luca Guadagnino опроверг работу над ремейком American Psycho",
-      "threads_teaser_ru": "Режиссер Luca Guadagnino официально подтвердил, что его работа над новой версией American Psycho отменена. Несмотря на готовый сценарий, проект не будет реализован. Также стало известно о судьбе его фильма по вселенной DC.",
-      "telegram_message_id": "3104",
-      "telegram_url": "https://t.me/gamepulse_newss/3104",
-      "telegram_published_at": "2026-11-22T22:17:17.834245+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/25019298/american_psycho_bateman.jpg?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-22T22:17:19.462193+00:00"
-    },
-    {
       "fingerprint": "abdd82bb5390979fd854b4d4",
       "title": "Forget the Lighthouse, GTA 6’s Best Minigame Is a Full-Blown Zombie Shooter That Will Take You Hours To Beat",
       "url": "https://ign.com/articles/forget-the-lighthouse-gta-6s-best-minigame-is-a-full-blown-zombie-shooter-that-will-take-you-hours-to-beat",
@@ -20497,7 +20480,23 @@
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22688609/InkeeWang_210625_ecl1087_Steam_0001.jpg?w=1600&h=900&fit=crop",
       "video_url": "https://video.polygonimages.com/2026/12/exodus-tga-interview-1797528271.mp4",
       "threads_published_at": "2026-12-18T01:17:25.455845+00:00"
+    },
+    {
+      "fingerprint": "05d03ee1ee5027def53e2acf",
+      "title": "When Will PS6 Come Out? Sony Says PS5 Is Doing So Well, It Doesn't Need to 'Push a Generational Transition Aggressively'",
+      "url": "https://ign.com/articles/ps6-not-planned-for-a-while",
+      "source": "IGN",
+      "published_at_source": "2026-12-17T18:24:27+00:00",
+      "score": 6,
+      "event_key": "sony executive comments on future ps6 console release",
+      "title_ru": "Sony не спешит с выпуском PS6",
+      "threads_teaser_ru": "Sony не видит смысла торопиться с выпуском PS6. Генеральный директор компании Хироки Тотоки отметил, что PS5 продолжает успешно продаваться и компания не чувствует давления, требующего скорой смены поколений. Что известно о стратегии производителя — в нашем посте.",
+      "telegram_message_id": "4304",
+      "telegram_url": "https://t.me/gamepulse_newss/4304",
+      "telegram_published_at": "2026-12-18T01:32:25.396971+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2025/02/26/ps5console-1740609475402.jpeg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-18T01:17:25.455961+00:00"
+  "updated_at": "2026-12-18T01:32:25.397075+00:00"
 }
