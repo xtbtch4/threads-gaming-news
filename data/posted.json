@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "91059500d8f27c2f8ee2fa32",
-      "title": "How to Play Grand Theft Auto VI in the Cloud and with Remote Play",
-      "url": "https://news.xbox.com/en-us/2026/11/23/grand-theft-auto-vi-xbox-cloud-and-remote-play",
-      "source": "Xbox Wire",
-      "published_at_source": "2026-11-23T21:36:20+00:00",
-      "score": 13,
-      "event_key": "gta-vi-xbox-cloud-gaming-remote-play",
-      "title_ru": "Как играть в Grand Theft Auto VI через облако и Remote Play",
-      "threads_teaser_ru": "Игра Grand Theft Auto VI поддерживает Xbox Cloud Gaming и Remote Play, позволяя стримить проект из облака на консоли Xbox или запускать его на мобильных устройствах, ПК и портативных консолях.",
-      "telegram_message_id": "3130",
-      "telegram_url": "https://t.me/gamepulse_newss/3130",
-      "telegram_published_at": "2026-11-23T22:02:19.028952+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/06/GTA-6-Official_Cover_Art_landscape-c3e36df9ed6c80b13d50.jpg",
-      "threads_published_at": "2026-11-23T22:02:20.376487+00:00"
-    },
-    {
       "fingerprint": "26a712d5ed4ba0a2ab30a1ab",
       "title": "YouTuber Discovers Wild GTA 6 Easter Egg, Cracks Code in Just 3 Days to Reveal Brilliant Surprise",
       "url": "https://ign.com/articles/gta-6-easter-egg-danny-dyer-kent-paul",
@@ -20501,7 +20484,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/ss_0b0dbcb1c7f1cf7dfeb98716e3ef92d42ac3b95b.1920x1080.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-18T14:47:22.130670+00:00"
+    },
+    {
+      "fingerprint": "fc19a2eaa9812b6105fe5bb5",
+      "title": "Next Week on XBOX: New Games for December 21 to 25",
+      "url": "https://news.xbox.com/en-us/2026/12/18/next-week-on-xbox-new-games-for-december-21-to-25",
+      "source": "Xbox Wire",
+      "published_at_source": "2026-12-18T15:00:00+00:00",
+      "score": 16,
+      "event_key": "new xbox games December 21 to 25",
+      "title_ru": "Игры для Xbox с 21 по 25 декабря",
+      "threads_teaser_ru": "Стал известен список новых игр, которые выйдут на Xbox с 21 по 25 декабря. В подборку вошли симуляторы, экшен-платформеры, пошаговые стратегии и головоломки для консолей и PC.",
+      "telegram_message_id": "4330",
+      "telegram_url": "https://t.me/gamepulse_newss/4330",
+      "telegram_published_at": "2026-12-18T15:02:58.878940+00:00",
+      "threads_id": null,
+      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/nwox-hero-5064344ecc5c31f99441.jpg"
     }
   ],
-  "updated_at": "2026-12-18T14:47:22.130755+00:00"
+  "updated_at": "2026-12-18T15:02:58.879027+00:00"
 }
