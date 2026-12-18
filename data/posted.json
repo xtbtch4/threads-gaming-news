@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "a574514d3244317a5eeefdd8",
-      "title": "Nintendo Switch Online + Expansion Pack November Update – News – Nintendo Official Site",
-      "url": "https://nintendo.com/us/whatsnew/a-storm-is-brewing-heres-the-latest-update-for-nintendo-switch-online-expansion-pack-members",
-      "source": "Nintendo",
-      "published_at_source": "2026-11-23T17:00:00+00:00",
-      "score": 14,
-      "event_key": "nintendo switch online expansion pack november update switch 2",
-      "title_ru": "Обновление Nintendo Switch Online + Expansion Pack для Nintendo Switch 2",
-      "threads_teaser_ru": "Подписчики Nintendo Switch Online + Expansion Pack с консолью Nintendo Switch 2 получили доступ к новой классической игре с Nintendo GameCube 2001 года.",
-      "telegram_message_id": "3140",
-      "telegram_url": "https://t.me/gamepulse_newss/3140",
-      "telegram_published_at": "2026-11-24T01:46:45.032870+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets.nintendo.com/image/upload/v1643742733/ncom/global/social-share.jpg",
-      "threads_published_at": "2026-11-24T01:46:46.433335+00:00"
-    },
-    {
       "fingerprint": "d23052415732ed2db013f345",
       "title": "GTA 6 Players Are Convinced Rockstar Painted a Fake Tunnel Just to Trick Them Into a Looney Tunes-Style Crash",
       "url": "https://ign.com/articles/gta-6-players-are-convinced-rockstar-painted-a-fake-tunnel-just-to-trick-them-into-a-looney-tunes-style-crash",
@@ -20501,7 +20484,24 @@
       "threads_id": "disabled",
       "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Nano-Hero-a748c3dd5d5c1ea35d35.jpg",
       "threads_published_at": "2026-12-18T17:17:13.568032+00:00"
+    },
+    {
+      "fingerprint": "e312a84df2922cfa6670ed39",
+      "title": "Everything We Know About the PS6, Sony’s Next-Gen Console",
+      "url": "https://polygon.com/ps6-playstation-6-release-date-price",
+      "source": "Polygon",
+      "published_at_source": "2026-12-18T17:22:43+00:00",
+      "score": 14,
+      "event_key": "PlayStation 6 release date price and specs details",
+      "title_ru": "Всё, что известно о PlayStation 6",
+      "threads_teaser_ru": "Выход PlayStation 6 может состояться в 2028 или 2029 году из-за кризиса памяти. Ожидается, что консоль обойдется как минимум в 1000 долларов и будет полностью цифровой.",
+      "telegram_message_id": "4340",
+      "telegram_url": "https://t.me/gamepulse_newss/4340",
+      "telegram_published_at": "2026-12-18T17:32:26.235297+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2024/10/ps5-pro-games-list.jpg?w=1600&h=900&fit=crop",
+      "video_url": "https://video.polygonimages.com/2026/09/pio-episode-2-final-1788303679.mp4"
     }
   ],
-  "updated_at": "2026-12-18T17:17:13.568126+00:00"
+  "updated_at": "2026-12-18T17:32:26.235398+00:00"
 }
