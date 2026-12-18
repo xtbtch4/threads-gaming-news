@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "38b80a64f53f64fb2b0f0bd6",
-      "title": "Naughty Dog Dev: GTA 6 Appears to Him as ‘as a Bugatti Veyron Would to a Nervous Victorian Child’",
-      "url": "https://ign.com/articles/naughty-dog-dev-gta-6-appears-to-him-as-as-a-bugatti-veyron-would-to-a-nervous-victorian-child",
-      "source": "IGN",
-      "published_at_source": "2026-11-23T07:58:42+00:00",
-      "score": 11,
-      "event_key": "developers-stunned-by-gta-6-technical-achievement",
-      "title_ru": "Разработчики из разных студий поражены технологическим уровнем GTA 6",
-      "threads_teaser_ru": "Разработчики из Naughty Dog, Payday 2 и других студий поделились впечатлениями от релиза GTA 6. Опытные создатели игр признались, что поражены технологическим уровнем и масштабом проекта.",
-      "telegram_message_id": "3117",
-      "telegram_url": "https://t.me/gamepulse_newss/3117",
-      "telegram_published_at": "2026-11-23T08:02:29.542596+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/18/g-blog-6-1795002008156.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-23T08:02:31.486303+00:00"
-    },
-    {
       "fingerprint": "d50e5f2b512489a5795e5d09",
       "title": "Activision patents AI voice system that learns from in-game chat and creates audio for NPCs who can even speak in place of you",
       "url": "https://eurogamer.net/activision-ai-voice-chat-npc-patent",
@@ -20499,7 +20482,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/dune.jpeg?w=1600&h=900&fit=crop",
       "threads_published_at": "2026-12-18T11:02:42.264115+00:00"
+    },
+    {
+      "fingerprint": "85f049c9b269baea1c272355",
+      "title": "Denshattack's biggest update in months adds Rhythm Showdown mode, a musical note-matcher based on the campaign's Guitar Hero tribute level",
+      "url": "https://rockpapershotgun.com/denshattacks-biggest-update-in-months-adds-rhythm-showdown-mode-a-musical-note-matcher-based-on-the-campaigns-guitar-hero-tribute-level",
+      "source": "Rock Paper Shotgun",
+      "published_at_source": "2026-12-18T11:31:10+00:00",
+      "score": 10,
+      "event_key": "denshattack_rhythm_showdown_update_undercoders",
+      "title_ru": "Denshattack получил крупнейшее обновление с режимом Rhythm Showdown",
+      "threads_teaser_ru": "Для Denshattack вышло крупное обновление, добавляющее режим Rhythm Showdown на основе музыкального уровня из кампании. В нем игроков ждут треки вроде Set For Destruction и Densha ni notte ne от Tee Lopes.",
+      "telegram_message_id": "4317",
+      "telegram_url": "https://t.me/gamepulse_newss/4317",
+      "telegram_published_at": "2026-12-18T11:32:53.697578+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/Denshattack-Rhythm-Showdown.jpeg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-18T11:02:42.264213+00:00"
+  "updated_at": "2026-12-18T11:32:53.697682+00:00"
 }
