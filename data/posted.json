@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "3b6ea502fab4e1a822bbe793",
-      "title": "Might and Magic meets, er, paper in sunny new RPG Rise of Furax, a turn-based island tale that is entirely drawn by hand",
-      "url": "https://rockpapershotgun.com/might-and-magic-meets-er-paper-in-sunny-new-rpg-rise-of-furax-a-turn-based-island-tale-that-is-entirely-drawn-by-hand",
-      "source": "Rock Paper Shotgun",
-      "published_at_source": "2026-11-23T17:30:00+00:00",
-      "score": 9,
-      "event_key": "rise of furax hand drawn rpg announced",
-      "title_ru": "Анонсирован пошаговый RPG-дюнжен-кроулер Rise of Furax",
-      "threads_teaser_ru": "Анонсирована новая пошаговая RPG Rise of Furax с полностью рисованной от руки графикой. Игрокам предстоит исследовать острова, сражаться в пошаговом режиме и решать загадки от первого лица.",
-      "telegram_message_id": "3149",
-      "telegram_url": "https://t.me/gamepulse_newss/3149",
-      "telegram_published_at": "2026-11-24T04:02:44.667959+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/rise-of-furax.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-24T04:02:46.218162+00:00"
-    },
-    {
       "fingerprint": "363b290fa2cd7d1c68492b37",
       "title": "GTA 6: All The Secret Controls And Gameplay Features You Might Have Missed",
       "url": "https://gamespot.com/articles/gta-6-all-the-secret-controls-and-gameplay-features-you-might-have-missed",
@@ -20503,7 +20486,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/the-3ds-helped-amber-glenn-chase-her-dreams.png?w=1200&h=675&fit=crop",
       "threads_published_at": "2026-12-18T19:32:25.546132+00:00"
+    },
+    {
+      "fingerprint": "3bbb59280607aef766ee6dc3",
+      "title": "Spligate Dev Teases New Games After Last Projects Failed, And They Won’t Be Live-Service",
+      "url": "https://gamespot.com/articles/spligate-dev-teases-new-games-after-last-projects-failed-and-they-wont-be-live-service",
+      "source": "GameSpot",
+      "published_at_source": "2026-12-18T19:07:55+00:00",
+      "score": 9,
+      "event_key": "1047-games-teases-new-non-live-service-games",
+      "title_ru": "Авторы Splitgate тизерят новые игры, которые не будут live-service",
+      "threads_teaser_ru": "Студия 1047 Games после проблем со Splitgate перешла к созданию небольших независимых игр без live-service элементов. Все подробности о новых проектах авторы пообещали раскрыть в 2027 году.",
+      "telegram_message_id": "4349",
+      "telegram_url": "https://t.me/gamepulse_newss/4349",
+      "telegram_published_at": "2026-12-18T19:47:07.476162+00:00",
+      "threads_id": null,
+      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/empulse.jpg?w=300"
     }
   ],
-  "updated_at": "2026-12-18T19:32:25.546228+00:00"
+  "updated_at": "2026-12-18T19:47:07.476262+00:00"
 }
