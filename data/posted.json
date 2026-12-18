@@ -20497,9 +20497,10 @@
       "telegram_message_id": "4327",
       "telegram_url": "https://t.me/gamepulse_newss/4327",
       "telegram_published_at": "2026-12-18T14:17:01.790325+00:00",
-      "threads_id": null,
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/11/zelda_movie_link-1.jpg?w=1600&h=900&fit=crop"
+      "threads_id": "disabled",
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/11/zelda_movie_link-1.jpg?w=1600&h=900&fit=crop",
+      "threads_published_at": "2026-12-18T14:17:03.262608+00:00"
     }
   ],
-  "updated_at": "2026-12-18T14:17:01.790410+00:00"
+  "updated_at": "2026-12-18T14:17:03.262695+00:00"
 }
