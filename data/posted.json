@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "c80e47bf6932d6711af90286",
-      "title": "Call of Duty's Player Count Dropped by Over 40% Following GTA 6's Release, According to Analysts",
-      "url": "https://ign.com/articles/call-of-dutys-player-count-dropped-by-over-40-following-gta-6s-release-according-to-analysts",
-      "source": "IGN",
-      "published_at_source": "2026-11-23T23:37:01+00:00",
-      "score": 11,
-      "event_key": "Call of Duty player count drop after GTA 6 release",
-      "title_ru": "Аналитики сообщили о падении аудитории Call of Duty на 42% после релиза GTA 6",
-      "threads_teaser_ru": "Релиз GTA 6 заметно ударил по показателям Call of Duty: ежедневный онлайн серии упал на 42%, снизившись до 4,4 млн человек. Больше всего пострадала версия игры для PS5, где отток аудитории составил 44%.",
-      "telegram_message_id": "3136",
-      "telegram_url": "https://t.me/gamepulse_newss/3136",
-      "telegram_published_at": "2026-11-24T00:17:09.895719+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/23/gta-6-jason-and-lucia-cigar-1795473956655.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-24T00:17:11.208358+00:00"
-    },
-    {
       "fingerprint": "1214cf7b916403e246cd64d6",
       "title": "GTA 6 Was Biggest Launch in PlayStation History",
       "url": "https://ign.com/articles/gta-6-was-biggest-launch-in-playstation-history",
@@ -20501,7 +20484,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/ace-combat-8_mcMTaoQ.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-18T16:16:50.911089+00:00"
+    },
+    {
+      "fingerprint": "e9ea2b690b244e8463275ee0",
+      "title": "Battlefield 6 - Community Update - Happy Holidays and Happy 2027!",
+      "url": "https://ea.com/games/battlefield/battlefield-6/news/battlefield-6-community-update-happy-holidays-and-happy-2027",
+      "source": "Battlefield Studios / DICE",
+      "published_at_source": "2026-12-18T16:00:00+00:00",
+      "score": 13,
+      "event_key": "battlefield-studios-holiday-update-2026-tis-the-battle",
+      "title_ru": "Battlefield Studios подвела итоги года и анонсировала событие Tis the Battle",
+      "threads_teaser_ru": "Battlefield Studios подвели итоги года для Battlefield 6 и REDSEC, а также рассказали о планах на праздники. С 22 декабря по 4 января пройдет событие Tis the Battle с ежедневными наградами.",
+      "telegram_message_id": "4336",
+      "telegram_url": "https://t.me/gamepulse_newss/4336",
+      "telegram_published_at": "2026-12-18T16:32:47.057219+00:00",
+      "threads_id": null,
+      "image_url": "https://drop-assets.ea.com/images/4XZkhQHRsVcZJ8p9U6zfwm/58fc6c271e229ad3ba4eea7071466bcf/BF6-CMTY-CU-KJ101226-EN.jpg?im=AspectCrop=(16,9),xPosition=0.5,yPosition=0.5"
     }
   ],
-  "updated_at": "2026-12-18T16:16:50.911179+00:00"
+  "updated_at": "2026-12-18T16:32:47.057320+00:00"
 }
