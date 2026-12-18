@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "f9d6912a0cd21a6265cfeb94",
-      "title": "Goodbye, Mandy: GTA 6 Players Are Already Obsessed With Someone Else",
-      "url": "https://polygon.com/gta-6-vicki-chapter-2-girls-trip",
-      "source": "Polygon",
-      "published_at_source": "2026-11-23T21:29:19+00:00",
-      "score": 12,
-      "event_key": "Grand Theft Auto 6 players obsess over new character Vicki",
-      "title_ru": "Игроки в Grand Theft Auto 6 переключили внимание с Мэнди на Вики",
-      "threads_teaser_ru": "Похоже, в Grand Theft Auto 6 сменилась любимица игроков. Фанаты, которые на старте были одержимы соседкой Джейсона по имени Мэнди, теперь массово обсуждают Вики из второй главы. Рассказываем, чем именно она покорила сообщество и кто подарил ей голос.",
-      "telegram_message_id": "3133",
-      "telegram_url": "https://t.me/gamepulse_newss/3133",
-      "telegram_published_at": "2026-11-23T23:32:54.623499+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/lucia_caminos_06.jpg?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-23T23:32:56.435987+00:00"
-    },
-    {
       "fingerprint": "8b5229185f8f4e1b09c24f21",
       "title": "This GTA 6 Glitch (Almost) Ruined The Game’s Most Iconic Scene",
       "url": "https://gamespot.com/articles/this-gta-6-glitch-almost-ruined-the-games-most-iconic-scene",
@@ -20501,7 +20484,23 @@
       "threads_id": "disabled",
       "image_url": "https://blog.playstation.com/tachyon/2026/12/73e5e0c7ddfc0225e3b1ac97e3b8df73fc81c52b.jpg",
       "threads_published_at": "2026-12-18T15:32:29.646387+00:00"
+    },
+    {
+      "fingerprint": "0293eb571235e79bd7b32fe0",
+      "title": "Paradox reportedly tell staff genAI use is a \"company direction\" rather than a \"personal choice\" in what sounds like the most boneheaded presentation ever given",
+      "url": "https://rockpapershotgun.com/paradox-reportedly-tell-staff-genai-use-is-a-company-direction-rather-than-a-personal-choice-in-what-sounds-like-the-most-boneheaded-presentation-ever-given",
+      "source": "Rock Paper Shotgun",
+      "published_at_source": "2026-12-18T12:15:00+00:00",
+      "score": 11,
+      "event_key": "paradox-mandatory-genai-use-staff-presentation",
+      "title_ru": "Paradox назвала использование генеративного ИИ обязательным направлением для сотрудников",
+      "threads_teaser_ru": "Издатель Crusader Kings и Stellaris дал понять сотрудникам, что использование генеративного ИИ теперь является обязательным направлением компании, а не личным выбором, что вызвало внутренние споры и критику.",
+      "telegram_message_id": "4333",
+      "telegram_url": "https://t.me/gamepulse_newss/4333",
+      "telegram_published_at": "2026-12-18T15:47:03.746245+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/crusader-kings-3-by-god-alone-key-art.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-18T15:32:29.646475+00:00"
+  "updated_at": "2026-12-18T15:47:03.746329+00:00"
 }
