@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "34ba5c4128485481aa1fe3bf",
-      "title": "34 Years Later, the Best 'Far Side' Quote Will Still Leave You Speechless",
-      "url": "https://polygon.com/best-far-side-quote",
-      "source": "Polygon",
-      "published_at_source": "2026-11-23T02:34:17+00:00",
-      "score": 5,
-      "event_key": "Gary Larson The Far Side best quote analysis",
-      "title_ru": "Автор Polygon выбрал лучшую цитату из комиксов The Far Side",
-      "threads_teaser_ru": "Брайан ВанХукер из Polygon проанализировал комиксы The Far Side Гэри Ларсона и выбрал лучшую цитату из серии. Ей стала фраза 1992 года о дереве и миме, которая, в отличие от большинства работ автора, понятна без визуальной составляющей.",
-      "telegram_message_id": "3114",
-      "telegram_url": "https://t.me/gamepulse_newss/3114",
-      "telegram_published_at": "2026-11-23T03:34:01.954921+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/screen-shot-2026-10-15-at-1-27-56-pm.jpg?w=1200&h=675&fit=crop",
-      "threads_published_at": "2026-11-23T03:34:03.966533+00:00"
-    },
-    {
       "fingerprint": "fb625850f4d61df8cb8fcf3f",
       "title": "Clair Obscur: Expedition 33 ‘A Painted Symphony’ Officially Returns in 2027",
       "url": "https://polygon.com/clair-obscur-expedition-33-painted-symphony-2027-dates-locations",
@@ -20499,7 +20482,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/guild-wars-3-vahti.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-18T09:32:38.888716+00:00"
+    },
+    {
+      "fingerprint": "d3e27c3f65fe85d646b0a5f4",
+      "title": "GTA 6 Exploit Lets You Permanently Register a Tank, Or Any Other Restricted Vehicle of Your Choice",
+      "url": "https://ign.com/articles/gta-6-how-to-register-a-tank-forbidden-vehicles-exploit",
+      "source": "IGN",
+      "published_at_source": "2026-12-18T09:17:05+00:00",
+      "score": 9,
+      "event_key": "gta-6-vehicle-registration-exploit",
+      "title_ru": "В GTA 6 нашли баг для регистрации танков и другого запрещенного транспорта",
+      "threads_teaser_ru": "В GTA 6 обнаружили баг, который позволяет навсегда зарегистрировать в гараже танк или любой другой запрещенный транспорт. Эксплойт работает лишь единожды и требует прохождения определенного момента второй главы сюжета.",
+      "telegram_message_id": "4314",
+      "telegram_url": "https://t.me/gamepulse_newss/4314",
+      "telegram_published_at": "2026-12-18T10:02:24.759060+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/17/gta-6-car-1797505820480.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-18T09:32:38.888819+00:00"
+  "updated_at": "2026-12-18T10:02:24.759141+00:00"
 }
