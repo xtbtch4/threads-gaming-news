@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "96176afa55c6eba31600a167",
-      "title": "Activision calls Banjo-Kazooie one of its \"iconic gaming franchises,\" raising hopes for long-awaited new game",
-      "url": "https://eurogamer.net/activision-banjo-kazooie-iconic-gaming-franchise",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-23T19:22:30+00:00",
-      "score": 10,
-      "event_key": "activision_mentions_banjo_kazooie_in_job_listing",
-      "title_ru": "Activision назвала Banjo-Kazooie своей франшизой",
-      "threads_teaser_ru": "Новая вакансия Activision упоминает Banjo-Kazooie среди знаковых франшиз компании. Это подняло надежды фанатов на возможное возвращение серии, находящейся на перерыве со времен Xbox 360.",
-      "telegram_message_id": "3147",
-      "telegram_url": "https://t.me/gamepulse_newss/3147",
-      "telegram_published_at": "2026-11-24T03:32:05.467614+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/bj-freezeezy.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-24T03:32:06.890842+00:00"
-    },
-    {
       "fingerprint": "e9722f6a92d5a14bf47b9d01",
       "title": "Nightdive's Thief remaster will make the most \"infamous\" Thief Gold level a little less maddening, by \"just kind of pointing the player in the right direction\"",
       "url": "https://rockpapershotgun.com/nightdives-thief-remaster-will-make-the-most-infamous-thief-gold-level-a-little-less-maddening-by-just-kind-of-pointing-the-player-in-the-right-direction",
@@ -20503,7 +20486,23 @@
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/alia-anya-talyor-joy-sits-next-to-paul-atreides-timothee-chalamet-in-dune-part-3.jpeg?w=1600&h=900&fit=crop",
       "video_url": "https://video.polygonimages.com/2026/10/dune-part-three-final-trailer-1793120916.mp4",
       "threads_published_at": "2026-12-18T19:03:15.657952+00:00"
+    },
+    {
+      "fingerprint": "cab090f0266234619f6eecac",
+      "title": "Get Beginner’s Town-Building Item Sets in Pokémon Pokopia! - News - Nintendo Official Site",
+      "url": "https://nintendo.com/us/whatsnew/get-beginners-town-building-item-sets-in-pokemon-pokopia",
+      "source": "Nintendo",
+      "published_at_source": "2026-12-18T17:00:00+00:00",
+      "score": 11,
+      "event_key": "pokemon pokopia beginner town building item sets distribution",
+      "title_ru": "Наборы предметов для Pokémon Pokopia",
+      "threads_teaser_ru": "Для Pokémon Pokopia стали доступны три бесплатных набора предметов для обустройства города. Акция продлится до 12 января 2027 года на Nintendo Switch 2.",
+      "telegram_message_id": "4347",
+      "telegram_url": "https://t.me/gamepulse_newss/4347",
+      "telegram_published_at": "2026-12-18T19:17:04.542923+00:00",
+      "threads_id": null,
+      "image_url": "https://assets.nintendo.com/image/upload/v1643742733/ncom/global/social-share.jpg"
     }
   ],
-  "updated_at": "2026-12-18T19:03:15.658078+00:00"
+  "updated_at": "2026-12-18T19:17:04.543015+00:00"
 }
