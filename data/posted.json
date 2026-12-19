@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "0d8c25f93082c17e3381ca1c",
-      "title": "Go To Hell In GTA 6 (And Get A Permanent Health Boost)",
-      "url": "https://gamespot.com/videos/go-to-hell-in-gta-6-and-get-a-permanent-health-boost",
-      "source": "GameSpot",
-      "published_at_source": "2026-11-25T01:00:00+00:00",
-      "score": 12,
-      "event_key": "secret hell encounter permanent health boost in GTA 6",
-      "title_ru": "Секретный бонус здоровья в GTA 6",
-      "threads_teaser_ru": "В открытом мире Grandтельств GTA 6 от Rockstar можно отыскать секретное и детальное событие, связанное с путешествием в ад. Такой необычный визит приносит игрокам полезную награду в виде постоянного бонуса к здоровью.",
-      "telegram_message_id": "3201",
-      "telegram_url": "https://t.me/gamepulse_newss/3201",
-      "telegram_published_at": "2026-11-25T01:02:36.886600+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/11/GTAVI_GoToHell_20261124_v3.jpg?w=300",
-      "threads_published_at": "2026-11-25T01:02:38.266747+00:00"
-    },
-    {
       "fingerprint": "4f709aeb9c70269b7b559c5c",
       "title": "I Watched GTA 6's In-Game TV Shows For Hours, They're Absolutely Wild",
       "url": "https://ign.com/articles/i-watched-gta-6s-in-game-tv-shows-for-hours-theyre-absolutely-wild",
@@ -20508,7 +20491,23 @@
       "threads_id": "disabled",
       "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/chikorita-img-2-2x.webp?w=300",
       "threads_published_at": "2026-12-19T22:17:03.480913+00:00"
+    },
+    {
+      "fingerprint": "beb41ab1b9df96e4b26e77b4",
+      "title": "Vampire Party is the latest Vampire Survivors spin-off that is seemingly, of all things, an homage to a PS1 party game from Konami you probably haven't heard of",
+      "url": "https://rockpapershotgun.com/vampire-party-is-the-latest-vampire-survivors-spin-off-that-is-seemingly-of-all-things-an-homage-to-a-ps1-party-game-from-konami-you-probably-havent-heard-of",
+      "source": "Rock Paper Shotgun",
+      "published_at_source": "2026-12-19T22:55:00+00:00",
+      "score": 12,
+      "event_key": "poncle announces vampire party spin off",
+      "title_ru": "Анонсирована Vampire Party — новая игра во вселенной Vampire Survivors",
+      "threads_teaser_ru": "Студия poncle анонсировала Vampire Party — необычный спин-офф Vampire Survivors, вдохновленный классической партийной игрой Poy Poy с PS1. До четырех участников смогут бросать друг в друга камни и спецприемы.",
+      "telegram_message_id": "4401",
+      "telegram_url": "https://t.me/gamepulse_newss/4401",
+      "telegram_published_at": "2026-12-19T23:46:55.448057+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/vampire-party.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-19T22:17:03.481004+00:00"
+  "updated_at": "2026-12-19T23:46:55.448151+00:00"
 }
