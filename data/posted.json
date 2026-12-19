@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "460375f7c2a5f9711cf92f7c",
-      "title": "Microsoft reportedly looked into killing paid multiplayer for next-gen Xbox Helix consoles",
-      "url": "https://eurogamer.net/xbox-live-helix-killing-paid-membership",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-24T10:02:10+00:00",
-      "score": 11,
-      "event_key": "microsoft-considered-removing-paid-multiplayer-for-xbox-helix",
-      "title_ru": "Microsoft рассматривала отмену платного мультиплеера для консоли Xbox Helix",
-      "threads_teaser_ru": "Сообщается, что Microsoft планировала отказаться от платного мультиплеера для консоли следующего поколения Xbox Helix, но позже изменила свое решение из-за смены руководства и других факторов.",
-      "telegram_message_id": "3171",
-      "telegram_url": "https://t.me/gamepulse_newss/3171",
-      "telegram_published_at": "2026-11-24T10:02:47.577905+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/sharma-gold.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-24T10:02:49.078705+00:00"
-    },
-    {
       "fingerprint": "828636f6ba4f7bb93e156ec1",
       "title": "\"Don't let this happen again\": GTA 6 hacker who pleaded guilty to 2022 Rockstar Games breach released under supervision",
       "url": "https://rockpapershotgun.com/dont-let-this-happen-again-gta-6-hacker-who-pleaded-guilty-to-2022-rockstar-games-breach-released-under-supervision",
@@ -20505,7 +20488,23 @@
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/19820794/avengers_endgame_battle_heroes_shot.jpg?w=1600&h=900&fit=crop",
       "video_url": "https://video.polygonimages.com/2026/07/avengers-doomsday-official-trailer-in-theaters-december-18-1784554813.mp4",
       "threads_published_at": "2026-12-19T01:17:06.969642+00:00"
+    },
+    {
+      "fingerprint": "bdd4d1f8a820cbc8dce03d96",
+      "title": "Expanding the Worlds of Halo and Warcraft with Skydance",
+      "url": "https://news.xbox.com/en-us/2026/12/18/expanding-the-worlds-of-halo-and-warcraft-with-skydance",
+      "source": "Xbox Wire",
+      "published_at_source": "2026-12-19T01:42:00+00:00",
+      "score": 12,
+      "event_key": "skydance expanding halo and warcraft adaptations",
+      "title_ru": "Skydance адаптирует Halo и Warcraft для кино и телевидения",
+      "threads_teaser_ru": "Xbox и Skydance расширяют сотрудничество: по Halo снимут первый полнометражный фильм, а вселенную Warcraft ждет телевизионный сериал.",
+      "telegram_message_id": "4371",
+      "telegram_url": "https://t.me/gamepulse_newss/4371",
+      "telegram_published_at": "2026-12-19T01:46:57.073545+00:00",
+      "threads_id": null,
+      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2027/12/XBOX_SKYDANCE_BW_1920x1080_12_18_2026-ed84a57ed3b4cb590a6c.jpg"
     }
   ],
-  "updated_at": "2026-12-19T01:17:06.969755+00:00"
+  "updated_at": "2026-12-19T01:46:57.073649+00:00"
 }
