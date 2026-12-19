@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "e89b497e48a3db36197149d2",
-      "title": "Finally, some former Valorant and Sky devs have answered the call for a Peak-style platformer about throwing a cat through a hole in spacetime",
-      "url": "https://rockpapershotgun.com/finally-some-former-valorant-and-sky-devs-have-answered-the-call-for-a-peak-style-platformer-about-throwing-a-cat-through-a-hole-in-spacetime",
-      "source": "Rock Paper Shotgun",
-      "published_at_source": "2026-11-23T16:10:00+00:00",
-      "score": 6,
-      "event_key": "former-valorant-and-sky-devs-announce-whisk",
-      "title_ru": "Анонсирован кооперативный платформер Whisk от бывших разработчиков Valorant и Sky: Children of Light",
-      "threads_teaser_ru": "Бывшие авторы Valorant и Sky: Children of Light анонсировали кооперативный платформер Whisk, где нужно забраться на гору, перебрасывая спящую кошку в шаре через разрывы в реальности. Демо уже доступно в Steam.",
-      "telegram_message_id": "3165",
-      "telegram_url": "https://t.me/gamepulse_newss/3165",
-      "telegram_published_at": "2026-11-24T08:02:29.061979+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/Whisk.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-24T08:02:30.492552+00:00"
-    },
-    {
       "fingerprint": "2885773304ab003f41c8bf48",
       "title": "OtterBox’s Black Friday Sale Takes 30% Off More Than Just Phone Cases",
       "url": "https://ign.com/articles/otterbox-black-friday-sale-2026",
@@ -20502,7 +20485,23 @@
       "threads_id": "disabled",
       "image_url": "https://www.gamespot.com/wp-content/uploads/2026/12/fanatical-dune-awakening-all-dlc-deal.jpg?w=300",
       "threads_published_at": "2026-12-18T23:46:59.277942+00:00"
+    },
+    {
+      "fingerprint": "7fe124f86516fd664f172156",
+      "title": "Toshiba’s G700 Series ArtVision TVs Are Ready to Remodel Your Living Room",
+      "url": "https://ign.com/articles/toshiba-g700-series-artvision-tvs-ready-to-remodel-your-living-room",
+      "source": "IGN",
+      "published_at_source": "2026-12-18T23:25:00+00:00",
+      "score": 9,
+      "event_key": "toshiba-g700-series-artvision-tvs-announced",
+      "title_ru": "Toshiba анонсировала линейку телевизоров G700 Series ArtVision",
+      "threads_teaser_ru": "Toshiba представила линейку телевизоров G700 Series ArtVision с дизайном под картины, антибликовым QLED-экраном и поддержкой 165 Гц для игр. Устройства доступны на Amazon в трех размерах.",
+      "telegram_message_id": "4365",
+      "telegram_url": "https://t.me/gamepulse_newss/4365",
+      "telegram_published_at": "2026-12-19T00:02:45.002245+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/18/toshibag700artvision-1797627715118.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-18T23:46:59.278031+00:00"
+  "updated_at": "2026-12-19T00:02:45.002344+00:00"
 }
