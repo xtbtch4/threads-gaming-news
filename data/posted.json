@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "2885773304ab003f41c8bf48",
-      "title": "OtterBox’s Black Friday Sale Takes 30% Off More Than Just Phone Cases",
-      "url": "https://ign.com/articles/otterbox-black-friday-sale-2026",
-      "source": "IGN",
-      "published_at_source": "2026-11-23T23:55:00+00:00",
-      "score": 5,
-      "event_key": "OtterBox Black Friday sale 2026",
-      "title_ru": "OtterBox запустила распродажу в честь Black Friday со скидкой 30%",
-      "threads_teaser_ru": "OtterBox проводит распродажу к Black Friday: до 29 ноября на аксессуары действует скидка 30%. Под акцию попали не только чехлы и защитные стекла для современных смартфонов, но и зарядные устройства, подходящие в том числе для портативных игровых ПК и Switch 2.",
-      "telegram_message_id": "3166",
-      "telegram_url": "https://t.me/gamepulse_newss/3166",
-      "telegram_published_at": "2026-11-24T08:17:16.596944+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/20/untitled-design-23-1795133298500.png?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-24T08:17:18.500415+00:00"
-    },
-    {
       "fingerprint": "c75608906911dbda18cf9a1c",
       "title": "Legendary Critical Role Cast Members Officially Return With a Star-Studded New Guest Cast",
       "url": "https://polygon.com/critical-role-aabria-iyengar-travis-willingham-returns-campaign-4",
@@ -20502,7 +20485,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/18/toshibag700artvision-1797627715118.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-19T00:02:46.489545+00:00"
+    },
+    {
+      "fingerprint": "e5878de9e53701776a4b4966",
+      "title": "Anya Taylor-Joy’s Bizarre 'Dune 3' Performance Makes More Sense in the Sci-Fi Book",
+      "url": "https://polygon.com/dune-3-alia-anya-taylor-joy-explainer",
+      "source": "Polygon",
+      "published_at_source": "2026-12-18T20:00:18+00:00",
+      "score": 5,
+      "event_key": "dune-part-three-alia-book-origins-explainer",
+      "title_ru": "Как книги Фрэнка Герберта объясняют сюжет Dune: Part Three",
+      "threads_teaser_ru": "Поведение Алии в фильме Dune: Part Three кажется странным, но книги Frank Herbert дают этому логичное объяснение. Разбираем предысторию персонажа Anya Taylor-Joy и отличия адаптации от первоисточника.",
+      "telegram_message_id": "4366",
+      "telegram_url": "https://t.me/gamepulse_newss/4366",
+      "telegram_published_at": "2026-12-19T00:17:32.282456+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/alia-anya-taylor-joy-sits-on-a-throne-in-dune-part-3.jpeg?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-12-19T00:02:46.489641+00:00"
+  "updated_at": "2026-12-19T00:17:32.282561+00:00"
 }
