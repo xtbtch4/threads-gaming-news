@@ -20504,9 +20504,10 @@
       "telegram_message_id": "4381",
       "telegram_url": "https://t.me/gamepulse_newss/4381",
       "telegram_published_at": "2026-12-19T14:02:26.859435+00:00",
-      "threads_id": null,
-      "image_url": "https://assets-prd.ignimgs.com/2026/12/19/spidey-movies-chest-logo-1797639451943.jpg?width=1280&format=jpg&auto=webp&quality=80"
+      "threads_id": "disabled",
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/19/spidey-movies-chest-logo-1797639451943.jpg?width=1280&format=jpg&auto=webp&quality=80",
+      "threads_published_at": "2026-12-19T14:02:28.548202+00:00"
     }
   ],
-  "updated_at": "2026-12-19T14:02:26.859532+00:00"
+  "updated_at": "2026-12-19T14:02:28.548292+00:00"
 }
