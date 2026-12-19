@@ -20505,9 +20505,10 @@
       "telegram_message_id": "4399",
       "telegram_url": "https://t.me/gamepulse_newss/4399",
       "telegram_published_at": "2026-12-19T21:46:51.115149+00:00",
-      "threads_id": null,
-      "image_url": "https://assetsio.gnwcdn.com/coinflict.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+      "threads_id": "disabled",
+      "image_url": "https://assetsio.gnwcdn.com/coinflict.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "threads_published_at": "2026-12-19T21:46:52.746206+00:00"
     }
   ],
-  "updated_at": "2026-12-19T21:46:51.115253+00:00"
+  "updated_at": "2026-12-19T21:46:52.746296+00:00"
 }
