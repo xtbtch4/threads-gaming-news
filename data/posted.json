@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "e1e8f21e5c1c2e84c13280c7",
-      "title": "Nioh 3 Is Coming to XBOX in 2027",
-      "url": "https://news.xbox.com/en-us/2026/11/24/nioh-3-xbox-series-debut",
-      "source": "Xbox Wire",
-      "published_at_source": "2026-11-24T19:00:00+00:00",
-      "score": 12,
-      "event_key": "Nioh 3 coming to XBOX Series X S",
-      "title_ru": "Серия Nioh дебютирует на XBOX в 2027 году",
-      "threads_teaser_ru": "Серия Nioh впервые появится на консолях XBOX: Team NINJA подтвердили дату выхода Nioh 3 и Nioh 3: Complete Edition. Игроков ждет новая механика боя и сюжет в сеттинге феодальной Японии.",
-      "telegram_message_id": "3191",
-      "telegram_url": "https://t.me/gamepulse_newss/3191",
-      "telegram_published_at": "2026-11-24T21:32:49.842792+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/11/Nioh-3-Key-Art-Logo-1f9702a7ae1d63984be4.jpg",
-      "threads_published_at": "2026-11-24T21:32:51.206444+00:00"
-    },
-    {
       "fingerprint": "ba938b2186f8725afa948f53",
       "title": "GTA 6 Data Reveals Only 40% of Players Have Cleared Chapter 2",
       "url": "https://polygon.com/gta-6-player-data-taking-it-slow-progress",
@@ -20508,7 +20491,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/MW4_MP_003_BRANDED.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-19T16:47:06.288016+00:00"
+    },
+    {
+      "fingerprint": "765143c6a473200311b2f190",
+      "title": "Valve say no to devs wanting to set up their own Steam Next Fest style events citing their ongoing backlog problem they won't say is probably due to AI still",
+      "url": "https://rockpapershotgun.com/valve-say-no-to-devs-wanting-to-set-up-their-own-steam-next-fest-style-events-citing-their-ongoing-backlog-problem-they-wont-say-is-probably-due-to-ai-still",
+      "source": "Rock Paper Shotgun",
+      "published_at_source": "2026-12-19T16:52:00+00:00",
+      "score": 11,
+      "event_key": "valve bans third party steam next fest style events",
+      "title_ru": "Valve запретила сторонним разработчикам проводить собственные фестивали наподобие Steam Next Fest",
+      "threads_teaser_ru": "Valve запретила разработчикам проводить собственные фестивали демоверсий на фоне масштабных проблем с очередью заявок, из-за которых ранее был отменен февральский Steam Next Fest.",
+      "telegram_message_id": "4391",
+      "telegram_url": "https://t.me/gamepulse_newss/4391",
+      "telegram_published_at": "2026-12-19T17:02:15.580501+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/steam_ROoZJs3.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-19T16:47:06.288104+00:00"
+  "updated_at": "2026-12-19T17:02:15.580586+00:00"
 }
