@@ -20503,10 +20503,11 @@
       "telegram_message_id": "4378",
       "telegram_url": "https://t.me/gamepulse_newss/4378",
       "telegram_published_at": "2026-12-19T12:32:27.117541+00:00",
-      "threads_id": null,
+      "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/12/pluribus.jpg?w=1600&h=900&fit=crop",
-      "video_url": "https://video.polygonimages.com/2025/12/pluribusexodus-1764616392.mp4"
+      "video_url": "https://video.polygonimages.com/2025/12/pluribusexodus-1764616392.mp4",
+      "threads_published_at": "2026-12-19T12:32:28.750730+00:00"
     }
   ],
-  "updated_at": "2026-12-19T12:32:27.117638+00:00"
+  "updated_at": "2026-12-19T12:32:28.750834+00:00"
 }
