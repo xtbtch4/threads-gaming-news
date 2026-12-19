@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "3c7a927be626fc053e94df50",
-      "title": "Remedy CEO praises Rockstar's support for the Max Payne 1 & 2 remake and respecting Remedy's creative vision",
-      "url": "https://eurogamer.net/remedy-max-payne-1-2-remake-rockstar-relationship",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-24T15:09:20+00:00",
-      "score": 12,
-      "event_key": "Remedy CEO praises Rockstar collaboration on Max Payne remake",
-      "title_ru": "Генеральный директор Remedy высоко оценил сотрудничество с Rockstar при разработке ремейка Max Payne 1 & 2",
-      "threads_teaser_ru": "Генеральный директор Remedy Жан-Шарль Годешон рассказал о текущем партнерстве с Rockstar при работе над ремейком Max Payne 1 & 2. Руководитель студии отметил, что издатель крайне уважительно относится к их творческому видению.",
-      "telegram_message_id": "3195",
-      "telegram_url": "https://t.me/gamepulse_newss/3195",
-      "telegram_published_at": "2026-11-24T22:47:03.302425+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/max-payne-remedy.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-24T22:47:04.592169+00:00"
-    },
-    {
       "fingerprint": "867b0800d8f32b46560933d5",
       "title": "I'm not smart enough for the blocky, Factorio-esque spaceship and -station building sim Astario, but now that it's out in early access maybe you could be",
       "url": "https://rockpapershotgun.com/im-not-smart-enough-for-the-blocky-factorio-esque-spaceship-and-station-building-sim-astario-but-now-that-its-out-in-early-access-maybe-you-could-be",
@@ -20507,7 +20490,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/this-is-why-he-sounds-so-familiar-1.png?w=1200&h=675&fit=crop",
       "threads_published_at": "2026-12-19T18:32:13.571173+00:00"
+    },
+    {
+      "fingerprint": "14c887bd06442d616b41c1a7",
+      "title": "Stranger Than Heaven unusually leaves would-be PC players in purgatory for a little bit longer, as its demo won't hit our game boxes until launch",
+      "url": "https://rockpapershotgun.com/stranger-than-heaven-unusually-leaves-would-be-pc-players-in-purgatory-for-a-little-bit-longer-as-its-demo-wont-hit-our-game-boxes-until-launch",
+      "source": "Rock Paper Shotgun",
+      "published_at_source": "2026-12-17T09:09:00+00:00",
+      "score": 6,
+      "event_key": "stranger_than_heaven_pc_demo_skipped_until_launch",
+      "title_ru": "Демоверсия Stranger Than Heaven обойдет стороной ПК до релиза игры",
+      "threads_teaser_ru": "Демоверсия Stranger Than Heaven уже вышла на консолях, но ПК-игроки смогут оценить ее только в день релиза игры 15 января. Для проектов от разработчиков Like A Dragon это нетипично.",
+      "telegram_message_id": "4395",
+      "telegram_url": "https://t.me/gamepulse_newss/4395",
+      "telegram_published_at": "2026-12-19T18:47:08.018019+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/stranger-than-heaven-xbox-showcase-01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-19T18:32:13.571265+00:00"
+  "updated_at": "2026-12-19T18:47:08.018118+00:00"
 }
