@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "1ddb964165065931b08e3f14",
-      "title": "'Crazy Secretive' — GTA 6 Voice Actor Reveals Details of Rockstar's 'Humongous' NDA",
-      "url": "https://ign.com/articles/crazy-secretive-gta-6-voice-actor-reveals-details-of-rockstars-humongous-nda",
-      "source": "IGN",
-      "published_at_source": "2026-11-24T20:36:14+00:00",
-      "score": 15,
-      "event_key": "gta-6-voice-actor-nda-details-revealed",
-      "title_ru": "Актриса озвучки GTA 6 рассказала о строгом соглашении о неразглашении",
-      "threads_teaser_ru": "Актриса озвучки GTA 6 Исса Лопес сравнила подписание соглашения о неразглашении для игры с покупкой дома или автомобиля. По ее словам, проект создавался в условиях строжайшей секретности, а реплики приходилось читать с листа прямо во время записи.",
-      "telegram_message_id": "3189",
-      "telegram_url": "https://t.me/gamepulse_newss/3189",
-      "telegram_published_at": "2026-11-24T21:02:40.756576+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/24/gta-6-voice-actor-reveals-nda-1795552285222.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-24T21:02:42.210930+00:00"
-    },
-    {
       "fingerprint": "cd3495dddf20a9f242331613",
       "title": "The Steam Awards turn 10 with throwback categories and a Game of the Year Hall of Fame",
       "url": "https://eurogamer.net/steam-awards-2026-nominations-open-hall-of-fame",
@@ -20508,7 +20491,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/17/ss-4ee0fb0453908893c1f21ef7b9a80b3d3b634e83-1920x1080-1797544456329.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-19T16:17:32.045311+00:00"
+    },
+    {
+      "fingerprint": "2357fa678fefac7c7fcafa3c",
+      "title": "BioShock remake passes 1 million wishlists less than a week after its Game Awards reveal",
+      "url": "https://eurogamer.net/bioshock-remake-1-million-wishlists",
+      "source": "Eurogamer",
+      "published_at_source": "2026-12-19T16:31:10+00:00",
+      "score": 13,
+      "event_key": "bioshock remake passes 1 million wishlists",
+      "title_ru": "Ремейк BioShock собрал миллион вишлистов за неделю",
+      "threads_teaser_ru": "Ремейк BioShock преодолел отметку в 1 миллион вишлистов спустя меньше недели после анонса на The Game Awards. Игра от Certain Affinity должна выйти в начале 2028 года.",
+      "telegram_message_id": "4389",
+      "telegram_url": "https://t.me/gamepulse_newss/4389",
+      "telegram_published_at": "2026-12-19T16:32:28.079873+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/Screenshot-2026-12-19-at-16.14.18.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-19T16:17:32.045403+00:00"
+  "updated_at": "2026-12-19T16:32:28.079948+00:00"
 }
