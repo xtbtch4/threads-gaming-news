@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "b7540ff8cf82e86bc98a875f",
-      "title": "Hooded Horse's latest tactics RPG is a sequel to Symphony of War, one of 2022's undersung favourites",
-      "url": "https://rockpapershotgun.com/hooded-horses-latest-tactics-rpg-is-a-sequel-to-symphony-of-war-one-of-2022s-undersung-favourites",
-      "source": "Rock Paper Shotgun",
-      "published_at_source": "2026-11-24T14:20:40+00:00",
-      "score": 11,
-      "event_key": "Dancing Dragons Games announces Symphony of War II: Dominion",
-      "title_ru": "Анонсирована Symphony of War II: Dominion — сиквел тактической RPG 2022 года",
-      "threads_teaser_ru": "Студия Dancing Dragons Games представила Symphony of War II: Dominion — сиквел пошаговой тактики 2022 года. В продолжении, которое вновь создается на RPG Maker, игрокам предстоит управлять отрядами из более чем 100 классов юнитов, а среди новых механик заявлены морские сражения.",
-      "telegram_message_id": "3198",
-      "telegram_url": "https://t.me/gamepulse_newss/3198",
-      "telegram_published_at": "2026-11-24T23:32:53.011872+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/Symphony-of-War-2---Key-Art-No-Logo.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-24T23:32:54.287071+00:00"
-    },
-    {
       "fingerprint": "3c21c06cdf3ae690b05bfc39",
       "title": "Max Verstappen Spent 40 Hours Playing GTA 6 and Still Won the Las Vegas Grand Prix",
       "url": "https://ign.com/articles/max-verstappen-spent-40-hours-playing-gta-6-and-still-won-the-las-vegas-grand-prix",
@@ -20507,7 +20490,24 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/09/knight.jpg?w=1600&h=900&fit=crop",
       "threads_published_at": "2026-12-19T19:47:12.719852+00:00"
+    },
+    {
+      "fingerprint": "f417aff80d084a71d8592ae3",
+      "title": "Dear CD Projekt Red: Put Chappell Roan in the Cyberpunk 2077 Sequel",
+      "url": "https://polygon.com/cd-projekt-red-cyberpunk-2077-sequel-chappell-roan",
+      "source": "Polygon",
+      "published_at_source": "2026-12-19T21:00:17+00:00",
+      "score": 8,
+      "event_key": "chappell roan suggested for cyberpunk 2077 sequel cameo",
+      "title_ru": "Авторы материала предлагают добавить Chappell Roan в сиквел Cyberpunk 2077",
+      "threads_teaser_ru": "После того как Lady Gaga появилась в трейлере The Witcher 4, в сети задумались о других звездных камео. Автор Polygon предложил пригласить певицу Chappell Roan в сиквел Cyberpunk 2077.",
+      "telegram_message_id": "4398",
+      "telegram_url": "https://t.me/gamepulse_newss/4398",
+      "telegram_published_at": "2026-12-19T21:02:32.833873+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2024/09/gettyimages-2171423235.jpg?w=1600&h=900&fit=crop",
+      "video_url": "https://video.polygonimages.com/2026/12/sq-amber-glenn-3draft-1797564588.mp4"
     }
   ],
-  "updated_at": "2026-12-19T19:47:12.719933+00:00"
+  "updated_at": "2026-12-19T21:02:32.833975+00:00"
 }
