@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "9f97de280af4d1a41eb0a331",
-      "title": "You can expect a similar leap between The Witcher 3 and The Witcher 4 as there is between GTA 5 and GTA 6, CD Projekt Red says",
-      "url": "https://eurogamer.net/cd-projekt-red-cdpr-witcher-3-4-gta-5-6",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-24T18:13:30+00:00",
-      "score": 13,
-      "event_key": "CD Projekt Red compares The Witcher leap to GTA transition",
-      "title_ru": "CD Projekt Red ожидает технологический скачок между The Witcher 3 и The Witcher 4",
-      "threads_teaser_ru": "В CD Projekt Red считают, что разрыв между The Witcher 3 и The Witcher 4 будет сопоставим с переходом от GTA 5 к GTA 6. Михал Новаковский рассказал о планах студии, влиянии конкурентов на продажи и маркетинговой стратегии компании.",
-      "telegram_message_id": "3185",
-      "telegram_url": "https://t.me/gamepulse_newss/3185",
-      "telegram_published_at": "2026-11-24T19:32:54.237588+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/ciri-the-witcher-4.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-24T19:32:55.667478+00:00"
-    },
-    {
       "fingerprint": "b022e69390deda3e57906dbb",
       "title": "Action RPG Showa American Story seemingly delayed into 2027, with no comment on why from developer NEKCOM",
       "url": "https://rockpapershotgun.com/action-rpg-showa-american-story-seemingly-delayed-into-2027-with-no-comment-on-why-from-developer-nekcom",
@@ -20507,7 +20490,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/03/crimson-desert-writing.jpg?w=1600&h=900&fit=crop",
       "threads_published_at": "2026-12-19T15:02:22.993760+00:00"
+    },
+    {
+      "fingerprint": "8474bf83f70400107698aa97",
+      "title": "Jujutsu Kaisen Season 4 Teases Its Release Month With Flashy New Trailer",
+      "url": "https://polygon.com/jujutsu-kaisen-season-4-release-date",
+      "source": "Polygon",
+      "published_at_source": "2026-12-19T15:13:19+00:00",
+      "score": 10,
+      "event_key": "jujutsu kaisen season 4 release date announced",
+      "title_ru": "Анонсирована дата выхода Jujutsu Kaisen Season 4",
+      "threads_teaser_ru": "Опубликован новый трейлер Jujutsu Kaisen Season 4 под названием The Culling Game Part 2. Премьера продолжения аниме состоится в октябре 2027 года в Японии.",
+      "telegram_message_id": "4385",
+      "telegram_url": "https://t.me/gamepulse_newss/4385",
+      "telegram_published_at": "2026-12-19T15:16:55.399707+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/panda-jujutsu-kaisen.png?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-12-19T15:02:22.993859+00:00"
+  "updated_at": "2026-12-19T15:16:55.399802+00:00"
 }
