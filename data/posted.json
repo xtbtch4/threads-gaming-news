@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "828636f6ba4f7bb93e156ec1",
-      "title": "\"Don't let this happen again\": GTA 6 hacker who pleaded guilty to 2022 Rockstar Games breach released under supervision",
-      "url": "https://rockpapershotgun.com/dont-let-this-happen-again-gta-6-hacker-who-pleaded-guilty-to-2022-rockstar-games-breach-released-under-supervision",
-      "source": "Rock Paper Shotgun",
-      "published_at_source": "2026-11-23T16:48:00+00:00",
-      "score": 10,
-      "event_key": "gta 6 hacker arion kurtaj released under supervision",
-      "title_ru": "Хакер, взломавший Rockstar Games в 2022 году, вышел на свободу под надзором",
-      "threads_teaser_ru": "Хакер АрИон Куртадж, сливший в сеть кадры разработки GTA 6 в 2022 году, вышел на свободу под надзором. Ему назначен пятилетний запрет на использование Telegram и Discord.",
-      "telegram_message_id": "3172",
-      "telegram_url": "https://t.me/gamepulse_newss/3172",
-      "telegram_published_at": "2026-11-24T10:17:01.315793+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/gta-6-headline-launch-gallery-30.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-24T10:17:02.712793+00:00"
-    },
-    {
       "fingerprint": "803fb27c20bbbd49bb9b08c3",
       "title": "Scott Pilgrim Is Officially Coming to Fortnite",
       "url": "https://polygon.com/fortnite-scott-pilgrim-confirmed",
@@ -20505,7 +20488,23 @@
       "threads_id": "disabled",
       "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2027/12/XBOX_SKYDANCE_BW_1920x1080_12_18_2026-ed84a57ed3b4cb590a6c.jpg",
       "threads_published_at": "2026-12-19T01:46:58.453115+00:00"
+    },
+    {
+      "fingerprint": "5ae572b2aaa792e4d3e791c6",
+      "title": "Planning a Trip for 2027? Maya Mobile’s Helpful eSIM Plans Now Can Cater to Single-Destination Trips",
+      "url": "https://ign.com/articles/maya-mobile-esim-plan-now-caters-to-single-destination-trips",
+      "source": "IGN",
+      "published_at_source": "2026-12-19T02:05:00+00:00",
+      "score": 7,
+      "event_key": "maya-mobile-introduces-new-single-destination-esim-plans",
+      "title_ru": "Maya Mobile анонсировала новые eSIM-планы для поездок в одну страну",
+      "threads_teaser_ru": "Компания Maya Mobile расширила линейку eSIM новыми тарифными планами для поездок в одну страну с гибким выбором срока от 1 до 90 дней и объемом трафика до 50GB.",
+      "telegram_message_id": "4372",
+      "telegram_url": "https://t.me/gamepulse_newss/4372",
+      "telegram_published_at": "2026-12-19T03:02:34.699137+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/18/mayamobile-1797629090217.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-19T01:46:58.453208+00:00"
+  "updated_at": "2026-12-19T03:02:34.699243+00:00"
 }
