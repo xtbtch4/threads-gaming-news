@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "7327b3280a123dc91f421ccc",
-      "title": "Witcher 4 Has Fewer People Working On It Than It Did 3 Months Ago, But Just Barely",
-      "url": "https://gamespot.com/articles/witcher-4-has-fewer-people-working-on-it-than-it-did-3-months-ago-but-just-barely",
-      "source": "GameSpot",
-      "published_at_source": "2026-11-24T17:01:21+00:00",
-      "score": 15,
-      "event_key": "witcher 4 headcount decreases slightly at cd projekt",
-      "title_ru": "Сокращение штата разработчиков The Witcher 4",
-      "threads_teaser_ru": "CD Projekt поделилась свежими данными о численности команд своих проектов. Над The Witcher 4 теперь работает 513 человек — чуть меньше, чем три месяца назад. Узнайте, как изменился штат разработчиков Cyberpunk 2 и других игр студии.",
-      "telegram_message_id": "3181",
-      "telegram_url": "https://t.me/gamepulse_newss/3181",
-      "telegram_published_at": "2026-11-24T17:17:20.753095+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/11/W4.png?w=300",
-      "threads_published_at": "2026-11-24T17:17:22.714454+00:00"
-    },
-    {
       "fingerprint": "f27826132a1ce219cbc7b412",
       "title": "Valve push on with their Steam improvements by revamping the Community Market home page and adding a watchlist to it so you're bookmarks will be a lot lighter",
       "url": "https://rockpapershotgun.com/valve-push-on-with-their-steam-improvements-by-revamping-the-community-market-home-page-and-adding-a-watchlist-to-it-so-youre-bookmarks-will-be-a-lot-lighter",
@@ -20507,7 +20490,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/Halo-Firefight-header.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-19T13:32:31.175984+00:00"
+    },
+    {
+      "fingerprint": "cb3da2f3a9a17d18115104b4",
+      "title": "What Exactly Is Going on With Spider-Man in Avengers: Doomsday?",
+      "url": "https://ign.com/articles/avengers-doomsday-spider-man-theory",
+      "source": "IGN",
+      "published_at_source": "2026-12-19T14:00:00+00:00",
+      "score": 9,
+      "event_key": "spider-man variant fan theories avengers doomsday",
+      "title_ru": "Новые фанатские теории о Spider-Man в Avengers: Doomsday",
+      "threads_teaser_ru": "Новые теории поклонников предполагают, что Spider-Man в блокбастере Avengers: Doomsday может оказаться не оригинальной версией из фильмов Sam Raimi, а мультивселенским вариантом. На это указывает измененное название Weekly Bugle, другой костюм и упоминание союзника по имени «Doc».",
+      "telegram_message_id": "4381",
+      "telegram_url": "https://t.me/gamepulse_newss/4381",
+      "telegram_published_at": "2026-12-19T14:02:26.859435+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/19/spidey-movies-chest-logo-1797639451943.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-19T13:32:31.176068+00:00"
+  "updated_at": "2026-12-19T14:02:26.859532+00:00"
 }
