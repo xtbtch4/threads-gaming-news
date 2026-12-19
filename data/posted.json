@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "f27826132a1ce219cbc7b412",
-      "title": "Valve push on with their Steam improvements by revamping the Community Market home page and adding a watchlist to it so you're bookmarks will be a lot lighter",
-      "url": "https://rockpapershotgun.com/valve-push-on-with-their-steam-improvements-by-revamping-the-community-market-home-page-and-adding-a-watchlist-to-it-so-youre-bookmarks-will-be-a-lot-lighter",
-      "source": "Rock Paper Shotgun",
-      "published_at_source": "2026-11-24T17:36:00+00:00",
-      "score": 14,
-      "event_key": "valve_updates_steam_community_market_watchlist",
-      "title_ru": "Valve обновила главную страницу Steam Community Market и добавила список отслеживания",
-      "threads_teaser_ru": "Valve выпустила крупное обновление для Steam Community Market. Главная страница получила новый дизайн и стала загружаться быстрее, а вместо закладок в браузере теперь можно использовать встроенный список отслеживания.",
-      "telegram_message_id": "3182",
-      "telegram_url": "https://t.me/gamepulse_newss/3182",
-      "telegram_published_at": "2026-11-24T17:47:29.193171+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/steam-community-market-home-age.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-24T17:47:30.976245+00:00"
-    },
-    {
       "fingerprint": "202b8dafe62d290927bf8cfb",
       "title": "Ex-Respawn studio Gravity Well announces \"hibernation\" following previous failure to secure funding and layoffs, but insists \"we still believe in the IP and game we were building\"",
       "url": "https://rockpapershotgun.com/ex-respawn-studio-gravity-well-announces-hibernation-following-previous-failure-to-secure-funding-and-layoffs-but-insists-we-still-believe-in-the-ip-and-game-we-were-building",
@@ -20507,7 +20490,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/19/spidey-movies-chest-logo-1797639451943.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-19T14:02:28.548202+00:00"
+    },
+    {
+      "fingerprint": "1af8adec853e52a2683f07e0",
+      "title": "5 Best Team-Ups in 'Avengers: Doomsday,' Ranked",
+      "url": "https://polygon.com/5-best-team-ups-in-avengers-doomsday",
+      "source": "Polygon",
+      "published_at_source": "2026-12-19T14:00:17+00:00",
+      "score": 5,
+      "event_key": "best team-ups in avengers doomsday",
+      "title_ru": "Лучшие дуэты героев в Avengers: Doomsday",
+      "threads_teaser_ru": "Режиссеры Avengers: Doomsday Джо и Энтони Руссо объединили персонажей из трех вселенных Marvel, создав немало запоминающихся совместных моментов для героев.",
+      "telegram_message_id": "4382",
+      "telegram_url": "https://t.me/gamepulse_newss/4382",
+      "telegram_published_at": "2026-12-19T14:16:58.457093+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screen-shot-2026-12-18-at-2-43-02-pm.jpg?w=1200&h=675&fit=crop"
     }
   ],
-  "updated_at": "2026-12-19T14:02:28.548292+00:00"
+  "updated_at": "2026-12-19T14:16:58.457180+00:00"
 }
