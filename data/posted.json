@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "18f6ea0e2508b062dda041fd",
-      "title": "Unofficial GTA 6 PC port effort suffers setback as Rockstar seemingly takes down Project Leonida, one of the internet's biggest recompilation projects",
-      "url": "https://eurogamer.net/grand-theft-auto-6-project-leonida-discord-github-vanish",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-24T13:40:00+00:00",
-      "score": 12,
-      "event_key": "project-leonida-gta-6-pc-port-shut-down",
-      "title_ru": "Проект по созданию неофициального порта GTA 6 на PC свернут после вмешательства Rockstar",
-      "threads_teaser_ru": "Крупнейший проект по созданию неофициального порта GTA 6 на ПК закрылся после вмешательства Rockstar. Разработчики удалили сервер и репозиторий.",
-      "telegram_message_id": "3180",
-      "telegram_url": "https://t.me/gamepulse_newss/3180",
-      "telegram_published_at": "2026-11-24T13:46:51.611062+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/gta-6-hackers.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-24T13:46:53.075007+00:00"
-    },
-    {
       "fingerprint": "7327b3280a123dc91f421ccc",
       "title": "Witcher 4 Has Fewer People Working On It Than It Did 3 Months Ago, But Just Barely",
       "url": "https://gamespot.com/articles/witcher-4-has-fewer-people-working-on-it-than-it-did-3-months-ago-but-just-barely",
@@ -20507,7 +20490,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/16026025/ep8_ff_006225_8c6a1dd3.jpeg?w=1200&h=675&fit=crop",
       "threads_published_at": "2026-12-19T13:02:35.011462+00:00"
+    },
+    {
+      "fingerprint": "dbdebfcc2457c85434faf66c",
+      "title": "Halo is finally getting a movie, and Fallout's producers are making a Warcraft TV series, as Xbox expands its Skydance deal",
+      "url": "https://eurogamer.net/halo-movie-warcraft-tv-series-skydance-xbox",
+      "source": "Eurogamer",
+      "published_at_source": "2026-12-19T13:02:40+00:00",
+      "score": 8,
+      "event_key": "xbox_skydance_halo_movie_warcraft_tv_series",
+      "title_ru": "Halo получит фильм, а по Warcraft снимут сериал благодаря партнерству Xbox и Skydance",
+      "threads_teaser_ru": "Xbox и Skydance расширяют сотрудничество: Halo ждет первый полнометражный фильм, а Warcraft получит сериал от продюсеров шоу Fallout.",
+      "telegram_message_id": "4380",
+      "telegram_url": "https://t.me/gamepulse_newss/4380",
+      "telegram_published_at": "2026-12-19T13:32:29.601987+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/Halo-Firefight-header.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-19T13:02:35.011558+00:00"
+  "updated_at": "2026-12-19T13:32:29.602071+00:00"
 }
