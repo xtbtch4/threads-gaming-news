@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "795d7179aa8ad93511d132aa",
-      "title": "GTA 6 players are already starting to get very good at heists, despite all the new challenges Rockstar has added to the game",
-      "url": "https://eurogamer.net/gta-6-players-getting-very-good-at-heists-despite-challenges",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-24T11:47:40+00:00",
-      "score": 15,
-      "event_key": "gta-6-players-mastering-in-game-heists",
-      "title_ru": "Игроки в Grand Theft Auto 6 успешно справляются со сложными ограблениями",
-      "threads_teaser_ru": "Игроки в Grand Theft Auto 6 осваивают сложные ограбления банков и находят необычные методы кражи денег, включая вырывание банкоматов с помощью машин с лебедкой.",
-      "telegram_message_id": "3176",
-      "telegram_url": "https://t.me/gamepulse_newss/3176",
-      "telegram_published_at": "2026-11-24T12:02:50.207997+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/grand-theft-auto-6-lucia-jason-masks.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-24T12:02:51.521406+00:00"
-    },
-    {
       "fingerprint": "12ba59d0b2628a3976e37f3f",
       "title": "Xbox Project Helix Was Reportedly Designed To Make Online Multiplayer Free",
       "url": "https://gamespot.com/articles/xbox-project-helix-was-reportedly-designed-to-make-online-multiplayer-free",
@@ -20506,7 +20489,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/exodus-the-kay.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-19T10:47:05.067863+00:00"
+    },
+    {
+      "fingerprint": "e48962964a7c5d1ce2297c5d",
+      "title": "RGG Studio boss says it would be \"fine\" if Like a Dragon's growing female fanbase disappeared",
+      "url": "https://eurogamer.net/like-a-dragon-rgg-yokoyama-female-fans",
+      "source": "Eurogamer",
+      "published_at_source": "2026-12-19T11:33:50+00:00",
+      "score": 9,
+      "event_key": "rgg_studio_head_masayoshi_yokoyama_female_fanbase_comments",
+      "title_ru": "Глава RGG Studio высказался о женской аудитории Like a Dragon",
+      "threads_teaser_ru": "Руководитель RGG Studio Масайоси Йокояма заявил, что не планирует менять серию Like a Dragon ради привлечения женской аудитории, которая сейчас составляет около 40 процентов игроков.",
+      "telegram_message_id": "4376",
+      "telegram_url": "https://t.me/gamepulse_newss/4376",
+      "telegram_published_at": "2026-12-19T11:46:49.940439+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/LIKE-A-DRAGON_-INFINITE-WEALTH-_-LAUNCH-101-TRAILER-2-40-screenshot.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-19T10:47:05.067957+00:00"
+  "updated_at": "2026-12-19T11:46:49.940533+00:00"
 }
