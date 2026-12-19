@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "ba938b2186f8725afa948f53",
-      "title": "GTA 6 Data Reveals Only 40% of Players Have Cleared Chapter 2",
-      "url": "https://polygon.com/gta-6-player-data-taking-it-slow-progress",
-      "source": "Polygon",
-      "published_at_source": "2026-11-24T19:08:18+00:00",
-      "score": 14,
-      "event_key": "GTA 6 completion rates player statistics",
-      "title_ru": "Статистика GTA 6: лишь 40% игроков прошли вторую главу",
-      "threads_teaser_ru": "Статистика Grand Theft Auto 6 удивляет: несмотря на огромную популярность игры, сюжетную кампанию пока завершают немногие. Лишь около 40% игроков на PS5 смогли пройти вторую главу, а до финала дошли менее 1%. При этом среднее время в игре остается высоким.",
-      "telegram_message_id": "3192",
-      "telegram_url": "https://t.me/gamepulse_newss/3192",
-      "telegram_published_at": "2026-11-24T21:47:02.370911+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-jason-with-gun.jpg?w=1600&h=900&fit=crop",
-      "threads_published_at": "2026-11-24T21:47:03.771238+00:00"
-    },
-    {
       "fingerprint": "e71ff3c58af67c8d7f02da53",
       "title": "Play the 58th MAXIMUS CUP online event and you could earn an in-game collaborative theme! – News – Nintendo Official Site",
       "url": "https://nintendo.com/us/whatsnew/play-the-58th-maximus-cup-online-event-and-you-could-earn-an-in-game-collaborative-theme",
@@ -20508,7 +20491,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/steam_ROoZJs3.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-19T17:02:16.808772+00:00"
+    },
+    {
+      "fingerprint": "abcff5adbfd5b67d85578348",
+      "title": "Raft's first expansion The Deep looks like a thalassophobic nightmare and perfect for those with a penchant for sunken cities",
+      "url": "https://rockpapershotgun.com/rafts-first-expansion-the-deep-looks-like-a-thalassophobic-nightmare-and-perfect-for-those-with-a-penchant-for-sunken-cities",
+      "source": "Rock Paper Shotgun",
+      "published_at_source": "2026-12-19T17:55:10+00:00",
+      "score": 10,
+      "event_key": "raft first expansion the deep announced",
+      "title_ru": "Анонсировано первое дополнении для Raft под названием The Deep",
+      "threads_teaser_ru": "Для Raft анонсировано первое дополнение The Deep, которое добавит глубоководные исследования, затопленные города и новые опасности. Релиз намечен на начало 2027 года.",
+      "telegram_message_id": "4392",
+      "telegram_url": "https://t.me/gamepulse_newss/4392",
+      "telegram_published_at": "2026-12-19T18:02:49.406366+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/raft-the-deep.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-19T17:02:16.808860+00:00"
+  "updated_at": "2026-12-19T18:02:49.406458+00:00"
 }
