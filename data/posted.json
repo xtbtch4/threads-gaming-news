@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "b022e69390deda3e57906dbb",
-      "title": "Action RPG Showa American Story seemingly delayed into 2027, with no comment on why from developer NEKCOM",
-      "url": "https://rockpapershotgun.com/action-rpg-showa-american-story-seemingly-delayed-into-2027-with-no-comment-on-why-from-developer-nekcom",
-      "source": "Rock Paper Shotgun",
-      "published_at_source": "2026-11-24T13:50:10+00:00",
-      "score": 13,
-      "event_key": "Showa American Story release date delay to 2027",
-      "title_ru": "Релиз экшен-RPG Showa American Story, вероятно, перенесли на 2027 год",
-      "threads_teaser_ru": "Экшен-RPG Showa American Story, похоже, задержится до 2027 года. Официальных заявлений от студии NEKCOM пока нет, но дата релиза в Steam изменилась. Ранее авторы сообщали, что проект уже готов контентно и находится на стадии финальной полировки.",
-      "telegram_message_id": "3186",
-      "telegram_url": "https://t.me/gamepulse_newss/3186",
-      "telegram_published_at": "2026-11-24T19:47:31.818159+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/Showa.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-24T19:47:33.747047+00:00"
-    },
-    {
       "fingerprint": "abaa70625a7f2658701b85ee",
       "title": "Kevin Feige and the Russo Brothers are Planning a Special Tribute to Patrick Stewart as Avengers: Doomsday Release Approaches",
       "url": "https://ign.com/articles/kevin-feige-and-the-russo-brothers-are-planning-a-special-tribute-to-patrick-stewart-as-avengers-doomsday-release-approaches",
@@ -20507,7 +20490,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/panda-jujutsu-kaisen.png?w=1600&h=900&fit=crop",
       "threads_published_at": "2026-12-19T15:16:56.844922+00:00"
+    },
+    {
+      "fingerprint": "506315ab0db90681892633ab",
+      "title": "Naruto Officially Returns With New Manga Release In 2027",
+      "url": "https://polygon.com/naruto-shadow-rising-2027",
+      "source": "Polygon",
+      "published_at_source": "2026-12-19T15:44:16+00:00",
+      "score": 12,
+      "event_key": "naruto shadow rising manga announcement jump festa 2027",
+      "title_ru": "Анонсирована новая манга Naruto: Shadow Rising",
+      "threads_teaser_ru": "Франшиза Naruto возвращается: в 2027 году начнется публикация новой манги Naruto: Shadow Rising от Масаси Кисимото. Также фанатов ждет карточная игра и глобальный релиз мобильной игры Naruto: Ninja Duel.",
+      "telegram_message_id": "4386",
+      "telegram_url": "https://t.me/gamepulse_newss/4386",
+      "telegram_published_at": "2026-12-19T15:47:01.109114+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/naruto-shadow-rising-sketch.png?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-12-19T15:16:56.845021+00:00"
+  "updated_at": "2026-12-19T15:47:01.109214+00:00"
 }
