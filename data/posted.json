@@ -20503,9 +20503,10 @@
       "telegram_message_id": "4376",
       "telegram_url": "https://t.me/gamepulse_newss/4376",
       "telegram_published_at": "2026-12-19T11:46:49.940439+00:00",
-      "threads_id": null,
-      "image_url": "https://assetsio.gnwcdn.com/LIKE-A-DRAGON_-INFINITE-WEALTH-_-LAUNCH-101-TRAILER-2-40-screenshot.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+      "threads_id": "disabled",
+      "image_url": "https://assetsio.gnwcdn.com/LIKE-A-DRAGON_-INFINITE-WEALTH-_-LAUNCH-101-TRAILER-2-40-screenshot.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "threads_published_at": "2026-12-19T11:46:51.339483+00:00"
     }
   ],
-  "updated_at": "2026-12-19T11:46:49.940533+00:00"
+  "updated_at": "2026-12-19T11:46:51.339587+00:00"
 }
