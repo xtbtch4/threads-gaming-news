@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "867b0800d8f32b46560933d5",
-      "title": "I'm not smart enough for the blocky, Factorio-esque spaceship and -station building sim Astario, but now that it's out in early access maybe you could be",
-      "url": "https://rockpapershotgun.com/im-not-smart-enough-for-the-blocky-factorio-esque-spaceship-and-station-building-sim-astario-but-now-that-its-out-in-early-access-maybe-you-could-be",
-      "source": "Rock Paper Shotgun",
-      "published_at_source": "2026-11-24T22:51:40+00:00",
-      "score": 12,
-      "event_key": "astario_early_access_release",
-      "title_ru": "Astario вышла в ранний доступ в Steam",
-      "threads_teaser_ru": "Космический симулятор строительства и автоматизации Astario добрался до раннего доступа в Steam. Игроков ждет создание кораблей и станций из блоков, добыча ресурсов и сложная логистика.",
-      "telegram_message_id": "3196",
-      "telegram_url": "https://t.me/gamepulse_newss/3196",
-      "telegram_published_at": "2026-11-24T23:02:52.141787+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/astario.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-24T23:02:53.466706+00:00"
-    },
-    {
       "fingerprint": "272895034dbb849047aaba7c",
       "title": "Dead by Daylight: Terrifier’s New Killer is No Laughing Matter",
       "url": "https://news.xbox.com/en-us/2026/11/24/dead-by-daylight-terrifiers-new-killer-is-no-laughing-matter",
@@ -20507,7 +20490,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/stranger-than-heaven-xbox-showcase-01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-19T18:47:09.412343+00:00"
+    },
+    {
+      "fingerprint": "79abe37a4e293dc4585e2a74",
+      "title": "Moonblade: The Goddess of the Abyss is a 3DS-looking metroidvania set in a hollowed out earth hidden behind a door that's been closed for 20,000 years",
+      "url": "https://rockpapershotgun.com/moonblade-the-goddess-of-the-abyss-is-a-3ds-looking-metroidvania-set-in-a-hollowed-out-earth-hidden-behind-a-door-thats-been-closed-for-20000-years",
+      "source": "Rock Paper Shotgun",
+      "published_at_source": "2026-12-19T18:54:00+00:00",
+      "score": 10,
+      "event_key": "Moonblade The Goddess of the Abyss announced",
+      "title_ru": "Анонс Moonblade: The Goddess of the Abyss — метроидвании с визуальным стилем Nintendo 3DS",
+      "threads_teaser_ru": "Анонсирована Moonblade: The Goddess of the Abyss — 3D-метроидвания в стиле Nintendo 3DS, действие которой происходит внутри полой Земли. Главная героиня сражается алебардой и пистолетом.",
+      "telegram_message_id": "4396",
+      "telegram_url": "https://t.me/gamepulse_newss/4396",
+      "telegram_published_at": "2026-12-19T19:02:43.251345+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/moonblade.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-19T18:47:09.412440+00:00"
+  "updated_at": "2026-12-19T19:02:43.251461+00:00"
 }
