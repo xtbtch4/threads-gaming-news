@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "202b8dafe62d290927bf8cfb",
-      "title": "Ex-Respawn studio Gravity Well announces \"hibernation\" following previous failure to secure funding and layoffs, but insists \"we still believe in the IP and game we were building\"",
-      "url": "https://rockpapershotgun.com/ex-respawn-studio-gravity-well-announces-hibernation-following-previous-failure-to-secure-funding-and-layoffs-but-insists-we-still-believe-in-the-ip-and-game-we-were-building",
-      "source": "Rock Paper Shotgun",
-      "published_at_source": "2026-11-24T17:06:30+00:00",
-      "score": 14,
-      "event_key": "gravity well studio announces hibernation following layoffs",
-      "title_ru": "Студия Gravity Well объявила о «консервации» после увольнений и проблем с финансированием",
-      "threads_teaser_ru": "Студия Gravity Well, основанная бывшими разработчиками Respawn Entertainment, уходит в «консервацию» после сокращений и потери финансирования. Команда около шести лет трудилась над секретной игрой.",
-      "telegram_message_id": "3183",
-      "telegram_url": "https://t.me/gamepulse_newss/3183",
-      "telegram_published_at": "2026-11-24T18:17:31.039672+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/Gravity-Well.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-24T18:17:32.487147+00:00"
-    },
-    {
       "fingerprint": "d276f179519d431597d0a3ac",
       "title": "GTA 6 Gets Officially Licensed Trading Cards Based on In-Game Collectibles",
       "url": "https://ign.com/articles/gta-6-gets-officially-licensed-trading-cards-based-on-in-game-collectibles",
@@ -20507,7 +20490,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screen-shot-2026-12-18-at-2-43-02-pm.jpg?w=1200&h=675&fit=crop",
       "threads_published_at": "2026-12-19T14:17:00.015257+00:00"
+    },
+    {
+      "fingerprint": "3a74aaa934694b53fadc5b9e",
+      "title": "Amber Glenn is serious about Magic: The Gathering | Shelf Quest",
+      "url": "https://polygon.com/video/amber-glenn-is-serious-about-magic-the-gathering-shelf-quest",
+      "source": "Polygon",
+      "published_at_source": "2026-12-19T14:36:21+00:00",
+      "score": 8,
+      "event_key": "amber glenn gaming pc and magic cards collection",
+      "title_ru": "Фигуристка Amber Glenn рассказала о своих увлечениях играми и коллекционировании",
+      "threads_teaser_ru": "Известная фигуристка Amber Glenn рассказала о покупке своего первого игрового ПК и огромной коллекции карт Magic, которая насчитывает более десяти тысяч штук.",
+      "telegram_message_id": "4383",
+      "telegram_url": "https://t.me/gamepulse_newss/4383",
+      "telegram_published_at": "2026-12-19T14:47:10.271453+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/amberglennheader.jpg?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-12-19T14:17:00.015339+00:00"
+  "updated_at": "2026-12-19T14:47:10.271506+00:00"
 }
