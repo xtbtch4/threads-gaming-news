@@ -20504,9 +20504,10 @@
       "telegram_message_id": "4394",
       "telegram_url": "https://t.me/gamepulse_newss/4394",
       "telegram_published_at": "2026-12-19T18:32:12.127215+00:00",
-      "threads_id": null,
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/this-is-why-he-sounds-so-familiar-1.png?w=1200&h=675&fit=crop"
+      "threads_id": "disabled",
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/this-is-why-he-sounds-so-familiar-1.png?w=1200&h=675&fit=crop",
+      "threads_published_at": "2026-12-19T18:32:13.571173+00:00"
     }
   ],
-  "updated_at": "2026-12-19T18:32:12.127301+00:00"
+  "updated_at": "2026-12-19T18:32:13.571265+00:00"
 }
