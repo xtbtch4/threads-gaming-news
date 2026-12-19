@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "272895034dbb849047aaba7c",
-      "title": "Dead by Daylight: Terrifier’s New Killer is No Laughing Matter",
-      "url": "https://news.xbox.com/en-us/2026/11/24/dead-by-daylight-terrifiers-new-killer-is-no-laughing-matter",
-      "source": "Xbox Wire",
-      "published_at_source": "2026-11-24T17:00:00+00:00",
-      "score": 11,
-      "event_key": "Art the Clown joins Dead by Daylight roster",
-      "title_ru": "В Dead by Daylight появился новый убийца — Art the Clown",
-      "threads_teaser_ru": "В Dead by Daylight прибыл Art the Clown из серии Terrifier. Новый маньяк получил уникальную механику случайного оружия из мешка, семь видов добиваний и систему эмоций, которая напрямую влияет на эффективность его атак в матче.",
-      "telegram_message_id": "3197",
-      "telegram_url": "https://t.me/gamepulse_newss/3197",
-      "telegram_published_at": "2026-11-24T23:17:17.961349+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/11/Keyart_Resizes_1920x1080_NO-LOGO-e13566f3baf87bba0e27.jpg",
-      "threads_published_at": "2026-11-24T23:17:19.764343+00:00"
-    },
-    {
       "fingerprint": "b7540ff8cf82e86bc98a875f",
       "title": "Hooded Horse's latest tactics RPG is a sequel to Symphony of War, one of 2022's undersung favourites",
       "url": "https://rockpapershotgun.com/hooded-horses-latest-tactics-rpg-is-a-sequel-to-symphony-of-war-one-of-2022s-undersung-favourites",
@@ -20507,7 +20490,23 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/moonblade.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-19T19:02:44.620984+00:00"
+    },
+    {
+      "fingerprint": "db9ba174225077acdb0ecc56",
+      "title": "Megabonk Creator Finally Reveals Their Secret Identity",
+      "url": "https://polygon.com/megabonk-vedinad-creator-dani-revealed",
+      "source": "Polygon",
+      "published_at_source": "2026-12-19T19:41:29+00:00",
+      "score": 12,
+      "event_key": "megabonk_creator_vedinad_revealed_as_youtuber_dani",
+      "title_ru": "Создатель Megabonk раскрыл свою личность",
+      "threads_teaser_ru": "Разработчик вирусного инди-хита Megabonk под ником vedinad раскрыл свою личность. Им оказался популярный ютубер Dani, вернувшийся после долгого перерыва. Зачем он скрывался и что будет с игрой дальше?",
+      "telegram_message_id": "4397",
+      "telegram_url": "https://t.me/gamepulse_newss/4397",
+      "telegram_published_at": "2026-12-19T19:47:11.298520+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/09/knight.jpg?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-12-19T19:02:44.621073+00:00"
+  "updated_at": "2026-12-19T19:47:11.298620+00:00"
 }
