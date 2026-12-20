@@ -20504,10 +20504,11 @@
       "telegram_message_id": "4411",
       "telegram_url": "https://t.me/gamepulse_newss/4411",
       "telegram_published_at": "2026-12-20T12:47:01.223035+00:00",
-      "threads_id": null,
+      "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/07/dun3-t2-0007.jpg?w=1600&h=900&fit=crop",
-      "video_url": "https://video.polygonimages.com/2026/10/dune-part-three-final-trailer-1793120916.mp4"
+      "video_url": "https://video.polygonimages.com/2026/10/dune-part-three-final-trailer-1793120916.mp4",
+      "threads_published_at": "2026-12-20T12:47:02.525119+00:00"
     }
   ],
-  "updated_at": "2026-12-20T12:47:01.223147+00:00"
+  "updated_at": "2026-12-20T12:47:02.525234+00:00"
 }
