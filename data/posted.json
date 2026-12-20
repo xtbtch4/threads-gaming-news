@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "101da5e2feee0d232b017e51",
-      "title": "All Race Challenges & Racetrack Locations In GTA 6",
-      "url": "https://gamespot.com/articles/all-race-challenges-racetrack-locations-in-gta-6",
-      "source": "GameSpot",
-      "published_at_source": "2026-11-24T20:47:30+00:00",
-      "score": 8,
-      "event_key": "gta-6-racetracks-and-race-challenges-locations",
-      "title_ru": "Все локации гоночных треков и испытаний в GTA 6",
-      "threads_teaser_ru": "В GTA 6 впервые появятся полноценные гоночные треки. В штате Леонида игроков ждет семь локаций с уникальными испытаниями — от заездов на сток-карах и грязевых гонок до трюковых испытаний на велосипедах и мотоциклах.",
-      "telegram_message_id": "3212",
-      "telegram_url": "https://t.me/gamepulse_newss/3212",
-      "telegram_published_at": "2026-11-25T04:02:00.806798+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/11/Racetracks.jpg?w=300",
-      "threads_published_at": "2026-11-25T04:02:02.214792+00:00"
-    },
-    {
       "fingerprint": "71362ea620724a5e58eccd06",
       "title": "Cyberpunk 2 Is Still a Ways Out, but CD Projekt Red Says Its RPGs Will Come Out Faster in the Future",
       "url": "https://ign.com/articles/cyberpunk-2-is-still-a-ways-out-but-cd-projekt-red-says-its-rpgs-will-come-out-faster-in-the-future",
@@ -20508,7 +20491,23 @@
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/07/dun3-t2-0007.jpg?w=1600&h=900&fit=crop",
       "video_url": "https://video.polygonimages.com/2026/10/dune-part-three-final-trailer-1793120916.mp4",
       "threads_published_at": "2026-12-20T12:47:02.525119+00:00"
+    },
+    {
+      "fingerprint": "1932eb7e1483f1751d1810a1",
+      "title": "Rush Of Ikorr Is Kicking Off 2027 With A Closed Beta For Its All-New Digital Experience",
+      "url": "https://polygon.com/rush-of-ikorr-dxp-beta-january-1-2027",
+      "source": "Polygon",
+      "published_at_source": "2026-12-20T13:00:17+00:00",
+      "score": 8,
+      "event_key": "rush of ikorr digital closed beta january 2027",
+      "title_ru": "Закрытое бета-тестирование цифровой версии Rush of Ikorr начнется в январе 2027 года",
+      "threads_teaser_ru": "Командная карточная игра Rush of Ikorr получит цифровую версию и проведет закрытое бета-тестирование с 11 по 18 января 2027 года. Новинка будет бесплатной и предложит игрокам автоматизацию правил и матчи по всему миру.",
+      "telegram_message_id": "4412",
+      "telegram_url": "https://t.me/gamepulse_newss/4412",
+      "telegram_published_at": "2026-12-20T13:02:23.475578+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/new-project-2026-12-20t083409-035.jpg?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-12-20T12:47:02.525234+00:00"
+  "updated_at": "2026-12-20T13:02:23.475669+00:00"
 }
