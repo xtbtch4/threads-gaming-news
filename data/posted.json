@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "87e2b531fd4b7808d690edbb",
-      "title": "Get Your Mac Running Like New Again With a CleanMyMac Free Trial",
-      "url": "https://ign.com/articles/get-your-mac-running-like-new-again-with-a-cleanmymac-free-trial",
-      "source": "IGN",
-      "published_at_source": "2026-11-24T20:02:50+00:00",
-      "score": 10,
-      "event_key": "CleanMyMac optimization tool update features release",
-      "title_ru": "Утилита CleanMyMac получила обновление для оптимизации macOS",
-      "threads_teaser_ru": "Разработчики CleanMyMac представили обновленную версию утилиты для очистки и ускорения работы компьютеров Mac. В числе новых функций — оптимизация памяти в Google Chrome и автоматическая очистка Gmail. Для пользователей доступен бесплатный 7-дневный пробный период.",
-      "telegram_message_id": "3203",
-      "telegram_url": "https://t.me/gamepulse_newss/3203",
-      "telegram_published_at": "2026-11-25T01:46:42.909439+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/24/clean-my-mac-blogroll-1795550342811.png?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-25T01:46:44.200774+00:00"
-    },
-    {
       "fingerprint": "ebbf415c8e307dcd85bbc62c",
       "title": "The Witcher 4 Will Be a GTA 6-Sized Leap Forward, CD Projekt Red Says",
       "url": "https://polygon.com/the-witcher-4-vs-gta-6-cyberpunk-2-cd-projekt-red",
@@ -20508,7 +20491,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/01/21/yakuza2thumb-1769024330166.png?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-20T00:02:54.738651+00:00"
+    },
+    {
+      "fingerprint": "6148a57c39348dafb86b2c5b",
+      "title": "Riftbound Team Will Adjust Power Costs In Second Year, and There's a Current Card Example",
+      "url": "https://ign.com/articles/riftbound-team-will-adjust-power-costs-in-second-year-and-theres-a-current-card-example",
+      "source": "IGN",
+      "published_at_source": "2026-12-20T01:12:36+00:00",
+      "score": 9,
+      "event_key": "riftbound team will adjust power costs in second year",
+      "title_ru": "Riftbound: изменения стоимости энергии и баланса во втором году",
+      "threads_teaser_ru": "Разработчики Riftbound из Riot планируют скорректировать стоимость энергии для юнитов во втором году игры, учитывая уроки первого года и недавние баны дисбалансных карт.",
+      "telegram_message_id": "4403",
+      "telegram_url": "https://t.me/gamepulse_newss/4403",
+      "telegram_published_at": "2026-12-20T02:02:50.987949+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/20/rb-power-br-1797726715133.png?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-20T00:02:54.738739+00:00"
+  "updated_at": "2026-12-20T02:02:50.988026+00:00"
 }
