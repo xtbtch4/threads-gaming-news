@@ -1,24 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "ebbf415c8e307dcd85bbc62c",
-      "title": "The Witcher 4 Will Be a GTA 6-Sized Leap Forward, CD Projekt Red Says",
-      "url": "https://polygon.com/the-witcher-4-vs-gta-6-cyberpunk-2-cd-projekt-red",
-      "source": "Polygon",
-      "published_at_source": "2026-11-24T20:10:45+00:00",
-      "score": 11,
-      "event_key": "cd projekt red michal nowakowski the witcher 4 gta 6 comparison",
-      "title_ru": "CD Projekt Red: The Witcher 4 станет технологическим скачком уровня Grand Theft Auto 6",
-      "threads_teaser_ru": "Руководитель CD Projekt Red сравнил будущий скачок между The Witcher 3 и The Witcher 4 с масштабом изменений в Grand Theft Auto 6. Студия нацелена на масштабные улучшения во всех аспектах.",
-      "telegram_message_id": "3204",
-      "telegram_url": "https://t.me/gamepulse_newss/3204",
-      "telegram_published_at": "2026-11-25T02:02:25.834933+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/the-witcher-4-ciri.jpg?w=1600&h=900&fit=crop",
-      "video_url": "https://video.polygonimages.com/2026/11/polygongta6review-1795006393.mp4",
-      "threads_published_at": "2026-11-25T02:02:27.211291+00:00"
-    },
-    {
       "fingerprint": "dd6319f9e648311fc458260b",
       "title": "Over Half of GTA 6 Watch Time Came From Viewers Under 25 Years Old",
       "url": "https://ign.com/articles/over-half-of-gta-6-watch-time-came-from-viewers-under-25-years-old",
@@ -20508,7 +20490,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/20/rb-power-br-1797726715133.png?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-20T02:02:52.471851+00:00"
+    },
+    {
+      "fingerprint": "ab515eb075819383fddb2c61",
+      "title": "10 Greatest Biographies That Read Like Page-Turning Novels",
+      "url": "https://polygon.com/best-biographies-page-turners",
+      "source": "Polygon",
+      "published_at_source": "2026-12-20T03:01:17+00:00",
+      "score": 8,
+      "event_key": "polygon_best_biographies_book_list_publication",
+      "title_ru": "10 лучших биографий, читающихся на одном дыхании",
+      "threads_teaser_ru": "Издание Polygon составило список из десяти захватывающих биографий реальных исторических личностей. Откройте для себя неизвестные факты о культовых фигурах прошлого в книгах, читающихся как лучшие романы.",
+      "telegram_message_id": "4404",
+      "telegram_url": "https://t.me/gamepulse_newss/4404",
+      "telegram_published_at": "2026-12-20T03:02:39.820896+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22320568/So3SBiRPxuzCD6w50YFeO3hYmLqbs5.png?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-12-20T02:02:52.471940+00:00"
+  "updated_at": "2026-12-20T03:02:39.820998+00:00"
 }
