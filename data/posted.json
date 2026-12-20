@@ -20505,9 +20505,10 @@
       "telegram_message_id": "4415",
       "telegram_url": "https://t.me/gamepulse_newss/4415",
       "telegram_published_at": "2026-12-20T14:17:04.908266+00:00",
-      "threads_id": null,
-      "image_url": "https://assetsio.gnwcdn.com/fortnite-runners-keyart-webheader.jpeg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+      "threads_id": "disabled",
+      "image_url": "https://assetsio.gnwcdn.com/fortnite-runners-keyart-webheader.jpeg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "threads_published_at": "2026-12-20T14:17:06.503271+00:00"
     }
   ],
-  "updated_at": "2026-12-20T14:17:04.908356+00:00"
+  "updated_at": "2026-12-20T14:17:06.503356+00:00"
 }
