@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "0b2c1b0142a21cf8ed513848",
-      "title": "Bare fist, megastructure climbing roguelike White Knuckle gets its penultimate region in The Core, a sterile, hostile reactor sector that you'll probably die in",
-      "url": "https://rockpapershotgun.com/bare-fist-megastructure-climbing-roguelike-white-knuckle-gets-its-penultimate-region-in-the-core-a-sterile-hostile-reactor-sector-that-youll-probably-die-in",
-      "source": "Rock Paper Shotgun",
-      "published_at_source": "2026-11-24T19:10:40+00:00",
-      "score": 9,
-      "event_key": "white-knuckle-the-core-update-released",
-      "title_ru": "В White Knuckle появилось предпоследнее регион-обновление The Core",
-      "threads_teaser_ru": "В White Knuckle вышло крупное обновление с новым регионом The Core, опасными врагами и необычным артефактом The Scissors, который позволяет игрокам временно лишаться рук ради боевых усилений.",
-      "telegram_message_id": "3207",
-      "telegram_url": "https://t.me/gamepulse_newss/3207",
-      "telegram_published_at": "2026-11-25T02:47:00.652497+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/white-knuckle.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-25T02:47:02.127172+00:00"
-    },
-    {
       "fingerprint": "eaf22ec456510751ee25dfb6",
       "title": "\"Game feel is impossible to copy\": CEO of Probably Stolen publisher tinyBuild says devs \"shouldn't be afraid\" of AI clones",
       "url": "https://rockpapershotgun.com/game-feel-is-impossible-to-copy-ceo-of-probably-stolen-publisher-tinybuild-says-devs-shouldnt-be-afraid-of-ai-clones",
@@ -20507,7 +20490,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/25138889/Windblown___Key_Art__Logoless_.jpg?w=1600&h=900&fit=crop",
       "threads_published_at": "2026-12-20T10:17:02.055794+00:00"
+    },
+    {
+      "fingerprint": "f5adee7d9a3feee036d13022",
+      "title": "6 Elite Fantasy Books that Defined the 2000s",
+      "url": "https://polygon.com/fantasy-books-defined-the-2000s",
+      "source": "Polygon",
+      "published_at_source": "2026-12-20T10:57:17+00:00",
+      "score": 5,
+      "event_key": "polygon published list of elite fantasy books defining the 2000s",
+      "title_ru": "Главные фэнтези-книги 2000-х годов",
+      "threads_teaser_ru": "Издание Polygon выделило главные фантастические книги 2000-х годов, сформировавшие современный облик жанра. В список вошли знаковые произведения таких авторов, как Рик Риордан, Дж. К. Роулинг, Патрик Ротфусс и Брэндон Сандерсон.",
+      "telegram_message_id": "4407",
+      "telegram_url": "https://t.me/gamepulse_newss/4407",
+      "telegram_published_at": "2026-12-20T11:02:21.146606+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/181207_0082_213cfe16.jpeg?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-12-20T10:17:02.055868+00:00"
+  "updated_at": "2026-12-20T11:02:21.146698+00:00"
 }
