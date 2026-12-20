@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "a893a3dcbe87109087d3a3bf",
-      "title": "Capcom's sci-fi dinosaur shooter Exoprimal is shutting down next year",
-      "url": "https://eurogamer.net/exo-primal-shutting-down-2027",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-25T09:44:40+00:00",
-      "score": 13,
-      "event_key": "exoprimal-capcom-shutting-down-servers-2027",
-      "title_ru": "Capcom закрывает Exoprimal в 2027 году",
-      "threads_teaser_ru": "Компания Capcom объявила дату закрытия своего научно-фантастического шутера Exoprimal. Серверы игры прекратят работу в сентябре 2027 года, после чего проект станет полностью недоступен.",
-      "telegram_message_id": "3223",
-      "telegram_url": "https://t.me/gamepulse_newss/3223",
-      "telegram_published_at": "2026-11-25T09:47:06.818734+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/exoprimal-header_LnCNkXk.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-25T09:47:08.430549+00:00"
-    },
-    {
       "fingerprint": "12580e72972f54586eeb73a2",
       "title": "AI-generated GTA 6 PC ports get nuked in alleged Rockstar takedown spree, as former Bungie dev hails \"most ridiculous dumpster fire ever\"",
       "url": "https://rockpapershotgun.com/ai-generated-gta-6-pc-ports-get-nuked-in-alleged-rockstar-takedown-spree-as-former-bungie-dev-hails-most-ridiculous-dumpster-fire-ever",
@@ -20508,7 +20491,24 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/20/timothee-chalamet-snl-1797785339626.png?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-20T17:02:21.948147+00:00"
+    },
+    {
+      "fingerprint": "8c01566bd9f1f780c660d9ae",
+      "title": "Avengers: Doomsday Officially Has The Highest-Grossing Domestic Box Office Opening Weekend Of All Time",
+      "url": "https://polygon.com/avengers-doomsday-opening-weekend-box-office",
+      "source": "Polygon",
+      "published_at_source": "2026-12-20T17:03:51+00:00",
+      "score": 8,
+      "event_key": "avengers doomsday highest grossing domestic box office opening weekend",
+      "title_ru": "Avengers: Doomsday установил рекорд американского проката",
+      "threads_teaser_ru": "Фильм Avengers: Doomsday показал рекордный старт в американском прокате, собрав 365 миллионов долларов за первые выходные и обойдя предыдущего рекордсмена в лице Spider-Man: Brand New Day.",
+      "telegram_message_id": "4423",
+      "telegram_url": "https://t.me/gamepulse_newss/4423",
+      "telegram_published_at": "2026-12-20T17:17:08.779820+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/shuri-letita-wright-in-avengers-doomsday.jpg?w=1600&h=900&fit=crop",
+      "video_url": "https://video.polygonimages.com/2026/10/avengers-doomsday-in-theaters-december-18-1792934775.mp4"
     }
   ],
-  "updated_at": "2026-12-20T17:02:21.948247+00:00"
+  "updated_at": "2026-12-20T17:17:08.779937+00:00"
 }
