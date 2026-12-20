@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "eaf22ec456510751ee25dfb6",
-      "title": "\"Game feel is impossible to copy\": CEO of Probably Stolen publisher tinyBuild says devs \"shouldn't be afraid\" of AI clones",
-      "url": "https://rockpapershotgun.com/game-feel-is-impossible-to-copy-ceo-of-probably-stolen-publisher-tinybuild-says-devs-shouldnt-be-afraid-of-ai-clones",
-      "source": "Rock Paper Shotgun",
-      "published_at_source": "2026-11-24T15:03:50+00:00",
-      "score": 9,
-      "event_key": "tinybuild_ceo_alex_nichiporchik_on_genai_game_clones",
-      "title_ru": "Глава tinyBuild призвал разработчиков не бояться клонов с использованием искусственного интеллекта",
-      "threads_teaser_ru": "Глава tinyBuild Алекс Никипорчик считает, что разработчикам не стоит бояться клонов на базе генеративного искусственного интеллекта, так как уникальные ощущения от игрового процесса невозможно скопировать.",
-      "telegram_message_id": "3208",
-      "telegram_url": "https://t.me/gamepulse_newss/3208",
-      "telegram_published_at": "2026-11-25T03:02:43.300818+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/Probably-Stolen-(Tinybuild).png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-25T03:02:44.719478+00:00"
-    },
-    {
       "fingerprint": "455765ae50c57aafe4a2a856",
       "title": "As Blizzard whacks one World of Warcraft: Forever gold farming exploit, it struggles to contain all of the alternatives popping up",
       "url": "https://eurogamer.net/blizzard-world-of-warcraft-forever-gold-exploits",
@@ -20507,7 +20490,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/181207_0082_213cfe16.jpeg?w=1600&h=900&fit=crop",
       "threads_published_at": "2026-12-20T11:02:22.640391+00:00"
+    },
+    {
+      "fingerprint": "9a8f310aaf27590164ebb509",
+      "title": "Like a Dragon boss says he's \"truly sorry\" for upsetting fans, but the series will keep making games for \"grown men\"",
+      "url": "https://eurogamer.net/like-a-dragon-yokoyama-apology-female-fans",
+      "source": "Eurogamer",
+      "published_at_source": "2026-12-20T11:57:30+00:00",
+      "score": 9,
+      "event_key": "masayoshi-yokoyama-apologises-to-like-a-dragon-fans",
+      "title_ru": "Глава RGG Studio извинился за слова о женской аудитории Like a Dragon",
+      "threads_teaser_ru": "Глава RGG Studio Масаёси Ёкояма извинился перед фанатами за недавние слова о женской аудитории Like a Dragon, но подтвердил, что игры серии продолжат делать для взрослых мужчин.",
+      "telegram_message_id": "4408",
+      "telegram_url": "https://t.me/gamepulse_newss/4408",
+      "telegram_published_at": "2026-12-20T12:02:31.076896+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/like-a-dragon-infinite-wealth-ichiban-celebrating-passing-exam.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-20T11:02:22.640481+00:00"
+  "updated_at": "2026-12-20T12:02:31.076999+00:00"
 }
