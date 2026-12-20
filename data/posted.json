@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "c2fe63e5e190f96fc3d704d5",
-      "title": "Bitmap Brothers' iconic, robotic RTS game Z is unofficially back thanks to an open source, 3D remake",
-      "url": "https://rockpapershotgun.com/bitmap-brothers-iconic-robotic-rts-game-z-is-unofficially-back-thanks-to-an-open-source-3d-remake",
-      "source": "Rock Paper Shotgun",
-      "published_at_source": "2026-11-24T21:34:40+00:00",
-      "score": 7,
-      "event_key": "openz_3d_remake_of_z_announced",
-      "title_ru": "Фанатский 3D-ремейк классической стратегии Z от The Bitmap Brothers",
-      "threads_teaser_ru": "Энтузиаст выпустил OpenZ — бесплатный фанатский 3D-ремейк культовой стратегии Z 1996 года от The Bitmap Brothers, созданный к ее 30-летию. Узнайте, что уже вошло в текущую версию проекта.",
-      "telegram_message_id": "3215",
-      "telegram_url": "https://t.me/gamepulse_newss/3215",
-      "telegram_published_at": "2026-11-25T04:47:13.821882+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/z-remake.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-25T04:47:37.334228+00:00"
-    },
-    {
       "fingerprint": "3ec712227cc5915869cafaa1",
       "title": "PlayStation Secures Marketing Agreement for The Witcher 4",
       "url": "https://ign.com/articles/playstation-secures-marketing-agreement-for-the-witcher-4",
@@ -20508,7 +20491,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/16/lookback-lookforward-avengerssecretwars-blogroll-1797450529479.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-20T14:02:28.701912+00:00"
+    },
+    {
+      "fingerprint": "4f2b68639fe0e43de64ede34",
+      "title": "Tim Sweeney says Kotaku's AI advice will lead developers to \"ruin\", after former Epic exec calls critics \"the low IQ crowd\"",
+      "url": "https://eurogamer.net/tim-sweeney-kotaku-ai-joe-kreiner-low-iq",
+      "source": "Eurogamer",
+      "published_at_source": "2026-12-20T13:56:10+00:00",
+      "score": 9,
+      "event_key": "tim sweeney kotaku ai game developers debate",
+      "title_ru": "Tim Sweeney высказался об искусственном интеллекте в разработке игр",
+      "threads_teaser_ru": "Глава Epic Games Tim Sweeney раскритиковал позицию Kotaku по поводу искусственного интеллекта в игровой индустрии, назвав ее пагубной для разработчиков на фоне споров вокруг ИИ в Fortnite.",
+      "telegram_message_id": "4415",
+      "telegram_url": "https://t.me/gamepulse_newss/4415",
+      "telegram_published_at": "2026-12-20T14:17:04.908266+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/fortnite-runners-keyart-webheader.jpeg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-20T14:02:28.702004+00:00"
+  "updated_at": "2026-12-20T14:17:04.908356+00:00"
 }
