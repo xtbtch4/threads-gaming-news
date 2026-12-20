@@ -20504,9 +20504,10 @@
       "telegram_message_id": "4408",
       "telegram_url": "https://t.me/gamepulse_newss/4408",
       "telegram_published_at": "2026-12-20T12:02:31.076896+00:00",
-      "threads_id": null,
-      "image_url": "https://assetsio.gnwcdn.com/like-a-dragon-infinite-wealth-ichiban-celebrating-passing-exam.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+      "threads_id": "disabled",
+      "image_url": "https://assetsio.gnwcdn.com/like-a-dragon-infinite-wealth-ichiban-celebrating-passing-exam.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "threads_published_at": "2026-12-20T12:02:32.428422+00:00"
     }
   ],
-  "updated_at": "2026-12-20T12:02:31.076999+00:00"
+  "updated_at": "2026-12-20T12:02:32.428516+00:00"
 }
