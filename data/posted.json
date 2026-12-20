@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "08ec7ef29192f784db2d14d4",
-      "title": "Here are our PS Plus monthly games for December 2026",
-      "url": "https://eurogamer.net/playstation-plus-monthly-games-december-2026",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-25T17:14:40+00:00",
-      "score": 15,
-      "event_key": "playstation_plus_monthly_games_december_2026_revealed",
-      "title_ru": "Sony объявила подборку игр для PlayStation Plus на декабрь 2026 года",
-      "threads_teaser_ru": "Стали известны игры декабрьской подборки PlayStation Plus для подписчиков сервиса. В новый список вошли три проекта, включая хоррор и ремастеры культовой серии про скейтбординг.",
-      "telegram_message_id": "3227",
-      "telegram_url": "https://t.me/gamepulse_newss/3227",
-      "telegram_published_at": "2026-11-25T17:32:40.339837+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/playstation-plus-june-header.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-25T17:32:42.028697+00:00"
-    },
-    {
       "fingerprint": "c0d63366fb86bd458f9d08de",
       "title": "Another Gaming Console Price Hike Could Be Coming, Thanks To New Tariffs",
       "url": "https://gamespot.com/articles/another-gaming-console-price-hike-could-be-coming-thanks-to-new-tariffs",
@@ -20510,7 +20493,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/16/lookback-lookforward-newconsoles-blogroll-1797424864069.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-20T18:02:36.400848+00:00"
+    },
+    {
+      "fingerprint": "837e2c9ab8aad8032b3fe300",
+      "title": "Xbox Game Pass Officially Gets the Most Terrifying Dating Sim Ever Made",
+      "url": "https://polygon.com/xbox-game-pass-doki-doki-literature-club",
+      "source": "Polygon",
+      "published_at_source": "2026-12-20T19:00:17+00:00",
+      "score": 10,
+      "event_key": "doki-doki-literature-club-plus-xbox-game-pass",
+      "title_ru": "Doki Doki Literature Club Plus появилась в Xbox Game Pass",
+      "threads_teaser_ru": "Расширенная версия Doki Doki Literature Club Plus пополнила каталог Xbox Game Pass. Под маской безобидного симулятора свиданий в аниме-стиле скрывается психологический хоррор с мрачными темами.",
+      "telegram_message_id": "4427",
+      "telegram_url": "https://t.me/gamepulse_newss/4427",
+      "telegram_published_at": "2026-12-20T19:02:37.479512+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/assets_2024_08_1724246842_xbox-series-x_1tb-digital-edition_16x9_02_notext-2.jpg?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-12-20T18:02:36.400947+00:00"
+  "updated_at": "2026-12-20T19:02:37.479595+00:00"
 }
