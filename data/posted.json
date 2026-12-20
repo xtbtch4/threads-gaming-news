@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "aa68785c50db017e569df48d",
-      "title": "Why did Rockstar Games make empathy a key mechanic in GTA 6? \"Because it's fun\" says head of development Rob Nelson",
-      "url": "https://eurogamer.net/gta-6-empathy-criminal-profile-why-rockstar-added-it-rob-nelson",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-25T16:42:30+00:00",
-      "score": 15,
-      "event_key": "rockstar_rob_nelson_gta_6_criminal_profile_explanation",
-      "title_ru": "Разработчики GTA 6 объяснили создание системы Criminal Profile",
-      "threads_teaser_ru": "Глава разработки Rockstar Games Роб Нельсон рассказал, почему в Grand Theft Auto 6 появилась система Criminal Profile и как на неё повлиял опыт работы над Red Dead Redemption 2.",
-      "telegram_message_id": "3230",
-      "telegram_url": "https://t.me/gamepulse_newss/3230",
-      "telegram_published_at": "2026-11-25T18:32:18.285246+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/GTA-6-review-14.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-25T18:32:19.676313+00:00"
-    },
-    {
       "fingerprint": "cd723588bc2cd451f231b041",
       "title": "Lego Announces New Set for Fan-Favorite Marvel Character",
       "url": "https://polygon.com/lego-marvel-rivals-jeff-the-land-shark-set-announced",
@@ -20511,7 +20494,23 @@
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/collage-maker-11-oct-2023-09-56-pm-1670.jpeg?w=1200&h=675&fit=crop",
       "video_url": "https://video.polygonimages.com/2026/08/how-are-comics-made-and-who-makes-them-1787662417.mp4",
       "threads_published_at": "2026-12-20T21:32:26.111593+00:00"
+    },
+    {
+      "fingerprint": "51f88160fe69342bf1bdc417",
+      "title": "8 Perfect Games You Can Beat in One Night for People With Real-Life Schedules",
+      "url": "https://polygon.com/short-story-games-real-life-schedules",
+      "source": "Polygon",
+      "published_at_source": "2026-12-20T22:00:17+00:00",
+      "score": 10,
+      "event_key": "polygon_eight_short_story_games_one_night",
+      "title_ru": "8 лучших видеоигр, которые можно пройти за один вечер",
+      "threads_teaser_ru": "Издание Polygon собрало восемь коротких сюжетных видеоигр для тех, у кого мало свободного времени, но есть желание пройти историю целиком за один вечер.",
+      "telegram_message_id": "4430",
+      "telegram_url": "https://t.me/gamepulse_newss/4430",
+      "telegram_published_at": "2026-12-20T22:02:52.977822+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/11978691/GRIS___Screen_15.png?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-12-20T21:32:26.111709+00:00"
+  "updated_at": "2026-12-20T22:02:52.977908+00:00"
 }
