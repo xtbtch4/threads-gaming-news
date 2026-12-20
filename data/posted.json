@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "0cd6c8417e5b4c7b8d6ac3f7",
-      "title": "GTA 6 Analysis Shows PS5 Version Suffers 'Substantially' More Frequent Frame Rate Drops Than Xbox Series X Version, Sparking Debate About Sony's 'Plays Best on PS5' Marketing",
-      "url": "https://ign.com/articles/gta-6-analysis-shows-ps5-version-suffers-substantially-more-frequent-frame-rate-drops-than-xbox-series-x-version-sparking-debate-about-sonys-plays-best-on-ps5-marketing",
-      "source": "IGN",
-      "published_at_source": "2026-11-25T10:15:45+00:00",
-      "score": 12,
-      "event_key": "GTA 6 performance analysis PS5 vs Xbox Series X",
-      "title_ru": "Digital Foundry: Xbox Series X работает лучше базовой PS5 в GTA 6",
-      "threads_teaser_ru": "Технический анализ Digital Foundry показал, что производительность GTA 6 на Xbox Series X выше, чем на базовой PS5, где частота кадров проседает чаще. Это ставит под вопрос маркетинговый слоган Sony, хотя компания делает упор на особенности DualSense.",
-      "telegram_message_id": "3225",
-      "telegram_url": "https://t.me/gamepulse_newss/3225",
-      "telegram_published_at": "2026-11-25T11:47:47.875134+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/25/gtavi-34-1795601362117.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-25T11:47:49.227243+00:00"
-    },
-    {
       "fingerprint": "23a1676be471b0660b44c4f0",
       "title": "Hollow Knight: Silksong devs announce a livestream for Friday, promise updates on the hotly-anticipated Sea of Sorrow DLC",
       "url": "https://eurogamer.net/hollow-knight-silksong-dlc-livestream-sea-of-sorrows-update",
@@ -20509,7 +20492,24 @@
       "threads_id": "disabled",
       "image_url": "https://assetsio.gnwcdn.com/Screenshot-2026-12-20-at-17.04.46.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
       "threads_published_at": "2026-12-20T17:32:21.746657+00:00"
+    },
+    {
+      "fingerprint": "7aceee06b48ab61c85a0f220",
+      "title": "We Used to Be a Proper Country With Glorious Arcades — Here’s Proof",
+      "url": "https://polygon.com/atlas-arcadia-database-interview-1980s-arcades",
+      "source": "Polygon",
+      "published_at_source": "2026-12-20T17:00:17+00:00",
+      "score": 6,
+      "event_key": "atlas_arcadia_digital_archive_arcade_history",
+      "title_ru": "Запущен цифровой архив Atlas Arcadia для сохранения истории игровых залов",
+      "threads_teaser_ru": "В сети появился цифровой архив Atlas Arcadia, созданный для сохранения истории классических аркадных залов и игровых центров. Проект уже собрал информацию более чем о 5 000 локаций.",
+      "telegram_message_id": "4425",
+      "telegram_url": "https://t.me/gamepulse_newss/4425",
+      "telegram_published_at": "2026-12-20T17:47:07.316587+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/sandy-ut-from-right-side_aawatermark.jpg?w=1600&h=900&fit=crop",
+      "video_url": "https://video.polygonimages.com/2026/12/pio-ep16-v2-the-game-awards-v2-1797258279.mp4"
     }
   ],
-  "updated_at": "2026-12-20T17:32:21.746746+00:00"
+  "updated_at": "2026-12-20T17:47:07.316688+00:00"
 }
