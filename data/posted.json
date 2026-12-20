@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "dd6319f9e648311fc458260b",
-      "title": "Over Half of GTA 6 Watch Time Came From Viewers Under 25 Years Old",
-      "url": "https://ign.com/articles/over-half-of-gta-6-watch-time-came-from-viewers-under-25-years-old",
-      "source": "IGN",
-      "published_at_source": "2026-11-24T19:51:54+00:00",
-      "score": 10,
-      "event_key": "gta 6 streams audience age demographics streamscharts",
-      "title_ru": "Более половины зрителей стримов GTA 6 оказались моложе 25 лет",
-      "threads_teaser_ru": "Аналитики StreamsCharts выяснили, что более половины зрителей стримов GTA 6 моложе 25 лет. Большинство из них — одинокие мужчины, а лидерами по просмотру стали США и Бразилия.",
-      "telegram_message_id": "3205",
-      "telegram_url": "https://t.me/gamepulse_newss/3205",
-      "telegram_published_at": "2026-11-25T02:17:02.810961+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/17/gta-6-spekulationen-beziehungssystem-1794933650291.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-25T02:17:04.248895+00:00"
-    },
-    {
       "fingerprint": "be6fa4728ef42a2dafa1b59c",
       "title": "Mario Kart World update adds 8 courses and more",
       "url": "https://nintendo.com/us/whatsnew/mario-kart-world-update-adds-eight-courses-and-more",
@@ -20507,7 +20490,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22320568/So3SBiRPxuzCD6w50YFeO3hYmLqbs5.png?w=1600&h=900&fit=crop",
       "threads_published_at": "2026-12-20T03:02:41.183996+00:00"
+    },
+    {
+      "fingerprint": "096954249ae5e1d87f52ab3b",
+      "title": "'Avengers: Doomsday' Hides a Dark Marvel Comics Clue About the Fantastic Four",
+      "url": "https://polygon.com/avengers-doomsday-fantastic-four-malice-explained",
+      "source": "Polygon",
+      "published_at_source": "2026-12-20T10:00:16+00:00",
+      "score": 8,
+      "event_key": "avengers-doomsday-fantastic-four-comics-clue",
+      "title_ru": "Фильм Avengers: Doomsday намекает на темную сюжетную линию Fantastic Four",
+      "threads_teaser_ru": "Концовка фильма Avengers: Doomsday намекает на мрачную судьбу Fantastic Four в будущих проектах Marvel. Новые образы героев и их связь с сюжетными линиями комиксов разбираются в деталях.",
+      "telegram_message_id": "4405",
+      "telegram_url": "https://t.me/gamepulse_newss/4405",
+      "telegram_published_at": "2026-12-20T10:02:15.877812+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/fantastic-four-doomsday.avif?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-12-20T03:02:41.184081+00:00"
+  "updated_at": "2026-12-20T10:02:15.877894+00:00"
 }
