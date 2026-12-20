@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "9af49763700b7af3dcc5cee8",
-      "title": "Yes, There Was One Thing Cut from GTA 6 for Australia, NZ",
-      "url": "https://ign.com/articles/yes-there-was-one-thing-cut-from-gta-6-for-australia-nz",
-      "source": "IGN",
-      "published_at_source": "2026-11-25T06:55:24+00:00",
-      "score": 13,
-      "event_key": "gta 6 cocaine stamina buff cut australia new zealand",
-      "title_ru": "В австралийской версии GTA 6 вырезали одну механику",
-      "threads_teaser_ru": "Для игроков из Австралии и Новой Зеландии в Grand Theft Auto 6 урезали одну специфическую возможность, связанную с запрещенными веществами в инвентаре.",
-      "telegram_message_id": "3221",
-      "telegram_url": "https://t.me/gamepulse_newss/3221",
-      "telegram_published_at": "2026-11-25T07:02:41.368792+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/23/gta-6-secret-blogroll-1795445757736.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-25T07:02:42.750640+00:00"
-    },
-    {
       "fingerprint": "f5027131b0717a5ddf578759",
       "title": "All GTA 6 Animals And Wildlife Spawn Locations",
       "url": "https://gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations",
@@ -20508,7 +20491,23 @@
       "threads_id": "disabled",
       "image_url": "https://assets-prd.ignimgs.com/2026/12/17/ss-1208d51a8d016ab28a652b23c3d08c21c87f9acc-1920x1080-1797549903160.jpg?width=1280&format=jpg&auto=webp&quality=80",
       "threads_published_at": "2026-12-20T16:02:28.972680+00:00"
+    },
+    {
+      "fingerprint": "c11190098dd302566e74c43b",
+      "title": "What free games are on Epic Games Store today (Dec. 20)?",
+      "url": "https://polygon.com/epic-games-store-free-games-december-2026-download",
+      "source": "Polygon",
+      "published_at_source": "2026-12-20T16:10:23+00:00",
+      "score": 10,
+      "event_key": "epic games store free game graveyard keeper december 2026",
+      "title_ru": "Graveyard Keeper стала бесплатной в Epic Games Store",
+      "threads_teaser_ru": "Epic Games Store продолжает ежедневную раздачу бесплатных игр до конца года. Двадцатого декабря новой праздничной игрой стал популярный ролевой симулятор Graveyard Keeper от Lazy Bear Games и tinyBuild.",
+      "telegram_message_id": "4421",
+      "telegram_url": "https://t.me/gamepulse_newss/4421",
+      "telegram_published_at": "2026-12-20T16:17:10.482870+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/05/polygon-graphic-free-game-sale-banner-epic-games.jpg?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-12-20T16:02:28.972768+00:00"
+  "updated_at": "2026-12-20T16:17:10.482951+00:00"
 }
