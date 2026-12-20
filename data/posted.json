@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "23a1676be471b0660b44c4f0",
-      "title": "Hollow Knight: Silksong devs announce a livestream for Friday, promise updates on the hotly-anticipated Sea of Sorrow DLC",
-      "url": "https://eurogamer.net/hollow-knight-silksong-dlc-livestream-sea-of-sorrows-update",
-      "source": "Eurogamer",
-      "published_at_source": "2026-11-25T15:32:40+00:00",
-      "score": 15,
-      "event_key": "team cherry announces hollow knight silksong dlc livestream",
-      "title_ru": "Team Cherry анонсировала трансляцию с новостями о DLC Sea of Sorrows для Hollow Knight: Silksong",
-      "threads_teaser_ru": "Team Cherry проведет специальную презентацию 27 ноября, где поделится подробностями о первом крупном бесплатном DLC Sea of Sorrows для Hollow Knight: Silksong и приготовит другие анонсы.",
-      "telegram_message_id": "3226",
-      "telegram_url": "https://t.me/gamepulse_newss/3226",
-      "telegram_published_at": "2026-11-25T15:47:21.826203+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/cherry-time.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-25T15:47:23.876333+00:00"
-    },
-    {
       "fingerprint": "08ec7ef29192f784db2d14d4",
       "title": "Here are our PS Plus monthly games for December 2026",
       "url": "https://eurogamer.net/playstation-plus-monthly-games-december-2026",
@@ -20510,7 +20493,23 @@
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/sandy-ut-from-right-side_aawatermark.jpg?w=1600&h=900&fit=crop",
       "video_url": "https://video.polygonimages.com/2026/12/pio-ep16-v2-the-game-awards-v2-1797258279.mp4",
       "threads_published_at": "2026-12-20T17:47:08.714265+00:00"
+    },
+    {
+      "fingerprint": "e0646743f2202520deb827fe",
+      "title": "You Might See the PS6 and Xbox Helix in 2027, but You’ll Absolutely Hate the Price",
+      "url": "https://ign.com/articles/you-might-see-the-ps6-and-xbox-helix-in-2027-but-youll-absolutely-hate-the-price",
+      "source": "IGN",
+      "published_at_source": "2026-12-20T18:00:00+00:00",
+      "score": 15,
+      "event_key": "PS6 and Xbox Helix potential 2027 release and high prices",
+      "title_ru": "Инсайдеры прогнозируют огромные цены на PS6 и Xbox Helix",
+      "threads_teaser_ru": "Анонс PS6 и линейки Xbox Project Helix может состояться уже в 2027 году, но эксперты предупреждают о крайне высоких ценниках из-за дорогих комплектующих. Стоимость будущих консолей может неприятно удивить игроков.",
+      "telegram_message_id": "4426",
+      "telegram_url": "https://t.me/gamepulse_newss/4426",
+      "telegram_published_at": "2026-12-20T18:02:34.919274+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/16/lookback-lookforward-newconsoles-blogroll-1797424864069.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-20T17:47:08.714369+00:00"
+  "updated_at": "2026-12-20T18:02:34.919371+00:00"
 }
