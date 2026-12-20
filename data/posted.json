@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "c0d63366fb86bd458f9d08de",
-      "title": "Another Gaming Console Price Hike Could Be Coming, Thanks To New Tariffs",
-      "url": "https://gamespot.com/articles/another-gaming-console-price-hike-could-be-coming-thanks-to-new-tariffs",
-      "source": "GameSpot",
-      "published_at_source": "2026-11-25T17:00:26+00:00",
-      "score": 15,
-      "event_key": "new_us_tariffs_gaming_console_price_hike",
-      "title_ru": "Новые пошлины США могут привести к росту цен на консоли",
-      "threads_teaser_ru": "США вводят новые импортные пошлины, которые могут затронуть ключевые страны-производители электроники. Это грозит ростом расходов для Nintendo, Sony и Microsoft и новым подорожанием консолей.",
-      "telegram_message_id": "3228",
-      "telegram_url": "https://t.me/gamepulse_newss/3228",
-      "telegram_published_at": "2026-11-25T18:02:34.787802+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://www.gamespot.com/wp-content/uploads/2026/08/4540889-9441912227-ps5-p.webp?w=300",
-      "threads_published_at": "2026-11-25T18:02:36.315168+00:00"
-    },
-    {
       "fingerprint": "4aae59b507fd63eb5168abb9",
       "title": "Diablo 4 Is Making Helltides A Hell Of A Lot Easier",
       "url": "https://gamespot.com/articles/diablo-4-is-making-helltides-a-hell-of-a-lot-easier",
@@ -20510,7 +20493,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/assets_2024_08_1724246842_xbox-series-x_1tb-digital-edition_16x9_02_notext-2.jpg?w=1600&h=900&fit=crop",
       "threads_published_at": "2026-12-20T19:02:38.888609+00:00"
+    },
+    {
+      "fingerprint": "d053cd973a4d12851cdffd5d",
+      "title": "Epic Games Set to Ban AI Training on Its Products in Ironic Twist",
+      "url": "https://polygon.com/epic-games-terms-of-service-update-ai-training",
+      "source": "Polygon",
+      "published_at_source": "2026-12-20T21:03:51+00:00",
+      "score": 6,
+      "event_key": "epic games terms of service ban ai training",
+      "title_ru": "Epic Games запретит использовать игры для обучения искусственного интеллекта",
+      "threads_teaser_ru": "Epic Games обновила пользовательское соглашение: с января 2027 года игры компании запрещено использовать для обучения искусственного интеллекта. Нововведение вызвало споры среди игроков.",
+      "telegram_message_id": "4428",
+      "telegram_url": "https://t.me/gamepulse_newss/4428",
+      "telegram_published_at": "2026-12-20T21:17:03.080895+00:00",
+      "threads_id": null,
+      "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/02/2026-02-24-12_38_50-4-fortnite-chapter-2-the-end-event-cinematic-cutscene-with-_the-rock_-youtub.png?w=1600&h=900&fit=crop"
     }
   ],
-  "updated_at": "2026-12-20T19:02:38.888695+00:00"
+  "updated_at": "2026-12-20T21:17:03.080988+00:00"
 }
