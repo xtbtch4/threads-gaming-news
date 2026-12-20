@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "12580e72972f54586eeb73a2",
-      "title": "AI-generated GTA 6 PC ports get nuked in alleged Rockstar takedown spree, as former Bungie dev hails \"most ridiculous dumpster fire ever\"",
-      "url": "https://rockpapershotgun.com/ai-generated-gta-6-pc-ports-get-nuked-in-alleged-rockstar-takedown-spree-as-former-bungie-dev-hails-most-ridiculous-dumpster-fire-ever",
-      "source": "Rock Paper Shotgun",
-      "published_at_source": "2026-11-25T10:38:50+00:00",
-      "score": 14,
-      "event_key": "Rockstar Games takedown of fan-made GTA 6 PC ports",
-      "title_ru": "Rockstar Games начала борьбу с фанатскими PC-портами GTA 6",
-      "threads_teaser_ru": "Rockstar и Take-Two Interactive начали активно блокировать фанатские попытки портировать Grand Theft Auto 6 на PC. Под удаление попал проект под названием Leonida, который создавался с помощью ИИ на основе утекшей Xbox-сборки. Однако в сети уже появляются новые энтузиасты.",
-      "telegram_message_id": "3224",
-      "telegram_url": "https://t.me/gamepulse_newss/3224",
-      "telegram_published_at": "2026-11-25T10:47:38.654921+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assetsio.gnwcdn.com/gta6-dancing-on-car.jpeg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "threads_published_at": "2026-11-25T10:47:40.388668+00:00"
-    },
-    {
       "fingerprint": "0cd6c8417e5b4c7b8d6ac3f7",
       "title": "GTA 6 Analysis Shows PS5 Version Suffers 'Substantially' More Frequent Frame Rate Drops Than Xbox Series X Version, Sparking Debate About Sony's 'Plays Best on PS5' Marketing",
       "url": "https://ign.com/articles/gta-6-analysis-shows-ps5-version-suffers-substantially-more-frequent-frame-rate-drops-than-xbox-series-x-version-sparking-debate-about-sonys-plays-best-on-ps5-marketing",
@@ -20509,7 +20492,23 @@
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/shuri-letita-wright-in-avengers-doomsday.jpg?w=1600&h=900&fit=crop",
       "video_url": "https://video.polygonimages.com/2026/10/avengers-doomsday-in-theaters-december-18-1792934775.mp4",
       "threads_published_at": "2026-12-20T17:17:10.265252+00:00"
+    },
+    {
+      "fingerprint": "75e5b469d20a917898bbf3f6",
+      "title": "Just 10 percent of Steam playtime in 2026 went to new releases, as players stick with older games",
+      "url": "https://eurogamer.net/steam-replay-2026-new-releases-10-percent-playtime",
+      "source": "Eurogamer",
+      "published_at_source": "2026-12-20T17:18:10+00:00",
+      "score": 11,
+      "event_key": "steam replay 2026 new releases playtime statistics",
+      "title_ru": "Игроки на Steam потратили на новинки лишь 10% времени в 2026 году",
+      "threads_teaser_ru": "Статистика Steam Replay 2026 показала, что новинки текущего года привлекли меньше внимания игроков, чем в прошлые годы. Пользователи предпочитают проводить время в проверенных временем проектах.",
+      "telegram_message_id": "4424",
+      "telegram_url": "https://t.me/gamepulse_newss/4424",
+      "telegram_published_at": "2026-12-20T17:32:20.433680+00:00",
+      "threads_id": null,
+      "image_url": "https://assetsio.gnwcdn.com/Screenshot-2026-12-20-at-17.04.46.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
     }
   ],
-  "updated_at": "2026-12-20T17:17:10.265363+00:00"
+  "updated_at": "2026-12-20T17:32:20.433756+00:00"
 }
