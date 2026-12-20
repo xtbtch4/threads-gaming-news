@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "fingerprint": "46e8bc21e4425f49bcfb7f7b",
-      "title": "The Newest Apple Watch SE 3 Just Dropped to a New Price Low for Black Friday",
-      "url": "https://ign.com/articles/apple-watch-se-3-deal-november-2026",
-      "source": "IGN",
-      "published_at_source": "2026-11-24T19:40:00+00:00",
-      "score": 8,
-      "event_key": "apple watch se 3 black friday price drop amazon",
-      "title_ru": "Apple Watch SE 3 подешевели до минимальной цены на распродаже Black Friday",
-      "threads_teaser_ru": "Смарт-часы Apple Watch SE 3 упали в цене до рекордного минимума на Amazon в рамках распродажи Black Friday. Базовая модель теперь доступна со скидкой.",
-      "telegram_message_id": "3214",
-      "telegram_url": "https://t.me/gamepulse_newss/3214",
-      "telegram_published_at": "2026-11-25T04:32:02.830938+00:00",
-      "threads_id": "disabled",
-      "image_url": "https://assets-prd.ignimgs.com/2026/11/23/applewatchse3-1795392136877.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "threads_published_at": "2026-11-25T04:32:04.190483+00:00"
-    },
-    {
       "fingerprint": "c2fe63e5e190f96fc3d704d5",
       "title": "Bitmap Brothers' iconic, robotic RTS game Z is unofficially back thanks to an open source, 3D remake",
       "url": "https://rockpapershotgun.com/bitmap-brothers-iconic-robotic-rts-game-z-is-unofficially-back-thanks-to-an-open-source-3d-remake",
@@ -20508,7 +20491,23 @@
       "threads_id": "disabled",
       "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22014577/hhargreaves_201103_ecl1040_ps5_detail_26377.jpg?w=1600&h=900&fit=crop",
       "threads_published_at": "2026-12-20T13:47:10.744511+00:00"
+    },
+    {
+      "fingerprint": "8214cbb772e8104c0849f2e6",
+      "title": "Avengers: Secret Wars - Why Battleworld Will Be Marvel's Greatest Weapon and Its Biggest Missed Opportunity",
+      "url": "https://ign.com/articles/avengers-secret-wars-why-battleworld-will-be-marvels-greatest-weapon-and-its-biggest-missed-opportunity",
+      "source": "IGN",
+      "published_at_source": "2026-12-20T14:00:00+00:00",
+      "score": 9,
+      "event_key": "avengers_secret_wars_battleworld_mcu_potential",
+      "title_ru": "Avengers: Secret Wars и потенциал Battleworld в киновселенной Marvel",
+      "threads_teaser_ru": "Фильм Avengers: Secret Wars обещает масштабное зрелище на планете Battleworld, созданной Doctor Doom в Avengers: Doomsday. Но почему Marvel ограничила этот огромный потенциал всего одним фильмом?",
+      "telegram_message_id": "4414",
+      "telegram_url": "https://t.me/gamepulse_newss/4414",
+      "telegram_published_at": "2026-12-20T14:02:27.428821+00:00",
+      "threads_id": null,
+      "image_url": "https://assets-prd.ignimgs.com/2026/12/16/lookback-lookforward-avengerssecretwars-blogroll-1797450529479.jpg?width=1280&format=jpg&auto=webp&quality=80"
     }
   ],
-  "updated_at": "2026-12-20T13:47:10.744594+00:00"
+  "updated_at": "2026-12-20T14:02:27.428907+00:00"
 }
